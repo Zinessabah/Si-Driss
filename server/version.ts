@@ -82,7 +82,12 @@ export function getLocalVersionInfo(): VersionInfo {
 
   // 2. Si Git n'est pas disponible (ex: conteneur Docker de production), fallback sur version.json
   if (!commit) {
-    commit = versionFileContent.commit || process.env.RENDER_GIT_COMMIT || 'latest';
+    // Ordre volontaire : RENDER_GIT_COMMIT est fourni par la plateforme au runtime
+    // et reflète TOUJOURS le commit réellement déployé. version.json, lui, peut être
+    // périmé : .git est exclu de l'image Docker (.dockerignore), donc le script de
+    // build ne peut pas lire Git et recopie le fichier précédent.
+    const runtimeCommit = (process.env.RENDER_GIT_COMMIT || '').trim();
+    commit = runtimeCommit || versionFileContent.commit || 'latest';
     if (commit.length > 7) commit = commit.substring(0, 7);
   }
   if (!commitDate) {

@@ -1,7 +1,7 @@
 {
   "version": "2.2.0",
-  "commit": "1ab1e7d",
-  "commitDate": "2026-11-27T18:29:14+00:00",
-  "commitMessage": "feat(ai): ajouter NVIDIA NIM, actualiser les modèles gratuits actifs et ajouter /api/list-models",
-  "buildTime": "2026-11-27T23:01:32.107Z"
+  "commit": "1d6b81e",
+  "commitDate": "2026-11-28T14:48:50Z",
+  "commitMessage": "docs: ajouter l'analyse technique du dépôt au 28 novembre 2026",
+  "buildTime": "2026-11-28T15:54:26.243Z"
 }
