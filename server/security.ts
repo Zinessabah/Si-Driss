@@ -14,6 +14,41 @@ export function safeTokenEqual(provided: string, expected: string): boolean {
   return crypto.timingSafeEqual(a, b);
 }
 
+/** Nettoie un jeton fourni par un client (guillemets/espaces collés par erreur). */
+function cleanProvidedToken(raw: unknown): string {
+  return String(raw || '').trim().replace(/^["'`]+|["'`]+$/g, '');
+}
+
+/** Vrai si la requête porte un jeton administrateur valide. */
+export function hasValidAdminToken(req: Request): boolean {
+  if (!ADMIN_TOKEN) return false;
+  return safeTokenEqual(cleanProvidedToken(req.headers['x-admin-token']), ADMIN_TOKEN);
+}
+
+/** Vrai si la requête porte le mot de passe de classe valide. */
+function hasValidAccessToken(req: Request): boolean {
+  if (!ACCESS_TOKEN) return false;
+  return safeTokenEqual(String(req.headers['x-access-token'] || ''), ACCESS_TOKEN);
+}
+
+/**
+ * Adresse de la connexion TCP réelle, non falsifiable par un en-tête.
+ * À ne PAS confondre avec `req.ip`, qui tient compte de X-Forwarded-For dès que
+ * `trust proxy` est actif : un client peut donc y écrire ce qu'il veut s'il
+ * parle directement au serveur (réseau local, VPS sans proxy devant).
+ */
+export function socketAddress(req: Request): string {
+  const addr = req.socket?.remoteAddress || '';
+  // Normalise les formes IPv4 encapsulées en IPv6 (::ffff:192.168.0.31)
+  return addr.startsWith('::ffff:') ? addr.slice(7) : addr;
+}
+
+/** Vrai si la connexion provient réellement de la machine hôte. */
+export function isLoopbackConnection(req: Request): boolean {
+  const addr = socketAddress(req);
+  return addr === '127.0.0.1' || addr === '::1' || addr === 'localhost';
+}
+
 export const RATE_LIMIT_MSG = { error: 'Trop de requêtes. Réessaie dans quelques minutes, lah yerdi 3lik.' };
 
 export const apiLimiter = rateLimit({
@@ -21,7 +56,11 @@ export const apiLimiter = rateLimit({
   limit: 300,
   standardHeaders: true,
   legacyHeaders: false,
-  skip: (req) => req.path === '/documents/sync/status' || req.path === '/rag/status' || req.path === '/ai-status' || req.path.startsWith('/admin'),
+  skip: (req) =>
+    req.path === '/documents/sync/status' ||
+    req.path === '/rag/status' ||
+    req.path === '/ai-status' ||
+    req.path.startsWith('/admin'),
   message: RATE_LIMIT_MSG,
 });
 
@@ -41,16 +80,37 @@ export const documentMutationLimiter = rateLimit({
   message: RATE_LIMIT_MSG,
 });
 
-/** Mot de passe de classe optionnel : toutes les routes /api/* (sauf la sonde
- * de statut) exigent l'en-tête x-access-token quand SI_DRISS_ACCESS_TOKEN est défini. */
+/** Limiteur dédié aux routes d'administration (métriques, maintenance). */
+export const adminLimiter = rateLimit({
+  windowMs: 10 * 60_000,
+  limit: 60,
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: RATE_LIMIT_MSG,
+});
+
+/**
+ * Mot de passe de classe optionnel : toutes les routes /api/* exigent l'en-tête
+ * x-access-token quand SI_DRISS_ACCESS_TOKEN est défini.
+ *
+ * Les routes d'administration ne sont plus exemptées en bloc : elles s'ouvrent
+ * avec un jeton administrateur valide OU avec le mot de passe de classe. Sans
+ * cela, `/api/admin/*` restait joignable par n'importe qui dès qu'un mot de passe
+ * de classe était configuré.
+ */
 export function accessGate(req: Request, res: Response, next: NextFunction) {
   if (!ACCESS_TOKEN) return next();
-  if (req.path === '/ai-status' || req.path.startsWith('/admin')) return next();
-  const provided = String(req.headers['x-access-token'] || '');
-  if (safeTokenEqual(provided, ACCESS_TOKEN)) return next();
+
+  // Sonde publique de statut : seul point non protégé.
+  if (req.path === '/ai-status') return next();
+
+  if (req.path.startsWith('/admin') && hasValidAdminToken(req)) return next();
+
+  if (hasValidAccessToken(req)) return next();
+
   return res.status(401).json({
     error: 'ACCESS_TOKEN_REQUIRED',
-    message: 'Mot de passe de classe requis. Ajoute ?token=... à l’URL ou contacte ton professeur.',
+    message: "Mot de passe de classe requis. Renseigne-le dans l'application ou contacte ton professeur.",
   });
 }
 
@@ -66,7 +126,6 @@ export function requireAdmin(req: Request, res: Response, next: NextFunction) {
     }
     return next();
   }
-  const provided = String(req.headers['x-admin-token'] || '').trim().replace(/^["'`]+|["'`]+$/g, '');
-  if (safeTokenEqual(provided, ADMIN_TOKEN)) return next();
+  if (hasValidAdminToken(req)) return next();
   return res.status(401).json({ error: 'Jeton administrateur requis (en-tête x-admin-token).' });
 }

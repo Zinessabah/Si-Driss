@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { RefreshCw, ArrowUpCircle, CheckCircle2, AlertTriangle, X, Terminal } from 'lucide-react';
+import { getAdminToken } from '../hooks/useApiKey';
 
 interface VersionCheckData {
   isCloud: boolean;
@@ -61,9 +62,14 @@ export const CloudUpdateBanner: React.FC = () => {
     setUpdating(true);
     setUpdateError(null);
     try {
+      // La route serveur exige le jeton administrateur dès qu'ADMIN_TOKEN est configuré.
+      const hasAdminAuth = Boolean(getAdminToken());
       const res = await fetch('/api/version/update', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          ...(hasAdminAuth ? { 'x-admin-token': getAdminToken() } : {}),
+        },
       });
       const result = await res.json();
       if (res.ok && result.success) {
@@ -71,7 +77,11 @@ export const CloudUpdateBanner: React.FC = () => {
         setData((prev) => (prev ? { ...prev, hasUpdate: false, upToDate: true } : null));
         handleDismiss();
       } else {
-        setUpdateError(result.message || 'La mise à jour a échoué. Utilisez la commande manuelle ci-dessous.');
+        setUpdateError(
+          res.status === 401 && !hasAdminAuth
+            ? 'Jeton administrateur requis pour lancer la mise à jour. Renseigne-le dans l’onglet Documents, ou utilise la commande manuelle ci-dessous.'
+            : result.message || 'La mise à jour a échoué. Utilisez la commande manuelle ci-dessous.'
+        );
       }
     } catch (err: any) {
       setUpdateError(err?.message || 'Erreur réseau lors de la mise à jour.');
