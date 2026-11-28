@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
 import { PDFParse } from 'pdf-parse';
+import { splitPdfIntoPages as splitPdfIntoPagesCore, reorderVisionTrailingPages , pickBestPages } from './pdfPaging';
 import { DOCS_DIR } from './config';
 import {
   SCIENTIFIC_VISION_MARKER,
@@ -75,6 +76,20 @@ export function normalizeArabic(text: string): string {
     .replace(/[\u0649\u06CC]/g, '\u064A') // alef maksura & farsi yeh -> yeh
     .replace(/\u06A9/g, '\u0643') // farsi keheh -> kaf arabe
     .replace(/\u0629/g, '\u0647'); // teh marbuta -> heh
+}
+
+/**
+ * Normalisation pour la recherche de pages : contrairement à `normalizeCourseText`
+ * (qui supprime tout caractère non latin), elle CONSERVE l'arabe afin que les
+ * requêtes arabes puissent scorer les pages arabes.
+ */
+export function normalizeSearchText(text: string): string {
+  return normalizeArabic(text)
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9\u0600-\u06ff]+/g, ' ')
+    .trim();
 }
 
 /**
@@ -239,7 +254,8 @@ function computeExamPageRange(
   rawStart: number,
   rawEnd: number,
   matchedSection: boolean,
-  topic: ExamTopic | null
+  topic: ExamTopic | null,
+  userQuery = ''
 ): { pages: number[]; totalPages: number } {
   const markers = extractPageMarkers(bodyContent);
   if (markers.length === 0) {
@@ -260,7 +276,17 @@ function computeExamPageRange(
       };
       return { pages: [heuristicByTopic[topic]], totalPages };
     }
-    return { pages: [1], totalPages };
+    // Aucune section « Exercice N » isolée : on score les pages par mots-clés
+    // au lieu de renvoyer systématiquement la page 1 (souvent l'en-tête
+    // administratif du sujet, sans intérêt pour l'élève).
+    const picked = pickBestPages(
+      splitPdfIntoPagesCore(bodyContent, normalizeSearchText).pages,
+      userQuery || '',
+      normalizeSearchText,
+      2
+    );
+    return { pages: picked, totalPages };
+
   }
 
   const startPage = Math.max(1, Math.min(totalPages, offsetToPage(rawStart, markers)));
@@ -766,7 +792,14 @@ function readDocumentFullText(doc: CachedDoc): string {
     const isPdf = doc.name.toLowerCase().endsWith('.pdf');
     const target = isPdf ? `${doc.absolutePath}.extracted.txt` : doc.absolutePath;
     if (fs.existsSync(target)) {
-      return fs.readFileSync(target, 'utf-8');
+      const raw = fs.readFileSync(target, 'utf-8');
+      // Certaines transcriptions placent le bloc visuel avant la fin de l'énoncé :
+      // on rétablit l'ordre ici, pour que TOUS les appelants (scoring, découpage,
+      // affichage) voient les mêmes pages.
+      const markerAt = raw.indexOf(SCIENTIFIC_VISION_MARKER);
+      if (markerAt === -1) return raw;
+      const fixed = reorderVisionTrailingPages(raw.slice(0, markerAt), raw.slice(markerAt));
+      return `${fixed.bodyOnly}\n${fixed.visionContent}`;
     }
   } catch (err) {
     console.warn(`[RAG] Lecture complète impossible pour ${doc.name}:`, err);
@@ -1084,42 +1117,8 @@ interface PdfPageSlice {
   normText: string;
   topNormText: string;
 }
-
 function splitPdfIntoPages(bodyOnly: string): { pages: PdfPageSlice[]; totalPages: number } {
-  const markerRe = /^--\s*(\d+)\s+of\s+(\d+)\s*--$/gm;
-  const pages: PdfPageSlice[] = [];
-  let prevEnd = 0;
-  let totalPages = 1;
-  let m: RegExpExecArray | null;
-
-  while ((m = markerRe.exec(bodyOnly)) !== null) {
-    const pageNum = parseInt(m[1], 10);
-    const total = parseInt(m[2], 10);
-    if (Number.isFinite(total) && total > totalPages) totalPages = total;
-    const rawSlice = bodyOnly.slice(prevEnd, m.index).trim();
-    const topLines = rawSlice.split('\n').filter((l) => l.trim()).slice(0, 6).join(' ');
-    pages.push({
-      page: Number.isFinite(pageNum) && pageNum >= 1 ? pageNum : pages.length + 1,
-      text: rawSlice,
-      normText: normalizeCourseText(rawSlice),
-      topNormText: normalizeCourseText(topLines),
-    });
-    prevEnd = m.index + m[0].length;
-  }
-
-  if (pages.length === 0) {
-    const topLines = bodyOnly.split('\n').filter((l) => l.trim()).slice(0, 6).join(' ');
-    pages.push({
-      page: 1,
-      text: bodyOnly.trim(),
-      normText: normalizeCourseText(bodyOnly),
-      topNormText: normalizeCourseText(topLines),
-    });
-  } else {
-    totalPages = Math.max(totalPages, pages.length);
-  }
-
-  return { pages, totalPages };
+  return splitPdfIntoPagesCore(bodyOnly, normalizeCourseText);
 }
 
 export function isScannedPdfContent(bodyOnly: string, totalPages: number): boolean {
@@ -1215,9 +1214,14 @@ function buildCourseExcerptAndPages(
   bodyScore: number;
 } {
   const markerIdx = fullContent.indexOf(SCIENTIFIC_VISION_MARKER);
-  const bodyOnly = markerIdx !== -1 ? fullContent.slice(0, markerIdx) : fullContent;
-  const visionContent = markerIdx !== -1 ? fullContent.slice(markerIdx) : '';
-
+  const rawBodyOnly = markerIdx !== -1 ? fullContent.slice(0, markerIdx) : fullContent;
+  const visualPart = markerIdx !== -1 ? fullContent.slice(markerIdx) : '';
+  // Le modèle insère parfois le bloc visuel avant la fin de l'énoncé et poursuit
+  // les pages suivantes à l'intérieur : on les récupère, sinon 18 % du corpus
+  // (les exercices de physique) reste invisible pour l'index.
+  const reordered = reorderVisionTrailingPages(rawBodyOnly, visualPart);
+  const bodyOnly = reordered.bodyOnly;
+  const visionContent = reordered.visionContent;
   const { pages: pdfPages, totalPages } = splitPdfIntoPages(bodyOnly);
   const isScannedPdf = isScannedPdfContent(bodyOnly, totalPages);
 
@@ -1308,7 +1312,8 @@ function buildOfficialCourseResponse(
   branchUpper: 'PC' | 'SM',
   tokens: string[],
   topic: ExamTopic | null,
-  exerciseNumber: number | null = null
+  exerciseNumber: number | null = null,
+  userQuery = ''
 ): { contextText: string; officialSource: OfficialSourceRef; isScannedPdf: boolean } {
   const fullContent = readDocumentFullText(doc);
   const markerIdx = fullContent.indexOf(SCIENTIFIC_VISION_MARKER);
@@ -1322,7 +1327,7 @@ function buildOfficialCourseResponse(
       exerciseNumber
     );
     if (matchedSection && exerciseText) {
-      const { pages, totalPages } = computeExamPageRange(bodyOnly, rawStart, rawEnd, true, null);
+      const { pages, totalPages } = computeExamPageRange(bodyOnly, rawStart, rawEnd, true, null, userQuery);
       const isScannedPdf = isScannedPdfContent(bodyOnly, totalPages);
       const officialSource: OfficialSourceRef = {
         name: doc.name,
@@ -1562,7 +1567,8 @@ export async function searchLocalDocumentsDetailed(
             branchUpper,
             courseParsed.tokens,
             courseParsed.topic || parsed.topic,
-            requestedExNum
+            requestedExNum,
+            options?.latestUserText || ''
           );
         }
 
@@ -1610,7 +1616,9 @@ export async function searchLocalDocumentsDetailed(
           matched.doc,
           branchUpper,
           courseParsed.tokens,
-          courseParsed.topic
+          courseParsed.topic,
+          null,
+          options?.latestUserText || ''
         );
       }
     }
@@ -1757,7 +1765,7 @@ export async function searchLocalDocumentsDetailed(
         const markerIdx = fullContent.indexOf(SCIENTIFIC_VISION_MARKER);
         const bodyOnly = markerIdx !== -1 ? fullContent.slice(0, markerIdx) : fullContent;
         const { pages, totalPages } = isPdf
-          ? computeExamPageRange(bodyOnly, rawStart, rawEnd, matchedSection, parsed.topic)
+          ? computeExamPageRange(bodyOnly, rawStart, rawEnd, matchedSection, parsed.topic, options?.latestUserText || '')
           : { pages: [1], totalPages: 1 };
 
         const meta = extractExamMetaFromFilename(bestDoc.name);
