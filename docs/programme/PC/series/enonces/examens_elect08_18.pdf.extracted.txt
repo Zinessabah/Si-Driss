@@ -1441,20 +1441,299 @@ t 4
 = . Justifier le résultat obtenu.
 
 -- 34 of 38 --
+0,5
+0,75
 
+0,5
 
+2018 SN
+
+nr  PR 4415 DIE TT
+
+   ni Le         Cr 669  100 واج LU ا و دي à M RS EE AE   ASTRAف
+Un professeur a consacré, avec ses élèves, une séa
+ Déterminer expérimentalement la valeur de la capacité d'un condensateur par deux-
+méthodes différentes.
+
+- Etudier un circuit RLC série.
+
+: I-Détermination expérimentale de la capacité d’un condensateur
+: 1. En utilisant un générateur de courant
+
+Un premier groupe d'élèves d’une classe réalise, sous les directives du professeur, le montage
+
+: expérimental de la figure 1 (page suivante) constitué des éléments suivants:
+
+: - un générateur idéal de courant qui alimente le circuit par un courant électrique d'intensité نمآ
+
+: - un conducteur ohmique de résistance R ;
+
+: - deux condensateurs (c,) et زيء) montés en parallèle, respectivement de capacités C, =7,5uF et
+
+C  inconnue ;
+
+: - un interrupteur K.
+
+ À l'instant t, =0, un élève ferme le circuit. A l'aide d'un système d’acquisition informatisé, leأ
+  groupe d'élèves obtient la courbe des variations de la charge q du condensateur équivalent à:
+ (figure 2). ويرنا association des deux condensateurs (c:) et (c:) en fonction de la tension:
+
+q(uC)
+Ya
+C                      C
+1                                                            20
+10
+9                                  0 1 2                   us (V)
+Figure 1                                                              Figure 2
+
+:  1.1. Quel est l'intérêt de monter des condensateurs en parallèle 9
+: 1.2. En exploitant la courbe de la figure 2, déterminer la valeur de la capacité C,, du
+
+: condensateur équivalent aux deux condensateurs (c;) et (c2) .
+: 1.3. En déduire la valeur de la capacité ©.
+
+: Z. En étudiant la réponse du dipôle RC à un échelon de tension
+
+Un deuxième groupe d'élèves de la même classe réalise le montage représenté par la figure 3
+
+: constitué par :
+: - Un générateur idéal de tension de force électromotrice E ;
+: - Un conducteur ohmique de résistance R - 160042 ;
+
+: - Le condensateur précédent de capacité C, ;
+: - Un interrupteur K à double position.
+
+Après avoir chargé totalement le condensateur, un élève bascule l’interrupteur K sur la position
+
+: (2) à l'instant t, 0. A l'aide d'un système d'acquisition informatisé, le groupe d’élèves obtient la
+: courbe des variations de la tension  uç, (t)aux bornes du condensateur (figure 4).
+
+mil
+
+, 05
+
+nce de travaux pratiques de physique pour :
 
 -- 35 of 38 --
+0,5
 
+0,5
 
+0.5
+
+0,25
+
+0,5
+0,25
+
+0,75
+
+الصفحيخ
+
+90
+D,         ينام )97(           :
+:             9 £
+10    ©     م  0            N                  3
+i                         3
+0 4 8 12         t (ms)
+
+Figure 3                                                               Figure 4
+
+: 2.1. Établir l'équation différentielle vérifiée par la tension uc, (t) au cours de la décharge du
+
+: condensateur.
+
+t
+
+: 2.2. La solution de cette équation différentielle est de la forme  u,,(t) = Ee * . Trouver
+: l’expression de la constante de temps + en fonction de R et C;.
+: 2.3. Déterminer de nouveau la valeur de la capacité C,..
+
+: 11- Etude d’un circuit RLC série
+
+Un élève de la même classe réalise le montage représenté sur la figure 5 qui comporte :
+- un condensateur, totalement chargé, de capacité C =2,5yF ;
+
+- une bobine d'inductance Let de résistance r ;
+- un interrupteur K .
+Après fermeture du circuit, on visualise, à l'aide d'un système d’acquisition informatisé, des
+
+: oscillations pseudopériodiques représentant les variations de la charge q(t) du condensateur.
+
+: 1. Pourquoi observe-t-on des oscillations pseudopériodiques ?
+
+: 2. Pour obtenir des oscillations électriques entretenues, un générateur G délivrant une tension
+
+: Proportionnelle à l'intensité du courant u,.(t)=k.i(t) est inséré en série dans le circuit précédent.
+:  2.1. Etablir l'équation différentielle vérifiée par la charge q(t) .
+
+: 2.2. En ajustant le paramètre k sur la valeur k=5 (exprimée dans le système d'unités
+
+: international), les oscillations deviennent sinusoïdales (figure 6). Déterminer la valeur de r .
+: 2.3. En exploitant la courbe de la figure 6, trouver la valeur de l'inductance L de la bobine.
+
+AK
+
+|                 ١
+
+i                   |
+
+                ا1
+
+——<     (Ln      ململ
+Ah 1 1-31 4   t (ms)
+Av: sn
+
+B             Le
+
+Figure 5                                                               Figure 6
 
 -- 36 of 38 --
+0,25
 
+0,5
 
+0,5
+
+0,5
+
+0,75
+
+0,75
+
+| برد 20I8SR | | EXERCICE NÉS points)
+
+ْ Partie I- Réponse du dipôie RL à un échelon de tension ascendant             ,
+
+ْ expérimental de la figure 1 qui comporte :                                  1
+
+ A l'instant t > 0, on ferme l'interrupteur K et on suit, à l’aide d’un
+
+: système d'acquisition informatisé, l’évolution de la
+
+: tension u, aux bornes de la bobine en fonction du                   )رن
+: Le graphe de la figure 2 représente la courbe u, (t)                                       HE
+: obtenue.                                                  6
+: 1. Reproduire le schéma de la figure 1 et indiquer
+
+: comment brancher le système d'acquisition                          3Ë
+: informatisé pour visualiser la tension u, (t).                            HE         à
+! 2. Etablir l'équation différentielle vérifiée par                   ous 4 ;   _—.—,
+: l'intensité du courant électrique i(t) traversant le                                            ms)
+! circuit.                                                                                Figure 2
+
+Les bobines sont des composanies principales de plusieurs appareils électroménagers
+
+: Cet exercice a pour but de déterminer expérimentalement l'inductance d'une bobine d'un mixeur
+: électrique ménager par l'étude de la réponse du dipôle RL à un échelon de tension, et d'étudier les
+: étapes principales pour la réception d'une onde modulée en amplitude.
+
+Les parties I et II sont indépendantes
+
+Pour déterminer l’inductance d’une bobine, on réalise le montage
+
+- Une bobine d’inductance L de résistance négligeable ;
+- Un conducteur ohmique de résistance R = 10Q ;                                                       R
+- Un interrupteur K.
+
+- Un générateur de tension idéal de force électromotrice E ;                   أء (D
+
+Figure 1
+
+EE
+2672
+170
+14
+
+: 3, Sachant que l'expression de l'intensité du courant électrique traversant le circuit est :
+
+Ri
+i(t) “RU -€ L ). Trouver l’expression de la tensionu, en fonction de 1, E, R et L.
+
+:  4. Calculer la valeur de la tension entre les bornes de la bobine à l’instant 1 ع ) . 2 2ع étant la
+
+! constante de temps).
+
+: 5. Déterminer graphiquement la valeur de ع et déduire la valeur de L l’inductance de la bobine
+ étudiée.
+
+: 6. Calculer l'énergie magnétique emmagasinée dans la bobine à l'instant /=r.
+
+ Partie I1- Réception d’une onde modulée en amplitude
+: le schéma de la figure 3 représente un dispositif simplifié (radio AM) qui permet de recevoir une
+: onde radio modulée en amplitude.
+
+antenne
+
+mm ——                       mm —
+
+5
+١
+١
+1
+'
+U
+١
+١
+١
+١
+١
+١
+١
+1
+1
+
+J
+
+R
+
+2
+144
+ds
+
+_mmm_—_—_……_—.…
+- أله مه مم عامأت دعن RE
+0 ال
+
+ÉPELLCLLILLLLLEL)
+- ع ع م ع اه سام ع ع م LL)
+
+Partie                             Partie?                          Partie3
+Figure 3
 
 -- 37 of 38 --
+0,5
 
+0,5
 
+. Recopier le numéro de la question et la lettre correspondante à la réponse juste
+
+: 1. Le circuit bouchon (partie 1 du dispositif } comporte une antenne et une bobine d’inductance
+. L=10mhH et de résistance négligeable qui est montée en parallèle avec un condensateur de
+
+. capacité © variable.
+
+: Pour sélectionner une onde radio AM de fréquence f, = 530kHz, la capacité C doit être fixée sur
+؛ la valeur:
+
+ENT
+
+30
+
+T
+
+ | مو JC! 9pF ID} طحو QuF  [BTإم|
+
+!ٍ  2. Sachant que la moyenne des fréquences des ondes sonores est 1 kHz et que la valeur de la
+: résistance À, qui permet d’avoir une bonne démodulation de l’onde radio étudiée est R, =35 Q .
+
+:  la valeur عل la capacité du condensateur C, utilisé dans la partie 2 doit être :
+
+[AÏ  SOuF | B|  2OuF    | CI  50mF D! 20» |
+0,25 : 3. La partie 3 du dispositif sert à :
+. | À : Moduler              B | Sélectionner la       © ٠ Eliminer la            D | Détecter
+l'amplitude.                 fréquence de                  composante                  l'enveloppe.
+l’onde.           continue.
 
 -- 38 of 38 --
 

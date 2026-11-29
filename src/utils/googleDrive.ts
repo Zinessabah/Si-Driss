@@ -19,7 +19,7 @@ export interface DriveDoc {
   modifiedTime?: string;
   webViewLink?: string;
   downloadUrl?: string;
-  branch: 'PC' | 'SM';
+  branch: 'PC' | 'SM' | 'ALL';
   relativePath?: string;
   category?: 'examens' | 'series' | 'corriges' | 'cours' | 'cadres' | 'autre';
   preview?: string;
@@ -118,6 +118,10 @@ export async function fetchRagStatus(): Promise<{
   pcIndexed: boolean;
   smIndexed: boolean;
   totalIndexedFiles: number;
+  pcCount?: number;
+  smCount?: number;
+  sharedCount?: number;
+  visuallyDecodedCount?: number;
   syncSchedule?: string;
   intervalHours?: number;
   lastSyncIso?: string | null;
@@ -248,7 +252,9 @@ export async function fetchOfficialDocuments(branch?: 'PC' | 'SM'): Promise<Driv
 
     return files
       .filter((f: any) => {
-        if (f.branch && f.branch !== 'ALL') {
+        // Document explicitement partagé : visible dans les deux filières.
+        if (f.branch === 'ALL') return true;
+        if (f.branch) {
           return f.branch === branchUpper;
         }
         const nameLower = (f.name || '').toLowerCase();
@@ -265,7 +271,7 @@ export async function fetchOfficialDocuments(branch?: 'PC' | 'SM'): Promise<Driv
         category: f.category,
         mimeType: f.isPdf ? 'application/pdf' : 'text/plain',
         size: f.size,
-        branch: (f.branch === 'SM' ? 'SM' : 'PC') as 'PC' | 'SM',
+        branch: (f.branch === 'SM' || f.branch === 'ALL' ? f.branch : 'PC') as 'PC' | 'SM' | 'ALL',
         hasVisuals: Boolean(f.hasVisuals),
         downloadUrl: `/api/documents/download?name=${encodeURIComponent(f.relativePath || f.name)}`,
       }));
@@ -312,6 +318,7 @@ export async function syncOfficialDocuments(
   totalIndexedFiles: number;
   pcCount: number;
   smCount: number;
+  sharedCount?: number;
   visuallyDecodedCount?: number;
   driveSyncCount?: number;
   hasVisionKey?: boolean;
@@ -380,7 +387,9 @@ export async function listOfficialDriveDocuments(branch?: 'PC' | 'SM', adminToke
 
     return files
       .filter((f: any) => {
-        if (f.branch && f.branch !== 'ALL') {
+        // Document explicitement partagé : visible dans les deux filières.
+        if (f.branch === 'ALL') return true;
+        if (f.branch) {
           return f.branch === branchUpper;
         }
         const nameLower = (f.name || '').toLowerCase();
@@ -396,7 +405,7 @@ export async function listOfficialDriveDocuments(branch?: 'PC' | 'SM', adminToke
         mimeType: f.isPdf ? 'application/pdf' : 'text/plain',
         size: f.size,
         modifiedTime: f.modified,
-        branch: (f.branch === 'SM' ? 'SM' : 'PC') as 'PC' | 'SM',
+        branch: (f.branch === 'SM' || f.branch === 'ALL' ? f.branch : 'PC') as 'PC' | 'SM' | 'ALL',
         preview: f.preview,
         downloadUrl: `/api/documents/download?name=${encodeURIComponent(f.relativePath || f.name)}`,
       }));

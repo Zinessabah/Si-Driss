@@ -25,6 +25,29 @@ Ce répertoire contient les documents officiels du programme ministériel maroca
 ## 📂 Chemin absolu du répertoire :
 `/docs/programme/`
 
+## 🤝 Documents partagés PC + SM (hors examens)
+
+Par défaut, les filières restent étanches : un document placé dans `PC/` n'est visible que par les élèves PC, et inversement pour `SM/`.
+
+**Seuls les examens nationaux ne sont jamais partagés** : ils restent propres à PC ou à SM. Les cours, séries d'exercices, cadres et corrigés peuvent être communs.
+
+Pour rendre un document commun aux deux filières, déposez-le dans :
+
+```
+docs/programme/COMMUN/
+├── cours/
+└── series/
+```
+
+- `COMMUN/cours/` → documents classés **Cours** (catégorie `cours`).
+- `COMMUN/series/` → énoncés et séries d'exercices (catégorie `series`). Les sous-dossiers `enonces/` et `corriges/` y sont reconnus.
+- Les autres documents non-examens peuvent être placés directement dans `COMMUN/`.
+- Le document est indexé **une seule fois** et rattaché à la branche `ALL`.
+- Il apparaît dans les recherches et la liste officielle des deux filières, avec le badge « Partagé PC+SM ».
+- Les alias de dossier `SHARED/`, `COMMON/` et `PARTAGE/` sont également acceptés.
+- Un examen placé dans `COMMUN/` est **ignoré** avec un avertissement : il doit être rangé dans `PC/` ou `SM/`.
+- Lors de la déduplication, deux fichiers identiques (même SHA-256) **non-examens** présents dans `PC/` et `SM/` sont fusionnés en un document partagé `ALL`. Pour les examens, une copie est conservée par filière.
+
 ## 📄 Formats recommandés :
 - `.md` (Markdown - idéal pour les résumés et formules)
 - `.txt` (Fichiers texte brut)

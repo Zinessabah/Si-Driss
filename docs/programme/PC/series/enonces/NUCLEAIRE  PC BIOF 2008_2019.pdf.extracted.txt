@@ -1,48 +1,517 @@
-SESSION 	NORMALE 2019
-RATTRAPAGE 2018	SESSION
-EL GOUFIFA JIHAD 	elgoufifa.jihad@gmail.com
-Nucléaire	PC	2émé BAC
-1
+EL GOUFIFA JIHAD                                                                         elsoufifa.jihad@gmail.com
+
+26“ BAC                                   PC                                           Nucléaire
+
+SESSION NORMALE 2019
+Partie 2 - Etude de la désintégration du radon 222
+
+Le radon de symbole Rn est un gaz rare naturellement présent dans l'atmosphère. I est issu par
+décompos!rions successives de l'uranium présent dans les roches granitiques.
+
+L'isotope 222 du radan est radioactif. On se propose d'étudier dans cette partie la désintégration
+nucléaire de cet isotope.
+
+Données :
+- La demi-vie du radon 222 est: t,,, =3,8 jours.
+
+- Tableau des énergies de liaison par nucléon:
+
+Noyau                                              Hélium                 Radon              Polonium
+Symbole               He        م21    ناكم
+Energie de liaison par nucléon (MeV / nucléon)              7,07                    7,69                   7,73
+
+1.Parmi les deux noyaux, 22Ra et lé Po , lequel est le plus stable ? justifier la réponse.
+2.Montrer que l’énergie de liaison d'un noyau d'hélium 5 He est : E,(He)=28,28 MeV.
+
+3.L'équation de désintégration du radon 222 s’écrit 7% Rn Po + He
+Choisir la réponse juste parmi les propositions suivantes:
+L'énergie libérée lors de la désintégration d’un noyau du radon 222 est :
+nEy=7,11MEV mEy=2256MeV mEy=6,24Mev m Ejy =3420,6MeV
+
+4.On considère un échantillon de noyaux du radon 222 ayant, à l'instant t— 0, une activité ap.
+
+Trouver, en jours, l'instant de date, à laquelle cet échantillon a une activité a, = .
+
+SESSION RATTRAPAGE 2018
+Etude de la désintégration du noyau de plutonium 241
+
+Le plutonium 241 est un élément radioactif qui n'existe pas dans la nature, il résulte des
+transformations nucléaires de l'uranium 238.
+
+Le noyau de plutonium #}Pu se désintègre en un noyau d’américium “4m avec production
+; d’une particule X.
+Données:
+
+- Masse du noyau 4m : ني )رم Am)=241.0047lu ;
+
+- Masse du noyau بنط ليك : m(,Pu)=241,00529u ;
+
+- Masse de la particule X : m(X)=0,00055Su ;
+
+- lu=931,5MeVc* .
+
+! - demi-vie du plutonium 241 : #,,=14,35ans.
+
+1. Ecrire l’équation de cette désintégration et préciser le type de radioactivité du plutonium 241.
+2. Calculer, en MeV, l’énergie libérée يرقا lorsqu'un seul noyau نهل se désintègre.
+
+: 3. L'activité initiale d’un échantillon radioactif du plutonium 241 est a, =3.10° 89 . Trouver
+l’activité a, de cet échantillon à la date r, = 28,70 ans .
+
+HA
+
+mm mm mm on om ou me om de
+3
+
+0,5
+0,25
+0,5
+
+0,5
 
 -- 1 of 8 --
 
-6	DE RATTRAPAGE 201	SESSION
-6	NORMALE 201	SESSION
-2
+SESSION DE RATTRAPAGE 2016
+
+à Le noyau de sodium “Na  se désintègre en noyau de magnésium 3 M£g avec producuon d'une
+
+: particule X.
+
+0.5  : 1. Identifier la particule X et préciser le type de radioactivité du sodium 24.
+
+0,75 : 2. Calculer , en MeV. l'éner 1e libérée E,, lors de cette désintégration
+
+075 : 3. Déterminer ,en J/nucléon, l'éner ie de liaison par nucléon & du noyau Meg.
+
+0.5 : 4. Lorsque le noyau de magnésium 24 est dans l'état excité, sa transition vers l'état fondamental
+
+: s'accompagne de l'émission dun rayonnement électromagnétique. (voir dia ra  e d'éner 1e ci —
+
+ dessous)      |                               0                       SE
+: Calculer la fréquence V du rayonnement émus.
+
+: Données:                                                                                            ne
+: - Constante de Planck: h=6.62.10* و1 :                      137 T                nMe
+
+- Masse de Na : 23.984903 بن
+
+- Masse de  Mg  - 2397846 11
+
+- Masse de l'élechuu . 000055 ين
+
+- Masse du proton : 100728 نا :
+
+- Masse du neutron : 100866 u :
+lu=931,5MeVc? ; 1MeV=1,610J.
+
+@-————
+
+0 +                         Mg
+
+SESSION NORMALE 2016
+
+; Etude d’une réaction de fusion nucléaire
+
+    La formation de l'heélium à partir du deutérium et du tritium, qui sont deux isotopes de
+
+: l'hydrogène, est une réaction de fusion nuciéaire spontanée qui se proauit continuellement au cœui
+ des étoiles. L'homme essaie sans cesse de reproduire cette réaction au laboratoire afin d'utiliser
+
+١ de façon contrôlée son énorme énergie hbérée. Le chenun est encore long pour surmonter les
+différents obstacles techniques.
+
+11:             04     +           * _+          *       -        -           2
+On  odélise cette réaction nucléaire par l'équation suivante :  211+ جب قز ÎHe + on  :
+
+Données :
+Particule         deutérium           tritium             hélum             neutron
+
+masse (u)     2.5      0-.3ظ2      14100      1.00866
+
+- célérité de la lumière dans le vide : c=3.10°ms" -
+- constante de Planck : h=6,626. 10 15 .
+
+- lu= 931.5MeVc* .                     |
+
+- 1MeV=1.6.10% J.
+
+0,5       1. Déter inerlesno bres À et Z du noyau d'héliu
+0.75 ‘2. Calculer, en MeV. l'éner 1e libérée E,, lors de cette réaction nucléaire.
+0.75 3. On suppose que toute l'éner 1e libérée s'est transfor ée en rayonne ent électro a nétique.
+
+: Déter iner la lon ueur d'once À associée à ce rayonnement.
+1       : 4. Un échantillon de sol contient du tritium radioactif A la date t = 0, l'activité de cet échantillon
+
+est a, = 2.0.10° Bq. A l'instant de date t, = 4ans , cette activité devient égale à a, =L6.10° Bq.
+Déter mer l'activité a, de cet échantillon à l'instant de date رغ =12 4ans .
 
 -- 2 of 8 --
 
-5	DE RATTRAPAGE 201	SESSION
-NORMALE 2015	SESSION
-2014	DE RATTRAPAGE	SESSION
+SESSION DE RATTRAPAGE 2015
+* Physique nucléaire (01.5 points) :
+
+Le noyau de Polonium Po , se désintègre an un noyau de Plomb Po.
+4- Au cours de cette désintegration. il y’a émission d’une particule sous forme :
+
+58 Particule 0       # Neutron          8 Electron         # Positron
+5- On considère un échantillon radioactif de Polonium 210, de demi-vie .مرا Son
+activité initiale est ,مه et son activité à un instant t est a(t):
+aft;)
+a
+
+0
+
+A l'instant t; = 3 .ورا le rapport        est égal à :
+1                      CRE                      = |
+6                          8                          9
+SESSION NORMALE 2015
+* Physique nucléaire (01.5 points) :
+
+L'’astate 211, radioemetteur a. est utilisé en         4 In(N)
+medecine nucléaire, pour diagnostiquer et suivre
+l’évolution de quelques tumeurs cancéreuses.
+
+Ta radioactivité de ce noyau donne naissance à
+un noyau de Bismuth ;Bi.
+
+La courbe de la figure ci-contre représente les
+variations de Ln(N) en fonction du temps.
+
+N : Nombre de noyaux d’Astate 211 restants à                 :
+l'instant t.                                                                        3
+4- Le noyau de Bismuth résultant de la désintegration de At est :
+
+1
 3
+
+1
+1١
+|
+1
+0
+
+ل
+
+nu D;          nu 2 رع          nu 2          ه« SE
+3- Ta demi-vie عل ورا l’Astate 211 est :
+
+Bt =419h          8 د دن          8 171 سرع          # 5.50 دمن 27301
+SESSION DE RATTRAPAGE 2014
+
+Physique nucléaire : (02.5 points)
+
+Les géologues et les astronomes. utilisent la méthode de datation Potassium-Argon.
+pour déterminer l’age de roches anciennes et des météorites…
+Le but de cct exercice cst l'étude du nucléide Patessium 40. ct la détermination
+approchée de l’âge d’une roche volcanique.
+
+Données :
+» La messe d’un noyau de Potassium : mGSK)=39,9740u :
+e La masse d’un noyau d'Argon       : m(z Ar)=39,9624u :
+
+e La messe d'un positron : mQe)=0,0005u ;
+
+e Les masses molaires : MCE) me Mar) 3
+
++ La demi-vie du nucléide ŸK est tin - 1.3.10° ans :
+e lu=—931,5 MeV.c”.
+
+0,75
+
+0,75
+
+0,5
 
 -- 3 of 8 --
 
-3	DE RATTRAPAGE 201	SESSION
-4
+1- Etude de la désintégration du nucléide Potassium 40 :
+Le noyau de Potassium 40 est radioactif, duquel résulte un noyau d'Argon Ar.
+
+1-1- Ecrire l’équation de désintégration du noyau de Potassium 40, en indiquant
+le type de radioactivité résultante.
+
+1-2-Calculer, en MeV. l'énergie libérée au cours de cette transformation
+nucléaire.
+
+2- Détermination de 1: ge d’une roche en basalte :
+
+L'analyse d’un échantillon d’une roche en basalte. a révélé qu’il contient à un
+instant t, une masse mx = 1.57 mg de Potassium 40 et m4, = 0.025 mg d’Argon 40.
+On considère que la roche de basalte est formée à l’instant to = 0, et que l’Argon 40
+qu’elle contient résulte seulement de la désintégration du Potassium 40.
+
+Montrer que l’expression de l’âge de cette rnche est : تيده : DIE +2)  puis
+Ln(2)      My
+
+calculer sa valeur en ans.
+
+.                                 SESSION DE RATTRAPAGE 2013
+Physique nucleaire (02,5 ponts):
+
+[Les médias ayant couvert la catastrophe nucléaire japonaise de fukushima Îe 11
+mars 2011, ont déclaré que les taux de contamination radioactive des aliments a
+parfois dépassé de 10 fois les taux autorisés. Par exemple l’activité de l’iode 131
+dans les épinards a varié entre 6100 Bq et 15020 Bq par kilogramme.
+
+Au japon, les épinards sont considérés non contaminés,  lorsque leur activité ne
+dépasse pas 2000 Bq par kilogramme, comme niveau maximal admissible de
+contamination radioactive.
+
+Le but de cet exercice est l'étude de la décroissance radioactive d’un échantillon
+d’épinard contaminé par l’iode 131 radioactif.
+
+Données :
+
+٠ La demi-vie de l’iode 131 : تمن 8 jours :
+
+٠ 1 1-9315 MeV.c” ;
+
+m(5Xe)=130, 87551 :
+
+m(51)=130,8770u ;
+me” )=0,00055u.
+1- Etude du nucléide iode 1:
+
+1-1- La désintégration d’un noyau d’iode 51. donne naissance à un noyau Xe.
+Ecrire la l'équation modélisant cette désintégration, et préciser son type.
+
+1-2- Calculer en MeV, l'énergie libérée par la désintergation d’un noyau
+d’iode 131.
+
+2- Etude d’un échantillon d’épinard contaminé par de l’iode 131 :
+La mesure de l’activité d'un échantillon d’épinard, pris d’une prairie proche du lieu
+de l’accident nucléaire, a donné la valeur 8000 Bq par kilogramme, à un instant
+considéré comme origine des temps.
+2-1- Calculer le nombre No de noyaux d’iode 131 radioactifs se trouvant dans
+l'échantillon d’épinard étudié à l’origine des temps.
+2-2- Déterminer, en jours, la plus petite durée nécessaires pour 1
+décontamination des épinards par l’iode 131.
+
+0,75
+
+0,75
 
 -- 4 of 8 --
 
-NORMALE 2012	SESSION
-1	NORMALE 201	SESSION
-5
+SESSION NORMALE 2012
+
+Physique nucléaire (03 points) :
+
+Pour dater on suivre l’évolntion de qnelqnues phénomènes naturels. les scientifiques
+font recours aux méthodes et techniques diverses se basant essentiellement sur la loi
+de décroissance radioactive.
+
+Parmi ces techniques : la technique de datation par l’Uranium-Plomb.
+
+Données :
++ Masse du noyau d’Uranium 238                      : 335000311:
+٠ Masse du noyau du Plomb 206                          :  205,92949u;
+٠ Masse du proton                                          : 100728 u,
++ Masse du neutron                                          : 100866 u,         1
+٠ L'unité de masse atomique                            : lu=9315Meve ;
+                               : MU) = 238 gmol':
+٠ Masse molaire de l’Uranium 238                      :. 56                      2         :
+
+M(%Pb) = 206 z.mol! :
+&(Pb) = 7,87MeV/nucléon ;
+hn=4.5.10° ans.
+
++ Masse molaire du Plomb 206
+٠ Energie de liaison par nucléon du Plomb 206
++ Demi-vie de l’Uranium 238
+Le nucléide Uranium 238 est radioactif, 11 se transforme en nucléide de Plomb par une
+succession d'émissions de type © et £.
+On modélise ces transformations nucléaires par l’équation bilan suivante :
+28 — Pb + xle + yiHe
+
+1- Etude du noyau d’Uranium SU:
+
+1-1- Par application des lois de conservation, déterminer les valeurs de x et y
+signalés dans l’équation bilan.
+
+1-2- Donner la composition du noyau d'Uranium 238.
+
+1-3- Calculer l’énergie de liaison par nucléon de l’Uranium 238. et vérifier que
+le noyau “Pb est plus stable que le noyau U.
+
+2- Datation d’une roche métallique par la méthode d’Uranium-Plomb.
+
+Le Plomb el l'Uramium se trouvent, avec des proportions différentes, daus les roches
+métalliques selon leur date de formation.
+
+On considère que la présence du plomb dans certaines roches métalliques est due
+seulement à la désintégration spontanée de l’Uranium 238 au cours du temps.
+
+On dispose d'un échantillon d’nne roche métallique contenant à la date de sa
+formation. considérée comme origine des dates (t = 0), un certain nombre de noyaux
+d’Uranium }U. Cet échantillon métallique contient à une date t. une masse mutt) =
+10 g d'Uranium 238 et une masse mpyit) = 0,01 ع de Plomb 206.
+
+£2-1- Montrer que l'expression de l’âge de la roche métallique est :
+tete Lois on
+La2 |  mytt)M(#Pb)
+
+2-9- Calculer t en années.
+
+SESSION NORMALE 2011
+La datation par le carbone 14 est parmi les techniques adoptées par les savants pour
+déterminer l’âge de quelques fossiles et roches. La teneur en ce carbone reste
+constante dans l’atmosphère et dans les êtres vivants, mais commence à diminuer
+juste après La mort de ces derniers à cause de la radioactivité.
+Le but de cet exercice est d’étudier la radioactivité du carbone 14 et la datation avec.
+
+0,5
+
+0.25
 
 -- 5 of 8 --
 
-NORMALE 2010	SESSION
-6
+Données :
+
+٠ La demi-vie du carbone 14 : د ديرا 5570 ans :
+
+٠ 111- 931.5 Mev/c!
+
+٠ Masses des particules en unité de masse atomique (u)
+
+Particule      16         SN      Flectran
+Masse (u) | 13.9999       13.9992       0.0005
+1- Radioactivité du carbone 14 :
+
+De la radicactivité spontanée du nucléide carbone #C. résulte l’azote ŸN.
+
+0,75         1-1- Ecrire l'équation de cette désintégration en précisant le type de la
+radioactivité.
+0,25            1-2- Donner la composition du noyau fils.
+1          1-3- Calculer, en MeV, l'énergie AE libérée par la désintégration d’un noyau de
+carbone 14.
+
+1| 8-  Datation par le carbone 14 :
+
+Les archéologues ont trouvé une statue en bois d’activité 135 Bq. Sachant que
+l’activité d’un morceau de bois récent. de même masse et de même nature que bois de
+la statue. est 165 Bq. Déterminer. en années. l'âge approximatif de la statue en bois.
+
+SESSION NORMALE 2010
+
+Le radon *32Rn est considéré parmi les gaz rares radioactifs naturels, il est issu de la désintégration
+naturelle de l’uranium 23317 présent dans les roches et le sol. L'inhalation du radon 222 représente, dans
+plusieurs pays du monde, la deuxième cause du cancer des poumons après le tabagisme. Afin de limiter
+les dangers à la contamination des populations au radon, l’organisation mondiale de la santé (OMS) a
+préconisé de considérer 100 Bq/m3 comme niveau de référence et de ne pas dépasser 300 Bq/m”* comme
+seuil maximal.
+
+Référence : Le site web de l’organisation mondiale de la santé (révisé)
+
+Données :
+Masse du noyau du radon 222 : 2219703 u : Masse du proton : 1,0073 u ; Masse du neutron : 1,0087 u
+
+lu - 9315 Mevc? : Demi-vie du radon 222 : دوز 3,9 jours : ljour = 864005
+La constante d'Avogadro N\ = 6,02.1023 mol”!      ; Masse molaire du radon : M(Rn) = 222 g mol-l
+
+1-Désintégration du nucléide d'Uranium 2320
+
+La désintégration d’un nucléide d’Uranium #5 U produit un nucléide de Radon 42Rn et des particules a et f
+
+1.1- Donner la composition du nucléide *£2Rn (0.25 pts)
+
+1.2- Calculer en Mel l'énergie de liaison du noyau*££Rn. (0.5 pts)
+
+1.3- Déterminer le nombre de désintégrations de type a et celui de type 8 résultant de cette transformation.
+(0.25 pts)
+
+2- Vérification de la qualité de l’air intérieur d’un logement,
+
+A un instant t considéré comme origine des dates, la mesure de l’activité du radon 222 dans chaque mettre
+
+cube de l'air intérieur d’un logement a donné a= 5 10° و8
+
+2.1- Déterminer, à t la masse du radon contenu dans chaque mettre cube de ce logement. (0.5 pts)
+
+2.2- Calculer le nombre de jours nécessaire pour que la valeur de l’activité radioactive à l’intérieur de ce
+
+logement soit égale au maximum autorisé par l’organisation internationale de la santé. (0,5 pts)
 
 -- 6 of 8 --
 
-NORMALE 2009	SESSION
-08	NORMALE 20	SESSION
-7
+PHYSIQUE Exercice 1 : Les transformations nucléaires - Datation d'une nappe phréatique
+
+Les eaux naturelles, contiennent du chlore 36 radioactif, et qui est constamment renouvelé dans les eaux
+de surface tel que sa concentration reste constante, contrairement aux eaux souterraines immobiles où elle
+diminue au cours du temps.
+
+Cet exercice a pour but de dater une nappe phréatique stagnante en utilisant le chlore 36
+
+Données :
+Noyau                      Chlore 36                    Neutron                       Proton
+Symbole                            FCI                                 in                                   ip
+Masse (u)                     35,9590                       1,0087                        1,0073
+
+٠ ع1 temps de demi-vie du chlore 36 : ربغ = 3,01. 10° ans
+٠ lu=931,5 MeV.C?
+
+1 - Désintégration du noyau de chlore 36 :
+
+La désintégration du chlore ?$CL donne lieu à la formation de l'argon #$Ag
+
+1.1. Donner la composition du noyau de chlore 1961 (0,25pts)
+
+1.2. Calculer en MeV l'énergie de liaison du noyau du chlore 36 (0,5pts)
+
+1.3. Ecrire l'équation de cette désintégration. De quel type de radioactivité s'agit-il ? (0,5pts)
+
+2 - Datation d'une nappe phréatique stagnante :
+
+La mesure de la radioactivité, à un instant جا d’un échantillon d'eaux de surface a donné la valeur به =
+11,7.10 6 86 et pour un autre échantillon du même volume d'eaux souterrains stagnantes la valeur
+as = 1,19.10 ° Bq
+
+On Suppose que le chlore 36 est l’unique responsable de la radioactivité dans les eaux, et que sa
+radioactivité dans les eaux de surface est la même que celle dans les eaux souterraines stagnantes au moment
+de la formation de la nappe phréatique, considéré comme origine des dates.
+
+Déterminer, en années, l’âge de la nappe phréatique étudiée (0,7Spts)
+
+PHYSIQUE Exercice 1 : Les transformations nucléaires - Applications dans le domaine médical
+
+La médecine est l'un des principaux domaines dans lesquels sont appliquées de nombreuses activités
+nucléaires. Des substances radioactives sont associées au diagnostic des maladies et à la thérapie. Parmi
+les substances utilisées, on trouve le sodium ?{Na qui permet d'étudier le flux sanguin dans l'organisme
+
+humain.
+
+1. Le sodium Na est un nucléide radioactif, sa désintégration conduit à la formation du nucléide de
+magnésium {Mg
+1.1. Ecrire l'équation de la désintégration d'un nucléide de sodium Na et preciser le type de cette
+radioactivité (4. Spts)
 
 -- 7 of 8 --
 
-EL GOUFIFA Jihad 	elgoufifa.jihad@gmail.com
-8
+1.2. Calculer à, la constante radioactive, de ce nucléide sachant que la demi-vie du sodium 24 est ti =15 h
+2
+
+(0.25pts)
+
+2. Suite a un accident de circulation, une personne a perdu un volume de sang. Afin de déterminer le volume
+sanguin perdu, on injecte au patient à l'instant ty = 0 un volume vy = 5,00 ml d’une solution de sodium
+24 de concentration ون = 10-3 mol.l”!.
+
+2.1. Déterminer بد la quantité de matière du sodium Ÿ{Na restante dans le sang du patient à l'instant t=3h
+
+(0, 5pts
+
+2.2. Calculer l'activité a, de cet échantillon à l'instant وا .
+
+(Constante d'Avogadro V, = 6,02. 10° حامر (4.25pts)
+
+2.3. A l'instant t,=3h, l'analyse d'une prise de sang du patient de volume v; = 2,001, indique la présence
+
+den; = 2,1. 10° mol de sodium 24,
+
+En déduire le volume ,لا du sang perdu, en considérant que l'organisme humain contient SL du sang, et que
+
+le sodium est uniformément réparti dans le sang. (4. Spts)
+
+EL GOUFIFA Jihad                      elgoufifa. jihad@gmail.com
 
 -- 8 of 8 --
-

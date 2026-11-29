@@ -567,17 +567,30 @@ export function extractExamExercise(
 
 /**
  * Détermine la filière d'un document selon son sous-dossier ou son nom.
- * Strictement étanche : PC vs SM (aucun dossier commun pour respecter le niveau d'exigence).
+ * Étanchéité par défaut : PC vs SM. Seul le dossier explicite COMMUN/ (cours et
+ * séries exclusivement) rend un document visible par les deux filières.
  */
 function resolveDocumentBranch(relativePath: string, fileName: string): DocumentBranch {
   const normPath = relativePath.replace(/\\/g, '/').toLowerCase();
   const normName = fileName.toLowerCase();
 
-  // 1. Sous-dossier prioritaire
+  // 1. Dossier partagé explicite (cours et séries uniquement ; les examens sont
+  //    filtrés en amont dans discoverProgrammeFiles).
+  if (
+    normPath.startsWith('commun/') ||
+    normPath.startsWith('shared/') ||
+    normPath.startsWith('common/') ||
+    normPath.startsWith('partage/') ||
+    normPath.startsWith('partages/')
+  ) {
+    return 'ALL';
+  }
+
+  // 2. Sous-dossier prioritaire
   if (normPath.startsWith('pc/') || normPath.startsWith('pc\\')) return 'PC';
   if (normPath.startsWith('sm/') || normPath.startsWith('sm\\')) return 'SM';
 
-  // 2. Préfixe ou motif dans le nom de fichier
+  // 3. Préfixe ou motif dans le nom de fichier
   const hasPc = normName.includes('pc_') || normName.includes('_pc') || normName.includes('-pc') || normName.includes('pc.');
   const hasSm = normName.includes('sm_') || normName.includes('_sm') || normName.includes('-sm') || normName.includes('sm.');
 
@@ -585,6 +598,18 @@ function resolveDocumentBranch(relativePath: string, fileName: string): Document
   if (hasSm && !hasPc) return 'SM';
 
   return 'ALL';
+}
+
+/**
+ * Détecte un nom de fichier d'examen national (année + session, ou mention explicite).
+ * Utilisé pour interdire le partage PC/SM des examens, même s'ils sont mal rangés.
+ */
+export function isExamPaperFileName(fileName: string): boolean {
+  const n = (fileName || '').toLowerCase();
+  return (
+    /(?:20\d\d.*(?:sn|sr)|(?:sn|sr)\d*.*20\d\d)/i.test(n) ||
+    /(?:^|[_\-\s.])(?:examen|annale|national)(?:[_\-\s.]|$)/i.test(n)
+  );
 }
 
 /**
@@ -660,8 +685,18 @@ export function discoverProgrammeFiles(dir: string, baseDir: string = dir): Disc
 
       const relPath = path.relative(baseDir, fullPath);
       const stat = fs.statSync(fullPath);
-      const branch = resolveDocumentBranch(relPath, entry.name);
       const category = resolveDocumentCategory(relPath, entry.name);
+      const branch = resolveDocumentBranch(relPath, entry.name);
+
+      // Règle métier : les examens nationaux ne sont JAMAIS partagés entre PC et SM.
+      // Un examen placé par erreur dans COMMUN/ (ou à la racine sans marqueur de
+      // filière) est ignoré : il doit être rangé dans PC/ ou SM/.
+      if (branch === 'ALL' && (category === 'examens' || isExamPaperFileName(entry.name))) {
+        console.warn(
+          `[RAG] Examen ignoré car emplacement partagé : ${relPath}. Placez-le dans PC/ ou SM/.`
+        );
+        continue;
+      }
 
       results.push({
         absolutePath: fullPath,
@@ -691,14 +726,26 @@ function getFileSha256Cached(filePath: string, size: number, mtime: number): str
 }
 
 function getCanonicalScore(doc: DiscoveredFile): number {
+  const normPath = doc.relativePath.replace(/\\/g, '/').toLowerCase();
+  // Priorité au dossier partagé COMMUN/ pour un cours ou une série commune.
+  const inSharedFolder = /^(commun|shared|common|partages?)\//.test(normPath) ? -5 : 0;
   const inSubfolder = doc.relativePath.includes('/') || doc.relativePath.includes('\\') ? 0 : 10;
   const hasAutoPrefix = /^(pc|sm)_/i.test(doc.name) ? 2 : 0;
-  return inSubfolder + hasAutoPrefix;
+  return inSharedFolder + inSubfolder + hasAutoPrefix;
 }
 
 /**
- * Déduplique les documents officiels découverts (priorité aux fichiers rangés dans PC/ ou SM/).
- * Ne calcule le hash SHA-256 que lorsqu'au moins deux fichiers partagent la même taille en octets.
+ * Déduplique les documents officiels découverts.
+ *
+ * Partage autorisé uniquement pour les documents NON-examens (cours, séries,
+ * cadres, corrigés…). Si un même fichier (SHA-256 identique) existe dans PC et
+ * dans SM, une seule copie est conservée et marquée `ALL`.
+ *
+ * Les examens nationaux ne sont JAMAIS partagés : une copie est conservée par
+ * filière (PC et SM), même si les fichiers sont identiques.
+ *
+ * Ne calcule le hash SHA-256 que lorsqu'au moins deux fichiers partagent la même
+ * taille en octets.
  */
 function deduplicateDiscoveredFiles(files: DiscoveredFile[]): DiscoveredFile[] {
   const withSizes = files.map((doc) => {
@@ -716,7 +763,8 @@ function deduplicateDiscoveredFiles(files: DiscoveredFile[]): DiscoveredFile[] {
     }
   }
 
-  // Trier par priorité canonique (sous-dossier PC/SM avant racine, nom original avant préfixe auto)
+  // Trier par priorité canonique (COMMUN/ avant PC-SM, sous-dossier avant racine,
+  // nom original avant préfixe auto)
   withSizes.sort(
     (a, b) =>
       getCanonicalScore(a.doc) - getCanonicalScore(b.doc) ||
@@ -724,20 +772,49 @@ function deduplicateDiscoveredFiles(files: DiscoveredFile[]): DiscoveredFile[] {
       a.doc.relativePath.localeCompare(b.doc.relativePath)
   );
 
-  const seenHashes = new Set<string>();
+  const seenExamKeys = new Set<string>();
+  const branchesByHash = new Map<string, Set<DocumentBranch>>();
+  const keptByHash = new Map<string, DiscoveredFile>();
   const kept: DiscoveredFile[] = [];
 
   for (const { doc, size } of withSizes) {
+    let hash: string | null = null;
     if (size >= 0 && (sizeCounts.get(size) || 0) > 1) {
       try {
-        const hash = getFileSha256Cached(doc.absolutePath, size, doc.mtime);
-        if (seenHashes.has(hash)) {
-          continue;
-        }
-        seenHashes.add(hash);
+        hash = getFileSha256Cached(doc.absolutePath, size, doc.mtime);
       } catch {}
     }
+
+    if (hash) {
+      if (doc.category === 'examens') {
+        // Les examens sont dédupliqués séparément par filière : deux copies
+        // identiques PC/SM restent toutes les deux accessibles.
+        const key = `${hash}::${doc.branch}`;
+        if (seenExamKeys.has(key)) continue;
+        seenExamKeys.add(key);
+      } else {
+        // Cours/séries : un seul exemplaire conservé, filières fusionnées en ALL.
+        const branches = branchesByHash.get(hash);
+        if (branches) {
+          branches.add(doc.branch);
+          continue;
+        }
+        branchesByHash.set(hash, new Set([doc.branch]));
+        keptByHash.set(hash, doc);
+      }
+    }
+
     kept.push(doc);
+  }
+
+  // Un cours/série identique présent dans les deux filières devient partagé.
+  // Les examens sont exclus de cette fusion.
+  for (const [hash, doc] of keptByHash) {
+    const branches = branchesByHash.get(hash);
+    if (!branches) continue;
+    if (branches.has('ALL') || (branches.has('PC') && branches.has('SM'))) {
+      doc.branch = 'ALL';
+    }
   }
 
   return kept;
@@ -1122,9 +1199,39 @@ function splitPdfIntoPages(bodyOnly: string): { pages: PdfPageSlice[]; totalPage
 }
 
 export function isScannedPdfContent(bodyOnly: string, totalPages: number): boolean {
-  const cleanTextLen = bodyOnly.replace(/^--\s*\d+\s+of\s+\d+\s*--$/gm, '').trim().length;
-  const avgCharsPerPage = totalPages > 0 ? cleanTextLen / totalPages : cleanTextLen;
-  return cleanTextLen < 150 || (totalPages > 1 && avgCharsPerPage < 50);
+  const cleanText = bodyOnly.replace(/^--\s*\d+\s+of\s+\d+\s*--$/gm, '').trim();
+  const cleanTextLen = cleanText.length;
+  if (cleanTextLen < 150) return true;
+  if (totalPages <= 1) return false;
+
+  const avgCharsPerPage = cleanTextLen / totalPages;
+  if (avgCharsPerPage < 50) return true;
+
+  // Un PDF dont la couche texte ne contient presque que des chiffres et des
+  // symboles (cas des scans dont la police arabe n'a pas de mapping Unicode)
+  // est inexploitable pour le RAG : on le considère comme scanné pour déclencher
+  // l'OCR. Seuil très bas (120) car un document textuel normal dépasse largement
+  // 600 lettres utiles par page ; sans cela, un scan comme SR2011 (67 lettres/p)
+  // passait au travers.
+  const letterChars = (cleanText.match(/\p{L}/gu) || []).length;
+  const avgLettersPerPage = letterChars / totalPages;
+  return avgLettersPerPage < 120;
+}
+
+/**
+ * Reconstruit le corps effectivement indexé par le RAG.
+ *
+ * Certaines transcriptions placent des pages complètes à l'intérieur du bloc
+ * « TRANSCRIPTION VISUELLE » ; `reorderVisionTrailingPages` les récupère et les
+ * remet dans le corps principal. Toute mesure de lisibilité doit porter sur ce
+ * contenu reconstruit, sinon un document correctement transcrit (cadre de
+ * référence, examen scanné OCRisé) est pris à tort pour un scan vide.
+ */
+function buildEffectiveBody(rawText: string): string {
+  if (!rawText) return '';
+  const markerIdx = rawText.indexOf(SCIENTIFIC_VISION_MARKER);
+  if (markerIdx === -1) return rawText;
+  return reorderVisionTrailingPages(rawText.slice(0, markerIdx), rawText.slice(markerIdx)).bodyOnly;
 }
 
 /**
@@ -1133,8 +1240,7 @@ export function isScannedPdfContent(bodyOnly: string, totalPages: number): boole
  */
 export function hasReadablePdfText(rawText: string): boolean {
   if (!rawText) return false;
-  const markerIdx = rawText.indexOf(SCIENTIFIC_VISION_MARKER);
-  const bodyOnly = markerIdx !== -1 ? rawText.slice(0, markerIdx) : rawText;
+  const bodyOnly = buildEffectiveBody(rawText);
   const { totalPages } = splitPdfIntoPages(bodyOnly);
   return !isScannedPdfContent(bodyOnly, totalPages);
 }
@@ -2192,8 +2298,8 @@ export function startBackgroundOfficialSync(params: {
         syncJobState.currentFile = '';
         syncJobState.finishedAt = new Date().toISOString();
         syncJobState.message = !hasAnyVisionRunner && pendingVision.length > 0
-          ? `Base officielle synchronisée (texte) : ${rag.totalIndexedFiles} document(s) indexé(s) (${rag.pcCount} PC, ${rag.smCount} SM). Activez un moteur Vision (Gemini, NVIDIA NIM, OpenRouter, OpenAI ou Claude) pour convertir les ${pendingVision.length} PDF scanné(s) restants.`
-          : `Base officielle entièrement à jour : ${rag.totalIndexedFiles} document(s) indexé(s) (${rag.pcCount} PC, ${rag.smCount} SM dont ${rag.visuallyDecodedCount} avec graphes décodés).`;
+          ? `Base officielle synchronisée (texte) : ${rag.totalIndexedFiles} document(s) indexé(s) (${rag.pcCount} PC, ${rag.smCount} SM, ${rag.sharedCount} partagé(s) hors examens). Activez un moteur Vision (Gemini, NVIDIA NIM, OpenRouter, OpenAI ou Claude) pour convertir les ${pendingVision.length} PDF scanné(s) restants.`
+          : `Base officielle entièrement à jour : ${rag.totalIndexedFiles} document(s) indexé(s) (${rag.pcCount} PC, ${rag.smCount} SM, ${rag.sharedCount} partagé(s) hors examens dont ${rag.visuallyDecodedCount} avec graphes décodés).`;
         return;
       }
 
@@ -2326,7 +2432,7 @@ export function startBackgroundOfficialSync(params: {
       if (stoppedEarlyReason) {
         syncJobState.message = `Index texte prêt (${rag.totalIndexedFiles} docs). ${syncJobState.decodedCount} nouveau(x) schéma(s) décodé(s). ${stoppedEarlyReason}`;
       } else {
-        syncJobState.message = `Base officielle synchronisée : ${rag.totalIndexedFiles} document(s) indexé(s) (${rag.pcCount} PC, ${rag.smCount} SM dont ${rag.visuallyDecodedCount} avec graphes décodés).`;
+        syncJobState.message = `Base officielle synchronisée : ${rag.totalIndexedFiles} document(s) indexé(s) (${rag.pcCount} PC, ${rag.smCount} SM, ${rag.sharedCount} partagé(s) hors examens dont ${rag.visuallyDecodedCount} avec graphes décodés).`;
       }
     } catch (err: any) {
       console.error('[SyncJob] Erreur critique tâche de fond:', err);
@@ -2347,12 +2453,13 @@ export function startBackgroundOfficialSync(params: {
 }
 
 /**
- * Résumé de l'état du RAG officiel local (séparé en 2BAC PC et 2BAC SM).
+ * Résumé de l'état du RAG officiel local (2BAC PC, 2BAC SM et documents partagés hors examens).
  */
 export function getLocalRagStatus(): {
   active: boolean;
   pcCount: number;
   smCount: number;
+  sharedCount: number;
   totalIndexedFiles: number;
   visuallyDecodedCount: number;
   pcIndexed: boolean;
@@ -2362,6 +2469,7 @@ export function getLocalRagStatus(): {
   const discovered = discoverProgrammeFiles(DOCS_DIR);
   const pcFiles = discovered.filter((f) => f.branch === 'PC');
   const smFiles = discovered.filter((f) => f.branch === 'SM');
+  const sharedFiles = discovered.filter((f) => f.branch === 'ALL');
 
   let visuallyDecodedCount = 0;
   for (const doc of discovered) {
@@ -2370,16 +2478,21 @@ export function getLocalRagStatus(): {
     }
   }
 
+  const sharedLabel = sharedFiles.length > 0
+    ? `, ${sharedFiles.length} partagé(s) hors examens`
+    : '';
+
   return {
     active: true,
     pcCount: pcFiles.length,
     smCount: smFiles.length,
+    sharedCount: sharedFiles.length,
     totalIndexedFiles: discovered.length,
     visuallyDecodedCount,
-    pcIndexed: pcFiles.length > 0,
-    smIndexed: smFiles.length > 0,
+    pcIndexed: pcFiles.length + sharedFiles.length > 0,
+    smIndexed: smFiles.length + sharedFiles.length > 0,
     message: visuallyDecodedCount > 0
-      ? `Base RAG active (${pcFiles.length} docs PC, ${smFiles.length} docs SM dont ${visuallyDecodedCount} avec graphes & schémas décodés).`
-      : `Base RAG officielle locale active (${pcFiles.length} docs PC, ${smFiles.length} docs SM).`,
+      ? `Base RAG active (${pcFiles.length} docs PC, ${smFiles.length} docs SM${sharedLabel} dont ${visuallyDecodedCount} avec graphes & schémas décodés).`
+      : `Base RAG officielle locale active (${pcFiles.length} docs PC, ${smFiles.length} docs SM${sharedLabel}).`,
   };
 }

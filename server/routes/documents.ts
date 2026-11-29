@@ -14,6 +14,8 @@ import {
   startBackgroundOfficialSync,
   getOfficialSyncStatus,
   parseSlashCommand,
+  resolveDocumentCategory,
+  isExamPaperFileName,
   searchLocalDocumentsDetailed,
 } from '../rag';
 import { sanitizeApiKey, type SupportedProvider } from '../ai/providers';
@@ -116,10 +118,12 @@ function resolveDocumentFilePath(nameOrRelativePath: string): string | null {
  * Routes de gestion des documents du programme et du RAG.
  * 
  * ARCHITECTURE 100% LOCALE & CONFIDENTIELLE :
- * 1. Les documents officiels sont stockés localement sur le serveur dans /docs/programme/PC/ et /docs/programme/SM/.
+ * 1. Les documents officiels sont stockés localement sur le serveur dans /docs/programme/PC/, /docs/programme/SM/
+ *    et /docs/programme/COMMUN/ (cours et séries explicitement partagés PC + SM).
  * 2. L'indexation et l'extraction de texte se font une seule fois par document avec mise en cache .extracted.txt.
  * 3. Les élèves ne peuvent consulter que la liste métadonnées en lecture seule (/documents/official) ; le téléchargement et la lecture brute restent réservés à l'admin.
- * 4. Étanchéité stricte : aucun dossier "Commun" — 2BAC PC et 2BAC SM sont entièrement séparés.
+ * 4. Étanchéité : PC et SM sont séparés. Seuls les cours et séries de COMMUN/ sont partagés.
+ *    Les examens nationaux ne sont JAMAIS partagés entre les deux filières.
  */
 export function createDocumentsRouter(): Router {
   const router = Router();
@@ -529,24 +533,63 @@ export function createDocumentsRouter(): Router {
         return res.status(413).json({ error: 'Document texte trop volumineux (max 2 millions de caractères).' });
       }
 
-      // Détermination de la filière cible (PC ou SM) pour respecter l'étanchéité stricte
+      // Détermination de la filière cible. Un cours ou une série peut être :
+      // - PC ou SM : visible uniquement par cette filière ;
+      // - ALL / SHARED / COMMUN / PARTAGE : partagé PC + SM, stocké dans COMMUN/.
+      // Les examens nationaux ne peuvent jamais être partagés.
       let branchFolder = '';
+      let branchLabel: 'PC' | 'SM' | 'ALL' = 'ALL';
       const bUpper = String(reqBranch || '').toUpperCase();
-      if (bUpper === 'PC' || bUpper === 'SM') {
+      if (['ALL', 'SHARED', 'COMMUN', 'COMMUNE', 'PARTAGE', 'PARTAGES', 'COMMON'].includes(bUpper)) {
+        branchFolder = 'COMMUN';
+        branchLabel = 'ALL';
+      } else if (bUpper === 'PC' || bUpper === 'SM') {
         branchFolder = bUpper;
+        branchLabel = bUpper;
       } else {
         const nameLower = safeName.toLowerCase();
-        if (nameLower.includes('pc') && !nameLower.includes('sm')) branchFolder = 'PC';
-        else if (nameLower.includes('sm') && !nameLower.includes('pc')) branchFolder = 'SM';
+        if (nameLower.includes('pc') && !nameLower.includes('sm')) {
+          branchFolder = 'PC';
+          branchLabel = 'PC';
+        } else if (nameLower.includes('sm') && !nameLower.includes('pc')) {
+          branchFolder = 'SM';
+          branchLabel = 'SM';
+        }
       }
 
-      const targetDir = branchFolder ? path.join(DOCS_DIR, branchFolder) : DOCS_DIR;
+      // Un examen ne peut jamais être partagé, même s'il est déposé dans COMMUN/.
+      const preliminaryCategory = resolveDocumentCategory(`COMMUN/${safeName}`, safeName);
+      if (
+        branchLabel === 'ALL' &&
+        (preliminaryCategory === 'examens' || isExamPaperFileName(safeName))
+      ) {
+        return res.status(400).json({
+          error:
+            'Les examens nationaux ne peuvent pas être partagés entre PC et SM. Choisissez la filière PC ou SM.',
+        });
+      }
+
+      // Rangé automatiquement dans COMMUN/cours/ ou COMMUN/series/ selon sa catégorie.
+      let sharedSubfolder = '';
+      if (branchLabel === 'ALL') {
+        if (preliminaryCategory === 'cours') sharedSubfolder = 'cours';
+        else if (preliminaryCategory === 'series' || preliminaryCategory === 'corriges') {
+          sharedSubfolder = 'series';
+        }
+      }
+
+      const targetDir = branchFolder
+        ? path.join(DOCS_DIR, branchFolder, sharedSubfolder)
+        : DOCS_DIR;
+      const filePath = path.join(targetDir, safeName);
+      const relativePath = branchFolder
+        ? [branchFolder, sharedSubfolder, safeName].filter(Boolean).join('/')
+        : safeName;
+
       if (!fs.existsSync(targetDir)) {
         fs.mkdirSync(targetDir, { recursive: true });
       }
 
-      const filePath = path.join(targetDir, safeName);
-      const relativePath = branchFolder ? `${branchFolder}/${safeName}` : safeName;
       const isPdf = ext === '.pdf';
       let convertedFromScan = false;
 
@@ -586,18 +629,21 @@ export function createDocumentsRouter(): Router {
 
       await refreshDocumentsCache(true);
 
+      const targetLabel = branchLabel === 'ALL' ? 'Partagé PC + SM (hors examens)' : `2BAC ${branchLabel}`;
+      const relativeDir = path.dirname(relativePath);
+      const displayDir = relativeDir === '.' ? '/docs/programme/' : `/docs/programme/${relativeDir}/`;
       return res.json({
         success: true,
         convertedFromScan,
         message: isPdf
           ? convertedFromScan
-            ? `Document PDF scanné "${safeName}" converti automatiquement par OCR et indexé pour le RAG (${branchFolder || 'Général'}) !`
-            : `Document PDF "${safeName}" indexé et texte extrait pour le RAG (${branchFolder || 'Général'}) !`
-          : `Document "${safeName}" indexé avec succès dans /docs/programme/${branchFolder ? branchFolder + '/' : ''}`,
+            ? `Document PDF scanné "${safeName}" converti automatiquement par OCR et indexé pour le RAG (${targetLabel}) !`
+            : `Document PDF "${safeName}" indexé et texte extrait pour le RAG (${targetLabel}) !`
+          : `Document "${safeName}" indexé avec succès dans ${displayDir} (${targetLabel})`,
         file: {
           name: safeName,
           relativePath,
-          branch: branchFolder || 'ALL',
+          branch: branchLabel,
         },
       });
     } catch (err: any) {

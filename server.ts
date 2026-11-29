@@ -73,8 +73,8 @@ async function startServer() {
     // RAG local 100% autonome et confidentiel (dossiers docs/programme/PC et SM)
     import('./server/rag').then(({ getLocalRagStatus, startBackgroundOfficialSync }) => {
       const rag = getLocalRagStatus();
-      console.log(`📚 RAG Local Actif : ${rag.pcCount} document(s) 2BAC PC, ${rag.smCount} document(s) 2BAC SM`);
-      console.log(`🔒 Étanchéité pédagogique stricte : PC et SM 100% isolés (sans dossier commun)`);
+      console.log(`📚 RAG Local Actif : ${rag.pcCount} document(s) 2BAC PC, ${rag.smCount} document(s) 2BAC SM, ${rag.sharedCount} partagé(s) hors examens`);
+      console.log(`🔒 Étanchéité pédagogique : PC et SM isolés ; cours et séries COMMUN/ partagés, examens jamais partagés`);
 
       // Garde-fou automatique : détecte les PDF scannés sans texte lisible et lance
       // la pré-conversion en tâche de fond si une clé Vision serveur est configurée.

@@ -89,6 +89,9 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
     pcIndexed: boolean;
     smIndexed: boolean;
     totalIndexedFiles: number;
+    pcCount?: number;
+    smCount?: number;
+    sharedCount?: number;
     visuallyDecodedCount?: number;
     syncSchedule?: string;
     nextSyncIso?: string | null;
@@ -99,6 +102,7 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
     pcIndexed: false,
     smIndexed: false,
     totalIndexedFiles: 0,
+    sharedCount: 0,
     visuallyDecodedCount: 0,
     syncSchedule: 'twice_daily',
     nextSyncIso: null,
@@ -660,6 +664,9 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
               <BookOpen className="w-3.5 h-3.5 text-sky-400 shrink-0" />
               <span>
                 <strong className="text-white">{officialDocs.length}</strong> document(s) officiel(s) téléchargé(s) pour 2BAC {selectedBranch}
+                {ragStatus.sharedCount ? (
+                  <span className="text-[#8ab4f8]"> dont {ragStatus.sharedCount} partagé(s) hors examens</span>
+                ) : null}
               </span>
               {ragStatus.visuallyDecodedCount ? (
                 <span className="px-2 py-0.5 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30 text-[10px] font-semibold flex items-center gap-1">
@@ -759,6 +766,14 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
                           >
                             <Sparkles className="w-2.5 h-2.5 text-purple-400" />
                             Graphes décodés
+                          </span>
+                        )}
+                        {doc.branch === 'ALL' && (
+                          <span
+                            className="px-1.5 py-0.2 rounded bg-fuchsia-500/15 text-fuchsia-300 border border-fuchsia-500/25 text-[9px] font-semibold shrink-0"
+                            title="Document partagé hors examens (les examens restent propres à chaque filière)"
+                          >
+                            Partagé PC+SM
                           </span>
                         )}
                         {doc.size ? (
@@ -1032,17 +1047,17 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
               <div className="flex items-center gap-2.5">
                 <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0" />
                 <div>
-                  <span className="font-bold text-white">Architecture RAG 100% Locale & Étanche : </span>
-                  <span className="text-[#9aa0a6]">2 dossiers séparés (PC et SM) sans dossier commun</span>
+                  <span className="font-bold text-white">Architecture RAG Locale & Étanche : </span>
+                  <span className="text-[#9aa0a6]">2 dossiers par filière + 1 dossier partagé hors examens (COMMUN) ; examens jamais partagés</span>
                 </div>
               </div>
               <div className="text-[11px] text-emerald-400 font-mono bg-[#131314] px-2.5 py-1 rounded-lg border border-[#282a2c] shrink-0">
-                /docs/programme/PC/ & /docs/programme/SM/
+                /docs/programme/PC/ & SM/ & COMMUN/
               </div>
             </div>
 
             {/* Folder Information */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
               <div className="p-3.5 bg-[#18191b] rounded-2xl border border-sky-500/30 space-y-1.5">
                 <span className="text-xs font-bold text-sky-400">📁 Répertoire Local 2BAC PC</span>
                 <p className="text-[11px] text-[#9aa0a6] leading-relaxed">
@@ -1053,7 +1068,14 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
               <div className="p-3.5 bg-[#18191b] rounded-2xl border border-purple-500/30 space-y-1.5">
                 <span className="text-xs font-bold text-purple-400">📁 Répertoire Local 2BAC SM</span>
                 <p className="text-[11px] text-[#9aa0a6] leading-relaxed">
-                  Déposez vos PDF et résumés SM dans <code className="text-white bg-black/40 px-1 py-0.5 rounded">docs/programme/SM/</code>. Séparation totale pour adapter le niveau d'exigence mathématique.
+                  Déposez vos PDF et résumés SM dans <code className="text-white bg-black/40 px-1 py-0.5 rounded">docs/programme/SM/</code>. Séparation par défaut pour adapter le niveau d'exigence mathématique ; utilisez COMMUN/ pour un document partagé (hors examen).
+                </p>
+              </div>
+
+              <div className="p-3.5 bg-[#18191b] rounded-2xl border border-fuchsia-500/30 space-y-1.5">
+                <span className="text-xs font-bold text-fuchsia-400">📁 Répertoire Partagé PC + SM</span>
+                <p className="text-[11px] text-[#9aa0a6] leading-relaxed">
+                  Déposez les cours dans <code className="text-white bg-black/40 px-1 py-0.5 rounded">docs/programme/COMMUN/cours/</code> et les séries dans <code className="text-white bg-black/40 px-1 py-0.5 rounded">docs/programme/COMMUN/series/</code>. Ils sont indexés une seule fois et visibles des deux filières. Les examens nationaux ne sont jamais partagés.
                 </p>
               </div>
             </div>
