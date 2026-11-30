@@ -189,7 +189,7 @@ export function parseExamQuery(query: string): ParsedExamQuery {
 }
 
 const EXERCISE_HEADING_RE =
-  /^\s*(?:EXERCICE|EXERCISE)\s*(?:[1-5]|[I]{1,3}|IV|V)\b|^\s*التمرين\s*(?:الأول|الثاني|الثالث|الرابع|الخامس|[1-5])/im;
+  /^\s*(?:EXERCICE|EXERCISE)\s*(?:[1-5]|[I]{1,3}|IV|V)\b|^\s*التمرين\s*(?:الاول|الأول|الثاني|الثالث|الرابع|الخامس|[1-5])/im;
 
 const NEXT_SECTION_FOR_TOPIC: Record<ExamTopic, RegExp[]> = {
   chimie: [/التمرين\s*(الثاني|2)/i, /الموج/i, /EXERCICE\s*(?:2|II)\b/i, /EXERCISE\s*(?:2|II|1)\b/i, /Physics\s*\(/i, /Physique\s*\(/i, EXERCISE_HEADING_RE],
@@ -202,9 +202,11 @@ const NEXT_SECTION_FOR_TOPIC: Record<ExamTopic, RegExp[]> = {
 const TOPIC_VISION_PATTERNS: Record<ExamTopic, RegExp[]> = {
   ondes: [/\bonde/i, /lumineus/i, /fibre/i, /diffraction/i, /laser/i],
   nucleaire: [/nucl[eé]aire/i, /radioactiv/i, /d[eé]croissance/i, /astate/i, /noyau/i],
-  electricite: [/rc/i, /rl/i, /rlc/i, /[eé]lectricit[eé]/i, /modulation/i, /condensateur/i],
+  // Attention : /rc/i et /rl/i matchaient « Exercice » (rc) et « RL » dans
+  // n'importe quel bloc ; les bornes de mot évitent ces faux positifs.
+  electricite: [/\brc\b/i, /\brl\b/i, /\brlc\b/i, /[eé]lectricit[eé]/i, /modulation/i, /condensateur/i, /bobine/i],
   mecanique: [/m[eé]canique/i, /golf/i, /satellite/i, /oscillateur/i, /chute/i, /pendule/i],
-  chimie: [/chimie/i, /acide/i, /base/i, /ester/i, /titrage/i, /pile/i],
+  chimie: [/chimie/i, /acide/i, /\bester\b/i, /titrage/i, /\bpile\b/i, /[eé]lectrolyse/i],
 };
 
 export interface OfficialSourceRef {
@@ -299,6 +301,58 @@ function computeExamPageRange(
   return { pages: pages.length > 0 ? pages : [1], totalPages };
 }
 
+/**
+ * Détecte la fin du sommaire d'un sujet d'examen.
+ *
+ * Beaucoup de sujets commencent par un bloc « Exercice 1 / 2 / 3 / 4 » qui
+ * résume les thèmes. Ce bloc ne doit pas être confondu avec le vrai début des
+ * exercices : sinon une recherche « exercice 2 » ou « mécanique » renvoie le
+ * sommaire au lieu de l'énoncé.
+ *
+ * Stratégie : on repère les en-têtes numérotés. Si un second « Exercice 1 »
+ * apparaît après un premier, le premier bloc est un sommaire et la limite est
+ * fixée au second « Exercice 1 ». Sinon, la limite est le premier en-tête
+ * (on ignore ainsi l'en-tête administratif du sujet).
+ */
+function computeSummaryBoundary(normBody: string): number {
+  const headingRe =
+    /^\s*(?:EXERCICE|EXERCISE)\s*(1|2|3|4|5|I|II|III|IV|V)\b|^\s*التمرين\s*(الاول|الأول|الثاني|الثالث|الرابع|الخامس|1|2|3|4|5)/gim;
+  const mapNum = (token: string): number => {
+    const t = token.toLowerCase();
+    if (/^[1-5]$/.test(t)) return Number(t);
+    const roman: Record<string, number> = { i: 1, ii: 2, iii: 3, iv: 4, v: 5 };
+    if (roman[t]) return roman[t];
+    const arabic: Record<string, number> = {
+      الاول: 1,
+      الأول: 1,
+      الثاني: 2,
+      الثالث: 3,
+      الرابع: 4,
+      الخامس: 5,
+    };
+    return arabic[token] || arabic[t] || 0;
+  };
+
+  const headings: { index: number; num: number }[] = [];
+  let m: RegExpExecArray | null;
+  while ((m = headingRe.exec(normBody)) !== null && headings.length < 24) {
+    const token = m[1] || m[2] || '';
+    headings.push({ index: m.index, num: mapNum(token) });
+  }
+  if (headings.length === 0) return 0;
+
+  const first = headings[0];
+  if (first.num === 1) {
+    for (let i = 1; i < headings.length; i++) {
+      const h = headings[i];
+      if (h.num === 1 && h.index - first.index <= 6000) {
+        return h.index;
+      }
+    }
+  }
+  return first.index;
+}
+
 function findSectionByExerciseNumber(normBody: string, exerciseNumber: number): { start: number; end: number } | null {
   const romanList = ['', 'I', 'II', 'III', 'IV', 'V'];
   const arList = ['', 'الاول', 'الثاني', 'الثالث', 'الرابع', 'الخامس'];
@@ -314,15 +368,18 @@ function findSectionByExerciseNumber(normBody: string, exerciseNumber: number): 
     'gim'
   );
 
+  const summaryBoundary = computeSummaryBoundary(normBody);
   let matchIdx = -1;
+  let fallbackIdx = -1;
   for (const m of normBody.matchAll(targetRe)) {
-    if (m.index !== undefined && m.index > 950) {
+    if (m.index === undefined) continue;
+    if (fallbackIdx === -1) fallbackIdx = m.index;
+    if (m.index >= summaryBoundary) {
       matchIdx = m.index;
       break;
-    } else if (m.index !== undefined && matchIdx === -1) {
-      matchIdx = m.index;
     }
   }
+  if (matchIdx === -1) matchIdx = fallbackIdx;
   if (matchIdx === -1) return null;
 
   const after = normBody.slice(matchIdx + 80);
@@ -370,11 +427,19 @@ export function extractExamExercise(
       }
     }
   }
-  if (!visualText && visionContent) {
+  // Repli uniquement si le bloc vision est du texte libre (aucune figure
+  // étiquetée). Sinon, on préfère ne rien injecter plutôt que des figures d'un
+  // autre exercice (ex. chimie recevant les figures des ondes).
+  if (
+    !visualText &&
+    visionContent &&
+    !/---\s*\[(?:FIGURE\s*\/\s*SCHÉMA\s*DÉCODÉ|TABLEAU\s*\/\s*QCM)/i.test(visionContent)
+  ) {
     visualText = visionContent.slice(0, 2500);
   }
 
   const { normalized: normBody, toRawIndex } = normalizeArabicWithIndexMap(bodyContent);
+  const summaryBoundary = computeSummaryBoundary(normBody);
 
   if (!topic && exerciseNumber) {
     const byNum = findSectionByExerciseNumber(normBody, exerciseNumber);
@@ -404,10 +469,20 @@ export function extractExamExercise(
 
   const topicArPats: Record<ExamTopic, RegExp[]> = {
     ondes: [/الموجات/i, /موج/i],
-    nucleaire: [/النوو/i, /التحولات\s*النووية/i],
-    electricite: [/الكهرب/i, /ثنائي\s*القطب/i],
-    mecanique: [/الميكانيك/i, /نيوتن/i],
-    chimie: [/الكيمياء/i, /حمض/i],
+    nucleaire: [/التحولات\s*النووية/i, /النوو/i],
+    // Motifs spécifiques d'abord : « الكهربائي » apparaît aussi dans
+    // « التحليل الكهربائي » (chimie) et ne doit pas capter la partie électricité.
+    electricite: [
+      /ثنائي\s*القطب/i,
+      /\b(?:RC|RL|RLC)\b/i,
+      /تضمين\s*الوسع/i,
+      /المكثف/i,
+      /الوشيعة/i,
+      /الكهرباء/i,
+      /الكهرب/i,
+    ],
+    mecanique: [/الغولف/i, /متذبذب/i, /الميكانيك/i, /نيوتن/i],
+    chimie: [/حمض/i, /التحليل\s*الكهربائي/i, /الكيمياء/i],
   };
 
   const topicFrPats: Record<ExamTopic, RegExp[]> = {
@@ -449,38 +524,30 @@ export function extractExamExercise(
   };
 
   let bestStart = -1;
-  // Recherche en arabe d'abord (sur normBody)
+  // Recherche en arabe d'abord (sur normBody), en ignorant le sommaire initial.
   for (const re of topicArPats[topic]) {
-    const matches = [...normBody.matchAll(new RegExp(re, 'gi'))];
-    for (const m of matches) {
-      if (m.index !== undefined) {
-        // Préférer l'exercice situé après le sommaire (sommaire < 1000 chars)
-        if (m.index > 1000) {
-          bestStart = m.index;
-          break;
-        } else if (bestStart === -1) {
-          bestStart = m.index;
-        }
+    for (const m of normBody.matchAll(new RegExp(re, 'gi'))) {
+      if (m.index !== undefined && m.index >= summaryBoundary) {
+        bestStart = m.index;
+        break;
       }
     }
-    if (bestStart > 1000) break;
+    if (bestStart !== -1) break;
   }
 
-  // Si non trouvé en arabe, recherche en français/anglais sur normBody en sautant le sommaire
-  if (bestStart <= 1000) {
+  // Si non trouvé en arabe, recherche en français/anglais, en ignorant le sommaire.
+  if (bestStart === -1) {
     let frBest = -1;
     for (const re of topicFrPats[topic]) {
       const flags = re.flags.includes('g') ? re.flags : `${re.flags}g`;
       for (const m of normBody.matchAll(new RegExp(re.source, flags))) {
         if (m.index === undefined) continue;
-        if (m.index > 950) {
+        if (m.index >= summaryBoundary) {
           frBest = m.index;
           break;
-        } else if (frBest === -1) {
-          frBest = m.index;
         }
       }
-      if (frBest > 950) break;
+      if (frBest !== -1) break;
     }
     if (frBest !== -1) {
       bestStart = frBest;
@@ -492,7 +559,7 @@ export function extractExamExercise(
     const headingRe = /^\s*(?:EXERCICE|EXERCISE)\s*(?:[1-5]|[I]{1,3}|IV|V)\b/gim;
     const headingIndices: number[] = [];
     for (const m of normBody.matchAll(headingRe)) {
-      if (m.index !== undefined && m.index > 950) {
+      if (m.index !== undefined && m.index >= summaryBoundary) {
         headingIndices.push(m.index);
       }
     }
@@ -531,10 +598,22 @@ export function extractExamExercise(
     };
   }
 
-  // Reculer pour attraper l'en-tête de l'exercice (ex: "التمرين الثاني", "EXERCICE 2", "Exercise 1")
-  const lookbackStart = Math.max(0, bestStart - 350);
-  const lookbackChunk = normBody.slice(lookbackStart, bestStart);
-  const headerIdx = lookbackChunk.search(/(التمرين|EXERCICE|EXERCISE)/i);
+  // Reculer pour attraper l'en-tête de l'exercice (ex: "التمرين الثاني", "EXERCICE 2", "Exercise 1").
+  // On cherche le DERNIER en-tête numéroté avant le motif, et non le premier :
+  // « le mot exercice » apparaît aussi au milieu des phrases.
+  const lookbackStart = Math.max(summaryBoundary, bestStart - 3000);
+  const lookbackEnd = Math.min(normBody.length, bestStart + 200);
+  const lookbackChunk = normBody.slice(lookbackStart, lookbackEnd);
+  const headingHeaderRe =
+    /(^|\n)\s*((?:EXERCICE|EXERCISE)\s*(?:[1-5]|[I]{1,3}|IV|V)\b|التمرين\s*(?:الاول|الأول|الثاني|الثالث|الرابع|الخامس|[1-5]))/gim;
+  let headerIdx = -1;
+  for (const m of lookbackChunk.matchAll(headingHeaderRe)) {
+    if (m.index === undefined) continue;
+    const local = m.index + m[0].indexOf(m[2]);
+    if (lookbackStart + local <= bestStart + 5) {
+      headerIdx = local;
+    }
+  }
   const normStart = headerIdx !== -1 ? lookbackStart + headerIdx : bestStart;
 
   // Détection de la fin de l'exercice
