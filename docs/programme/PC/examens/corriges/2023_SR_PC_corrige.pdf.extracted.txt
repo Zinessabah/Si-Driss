@@ -1,0 +1,279 @@
+SSSSSSSSSSSSSSSSSSSS-SSS عناصر اإلجابة RR 28F
+EXERCICE 1 (7 points)
+Question Eléments de réponse Barème Référence de la question
+dans le cadre de référence
+Partie I
+1 B 0,5
+- Savoir qu'une électrolyse est une transformation forcée.
+- Reconnaitre l'électrode à laquelle se produit la réaction
+d'oxydation (anode) ou l'électrode à laquelle se produit la
+réaction de réduction (cathode), connaissant le sens du
+courant imposé par le générateur.
+2 Equation de la réaction à la cathode
+Equation de la réaction à l’anode
+0,5
+0,5 - Ecrire les équations des réactions aux électrodes (avec
+double flèche) et l’équation bilan (simple flèche) lors d’une
+électrolyse.
+32
+( ) ( ) ( ) 2( )	Zn + 2Br Zn + Br  	aq aq s aq	 0,25
+4 Démarche
+m(Zn) 100 mg
+ 
+0,75
+0,25
+- Etablir la relation entre les quantités de matière des
+espèces formées ou consommées, l'intensité du courant et la
+durée de l’électrolyse. Utiliser cette relation pour
+déterminer d’autres grandeurs (l’avancement de réaction,
+variation de masse, volume d’un gaz…).
+Partie II
+1 Définition 0,5 - Définir un acide et une base selon Bronsted.
+2	3 3 ( ) 3 ( ) 	3 3 ( ) 2 ( )	(CH ) N + H O 	(CH ) NH + H O	 		
+	aq 	aq 	aq 	l	 0,5 - Ecrire l’équation de réaction de dosage (en utilisant une
+seule flèche).
+3 Méthode
+2 1
+B	C 4.10 .	mol L 
+
+ 0,25
+0,25 - Exploiter la courbe ou les résultats du dosage.
+- Repérer et exploiter le point d’équivalence.
+4 Déduction 0,5
+5 Justification 0,5
+- Repérer et exploiter le point d’équivalence.
+- Exploiter la courbe ou les résultats du dosage.
+- Ecrire l’équation de réaction de dosage (en utilisant une
+seule flèche).
+6 Rouge de méthyle
+Justification
+0,25
+0,25
+- Justifier le choix de l’indicateur coloré adéquat pour
+repérer l'équivalence.
+7
+Démarche
+3 3 (aq)
+3 3 (aq)
+(CH ) NH 1
+(CH ) N
+
+   
+  
+ 0,5
+0,25
+- Dresser le tableau d’avancement d’une réaction et
+l’exploiter.
+- Ecrire et utiliser l’expression de la constante d'acidité KA
+associée à l’équation de la réaction d'un acide avec l'eau.
+- Connaître la relation	log	A 	A	pK 	K	 	 .
+8 Déduction 0,5
+
+-- 1 of 4 --
+
+
+االمتحان الوطني الموحد للبكالوريا	-	ا	لدورة االستدراكية	2023	–	عناصر اإلجابة
+-	مادة:	الفيزياء	والكيمياء	-	شعبة العلوم التجريبية مسلك العلوم الف	يزيائية (خيار فرنسية)
+RR 28F	2
+4
+الصفحة
+Exercice 2 (3 points )
+Question Eléments de réponses Barème Référence de la question dans le
+cadre de référence
+1 C 0,5
+- Définir un milieu dispersif.
+- Définir une lumière monochromatique et une
+lumière polychromatique.
+- Savoir que la fréquence d'une radiation
+monochromatique ne change pas lorsqu'elle passe
+d'un milieu transparent à un autre.
+- Savoir que les milieux transparents sont plus ou
+moins dispersifs.
+- Connaître les limites des longueurs d'onde dans
+le vide du spectre visible et les couleurs
+correspondantes.
+2
+0j
+j
+2λ D
+a = L
+a 60 μm
+0,5
+0,25
+- Exploiter un document ou une figure de
+diffraction dans le cas des ondes lumineuses.
+- Connaître et exploiter la relationθ = λ/a	 et
+connaître l'unité et la signification deθ	 etλ	 .
+3 Démarche
+0R	λ 730 nm
+ 0,5
+0,25
+4-1 Démarche8 1
+1j	V 2.10 m.s
+
+ 0,25
+0,25
+- Connaître et exploiter la relationc
+n = v .
+- Déterminer l'indice de réfraction d'un milieu
+transparent pour une fréquence donnée.
+- Connaître et exploiter la relationλ = c /
+	 .4-2 Démarche
+1j	λ 386,7 nm
+ 0,25
+0,25
+
+-- 2 of 4 --
+
+
+االمتحان الوطني الموحد للبكالوريا	-	ا	لدورة االستدراكية	2023	–	عناصر اإلجابة
+-	مادة:	الفيزياء	والكيمياء	-	شعبة العلوم التجريبية مسلك العلوم الف	يزيائية (خيار فرنسية)
+RR 28F	3
+4
+الصفحة
+EXERCICE 3 ( 4,75 points)
+Question Eléments de réponse Barème Référence de la question
+dans le cadre de référence
+1-1 Equation différentielle 0,5
+- Etablir l’équation différentielle et vérifier sa solution lorsque
+le dipôle RC est soumis à un échelon de tension.
+- Connaître et exploiter la relation	dq
+i dt
+	 pour un
+condensateur en convention récepteur.
+- Connaître et exploiter la relation q = C.u.
+1-2 Vérification 0,5
+- Connaître la capacité d’un condensateur, son unité F et ses
+sous multiples	,	F nF et pF	
+	 .
+- Déterminer la capacité d’un condensateur graphiquement et
+par calcul.
+- Reconnaître et représenter les courbes de variation en fonction
+du temps, de la tension	( )	C	u t	 aux bornes du condensateur et
+les différentes grandeurs qui lui sont liées, et les exploiter.
+- Connaître et exploiter l'expression de la constante de temps.
+- Exploiter des documents expérimentaux pour :
+déterminer la constante de temps et la durée de charge.
+1-3 Méthode
+e	E 0, 72 mJ	
+ 0,25
+0,25
+- Connaître et exploiter l'expression de l'énergie électrique
+emmagasinée dans un condensateur.
+2-1 Equation différentielle 0,5 - Etablir l’équation différentielle vérifiée par la tension aux
+bornes du condensateur ou par sa charge dans le cas
+d’amortissement.
+2-2 Explication 0,5 - Expliquer, du point de vue énergétique, les trois régimes.
+2-3 Démarche
+E 0,64 mJ	 
+ 0,5
+0,25
+- Connaître et exploiter l’expression de l’énergie totale du
+circuit.
+2-4 Aboutir àk 35	 	 0,5
+- Etablir l’équation différentielle vérifiée par la tension aux
+bornes du condensateur ou par sa chargeq(t)	 dans le cas d’un
+circuit RLC entretenu par l'utilisation d'un générateur délivrant
+une tension proportionnelle à l’intensité :	( ) . ( )	G	u t k i t		 .
+- Connaître le rôle du dispositif d’entretien d’oscillations, qui
+consiste à compenser l’énergie dissipée par effet Joule dans le
+circuit.
+3-1 Rôle du circuit bouchon : rôle
+sélectif 0,25
+- Connaître le rôle sélectif du circuit bouchon LC pour la
+tension modulée.
+- Connaître et exploiter l'expression de la période propre.	3-2
+Démarche
+Les limites :	1	C 11,1pF	 et
+2	C 3, 2 pF
+0,25
+2x0,25
+
+-- 3 of 4 --
+
+
+االمتحان الوطني الموحد للبكالوريا	-	ا	لدورة االستدراكية	2023	–	عناصر اإلجابة
+-	مادة:	الفيزياء	والكيمياء	-	شعبة العلوم التجريبية مسلك العلوم الف	يزيائية (خيار فرنسية)
+RR 28F	4
+4
+الصفحة
+EXERCICE 4 ( 5,25 points)
+Question Eléments de réponse Barème Référence de la question
+dans le cadre de référence
+Partie I
+1
+0	x(t) (V cos ).t	 
+2
+0
+1
+y(t) g t (V sin ).t h
+2
+    
+0,5
+0,5 - Appliquer la deuxième loi de Newton dans le cas d'un
+projectile pour :
+*établir les équations différentielles du mouvement ;
+*en déduire les équations horaires du mouvement et les
+exploiter ;
+* trouver l’équation de la trajectoire ;
+* établir et exploiter les expressions de la portée et la
+flèche.
+2 Déduction 0,5
+3
+D	y 3,96 m
+ Le ballon passe au-dessus du
+filet :	D f	y H	
+0,5
+0,25
+4
+s	x 21, 46 m
+s	x D d	  La balle tombe à l’extérieur du
+camp adverse
+0,5
+0,25
+Partie II
+1 Equation différentielle 0,5
+- Appliquer la deuxième loi de Newton à un système
+oscillant (corps solide-ressort) pour établir l’équation
+différentielle du mouvement et vérifier sa solution dans
+les cas où le système oscillant est en position horizontale
+ou inclinée ou verticale.
+2
+m	X 2cm	
+0	T 0, 4s	
+rad
+3
+
+ 
+0,25
+0,25
+0,25
+- Exploiter les courbes :	( )	G	x t	 ,	( )	G	v t	 et	( )	G	a t	 .
+- Connaître la signification des grandeurs physiques
+intervenant dans l’expression de l’équation horaire
+( )	G	x t
+du système oscillant (corps solide-ressort) et les
+déterminer à partir des conditions initiales.
+- Déterminer la nature du mouvement du système
+oscillant (corps solide-ressort) et écrire les équations
+( )	G	x t
+,	( )	G
+dx
+v t dt
+	 et	( )	G	x t	 et les exploiter.
+3 Vérification 0,5
+- Connaître et exploiter l’expression de la période propre
+et la fréquence propre du système oscillant (corps solide-
+ressort).
+4 Démarche
+pe	E 7,5mJ	 
+ 0,25
+0,25
+- Connaître et exploiter l'expression de l'énergie
+potentielle élastique.
+- Connaître et exploiter la relation entre le travail d’une
+force appliquée par un ressort et la variation de l'énergie
+potentielle élastique.
+
+-- 4 of 4 --
+

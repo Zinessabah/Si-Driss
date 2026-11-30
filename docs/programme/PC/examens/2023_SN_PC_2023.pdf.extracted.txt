@@ -29,8 +29,6 @@ Exercice 4 ( 5,5 points )
 - Etude de la chute d’une balle ;
 - Etude du mouvement d’une balançoire.
 
--- 1 of 10 --
-
 
 االمتحان الوطني الموحد للبكالوريا	-	ا	لدورة العادية	2023	–	الموضوع
 -	مادة:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية مسلك العلوم الف	يزيائية (خيار فرنسية)
@@ -111,7 +109,7 @@ na(mol)
 C2
 C1
 
--- 2 of 10 --
+-- 1 of 6 --
 
 
 االمتحان الوطني الموحد للبكالوريا	-	ا	لدورة العادية	2023	–	الموضوع
@@ -175,7 +173,7 @@ Noyau2
 E (MeV)	
 2,366 8,475 28,296
 
--- 3 of 10 --
+-- 2 of 6 --
 
 
 االمتحان الوطني الموحد للبكالوريا	-	ا	لدورة العادية	2023	–	الموضوع
@@ -252,7 +250,7 @@ Figure 4
 0,5 ms
 5V
 
--- 4 of 10 --
+-- 3 of 6 --
 
 
 االمتحان الوطني الموحد للبكالوريا	-	ا	لدورة العادية	2023	–	الموضوع
@@ -327,7 +325,7 @@ t(ms)
 1 ms
 Figure 5
 
--- 5 of 10 --
+-- 4 of 6 --
 
 
 االمتحان الوطني الموحد للبكالوريا	-	ا	لدورة العادية	2023	–	الموضوع
@@ -399,7 +397,7 @@ Figure 2
 k
 z
 
--- 6 of 10 --
+-- 5 of 6 --
 
 االمتحان الوطين املوحد للبكالوريا
 المسالك الدولية
@@ -415,332 +413,6 @@ z
 1
 4
 *I
-SSSSSSSSSSSSSSSSSSSS-SSS عناصر اإلجابة NR 28F
-EXERCICE 1 (7 points)
-Question Eléments de réponse Barème Référence de la question
-dans le cadre de référence
-1.1 Equation de la réaction 0,5 - Définir le taux d'avancement final d’une réaction et
-le déterminer à partir de données expérimentales.
--Exploiter le diagramme de prédominance et de
-distribution des espèces acides et basiques présentes
-en solution aqueuse.
-- Calculer la valeur du quotient de réaction Qr d'un
-système chimique dans un état donné.
-- Connaître la relation	log	 	A A	
-pK K	 .
-- Ecrire et utiliser l’expression de la constante
-d'acidité KA associée à l’équation de la réaction d'un
-acide avec l'eau.
-- Ecrire l'équation de la réaction modélisant une
-transformation acido-basique et identifier les deux
-couples intervenants.
-- Déterminer la constante d'équilibre associée à
-l'équation d'une réaction acido-basique à l'aide des
-constantes d'acidité des couples en présence.
-1.2 Démonstration
-0,982	 	
-ou	98, 2%	 
-0,5
-0,25
-1.3 Démonstration. 0,5
-2.1 Equation de la réaction 0,75
-2.2
-A1
-r,éq
-A2
-K
-Q = K
-2
-r,éq	Q 9,1.10 0,5
-0,25
-2.3A1 A2
-1
-pH (pK pK )
-2
- 
-pH= 4,27
- 
-0,25
-0,25
-3.1 Equation de la réaction 0,5 - Dresser le tableau d’avancement d’une réaction et
-l’exploiter.
-- Écrire les équations des réactions d'estérification
-et d'hydrolyse.
-- Savoir que le catalyseur est une espèce qui
-augmente la vitesse d'une réaction chimique sans
-modifier l'état d'équilibre du système.
-- Déterminer le temps de demi-réaction
-graphiquement ou en exploitant des résultats
-expérimentaux.
-- Calculer le rendement d'une transformation
-chimique.
-- Savoir que la présence de l'un des réactifs en
-excès ou l'élimination de l'un des produits déplace
-l'état d'équilibre du système dans le sens direct.
--Déterminer la composition du mélange réactionnel
-à un instant donné.
-3.2 La courbe est	1	C
-justification
-0,25
-0,25
-3.33 3	n (CH COOH) = n (CH OH) = 0,3mol	éq éq
-3 3 2	n (CH COOCH ) = n (H O) = 0,6mol	éq éq 0,25
-0,25
-3.4 méthode
-1/2	t =3,5h
- 0,25
-0,25
-3.5 Méthode
-r 66,7%
- 0,5
-0,25
-3.6 Méthode'
-r 70%
- 0,25
-0,25
 
--- 7 of 10 --
-
-االمتحان الوطني الموحد للبكالوريا	-	الدورة	العادية	2023	–	عناصر اإلجابة
--	مادة:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
-NR 28F	2
-4
-الصفحة
-EXERCICE 2 (2,5 points)
-Question Eléments de réponse Barème Référence de la question
-dans le cadre de référence
-1.1. L’affirmation juste est : E 0,5 - Définir les radioactivités	 , 	 , 	 et l'émission
--Ecrire l'équation d'une réaction nucléaire en
-appliquant les deux lois de conservation.
-- Savoir que 1 Bq est égal à une désintégration par
-seconde.
-- Définir de la constante de temps	 et la demi-vie
-1/2	t
-.
-- Définir et calculer le défaut de masse et l’énergie
-de liaison
-- Définir et calculer l'énergie de liaison par nucléon
-et l'exploiter.
-- Exploiter les relations entre ,	 et1/2	t .
-- Connaître et exploiter la loi de décroissance
-radioactive et exploiter sa courbe correspondante.
-- Faire le bilan énergétique	E		 d'une réaction
-nucléaire en utilisant : les énergies de masse ; les
-énergies de liaisons ; le diagramme d’énergie.
-- Calculer l’énergie libérée (produite) par une
-réaction nucléaire :	libérée	E 	E	 	 .
-1.2.3 0 3
-1 1 2	H e He		 	 0,25
-1-3
-Etablissement de la relation
-1/2
-ln2
-t  
-0,25
-1-4 Méthode7
-1	a 7,15.10 Bq
- 0,25
-0,25
-2-1-a Vrai + justification 0,25
-2-1-b Vrai + justification 0,25
-2-2 Méthode
-lib	E 17, 46MeV
- 0,25
-0,25
-
--- 8 of 10 --
-
-االمتحان الوطني الموحد للبكالوريا	-	الدورة	العادية	2023	–	عناصر اإلجابة
--	مادة:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
-NR 28F	3
-4
-الصفحة
-EXERCICE 3 ( 5 points)
-Question Eléments de réponse Barème Référence de la question
-dans le cadre de référence
-1-1di R E
-i
-dt L L
- 	 0,25
-- Connaître et exploiter l’expression de la tension
-. . di
-u r i L dt
- 	
-aux bornes d’une bobine en convention
-récepteur.
-- Déterminer les deux caractéristiques d’une bobine
-(l’inductance L, la résistance r) à partir des résultats
-expérimentaux.
-- Etablir l’équation différentielle et vérifier sa solution
-lorsque le dipôle RL est soumis à un échelon de tension.
-- Déterminer l’expression de l'intensité du courant	( )	i t
-lorsque le dipôle RL est soumis à un échelon de tension et en
-déduire l’expression de la tension aux bornes de la bobine et
-aux bornes du conducteur ohmique.
-- Reconnaître et représenter les courbes de variation, en
-fonction du temps, de l'intensité du courant( )	i t	 passant dans
-la bobine et les grandeurs qui lui sont liées et les exploiter.
-- Connaître qu'une bobine retarde l'établissement et la
-disparition du courant et que l'intensité( )	i t	 est une fonction
-du temps continue et que la tension entre ses bornes est une
-fonction discontinue à t=0.
-- Connaître et exploiter l'expression de la constante de
-temps.
-- Exploiter des documents expérimentaux pour :
-* déterminer la constante de temps.
-- Connaître et exploiter l'expression de l'énergie magnétique
-emmagasinée dans une bobine.
-1-2-1
-E
-A R
-
-E
-B R
- 
-0,25
-0,25
-1-2-2 Démonstration. 0,5
-1-3500t
-L	u (t) 24.e
-	 0,5
-2-12
-c
-c	2
-d u 1 u 0
-dt LC
- 	 0,25 - Reconnaître et représenter les courbes de variation de la
-tension aux bornes du condensateur en fonction du temps
-pour les trois régimes et les exploiter.
-- Etablir l’équation différentielle pour la tension aux bornes
-du condensateur … dans le cas d'un amortissement
-négligeable et vérifier sa solution.
-- Connaître et exploiter l'expression de la période propre.
-- Connaître et exploiter l’expression de l’énergie totale du
-circuit.
-2-2-1 Méthode
-C 0,1 F	 
- 0,25
-0,25
-2.2.2
-2 2
-m cmax c
-1
-E C[u (u (t)) ]
-2
- 
-m	E 1,8 J	 
- 
-0,5
-0,25
-3-1 B 0,5
-- Exploiter les différentes courbes obtenues
-expérimentalement.
-- Connaître les conditions à remplir pour éviter la
-surmodulation.
-- Reconnaître les étapes de la modulation d'amplitude.
-- Connaître et exploiter le spectre de fréquences
-3-2-a Faux
-justification
-0,25
-0,25
-3-2-b Faux + justification 0,25
-3-3
-spectre de fréquences :
-0,5
-fréquence
-amplitude
-
--- 9 of 10 --
-
-االمتحان الوطني الموحد للبكالوريا	-	الدورة	العادية	2023	–	عناصر اإلجابة
--	مادة:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
-NR 28F	4
-4
-الصفحة
-EXERCICE 4 ( 5,5 points)
-Question Eléments de réponse Barème Référence de la question
-dans le cadre de référence
-Partie
- I
-1.1
-Méthode
-z	v 10 t 12	  
-2
-z 5t 12 t	  
- 0,25
-0,25
-0,25
-- Appliquer la deuxième loi de Newton pour établir
-l'équation différentielle du mouvement du centre
-d’inertie d’un solide en chute libre verticale et la
-résoudre
-- Connaître et exploiter les caractéristiques du
-mouvement rectiligne uniformément varié et ses
-équations horaires.
-- Appliquer la deuxième loi de Newton pour établir
-l'équation différentielle du mouvement du centre
-d’inertie d’un solide en chute verticale avec frottement.
-- Connaître et exploiter les deux modèles de frottement
-fluide : 
- 	F kv i	 et	2	
- 
- 	F kv i
-* la vitesse limitelv
-* le temps caractéristique
-- Connaître le référentiel galiléen.
-- Connaître et appliquer la méthode d'Euler pour la
-résolution approchée d'une équation différentielle.
-1-2-1 Méthode
-h 7, 2m	
- 0,25
-0,25
-1-2-2 Méthode1
-oz	v 12m.s
- 
- 0,25
-0,25
-2-1 Démonstration 0,5
-2-21
-V 6,67 m.s 0,25
-2-3 Méthode1
-i	v 9,67 m.s
- 
- 0,5
-0,25
-Partie
- II
-1 Démonstration 0,5
--Exploiter l'expression de l'énergie potentielle de
-pesanteur et l'expression de l'énergie cinétique pour
-déterminer l'énergie mécanique du pendule pesant dans
-le cas de faibles oscillations.
--Exploiter la conservation de l'énergie mécanique du
-pendule pesant dans le cas de faibles oscillations.
--Connaître l'expression de la période propre d'un
-pendule simple.
-2-1max 0
-g
-.
-
-  
-1
-max	θ 0,32 rad.s
-. 0,25
-0,25
-2-2
-Méthode2
-2
-d g 0
-dt
-   
- 
-0,5
-0,25
-30	T 2 g
- 
-0	T 3,08s
-0,25
-0,25
-
--- 10 of 10 --
+-- 6 of 6 --
 

@@ -1885,6 +1885,10 @@ export async function searchLocalDocumentsDetailed(
         if (doc.branch !== 'ALL' && doc.branch !== branchUpper) {
           continue;
         }
+        // Les corrigés ne sont jamais servis comme sujets d'examen.
+        if (doc.category === 'corriges') {
+          continue;
+        }
 
         const normName = doc.name.toLowerCase();
         const isPdf = normName.endsWith('.pdf');

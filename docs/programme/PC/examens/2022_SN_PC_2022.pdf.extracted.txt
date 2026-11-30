@@ -30,8 +30,6 @@ Exercise 4 (5 points):
 - Study of the fall of a ball in a viscous liquid
 - Study of the motion of an artificial satellite
 
--- 1 of 12 --
-
 االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2022	–	الموضوع
 -	مادة	:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية	:	مسلك العلوم الفيزيائية	-	خيار إنجليزية
 NS 28E	2
@@ -106,7 +104,7 @@ G
 0,5
 0,75
 
--- 2 of 12 --
+-- 1 of 8 --
 
 االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2022	–	الموضوع
 -	مادة	:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية	:	مسلك العلوم الفيزيائية	-	خيار إنجليزية
@@ -194,7 +192,7 @@ b
 dpH
 dV
 
--- 3 of 12 --
+-- 2 of 8 --
 
 االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2022	–	الموضوع
 -	مادة	:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية	:	مسلك العلوم الفيزيائية	-	خيار إنجليزية
@@ -283,7 +281,7 @@ a (Bq)
 Figure 3
 0,5
 
--- 4 of 12 --
+-- 3 of 8 --
 
 االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2022	–	الموضوع
 -	مادة	:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية	:	مسلك العلوم الفيزيائية	-	خيار إنجليزية
@@ -402,7 +400,7 @@ R
 (1) (2)
 E C	uC
 
--- 5 of 12 --
+-- 4 of 8 --
 
 االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2022	–	الموضوع
 -	مادة	:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية	:	مسلك العلوم الفيزيائية	-	خيار إنجليزية
@@ -542,7 +540,7 @@ uc(V)
 6
 12
 
--- 6 of 12 --
+-- 5 of 8 --
 
 االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2022	–	الموضوع
 -	مادة	:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية	:	مسلك العلوم الفيزيائية	-	خيار إنجليزية
@@ -616,7 +614,7 @@ G
 Figure1
 0,75
 
--- 7 of 12 --
+-- 6 of 8 --
 
 االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2022	–	الموضوع
 -	مادة	:	الفيزياء والكيمياء	-	شعبة العلوم التجريبية	:	مسلك العلوم الفيزيائية	-	خيار إنجليزية
@@ -694,323 +692,12 @@ Earth
 O
 RE
 
--- 8 of 12 --
+-- 7 of 8 --
 
 الصفحت	:	1	على	4
 االمتحان الوطني الموحد للبكالوريا
 المسالك الدولية
 ةالدورة العادية	2022	ة
-SSSSSSSSSSSSSSSSSSSS-SS *I -ة	عنعصرة إلجعبي	ة- NR 28E
-7 المعامل 3h مدة
-اإلنجاز
-الفيسياء والكيمياء
-شعبت العلوم التجريبيت	:	مسلك العلوم الفيسيائيت	-	خيار إنجليسيت
-المادة
-الشعبت والمسلك
-EXERCISE 1 (7 points)
-Question Answers Marking
-scale Question reference in the framework
-Part
- 1
-1.
-Cathode = steel plate
-Justification
-0,25
-0,25 - Recognise the anode electrode (oxidation) and
-the cathode electrode (reduction) using the flow
-of electric current imposed by an external
-voltage supply.
-- Write the half-equation that occurred in each
-electrode (use double arrows) and write the
-overall equation of the reaction during
-electrolysis (use one arrow).
-Establish the relationship between the amount of
-substance of chemical specie produced or
-consumed, the current intensity and the
-operating duration of electrolysis. Use this
-relationship to determine other quantities
-(quantity of charge, progress of the reaction,
-change of the mass, volume of a gas, etc.).
-2.1. A 0,5
-2.2. B 0,5
-3.
-I. t. M(Cr)
-m(Cr) 3. F
-
-
-m(Cr) 2,59g	
-0,5
-0,25
-Part
- 2
-1.1.2 5 (aq) 2 ( ) 2 5 (aq) 3 (aq)	C H COOH H O C H COO H O	 		
- 		  0,5
-- Write the equation of the acid-base reaction and
-identify the two pairs involved.
-Calculate the final progress of the reaction that
-occurs between an acid and water taking into
-consideration the value of both the concentration
-and this acid’s pH aqueous solution; then,
-compare it with the maximum progress.
-- Define the final progress rate of a reaction, and
-determine it using experimental data.
-- Give and use the expression of the reaction
-quotient Qr through the reaction equation.
-- Know that, the reaction quotient in equilibrium
-Qr,eq, associated to the reaction equation of a
-chemical system, takes a value independent of
-concentrations, called equilibrium constant K.
-- Know the relationship pKA= -logKA.
-- Write the equation of titration reaction (use only
-one arrow)
-- Exploit the curve or the results of the titration.
-- Determine and exploit the point of equivalence.
-1.2.1,6%	  Limited reaction
-0,5
-0,25
-1.3.
-2
-3 eq
-r,eq
-a 3 eq
-H O
-Q C H O
-
-
-  
-  	  
-5
-r,eq	Q 1, 28.10
-
-0,5
-0,25
-1.4.	A	pK 4,89		 0,5
-2.1.	2 5 (aq) (aq) 2 5 (aq) 2 ( )	C H COOH HO C H COO H O	 		
-  	 	 0,5
-2.2.	bE	V 20mL		 0,25
-2.3.
-b bE
-a
-a
-C .V
-C V
-
-2 1
-a	C 5.10 mol. L 
-
-0,25
-0,25
-2.4.a	m 10.C .V. M	
-m 37g	 0,25
-0,25
-2.5. Method
-2 5	%(C H COOH) 75%	
- 0,25
-0,25
 
--- 9 of 12 --
-
-الصفحت	:	2	على	4 NR 28E االمتحان الوطني الموحد للبكالوريا	-	الدورة العاديت	2022	–	عناصر اإلجابت مادة	:	الفيسياء والكيمياء	-	شعبت العلوم التجريبيت	:	مسلك العلوم الفيسيائيت	-	خيار إنجليسيت
-EXERCISE 2 (3,5 points)
-Question Answers Marking
-scale Question reference in the framework
-Part 1
-1.1. False 0,25 - Define a mechanical wave and its wave speed.
-- Define a transverse wave and a longitudinal wave.
-- Exploit the relationship between time delay, distance
-and wave speed.
-- Exploit experimental documents and data in order to
-determine:
-* time delay;
-* wave speed.
-1.2. True 0,25
-2.	t 2,5ms	 	 0,25
-3. Method1
-v 340 m.s
-
- 0,25
-0,25
-Part 2
-1.
-131 A 0
-53 Z 1	I X e		  The produced nucleus is :131
-54 Xe
-0,25
-0,25
-- Define the radioactivity		 ,  ,  and the	
-radiation
-- Write the equation of a nuclear reaction by applying
-the two conservation laws.
-- Calculate the energy released (produced) by a nuclear
-reaction:	pro	E E	  .
-- Recognize the type of radioactivity using the equation
-of a nuclear reaction.
-- Know and exploit the law of the radioactive decay, and
-exploit its curve.
-- Define the time constant	 and the half-life1/2	t .
-- Exploit the relationships between ,	 and1/2	t .
-2. Method
-E 0, 46MeV	 
- 0,25
-0,25
-3.1.	1/2	t 8days		 0,25
-3.2. Method12
-0	N 4.10	
- 0,25
-0,25
-3.3. Method
-1	t 34,58days	
- 0,25
-0,25
-
--- 10 of 12 --
-
-الصفحت	:	3	على	4 NR 28E االمتحان الوطني الموحد للبكالوريا	-	الدورة العاديت	2022	–	عناصر اإلجابت مادة	:	الفيسياء والكيمياء	-	شعبت العلوم التجريبيت	:	مسلك العلوم الفيسيائيت	-	خيار إنجليسيت
-EXERCISE 3 ( 4,5 points)
-Question Answers Marking
-scale
-Question reference in the framework
-1.1. Method 0,25
-- Know and exploit the relationship	dq
-i= dt
- for a capacitor in
-receiver convention.
-- Know and exploit the relationship q = C.u.
-- Know the capacitance of a capacitor, its unit F and their
-submultiples	,	F nF and pF	
-	 .
-- Determine the capacitance of a capacitor graphically or by
-calculation.
-- Find out the differential equation and verify its solution
-when the RC dipole is submitted to a step voltage.
-- Determine the voltage expression	( )	C	u t	 between capacitor
-terminals when the RC dipole is submitted to a step
-voltage, and deduce both the expression of the intensity
-current in the circuit and the capacitor charge.
-- Recognize and represent the variation curves of	( )	C	u t
-between the capacitor terminals and different physical
-quantities associated to it, and exploit them.
-- Know and exploit the time-constant expression.
-- Exploit experimental documents in order to:
-* recognize the observed voltages.
-*determine the time-constant and charge duration.
-1.2.1
-Methodt
-RC	
-E
-i(t) .e
-R
-
-
- 0,25
-0,25
-1.2.2 Method
-R 1k	 
- 0,25
-0,25
-1.2.3 Method 0,25
-2.1.1 Method 0,25
-- Recognize and represent the variation curves of the voltage
-between capacitor terminals in terms of time for the three
-states mentioned above; and exploit them.
-- Find out the differential equation for the voltage between
-the capacitor terminals or for its charge	( )	q t	 in the
-negligible damping case and verify its solution.
-- Know and exploit the natural period expression.
-- Know and exploit the energetic diagrams.
-- Know and exploit the expression of the total energy in the
-circuit.
-2.1.2 The curve is (C1)
-Justification
-0,25
-0,25
-2.1.3-a Method
-0	T 2 LC	 
- 0,25
-0,25
-2.1.3-b Method 0,5
-2.2.12 2
-t C
-1 1
-E C.u L.i
-2 2
- 	 0,5
-2.2.2. Method3
-E 2, 21.10 J
-  
- 0,5
-0,25
-
--- 11 of 12 --
-
-الصفحت	:	4	على	4 NR 28E االمتحان الوطني الموحد للبكالوريا	-	الدورة العاديت	2022	–	عناصر اإلجابت مادة	:	الفيسياء والكيمياء	-	شعبت العلوم التجريبيت	:	مسلك العلوم الفيسيائيت	-	خيار إنجليسيت
-EXERCISE 4 ( 5 points)
-Question Answers Marking
-scale Question reference in the framework
-Part
- 1
-1. Area 1 : initial state
-Area 2 : Steady state
-0,25
-0,25 - Know and exploit the two models of frictional fluids
-(viscous forces):	. .	F k v i	 
-  and	2
-. .	F k v i	 
- 
-- Exploit the curve	( )	G	v f t		 to determine:
-* the terminal speed;
-* the characteristic time	 ;
-* the initial state and the steady state.
-- Apply Newton’s second law to find out the
-differential equation of a solid’s centre of inertia
-motion in frictional vertical fall.
-2.
-Method
-m
-k
- 
- 0,5
-0,25
-3.1.0,1s	 
-k 0,1 (SI)	 0,25
-0,25
-3.2.1
-v 0,88m.s
-		 0,25
-4.r a
-V
-(1 )
-g.
-   
-
-3
-r 0,94g.cm
- 
- 
-0,5
-0,25
-Part
- 2
-1.1. B 0,5 - Know the heliocentric and geocentric frames of
-reference.
-- Apply Kepler’s three laws in the case of a
-circular trajectory.
-- Know the universal gravitation law in its
-vectorial form.
-- Know that the gravitational force applied on the
-centre of mass of a satellite or of a planet is
-centripetal.
-- Apply the Newton’s second law to the centre of
-mass of a satellite or of a planet to determine
-the type of
-motion or one of parameters that characterizes the
-motion.
-1.2. Method 0,5
-1.3. Method 0,5
-2. Method
-2	h 35903,6km	
- 0,5
-0,25
-
--- 12 of 12 --
+-- 8 of 8 --
 

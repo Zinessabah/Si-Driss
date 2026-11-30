@@ -38,8 +38,6 @@ EXERCISE IV ( 5,5 points ):
 - Study of the motion of a skier with frictional force
 - Energetic study of the torsion pendulum
 
--- 1 of 11 --
-
 EXERCISE 1 (7 points)
 
 Marking
@@ -117,7 +115,7 @@ $$C_3H_7COOH_{(aq)} + H_2O_{(1)} \rightleftharpoons C_3H_7COO_{(aq)}^- + H_3O_{(
 
 0,5
 
--- 2 of 11 --
+-- 1 of 7 --
 
 2- The reactions of butanoic acid and butanoic anhydride with ethanol
 To compare the impact of both butanoic acid and butanoic anhydride on the ethanol, we perform two separate experiments at the same temperature.
@@ -157,7 +155,7 @@ We produce, at the origin of time $t = 0$, in the point S on the water surface, 
 
 [FIGURE NON TRANSCRITE : img-3.jpeg — consulter la page PDF]
 
--- 3 of 11 --
+-- 2 of 7 --
 
 0,5
 
@@ -247,7 +245,7 @@ Figure 1
 
 Figure 2
 
--- 4 of 11 --
+-- 3 of 7 --
 
 Using a datalogger, the teacher obtained the curve of voltage $u_R(t)$ variation between resistor terminals (figure2 page4).
 
@@ -298,7 +296,7 @@ The curve in figure 4 shows the output voltage $u_s(t) = k \cdot u_1(t) \cdot u_
 
 2.2- Determine the value of the modulation index m. What would you conclude about the quality of the modulation?
 
--- 5 of 11 --
+-- 4 of 7 --
 
 EXERCISE IV (5,5 points)
 
@@ -347,7 +345,7 @@ We study the motion of G on the horizontal frame (B, j) linked to the earth fram
 
 The centre G passes by position B with a velocity of 90 km.h⁻¹ at an instant that we assume as a new origin of time (t=0).
 
--- 6 of 11 --
+-- 5 of 7 --
 
 0,5 2.1- By applying the Newton second law, find out the magnitude f' of the frictional force applied by the horizontal plane on the system (S), knowing that the x-component of acceleration of G is $a_x = -3 \text{ m.s}^{-2}$.
 0,5 2.2- Determine $t_c$ the instant when the system (S) stops moving.
@@ -392,78 +390,11 @@ $$\dot{\theta}_{\max} = 2,31 \text{ rad.s}^{-1}$$
 
 [FIGURE NON TRANSCRITE : img-11.jpeg — consulter la page PDF]
 
--- 7 of 11 --
+-- 6 of 7 --
 
 الامتحان الوطني الموحد للبكالوريا
 المسالك الدولي - خيار إنجليزية
 الدورة العادية 2017
-- عناصر الإجابة -
-NR 28E
 
-المركز الوطني للتقويم والامتحانات والتوجيه
-
-|  3 | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-| --- | --- | --- | --- |
-|  7 | المعامل | مسلك العلوم الفيزيائية - خيار إنجليزية | الشعبة أو المسلك  |
-
-EXERCISE I (7 points)
-|   | Questions | Answers | Marking scale | Question reference In the framework  |
-| --- | --- | --- | --- | --- |
-|  Part I | 1 | The expression : $$Q_{ri} = \frac{[Al_{(aq)}^{3+}]_i^2}{[Cu_{(aq)}^{2+}]_i^3}$$ $$Q_{ri} \approx 1,54$$ | 0,25 0,25 | Calculate the value of the quotient of reaction $$Q_r$$ of a chemical system in given state.  |
-|   |  2 | -Comparaison between $$Q_{ri}$$ and $$K$$ -The forward direction (sense 1) | 0,25 0,25 | Determine the direction of spontaneous evolution of a chemical system.  |
-|   |  3 | $$\ominus Al_{(S)} / Al_{(aq)}^{3+} // Cu_{(aq)}^{2+} / Cu_{(S)} \oplus$$ | 0,5 | Draw a cell diagram / diagram of an electrochemical cell (battery)  |
-|   |  4 | - The method used - The amount of charge is : $$q \approx 6,15 \cdot 10^3 C$$ | 0,5 0,25 | Establish the relationship between the amount of substance of chemical specie produced or consumed, the current intensity and the operating duration of a battery. Use this relationship to determine other quantities (quantity of charge, progress of the reaction, change of the mass...).  |
-|  Part II | 1.1 | -The progress table -The final progress rate $$\tau \approx 0,04$$ or 4% -The reaction is non-complete | 0,25 0,25 0,25 | -Calculate the final progress of the reaction that occurs between an acid and water taking into consideration the value of both the concentration and this acid's pH aqueous solution; then, compare it with the maximum progress. -Define the final progress rate of a reaction, and determine it using experimental data.  |
-|   |  1.2 | $$Q_{r,aq} = \frac{10^{-2} pH}{C - 10^{-pH}}$$ $$Q_{r,aq} \approx 1,57 \cdot 10^{-5}$$ | 0,5 0,25 | Calculate the value of the quotient of reaction $$Q_r$$ of a chemical system in given state.  |
-|   |  1.3 | $$pK_A \approx 4,8$$ | 0,5 | Know the relationship $$pK_A = -\log K_A$$  |
-|   |  2.1 | Increasing the rate of reaction and avoiding the lost of the substance | 0,5 | Justify the choice of experimental equipment to be used: reflux apparatus, fractional distillation, crystallisation and vacuum filtration.  |
-
--- 8 of 11 --
-
-| **2.2** | -Experiment 1: $t_{1/2} \approx 8\text{ min}$ -Experiment 2: $t_{1/2} \approx 2\text{ min}$ -The reaction of the Experiment 2 is the fastest. | **0,25** **0,25** **0,25** | Determine the half-life t1/2 of the chemical reaction graphically or through exploiting the experimental results. |
-| --- | --- | --- | --- |
-| **2.3** | -Experiment 1: 0,67 or 67% -Experiment 2: 1 or 100% -The reaction of the Experiment 2 is complete. | **0,25** **0,25** **0,25** | -Define the final progress rate of a reaction, and determine it using experimental data. -Know the characteristics of esterification and hydrolysis: non-complete and slow transformations. - Know the characteristics of the reaction of an anhydrous acid with an alcohol: fast and complete. |
-| **2.4** | -The structural formula of the butanoic anhydride. - the equation of the reaction . | **0,25** **0,5** | Write the equation of the reaction of an anhydride acid with an alcohol |
-
-|  EXERCISE II (2,5 points )  |   |   |   |
-| --- | --- | --- | --- |
-|  Questions | Answers | Marking scale | Question reference in the framework  |
-|  **1** | $\lambda = 4\text{cm}$ | **0,5** | - Exploit experimental documents and data in order to determine: * distance; * time delay; * wave speed.  |
-|  **2** | $v = 2\text{ m.s}^{-1}$ | **0,5** | -Know (Recall) and use the relationship $\lambda = v.T$  |
-|  **3** | $t = 0,03\text{ s}$ | **0,75** | - Know the relationship between displacement of a point from the propagation medium and the source displacement: $y_M(t) = y_S(t - \tau)$ .  |
-|  **4** | $y_M(t) = y_S(t - 0,03)$ | **0,75** |   |
-
--- 9 of 11 --
-
-EXERCISE III (5 points)
-
-|   | Questions | Answers | Marking scale | Question reference in the framework  |
-| --- | --- | --- | --- | --- |
-|  Part I | 1.1 | Representation of u_{R} | 0,25 | -Represent the voltages (Electric Potential Difference) u_{R} and u_{L} using the receiver convention. - Find out the differential equation and verify its solution when the RL dipole is submitted to a step voltage. - Determine the current's intensity expression i(t) when the RL dipole is submitted to a step voltage, and deduce the voltage expressions between the inductor's terminals and the resistor terminals. -Know and exploit the time-constant expression. - Determine the two characteristics of the inductor (the inductance L, the resistance r) exploiting experimental results.  |
-|   |  1.2 | I_{p} = E / (R + r) | 0,5  |   |
-|   |  2.1 | the differential equation | 0,5  |   |
-|   |  2.2 | τ = L / (R + r) | 0,5  |   |
-|   |  2.3 | a- Finding the value of r b-checking the value of L | 0,5 0,5  |   |
-|   |  2.4 | The method S_{m} = 1, 2 · 10^{-4} J | 0,25 0,25  |   |
-|  Part II | 1 | *Finding the expression of u_{r}(t) * A = k.P_{m}.U_{0} * m = S_{m} / U_{0} | 0,25 0,25 0,25 | -Know that the amplitude modulation process is to transform the modulated amplitude voltage to affine function of the modulating voltage. -Recognise the stages of the amplitude modulation. -know the required conditions to avoid over modulation. -Exploit the different experimental obtained curves.  |
-|   |  2.1 | f_{m} = 100 Hz F_{v} = 1 kHz | 0,25 0,25  |   |
-|   |  2.2 | m = 0,5 Good amplitude modulation | 0,25 0,25  |   |
-
--- 10 of 11 --
-
-| EXERCISE IV ( 5,5 points) |
-| --- |
-|  | Questions | Answers | Marking scale | Question reference in the framework |
-| Part I | 1.1 | Finding the differential equation | 0,5 | -Know Newton's second law $$\Sigma \overline{F_{ext}} = m \cdot \frac{\Delta \overline{V_G}}{\Delta t}$$ and $$\Sigma \overline{F_{ext}} = m \cdot \overline{a_G}$$ and its range of validity. - Apply Newton's second law to find out the differential equation of a system's centre of inertia motion in horizontal or inclined plane and determine the characteristics of kinetic and dynamic quantities of motion. - Know and apply the Euler's method to solve approximately differential equation. |
-| 1.2 | $$b \approx 3,6 \text{ m.s}^{-2}$$ $$c = 0$$ | 0,25 0,25 |
-| 1.3 | $$t_B = \frac{v_G}{b}$$ $$t_B \approx 6,9 \text{ s}$$ | 0,25 0,25 |
-| 1.4 | $$R = \sqrt{f^2 + (m.g.\cos\alpha)^2}$$ $$R \approx 586,6 \text{ N}$$ | 0,25 0,25 |
-| 2.1 | $$f' = -m.a_x$$ $$f' = 195 \text{ N}$$ | 0,25 0,25 |
-| 2.2 | $$t_c = -\frac{v_B}{a_x}$$ $$t_c = 8,33 \text{ s}$$ | 0,25 0,25 |
-| 2.3 | $$BC = \frac{1}{2} a_x \cdot t_c^2 + v_B \cdot t_c$$ $$BC \approx 104,2 \text{ m}$$ | 0,25 0,25 |
-| Part II | 1 | $$E_m = \frac{1}{2} C \cdot \theta^2 + \frac{1}{2} J_\Delta \cdot \dot{\theta}^2$$ | 0,5 | - Know and exploit the expression of the mechanical energy of a torsion pendulum. - Exploit the energy diagrams.. -Know and exploit the expression of the torsional potential energy. - Exploit the conservation and the non-conservation of the mechanical energy of the torsion pendulum. |
-| 2 | $$C = \frac{2 \cdot E_p}{\theta^2}$$ $$C = 5 \cdot 10^{-2} \text{ N.m.rad}^{-1}$$ | 0,5 0,25 |
-| 3 | $$J_\Delta = \frac{2 \cdot E_{Kmax}}{\dot{\theta}_{max}}$$ $$J_\Delta = 6 \cdot 10^{-3} \text{ kg.m}^2$$ | 0,5 0,25 |
-
--- 11 of 11 --
+-- 7 of 7 --
 

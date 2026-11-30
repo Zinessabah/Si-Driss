@@ -1,0 +1,174 @@
+-	عناصر اإلجابة	-
+NR27E
+ا	لفيزياء والكيمياء
+شعبة العلوم التجريبية	:	مسلك	علوم الحياة واألرض	–	خيار أنجليزية
+المادة
+الشعبة	أو	ا	لمسلك
+مدة اإلنجاز
+المعامل
+5
+3
+Chemistry (7 points)
+Reference of the question in the Reference Framework	Scale	Answer elements	Question	Exercise
+- Define the final progress rate of a reaction, and determine it using
+experimental data.
+0,5	Reasoning	1.1.
+Part 1
+Chemistry (7 poi
+nts)
+- Give and exploit the expression of the reaction quotient Qr through
+the reaction equation.
+0,75	Get through:-5
+r,éq	Q 8,3.10	1.2.
+- Know that, the reaction quotient in equilibrium Qr,eq, associated
+with the reaction equation of a chemical system, takes a value
+independent of concentrations, called equilibrium constant K.
+- Know the relationship pKA= - logKA .
+0,25	pK 4,08		A	1.3.
+- Know the experimental set-up of an acid-base titration.	4 x 0,25
+1 : Aqueous solution of Sodium hydroxide
+2 : pH-meter
+3 : solution (S)
+4 : burette
+2.1.
+- Exploit the curve or the results of the titration.
+0,25	(1) :	B	pH f (V )		2.2.
+- Determine and exploit the point of equivalence.	0,5	B,E	V 10 mL		2.3
+- Write the equation of titration reaction (use only one arrow).
+0,5	13 18 2(aq) ( ) 13 17 2( ) 2 ( )	C H O + HO C H O + H O 
+	aq aq l	2.4.
+
+-- 1 of 4 --
+
+4 2
+الصفحة
+4
+االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2018	–	عناصر اإلجابة
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية	مسل	ك	علوم الحياة واألرض	–	خيار أنجليزية
+NR27E
+Physics (13 points)
+-Determine and exploit the point of equivalence.
+0,5	Get through:-3
+A = 1,94.10 mol	n	2.5.
+0,5+0,25	m 399,6 mg		; comparison	2.6.
+-Draw a cell diagram / diagram of an electrochemical cell (battery).	0,5	C	1.
+Part 2	
+- Establish the relationship between the amount of substance of
+chemical species produced or consumed, the current intensity and the
+operating duration of a battery. Exploit this relationship to determine
+other quantities (quantity of charge, progress of the reaction, change
+of the mass...).
+0,75	Reasoning	2.
+0,75	Get through:4
+t 9,65.10 s	 	3.
+Reference of the question in the Reference Framework	Scale	Answer elements	Question	Exercise
+-Define a transversal wave and a longitudinal wave.	0,5	Longitudinal wave	1.
+Exercise 1
+(2,5 points)
+- Exploit the relationship between time delay, distance and wave
+speed.
+- Exploit experimental documents and data in order to determine:
+* distance or a wavelength;
+* time delay;
+* wave speed.
+0,75	C	2.1.
+0,5	D	2.2.
+0,25+0,5	Decrease of speed ; Justification	3.
+
+-- 2 of 4 --
+
+4 3
+الصفحة
+4
+االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2018	–	عناصر اإلجابة
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية	مسل	ك	علوم الحياة واألرض	–	خيار أنجليزية
+NR27E
+Reference of the question in the Reference Framework	Scale	Answer elements	Question	Exercise
+-Know and exploit the relationshipdq
+i dt
+	 for a capacitor in
+receiver convention.
+-Know and exploit the relationship q = C.u.
+- Determine the capacitance of a capacitor graphically or by
+calculation.
+0,5	B	1.
+Part 1
+Exercise 2 (5 points)
+0,5	Verify the value of C	2.
+- Find out the differential equation for the voltage between the
+capacitor terminals or for its charge	( )	q t	 in the negligible
+damping case and verify its solution.
+0,75	Establish the differential equation	1.
+Part 2
+-Recognise the undamped (periodic), the underdamped (pseudo-
+periodic) and the overdamped (non-periodic) states.
+0,5	Periodic regime	2.1.
+-Know and exploit the expression of	( )	q t	 and deduce the current’s
+intensity expression	( )	i t	 flowing in the circuit and exploit it.
+3x0,25
+6
+m	Q 3.10 C
+	
+;	0	T 0,628 ms		 ;
+0	
+ 
+2.2.1.
+-Know and exploit the natural period expression.	0,5	Get through :L 20 mH	2.2.2.
+- Know and exploit the expression of the total energy in the
+circuit.
+- Explain energetically the three regimes.
+2x0,5	Explain ;-6
+9.10	E J		2.3.
+-Know and exploit the expression of	( )	q t	 and deduce the current’s
+intensity expression	( )	i t	 flowing in the circuit and exploit it.
+-Know and exploit the expression of the total energy in the circuit.
+0,5	Lead to :2
+max 3.10	I A
+	2.4.
+
+-- 3 of 4 --
+
+4 4
+الصفحة
+4
+االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2018	–	عناصر اإلجابة
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية	مسل	ك	علوم الحياة واألرض	–	خيار أنجليزية
+NR27E
+Reference of the question in the Reference Framework	Scale	Answer elements	Question	Exercise
+-Apply Newton’s second law to find out the differential equation
+of a system’s centre of inertia motion in horizontal or inclined
+plane and determine the characteristics of kinetic and dynamic
+quantities of motion.
+0,75	Lead to differential equation	1.
+Part 1
+Exercise 3 (5,5 points)
+-Exploit the velocity-time graph:	( )	G	v f t		 .	0,5-2
+a = 1,5 m.s	2.1.
+-Apply Newton’s second law to find out the differential equation
+of a system’s centre of inertia motion in horizontal or inclined
+plane and determine the characteristics of kinetic and dynamic
+quantities of motion.
+0,5	F = 0,65 N	2.2.
+-Know and exploit the characteristics of the uniformly accelerated
+straight line motion and its parametric equations (t is the
+parameter).
+0,5	Reasoning	3.1.
+0,5+0,25	Method ;	AB = 0,576 m	3.2.
+-Know and exploit both the expression of the natural period and
+that of the natural frequency of the oscillating system (solid-
+spring).
+0,5	0	T = 0,314 s	1.
+Part 2
+0,5	1
+K = 40 N.m	2.
+- Exploit the conservation and the non-conservation of the
+mechanical energy of a solid-spring system.
+- Exploit the energy diagrams.
+0,25	X = 0,04 m	m	3.a.
+0,5	32	m	E mJ	3.b.
+0,751
+max	v 0,8 .	m s
+3.c.
+
+-- 4 of 4 --
+
