@@ -192,12 +192,24 @@ const EXERCISE_HEADING_RE =
   /^\s*(?:EXERCICE|EXERCISE)\s*(?:[1-5]|[I]{1,3}|IV|V)\b|^\s*التمرين\s*(?:الاول|الأول|الثاني|الثالث|الرابع|الخامس|[1-5])/im;
 
 const NEXT_SECTION_FOR_TOPIC: Record<ExamTopic, RegExp[]> = {
-  chimie: [/التمرين\s*(الثاني|2)/i, /الموج/i, /EXERCICE\s*(?:2|II)\b/i, /EXERCISE\s*(?:2|II|1)\b/i, /Physics\s*\(/i, /Physique\s*\(/i, EXERCISE_HEADING_RE],
-  ondes: [/النوو/i, /التمرين\s*(الثالث|3)/i, /الكهرب/i, /EXERCICE\s*(?:3|III)\b/i, /EXERCISE\s*(?:2|3|II|III)\b/i, /Nucl[eé]aire/i, /Nuclear/i, /[EÉ]lectricit[eé]/i, /Electricity/i, EXERCISE_HEADING_RE],
-  nucleaire: [/التمرين\s*(الثالث|3|الرابع|4)/i, /الكهرب/i, /EXERCICE\s*(?:3|4|III|IV)\b/i, /EXERCISE\s*(?:3|4|III|IV)\b/i, /[EÉ]lectricit[eé]/i, /Electricity/i, EXERCISE_HEADING_RE],
-  electricite: [/التمرين\s*(الرابع|4|الخامس|5)/i, /الميكانيك/i, /EXERCICE\s*(?:4|5|IV|V)\b/i, /EXERCISE\s*(?:3|4|5|III|IV|V)\b/i, /M[eé]canique/i, /Mechanics/i, EXERCISE_HEADING_RE],
+  chimie: [/^\s*التمرين\s*(?:الثاني|2)/im, /^\s*الموج/im, /^\s*EXERCICE\s*(?:2|II)\b/im, /^\s*EXERCISE\s*(?:2|II|1)\b/im, /^\s*Physics\s*\(/im, /^\s*Physique\s*\(/im, EXERCISE_HEADING_RE],
+  ondes: [/^\s*النوو/im, /^\s*التمرين\s*(?:الثالث|3)/im, /^\s*الكهرب/im, /^\s*EXERCICE\s*(?:3|III)\b/im, /^\s*EXERCISE\s*(?:2|3|II|III)\b/im, /^\s*Nucl[eé]aire/im, /^\s*Nuclear/im, /^\s*[EÉ]lectricit[eé]/im, /^\s*Electricity/im, EXERCISE_HEADING_RE],
+  nucleaire: [/^\s*التمرين\s*(?:الثالث|3|الرابع|4)/im, /^\s*الكهرب/im, /^\s*EXERCICE\s*(?:3|4|III|IV)\b/im, /^\s*EXERCISE\s*(?:3|4|III|IV)\b/im, /^\s*[EÉ]lectricit[eé]/im, /^\s*Electricity/im, EXERCISE_HEADING_RE],
+  electricite: [/^\s*التمرين\s*(?:الرابع|4|الخامس|5)/im, /^\s*الميكانيك/im, /^\s*EXERCICE\s*(?:4|5|IV|V)\b/im, /^\s*EXERCISE\s*(?:3|4|5|III|IV|V)\b/im, /^\s*M[eé]canique/im, /^\s*Mechanics/im, EXERCISE_HEADING_RE],
   mecanique: [/===+\s*TRANSCRIPTION\s*VISUELLE/i, /^\s*FIN\s*(?:DE\s*L['’]ÉPREUVE|DU\s*SUJET)?\s*$/im, EXERCISE_HEADING_RE],
 };
+
+/**
+ * Vrai si la ligne contenant l'index est un en-tête administratif de page.
+ * Cela évite qu'un motif de thème (« الكيمياء », « Physique-Chimie ») capture
+ * l'en-tête répété au lieu de l'exercice.
+ */
+function isAdministrativeHeaderAt(text: string, index: number): boolean {
+  const lineStart = text.lastIndexOf('\n', Math.max(0, index - 1)) + 1;
+  const rawLineEnd = text.indexOf('\n', index);
+  const line = text.slice(lineStart, rawLineEnd === -1 ? text.length : rawLineEnd);
+  return /الصفحة|الامتحان\s*الوطني|الفيزياء\s*(?:و|et)\s*الكيمياء|مادة\s*:|Physique\s*[-–]\s*Chimie|Mati[eè]re\s*:|Dur[eé]e\s*:|Coefficient\s*:/i.test(line);
+}
 
 const TOPIC_VISION_PATTERNS: Record<ExamTopic, RegExp[]> = {
   ondes: [/\bonde/i, /lumineus/i, /fibre/i, /diffraction/i, /laser/i],
@@ -265,6 +277,12 @@ function computeExamPageRange(
   }
 
   const totalPages = Math.max(markers.length, ...markers.map((m) => m.total));
+
+  // Requête générique (« sujet national 2017 ») : afficher la couverture + le
+  // sommaire, et non des pages choisies au hasard par correspondance de mots.
+  if (!matchedSection && !topic) {
+    return { pages: totalPages > 1 ? [1, 2] : [1], totalPages };
+  }
 
   if (!matchedSection) {
     const cleanBodyLen = bodyContent.replace(/^--\s*\d+\s+of\s+\d+\s*--$/gm, '').trim().length;
@@ -490,6 +508,9 @@ export function extractExamExercise(
       /exercic?e\s*(?:[1-5]|[I]{1,3}|IV|V)?[^\n]{0,60}\b(?:ondes?|waves?|ultrason)/i,
       /\bpropagation\s+d['’]une\s+onde/i,
       /\bondes?\s+(?:lumineuses?|sonores?|ultrasonores?|m[eé]caniques?)/i,
+      /\bmodulation\s+d['’]amplitude/i,
+      /\bd[eé]modulation\b/i,
+      /\bonde\s+modul[eé]e/i,
       /\bultrasonic\s+waves?\b/i,
       /\blight\s+waves?\b/i,
     ],
@@ -527,7 +548,11 @@ export function extractExamExercise(
   // Recherche en arabe d'abord (sur normBody), en ignorant le sommaire initial.
   for (const re of topicArPats[topic]) {
     for (const m of normBody.matchAll(new RegExp(re, 'gi'))) {
-      if (m.index !== undefined && m.index >= summaryBoundary) {
+      if (
+        m.index !== undefined &&
+        m.index >= summaryBoundary &&
+        !isAdministrativeHeaderAt(normBody, m.index)
+      ) {
         bestStart = m.index;
         break;
       }
@@ -542,7 +567,7 @@ export function extractExamExercise(
       const flags = re.flags.includes('g') ? re.flags : `${re.flags}g`;
       for (const m of normBody.matchAll(new RegExp(re.source, flags))) {
         if (m.index === undefined) continue;
-        if (m.index >= summaryBoundary) {
+        if (m.index >= summaryBoundary && !isAdministrativeHeaderAt(normBody, m.index)) {
           frBest = m.index;
           break;
         }
@@ -582,7 +607,9 @@ export function extractExamExercise(
         fallbackIdx = start;
       }
     }
-    if (bestStart === -1 && fallbackIdx !== -1) {
+    // Ne pas retourner un exercice sans réel mot-clé du thème : cela produisait
+    // des faux positifs (ex. « nucléaire » renvoyant l'exercice de chimie).
+    if (bestStart === -1 && fallbackIdx !== -1 && fallbackScore >= 2) {
       bestStart = fallbackIdx;
     }
   }
