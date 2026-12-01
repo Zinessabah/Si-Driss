@@ -1,361 +1,322 @@
-6 1 ا	لصفحة
-P a g e
-6
-المركز الوطني للتقويم	واالمتحانات
-والتوجيه
-االمتحان الوطني الموحد للبكالوريا
-المسالك الدولية	–	خيار أنجليزية
-الدورة العادية	2018
--	املوضوع	-
-NS27E
-ا	لفيزياء والكيمياء
-شعبة العلوم التجريبية	:	مسلك	علوم الحياة واألرض	–	خيار أنجليزية
-المادة
-الشعبة	أو	ا	لمسلك
-مدة اإلنجاز
-المعامل
-5
-3
- The use of the non-programmable scientific calculator is allowed.
- Give the literal expressions before every numerical application.
-This exam paper consists of four exercises: one in chemistry and three in
-physics
- Chemistry (7 points)
-o Acid-base transformations
-o Study of a battery
- Physics: (13 points)
-o Exercise 1: Ultrasonic waves (2,5 points)
-o Exercise 2: Evolution of an electric system (5 points)
-o Exercise 3: Evolution of a mechanical system (5,5 points)
+الامتحان الوطني الموحد للبكالوريا
+المسلك الدولي – خيار انجليزية
 
-6 2
-الصفحة
-6
-االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2018	–	الموضوع
--	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية	مسل	ك	علوم الحياة واألرض	–	خيار أنجليزية
+الدورة العادية 2018
+
+-الموضوع-
+
 NS27E
-scale Subject
-0,5
-0,75
-0,25
-Chemistry (7 points): Acid-base transformations; Study of a battery
-The two parts are independent.
-Part 1: study the ibuprofen like a carboxylic acid
-Ibuprofen is a molecule of brut-formula	13 18 2	C H O	 . It constitutes the active principle of many
-medicines of anti-inflammatory category.
-This part aims at:
-- Studying an aqueous solution of Ibuprofen;
-- Titration of an aqueous solution of Ibuprofen.
-Data:1
-13 18 2	( ) 206 .	M C H O g mol
-
-1. Studying an aqueous solution of Ibuprofen.
-ThepH	 of an aqueous solution of Ibuprofen, of molar concentration2 1
-5,0.10 .	C mol L 
-	 , is
-2,7	pH 	
-at25 C		 .
-The equation of reaction between the Ibuprofen and water is:
-13 18 2( ) 2 ( ) 13 17 2( ) 3 ( )	aq l aq aq	C H O H O C H O H O 
- 
-1.1. Prove that this transformation is limited.
-1.2. Calculate the value of the quotient of reaction	,r éq	Q	 of this system in equilibrium.
-1.3. Deduce the value of	A	pK	 for the pair	13 18 2( ) 13 17 2( )	( / )	aq aq	C H O C H O .
-2. Titration of an aqueous solution of Ibuprofen
-A tag of a medicine provides this information “Ibuprofen … 400mg”.
-We dissolve a pill that contains the Ibuprofen in a precise protocol to prepare an aqueous solution( )	S
-of Ibuprofen of volume	100	S	V mL		 .
-To verify the mass of Ibuprofen contained in this pill, we make an acid-base titration of the volume	S	V
-with an aqueous solution of sodium hydroxide	( ) ( )	aq aq	Na HO 
-	 of molar concentration
-1 1
-1,94.10 .	B	C mol L 
-	
-. We use the experimental apparatus shown in figure (1).
-Figure (2) shows the curves of	( )	B	pH f V		 and	( )	B
-B
-dpH g V
-dV 	 obtained during the titration.
-Figure (1) Figure (2)
+
+المركز الوطني للتقويم والإمتحانات
+والتوجيه
+
+|  3 | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
+| --- | --- | --- | --- |
+|  5 | المعامل | شعبة العلوم التجريبية : مسلك علوم الحياة والأرض – خيار انجليزية | الشعبة أو المسلك  |
+
+- ➤ The use of the non-programmable scientific calculator is allowed.
+- ➤ Give the literal expressions before every numerical application.
+
+This exam paper consists of four exercises: one in chemistry and three in physics
+
+- Chemistry (7 points)
+  - Acid-base transformations
+  - Study of a battery
+- Physics: (13 points)
+  - Exercise 1: Ultrasonic waves (2,5 points)
+  - Exercise 2: Evolution of an electric system (5 points)
+  - Exercise 3: Evolution of a mechanical system (5,5 points)
 
 -- 1 of 6 --
 
-6 3
-الصفحة
-6
-االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2018	–	الموضوع
--	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية	مسل	ك	علوم الحياة واألرض	–	خيار أنجليزية
-NS27E
-2 2
-4
- 
-	( ) ( )	aq aq	Cu SO2 2
-4
- 
-	( ) ( )	aq aq	Zn SO
-R
-Cu 	Zn	Alkalin bridge
-I A
+scale
+
+Subject
+
+Chemistry (7 points): Acid-base transformations; Study of a battery
+
+The two parts are independent.
+
+Part 1: study the ibuprofen like a carboxylic acid
+
+Ibuprofen is a molecule of brut-formula  $ C_{13}H_{18}O_{2} $ . It constitutes the active principle of many medicines of anti-inflammatory category.
+
+This part aims at:
+
+- Studying an aqueous solution of Ibuprofen;
+- Titration of an aqueous solution of Ibuprofen.
+
+Data:  $ M(C_{13}H_{18}O_{2})=206\ g.mol^{-1} $
+
+1. Studying an aqueous solution of Ibuprofen.
+
+The pH of an aqueous solution of Ibuprofen, of molar concentration  $ C = 5, 0.10^{-2} \, mol.L^{-1} $ , is pH = 2, 7 at  $ 25^{\circ}C $ .
+
+The equation of reaction between the Ibuprofen and water is:
+
+$$
+C _ {1 3} H _ {1 8} O _ {2 (a q)} + H _ {2} O _ {(l)} \rightleftharpoons C _ {1 3} H _ {1 7} O _ {2 (a q)} ^ {-} + H _ {3} O _ {(a q)} ^ {+}
+$$
+
+0,5
+
+1.1. Prove that this transformation is limited.
+
+0,75
+
+1.2. Calculate the value of the quotient of reaction  $ Q_{r,eq} $  of this system in equilibrium.
+
+0,25
+
+1.3. Deduce the value of  $ pK_{A} $  for the pair  $ (C_{13}H_{18}O_{2(aq)}/C_{13}H_{17}O_{2(aq)}) $ .
+
+2. Titration of an aqueous solution of Ibuprofen
+
+A tag of a medicine provides this information “Ibuprofen … 400mg”.
+
+We dissolve a pill that contains the Ibuprofen in a precise protocol to prepare an aqueous solution (S) of Ibuprofen of volume  $ V_{S} = 100 \, mL $ .
+
+To verify the mass of Ibuprofen contained in this pill, we make an acid-base titration of the volume  $ V_{s} $  with an aqueous solution of sodium hydroxide  $ Na_{(\mathrm{aq})}^{+} + HO_{(\mathrm{aq})}^{-} $  of molar concentration
+
+$C_B = 1,94.10^{-1} \text{ mol.L}^{-1}$. We use the experimental apparatus shown in figure (1).
+
+Figure (2) shows the curves of $ pH = f(V_B) $ and $ \frac{dpH}{dV_B} = g(V_B) $ obtained during the titration.
+
+[FIGURE NON TRANSCRITE : img-0.jpeg — consulter la page PDF]
+
+Figure (1)
+
+[FIGURE NON TRANSCRITE : img-1.jpeg — consulter la page PDF]
+
+Figure (2)
+
+-- 2 of 6 --
+
 1
 0,25
 0,5
 0,5
 0,5
 0,75
-0,5
-0,75
-0,75
+
 2.1. Give the names of the elements of the experimental apparatus 1,2,3 and 4 shown in figure(1).
-2.2. Among the curves (1) and (2) shown in figure (2), which one represents	( )	B	pH f V		 ?
-2.3. Determine, graphically, the value of the volume	,B E	V	 poured in equivalence.
-2.4. Write the equation of reaction of titration (it’s a total reaction).
-2.5. Calculate the value of the amount of matter	A	n	 of the Ibuprofen in the solution( )	S	 .
-2.6. Deduce the value of the mass	m	 of the Ibuprofen contained in the pill, and compare it with the
-value indicated in the tag.
+2.2. Among the curves (1) and (2) shown in figure (2), which one represents  $ pH = f(V_{B}) $ ?
+2.3. Determine, graphically, the value of the volume  $ V_{B,E} $  poured in equivalence.
+2.4. Write the equation of reaction of titration (it's a total reaction).
+2.5. Calculate the value of the amount of matter  $ n_{A} $  of the Ibuprofen in the solution (S).
+2.6. Deduce the value of the mass m of the Ibuprofen contained in the pill, and compare it with the value indicated in the tag.
+
 Part 2: Study of a battery
-Batteries are chemical systems that function with redox reactions. The study of these systems allows
-us to predict their sense of evolution and their functioning.
-This part aims at determining the duration of the functioning of a (Zinc/Cooper) battery (as shown on
-the figure below).
+
+Batteries are chemical systems that function with redox reactions. The study of these systems allows us to predict their sense of evolution and their functioning.
+
+This part aims at determining the duration of the functioning of a (Zinc/Cooper) battery (as shown on the figure below).
+
 Data:
-- Mass of the immerged part of zinc electrode:	6,54	m g		 ;
-- Volume of each solution:	50		V mL	 ;
-- Concentration of each solution:1
-1,0 . 
-	C mol L	 ;
--4 1
-9,65.10 .	1F 
- C mol	 ;
-- M(Zn)=65,4 g.mol-1.
-We use the battery for a very long time	t		 , until it stops
-working.
-The equation of functioning of this battery is:2 2
-( ) ( ) ( ) ( )	s aq aq s	Zn Cu Zn Cu 
-  
-1. Copy on your answer sheet the number of the
-question, and write the letter corresponding to the right
-option (A, B, C or D).
+
+- Mass of the immersed part of zinc electrode: $m = 6,54\mathrm{g}$;
+- Volume of each solution: $V = 50 \, mL$;
+- Concentration of each solution: $ C = 1,0 \, mol.L^{-1} $;
+- $1, \mathcal{F} = 9,65.10^{4}C.mol^{-1}$
+- M(Zn)=65,4 g.mol $ ^{-1} $ .
+
+We use the battery for a very long time $\Delta t$, until it stops working.
+
+The equation of functioning of this battery is:
+
+$$
+Z n _ {(s)} + C u _ {(a q)} ^ {2 +} \rightarrow Z n _ {(a q)} ^ {2 +} + C u _ {(s)}
+$$
+
+0,5
+
+1. Copy on your answer sheet the number of the question, and write the letter corresponding to the right option (A, B, C or D).
+
+[FIGURE NON TRANSCRITE : img-2.jpeg — consulter la page PDF]
+
 The cell-diagram of this battery is :
-A Θ2 2
-( ) ( ) ( ) ( )	s aq aq s	Cu Cu Zn Zn  	 B2 2
-( ) ( ) ( ) ( )	s aq aq s	Zn Zn Cu Cu 
-	 Θ
-C Θ2 2
-( ) ( ) ( ) ( )	s aq aq s	Zn Zn Cu Cu  	 D2 2
-( ) ( ) ( ) ( )	aq s s aq	Cu Cu Zn Zn 
-	 Θ
-2. Show that the amount of matter of cooper produced is2
-( ) 5.10	n Cu mol
-	 .
-3. Determine the value of the duration ∆t of the functioning of the battery knowing that it releases a
-constant current	100	I mA		 .
+
+|  A | $ \Theta Cu_{(s)} \left\| Cu_{(aq)}^{2+} \right\| \left\| Zn_{(aq)}^{2+} \right\| Zn_{(s)} \oplus $ | B | $ \oplus Zn_{(s)} \left\| Zn_{(aq)}^{2+} \right\| \left\| Cu_{(aq)}^{2+} \right\| Cu_{(s)} \ominus $  |
+| --- | --- | --- | --- |
+|  C | $ \Theta Zn_{(s)} \left\| Zn_{(aq)}^{2+} \right\| \left\| Cu_{(aq)}^{2+} \right\| Cu_{(s)} \oplus $ | D | $ \oplus Cu_{(aq)}^{2+} \left\| Cu_{(s)} \right\| \left\| Zn_{(s)} \right\| Zn_{(aq)}^{2+} \ominus $  |
+
+0,75
+0,75
+
+2. Show that the amount of matter of cooper produced is  $ n(Cu) = 5.10^{-2} \, mol $ .
+3. Determine the value of the duration  $ \Delta t $  of the functioning of the battery knowing that it releases a constant current I = 100 mA.
+
 Physics (13 points)
+
 Exercise 1 (2,5 points): Ultrasonic waves
-Ultrasonic waves are mechanical waves that are able to propagate in different mediums. They
-generate, in specific conditions, some physical phenomena.
-To determine the speed of an ultrasonic wave of frequency N in two different mediums, we use an
-apparatus made of a transmitter E and a receiver R fixed at the ends of a tube.
+
+Ultrasonic waves are mechanical waves that are able to propagate in different mediums. They generate, in specific conditions, some physical phenomena.
+
+To determine the speed of an ultrasonic wave of frequency N in two different mediums, we use an apparatus made of a transmitter E and a receiver R fixed at the ends of a tube.
+
 E and R are connected to an oscilloscope.
-Data: * The distance Transmitter-Receiver:	1 m	D ER	 	 .
-*	40 kHz	N 	 .
 
--- 2 of 6 --
+Data: * The distance Transmitter-Receiver: D = ER = 1 m.
 
-6 4
-الصفحة
-6
-االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2018	–	الموضوع
--	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية	مسل	ك	علوم الحياة واألرض	–	خيار أنجليزية
-NS27E
-0,5
-0,75
-0,5
-0,75
-1. Is the ultrasonic wave a longitudinal or transversal wave?
-2. We fill the tube with water. The oscillograme below represents the signal sent by E, and the signal
-received by R.
-Copy on your answer sheet the number of the question, and write the letter corresponding to the right
-option (A,B,C or D).
-2.1. The ultrasonic wave speed in water is:
-A	-1
-1520 m.s	c 	 B	-1
-620 m.s	c 	 C	-1
-1667 m.s	c 	 D	-1
-330 m.s	c 
-2.2. The wavelength of the ultrasonic wave is:
-A	25, 2 mm	
- 	 B	30,5 mm	
- 	 C	37, 2 mm	
- 	 D	41,7 mm	
- 
-3. We substitute water with another liquid, and we notice that the time delay between the transmitter
-signal and the receiver signal is	0,9	t s	 	 .
-Did the speed of the ultrasonic wave increase or decrease compared to the one in water? Justify.
-Exercise 2 (5 points): Evolution of an electric system
-The behavior of an electric system depends on its elements (Capacitor, Inductor…). According to
-the initial conditions, the evolution of a system may be described by some electric or energetic
-parameters.
-Part 1: Determination of the capacitance of a capacitor.
-We realize the charge of a capacitor of capacitanceC	 , using an ideal generator of current, which gives
-a constant intensity of current	0 0,5		I A	
-	 (figure 1).
-Figure (1) Figure (2)
-At	0 0	t 	 , we turn on the switchK	 . Figure (2) represents the evolution of the voltage	( )	C	u t	 between
-the terminals of the capacitor.
+* N = 40 kHz.
 
 -- 3 of 6 --
 
-6 5
-الصفحة
-6
-االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2018	–	الموضوع
--	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية	مسل	ك	علوم الحياة واألرض	–	خيار أنجليزية
-NS27E
-Figure (3)
-Figure (1)
 0,5
-0,5
+
+1. Is the ultrasonic wave a longitudinal or transversal wave?
+2. We fill the tube with water. The oscillogramme below represents the signal sent by E, and the signal received by R.
+
+[FIGURE NON TRANSCRITE : img-3.jpeg — consulter la page PDF]
+
+Copy on your answer sheet the number of the question, and write the letter corresponding to the right option (A,B,C or D).
+
 0,75
+
+2.1. The ultrasonic wave speed in water is:
+
+|  A | $ c = {1520}\mathrm{\;m}{\mathrm{\;s}}^{-1} $ | B | $ c = {620}\mathrm{\;m}{\mathrm{\;s}}^{-1} $ | C | $ c = {1667}\mathrm{\;m}{\mathrm{\;s}}^{-1} $ | D | $ c = {330}\mathrm{\;m}{\mathrm{\;s}}^{-1} $  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
 0,5
+
+2.2. The wavelength of the ultrasonic wave is:
+
+|  A | $ \lambda = {25},2\mathrm{\;{mm}} $ | B | $ \lambda = {30},5\mathrm{\;{mm}} $ | C | $ \lambda = {37},2\mathrm{\;{mm}} $ | D | $ \lambda = {41},7\mathrm{\;{mm}} $  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
 0,75
-0,5
-1
-0,5
-1. Copy on your answer sheet the number of the question, and write the letter corresponding to the
-right option (A,B,C or D).
-The expression of	C	u	 is:
-A0
-.		C
-C
-u t
-I B0 .		C
-I
-u t
-C C	0. .		C	u I C t	 D	.		C	u C t
-2. Verify that	0,5	C F	
-		 .
-Part 2: Study the discharge of a capacitor through an inductor.
-At	0 0		t	 , we connect the previous capacitor (charged) to the terminals of an inductor of inductanceL
-and a neglected resistance.
-1. Find the differential equation verified by the charge	( )	q t	 of the capacitor.
-2. The curve in figure (3) represents the evolution of	( )	q t	 .
-2.1. Name the regime of oscillations that figure (3) shows.
-2.2. The solution of the differential equation
-is given by:0
-2
-( ) .cos .	m	q t Q t
-T
- 
- 
- 	 
-  .
-2.2.1. Using the graph in figure (3),
-determine the value of	m	Q	 ,	0	T	 and	 .
-2.2.2. Calculate the value of	L	 .
-2.3. Explain qualitatively the conservation
-of the total energy of the circuit( )	LC	 , and
-calculate its value.
-2.4. Determine the maximal value of
-current intensity in the circuit.
-Exercise 3 (5,5 points): The evolution of a mechanical system.
-The motion of mechanical systems depends on the nature of the mechanical actions that are applied
-on them. The study of the temporal evolution of these systems allows us to determine some dynamic
-and kinetic quantities, and to explain some energetic aspects.
-The aim of this exercise is to study the rectilinear translational motion of a solid in an inclined plane,
-and to study the motion of an oscillating system {solid-spring}.
-In this exercise, all frictional forces are neglected.
-Part 1: Motion of a solid in an inclined plane
-Consider a solid (S) of mass m susceptible to drag along the
-line of the greatest slope of an inclined plan forming an angle
-α with the horizontal. The solid( )	S	 of mass m starts off at
-0 0	t 	
-without initial velocity from the positionO	 under the
-effect of a constant motor forceF	 . The solid( )	S	 passes by
-A with a speed	A	v	 .
-We study the motion of the center of inertiaG	 of the solid
-( )	S
-in a frame of reference( , )	O i	 linked to the Earth, that we
-consider Galilean (figure 1).
-The abscissa of G at t0=0 is	0 0	G	x x	 	 .
-Data:	100 g	m 	 ;2
-10 m.s	g 
-	 ;	30	
-  	 ;1
-2, 4 .	A	v m s
-
+
+3. We substitute water with another liquid, and we notice that the time delay between the transmitter signal and the receiver signal is  $ \Delta t = 0,9 $  s.
+
+Did the speed of the ultrasonic wave increase or decrease compared to the one in water? Justify.
+
+Exercise 2 (5 points): Evolution of an electric system
+
+The behavior of an electric system depends on its elements (Capacitor, Inductor...). According to the initial conditions, the evolution of a system may be described by some electric or energetic parameters.
+
+Part 1: Determination of the capacitance of a capacitor.
+
+We realize the charge of a capacitor of capacitance C, using an ideal generator of current, which gives a constant intensity of current  $ I_{0}=0.5\ \mu A $  (figure 1).
+
+[FIGURE NON TRANSCRITE : img-4.jpeg — consulter la page PDF]
+
+[FIGURE NON TRANSCRITE : img-5.jpeg — consulter la page PDF]
+
+At $ t_0 = 0 $, we turn on the switch $ K $. Figure (2) represents the evolution of the voltage $ u_C(t) $ between the terminals of the capacitor.
 
 -- 4 of 6 --
 
-6 6
-الصفحة
-6
-االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2018	–	الموضوع
--	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية	مسل	ك	علوم الحياة واألرض	–	خيار أنجليزية
-NS27E
-Figure (2)
+0,5
+
+1. Copy on your answer sheet the number of the question, and write the letter corresponding to the right option (A,B,C or D).
+
+The expression of $u_C$ is:
+
+|  A | $u_C = \frac{C}{I_0} . t$ | B | $u_C = \frac{I_0}{C} . t$ | C | $u_C = I_0 . C . t$ | D | $u_C = C . t$  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+0,5
+
+2. Verify that $C = 0,5 \text{ } \mu F$.
+
+Part 2: Study the discharge of a capacitor through an inductor.
+At $t_0 = 0$, we connect the previous capacitor (charged) to the terminals of an inductor of inductance $L$ and a neglected resistance.
+
+0,75
+
+1. Find the differential equation verified by the charge $q(t)$ of the capacitor.
+
+2. The curve in figure (3) represents the evolution of $q(t)$.
+
+0,5
+
+2.1. Name the regime of oscillations that figure (3) shows.
+
+2.2. The solution of the differential equation
+
+is given by: $q(t) = Q_m . \cos \left( \frac{2\pi}{T_0} . t + \varphi \right)$.
+
+0,75
+
+2.2.1. Using the graph in figure (3), determine the value of $Q_m$, $T_0$ and $\varphi$.
+
+0,5
+
+2.2.2. Calculate the value of $L$.
+
+1
+
+2.3. Explain qualitatively the conservation of the total energy of the circuit ($LC$), and calculate its value.
+
+0,5
+
+2.4. Determine the maximal value of current intensity in the circuit.
+
+[FIGURE NON TRANSCRITE : img-6.jpeg — consulter la page PDF]
+
 Figure (3)
-Figure (4)
-0,75
-0,5
-0,5
-0,5
-0,75
-0,5
-0,5
-1,5
-1. Applying Newton’s second law, prove that the differential equation, verified by	G	x	 , is written as:
-2
-2 .sin	 	G	d x F g
-dt m
-
-.
-2. Figure (2) gives the evolution of the velocity	( )	v t	 .
-2.1. Determine graphically the value of the acceleration ofG	 ;
-2.2. Calculate the magnitude of the forceF	 .
-3. From the position A, the solid( )	S	 is no more subject to the motor
-forceF	 and it stops moving in a position B.
-We choose A like a new origin of the abscissa, and the instant when
-G
-passes by A like a new origin of time.
-3.1 Using the differential equation in question (1), show that the
-motion ofG	 between A and B is a uniformly variable rectilinear
-motion.
-3.2 Determine the distance AB.
-Part 2: Motion of a system {solid-spring}
-Consider the system {solid(S)	 - spring} represented in
-figure(3). The spring is of non-jointed spires, of horizontal axis,
-neglected mass and a constantK	 . We study the motion of the
-center of inertiaG	 of the solid( )	S	 of mass	100 g	m 	 in a frame
-of reference( , )	O i	 linked to Earth that we consider Galilean.
-At equilibrium	0 0	G	x x	 	 .
-We incline( )	S	 of its equilibrium position with a distance	m	X	 and we release it without initial speed at
-0 0	t 	
-. The solid( )	S	 makes 10 oscillations during
-3,14	t s	 	
-.
-1. Determine the value of the proper period	0	T	 .
-2. Deduce the value ofK	 .
-3. We choose the state where the spring isn’t deformed as a
-reference of the elastic energy	pe	E	 , and the horizontal plan
-containingG	 as a reference of the potential energy of gravity
-pp	E	
-. The curve in figure (4) represents the diagram of the
-elastic potential energy	pe	E = f(x)	 . Using the diagram,
-determine the values of:
-a. The amplitude	m	X	 .
-b. Mechanical energy	m	E	 of the oscillating system.
-c. The maximal speed of motion of( )	S	 .
+
+Exercise 3 (5,5 points): The evolution of a mechanical system.
+The motion of mechanical systems depends on the nature of the mechanical actions that are applied on them. The study of the temporal evolution of these systems allows us to determine some dynamic and kinetic quantities, and to explain some energetic aspects.
+
+The aim of this exercise is to study the rectilinear translational motion of a solid in an inclined plane, and to study the motion of an oscillating system {solid-spring}.
+
+In this exercise, all frictional forces are neglected.
+
+Part 1: Motion of a solid in an inclined plane
+Consider a solid (S) of mass m susceptible to drag along the line of the greatest slope of an inclined plan forming an angle $\alpha$ with the horizontal. The solid (S) of mass m starts off at $t_0 = 0$ without initial velocity from the position $O$ under the effect of a constant motor force $\vec{F}$. The solid (S) passes by A with a speed $v_A$.
+
+We study the motion of the center of inertia $G$ of the solid (S) in a frame of reference $(O, \vec{i})$ linked to the Earth, that we consider Galilean (figure 1).
+
+The abscissa of G at $t_0=0$ is $x_G = x_0 = 0$.
+
+Data: $m = 100 \text{ g}$ ; $g = 10 \text{ m.s}^{-2}$ ; $\alpha = 30^\circ$ ; $v_A = 2,4 \text{ m.s}^{-1}$
+
+[FIGURE NON TRANSCRITE : img-7.jpeg — consulter la page PDF]
+
+Figure (1)
 
 -- 5 of 6 --
 
-4 1 ا	لصفحة
-P a g e
-4
-المركز الوطني للتقويم واالمتحانات
-والتوجيه
-االمتحان الوطني الموحد للبكالوريا
-المسالك الدولية	–	خيار أنجليزية
-الدورة العادية	2018
+0,75 1. Applying Newton's second law, prove that the differential equation, verified by $x_G$, is written as:
+
+$$\frac{d^2 x_G}{dt^2} = \frac{F}{m} - g \cdot \sin \alpha.$$
+
+2. Figure (2) gives the evolution of the velocity $v(t)$.
+
+0,5 2.1. Determine graphically the value of the acceleration of $G$;
+0,5 2.2. Calculate the magnitude of the force $\vec{F}$.
+3. From the position A, the solid ($S$) is no more subject to the motor force $\vec{F}$ and it stops moving in a position B.
+
+We choose A like a new origin of the abscissa, and the instant when G passes by A like a new origin of time.
+
+0,5 3.1 Using the differential equation in question (1), show that the motion of $G$ between A and B is a uniformly variable rectilinear motion.
+
+0,75 3.2 Determine the distance AB.
+
+Part 2: Motion of a system {solid-spring}
+Consider the system {solid ($S$) - spring} represented in figure(3). The spring is of non-jointed spires, of horizontal axis, neglected mass and a constant $K$. We study the motion of the center of inertia $G$ of the solid ($S$) of mass $m = 100$ g in a frame of reference $(O, \vec{i})$ linked to Earth that we consider Galilean.
+
+At equilibrium $x_G = x_0 = 0$.
+
+We incline ($S$) of its equilibrium position with a distance $X_m$ and we release it without initial speed at $t_0 = 0$. The solid ($S$) makes 10 oscillations during $\Delta t = 3,14$ s.
+
+0,5 1. Determine the value of the proper period $T_0$.
+
+0,5 2. Deduce the value of $K$.
+
+1,5 3. We choose the state where the spring isn't deformed as a reference of the elastic energy $E_{pe}$, and the horizontal plan containing $G$ as a reference of the potential energy of gravity $E_{pp}$. The curve in figure (4) represents the diagram of the elastic potential energy $E_{pe} = f(x)$. Using the diagram, determine the values of:
+
+a. The amplitude $X_m$.
+b. Mechanical energy $E_m$ of the oscillating system.
+c. The maximal speed of motion of ($S$).
+
+[FIGURE NON TRANSCRITE : img-8.jpeg — consulter la page PDF]
+
+[FIGURE NON TRANSCRITE : img-9.jpeg — consulter la page PDF]
+
+[FIGURE NON TRANSCRITE : img-10.jpeg — consulter la page PDF]
 
 -- 6 of 6 --
 

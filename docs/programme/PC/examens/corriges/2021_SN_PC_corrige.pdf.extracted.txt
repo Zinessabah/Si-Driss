@@ -1,0 +1,199 @@
+<td>NR 28F</td>
+    <td rowspan="2">الامتحان الوطني الموحد - الدورة العادية 2021 - مادة: فيزياء وكيمياء - الشعبتين: علوم الحياة والأرض وعلوم التقنية (خيار فرنسية)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>4</td>
+    <td></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="4">EXERCICE I (7 points)</td>
+  </tr>
+  <tr>
+    <td>Question</td>
+    <td>Eléments de réponse</td>
+    <td>Barème</td>
+    <td>Référence de la question dans le cadre de référence</td>
+  </tr>
+  <tr>
+    <td rowspan="5">Partie 1</td>
+    <td>1) xr=10⁻³ mol</td>
+    <td>0,5 0,25</td>
+    <td rowspan="5">- Exploiter les différentes courbes d'évolution de la quantité de matière d'une espèce chimique, sa concentration et l'avancement d'une réaction. - Déterminer graphiquement, sa concentration, la pression ou le volume d'un réactif ou d'un produit. - Dresser le tableau d'avancement d'une réaction et l'exploiter.</td>
+  </tr>
+  <tr>
+    <td>2.1) Définition de t1/2</td>
+    <td>0,25</td>
+  </tr>
+  <tr>
+    <td>Méthode</td>
+    <td>0,25</td>
+  </tr>
+  <tr>
+    <td>2.2) t1/2 = 4 min</td>
+    <td>0,25</td>
+  </tr>
+  <tr>
+    <td>2.3) Méthode</td>
+    <td>0,5</td>
+  </tr>
+  <tr>
+    <td rowspan="5">Partie 2</td>
+    <td>2.4) Méthode v1 ≈ 0,8 mol.m⁻³.min⁻¹</td>
+    <td>0,25 0,25</td>
+    <td rowspan="5">- Interpréter qualitativement la variation de la vitesse de réaction à l'aide d'une des courbes d'évolution tracées. - Déterminer graphiquement la valeur de la vitesse de réaction. - Déterminer le temps de demi-réaction graphiquement ou en exploitant des résultats expérimentaux.</td>
+  </tr>
+  <tr>
+    <td>1.1) AH(aq) + HO(aq) -> A(aq) + H2O(l)</td>
+    <td>0,5</td>
+  </tr>
+  <tr>
+    <td>1.2) pH = 8,8 ; Vb = 20mL</td>
+    <td>2x0,25</td>
+  </tr>
+  <tr>
+    <td>1.3) Cs = Cs.Vs / Va ; Cs = 10⁻¹ mol.L⁻¹</td>
+    <td>0,25 0,25</td>
+  </tr>
+  <tr>
+    <td>2.1) AH(aq) + HO(aq) -> A(aq) + H2O(aq)</td>
+    <td>0,5</td>
+  </tr>
+  <tr>
+    <td rowspan="5"></td>
+    <td>Méthode</td>
+    <td>0,5</td>
+    <td rowspan="5">- Déterminer le taux d'avancement final d'une réaction et le déterminer à partir de données expérimentales. - Déterminer la vitesse de réaction Qr d'un système chimique dans un état donné. - Ecrire et utiliser l'expression de la constante d'acidité Ka et l'associer à l'équation de la réaction d'un acide avec l'eau. - Connaître la relation pKa = - log Ka. - Indiquer l'espèce prédominante connaissant le pH d'une solution aqueuse et le pKa du couple acide/base.</td>
+  </tr>
+  <tr>
+    <td>2.2) Qr,t6 = Cs.t² / 1-t</td>
+    <td>0,5</td>
+  </tr>
+  <tr>
+    <td>2.3) Vérification de la valeur de Qr,t6</td>
+    <td>0,25</td>
+  </tr>
+  <tr>
+    <td>2.4) pKa = 4,75 l'acide est: CH3COOH</td>
+    <td>0,25 0,25</td>
+  </tr>
+  <tr>
+    <td>3) pH = pKa + log [A-]/[AH] ; pH = 4,4 Vb1 = 6 mL</td>
+    <td>0,5 0,25</td>
+  </tr>
+</table>
+
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
+- **Contexte de l'exercice** : Physique - Mécanique (Mouvement d'un parachutiste)
+- **Description du dispositif ou montage** : Schéma montrant un hélicoptère dans les airs et un parachutiste descendant avec un parachute ouvert. Repère (O, $\vec{k}$) lié au référentiel terrestre galiléen. Axe z orienté vers le bas.
+- **Analyse détaillée du graphe / courbe / tableau** : N/A (Image illustrative)
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
+- **Contexte de l'exercice** : Physique - Mécanique (Phase 1 : parachute fermé)
+- **Description du dispositif ou montage** : Graphe de la vitesse v en fonction du temps t.
+- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : v (m.s⁻¹), échelle de 0 à 30+. Axe des abscisses : t (s), échelle de 0 à 3. Courbe : droite passant par l'origine (0,0), indiquant une vitesse proportionnelle au temps (mouvement rectiligne uniformément accéléré).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3] ---
+- **Contexte de l'exercice** : Physique - Mécanique (Phase 2 : parachute ouvert)
+- **Description du dispositif ou montage** : Graphe de la vitesse v en fonction du temps t.
+- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : v (m.s⁻¹), échelle de 0 à 40+. Axe des abscisses : t (s), échelle de 0 à 50. Courbe : décroissante rapide puis tendant vers une asymptote horizontale. Zones annotées : "Régime initial" et "Régime permanent". Valeur initiale élevée (environ 40 m.s⁻¹), valeur limite permanente faible (environ 5-10 m.s⁻¹).
+
+-- 1 of 4 --
+
+EXERCICE II (3 points)
+
+| Question | Eléments de réponse | Barème | Référence de la question dans le cadre de référence |
+| :--- | :--- | :--- | :--- |
+| 1) | C | 0,25 | - Définir une lumière monochromatique et une lumière polychromatique. |
+| 2.1) | $v_j = \frac{c}{\lambda_j}$ | 0,25 | - Connaître les limites des longueurs d'onde dans le vide du spectre visible et les couleurs correspondantes. |
+| | $v_j = 5,09.10^{14} \text{ Hz}$ | 0,25 | |
+| 2.2) | $v_r = \lambda_r . v_r ; v_r = 1,85.10^{14} \text{ m.s}^{-1}$ | 0,25 | - Connaître et exploiter la relation $\lambda = c / v$. |
+| | $v_j = \lambda_j . v_j ; v_j = 1,81.10^{14} \text{ m.s}^{-1}$ | 0,25 | - Connaître et exploiter la relation $n = \frac{c}{v}$. |
+| 2.3) | Le prisme est un milieu dispersif | 0,25 | - Déterminer l'indice de réfraction d'un milieu transparent pour une fréquence donnée. |
+| | | | - Exploiter un document ou une figure de diffraction dans le cas des ondes lumineuses |
+| 3.1) | Méthode | 0,25 | - Connaître et exploiter la relation $\theta = \lambda/a$ et connaître |
+| | $L = \frac{2aD}{a}$ | 0,25 | l'unité et la signification de $\theta$ et $\lambda$. |
+| 3.2) | Méthode | 0,5 | - Connaître l'influence de la dimension de l'ouverture |
+| | | | ou de l'obstacle sur le phénomène de diffraction. |
+| 3.3) | $d = \frac{2\lambda D}{L_j}$ | 0,25 | |
+| | $d = 0,08 \text{ mm}$ | 0,25 | |
+
+EXERCICE III (2,5 points)
+
+| Question | Eléments de réponse | Barème | Référence de la question dans le cadre de référence |
+| :--- | :--- | :--- | :--- |
+| 1) | $^{234}_{94}\text{Pu} \rightarrow ^{224}_{92}\text{U} + ^4_2\text{He}$ | 0,25 | - Connaître la signification du symbole $^{A}_{Z}X$ et donner la composition du noyau correspondant. |
+| | Le noyau fils est : $^{234}_{92}\text{U}$ | 0,25 | - Définir les radioactivités $\alpha, \beta^-, \beta^+$ et l'émission $\gamma$. |
+| 2.1) | $t_{1/2} \approx 88 \text{ ans}$ | 0,5 | - Écrire l'équation d'une réaction nucléaire en appliquant les deux lois de conservation. |
+| | | | - Définir la constante de temps $\tau$ et la demi-vie $t_{1/2}$. |
+| 2.2) | $\lambda = \frac{\ln 2}{t_{1/2}}$ | 0,5 | - Exploiter les relations entre $\tau, \lambda$ et $t_{1/2}$. |
+| | | | - Connaître et exploiter la loi de décroissance radioactive et exploiter sa courbe correspondante. |
+| 2.3) | $N_0 = \frac{a_0}{\lambda}$ | 0,25 | |
+| | $N_0 \approx 4.10^{20}$ | 0,25 | |
+| 3) | Méthode | 0,25 | |
+| | $t_{max} \approx 45,26 \text{ ans}$ | 0,25 | |
+
+-- 2 of 4 --
+
+EXERCICE IV (4,75 points)
+
+| Question | Eléments de réponse | Barème | Référence de la question dans le cadre de référence |
+| :--- | :--- | :--- | :--- |
+| I- | | | - Connaître et exploiter la relation $i = \frac{dq}{dt}$ pour un condensateur en convention récepteur. |
+| 1) | Méthode | 0,5 | - Connaître et exploiter la relation $q = C.u$. |
+| | | | - Connaître la capacité d'un condensateur, son unité F et ses multiples $\mu F, nF$ et $pF$. |
+| | | | - Déterminer la capacité d'un condensateur graphiquement et par calcul. |
+| 2) | Méthode | 0,5 | - Connaître la capacité du condensateur équivalent des montages en série et en parallèle, et l'intérêt de chaque montage. |
+| | | | - Établir l'équation différentielle et vérifier sa solution lorsque le dipôle RC est soumis à un échelon de tension. |
+| II- | | | |
+| 1) | Régime périodique | 0,25 | - Définir et reconnaître les régimes périodique, pseudo-périodique et aperiodique. |
+| | | | - Reconnaître et représenter les courbes de variation de la tension aux bornes du condensateur en fonction du temps pour les trois régimes et les exploiter. |
+| 2) | Méthode | 0,25 | - Établir l'équation différentielle pour la tension aux bornes du condensateur ou pour sa charge $q(t)$ dans le cas d'un amortissement négligeable et vérifier sa solution. |
+| | $\frac{d^2q}{dt^2} + \frac{1}{LC}.q = 0$ | 0,25 | - Connaître et exploiter l'expression de la période propre. |
+| | Méthode | 0,25 | |
+| 3) | Méthode | 0,25 | |
+| | $T_0 = 2\pi\sqrt{LC}$ | 0,25 | |
+| | $T_0 = 21 \text{ ms}$ | 0,25 | |
+| 4) | $T_0 = 21 \text{ ms}$ | 0,25 | |
+| 5) | Méthode | 0,25 | |
+| | $L \approx 0,92 \text{ H}$ | 0,25 | |
+| III- | | | - Savoir qu'une modulation d'amplitude est de rendre l'amplitude du signal modulé fonction affine de la tension modulante. |
+| 1) | Définition | 0,25 | - Contrôler les conditions à remplir pour éviter la surmodulation. |
+| 2.1) | $F_p = 1500 \text{ Hz} ; f_c = 125 \text{ Hz}$ | 2x0,25 | - Reconnaître les étapes de la modulation d'amplitude. |
+| | | | - Exploiter les différentes courbes obtenues expérimentalement. |
+| 2.2) | $S_m = 0,5 \text{ V} ; U_o = 1,5 \text{ V}$ | 2x0,25 | - Reconnaitre, à partir d'un schéma, les différents étages du montage de modulation. |
+| | | | - Contrôler les conditions permettant d'obtenir une modulation d'amplitude |
+| 3) | $F_p >> f_c \text{ and } m=0,33 (m<1)$ | 0,25 | |
+| | bonne modulation | 0,25 | |
+
+-- 3 of 4 --
+
+EXERCICE V (2,75 points)
+
+| Question | Eléments de réponse | Barème | Référence de la question dans le cadre de référence |
+| :--- | :--- | :--- | :--- |
+| 1.1) | Mvt. rectiligne uniformément accéléré (ou varié). Justification | 0,25 | - Définir la chute libre verticale. |
+| | | 0,25 | - Appliquer la deuxième loi de Newton pour établir l'équation différentielle du mouvement du centre d'inertie d'un solide en chute libre verticale et la résoudre. |
+| 1.2) | Chute libre Justification | 0,25 | - Exploiter le produit $\vec{a} . \vec{v}$ pour déterminer la nature du mouvement (accéléré - retardé). |
+| | | 0,25 | - Exploiter le diagramme de la vitesse $v_G = f(t)$. |
+| 2.1) | Méthode | 0,5 | - Connaître et exploiter les expressions du vecteur vitesse instantanée et du vecteur accélération. |
+| | | | - Connaître l'unité de l'accélération. |
+| 2.2) | $v_\tau = \sqrt{\frac{mg}{\alpha}}$ | 0,25 | - Appliquer la deuxième loi de Newton pour établir l'équation différentielle du mouvement du centre d'inertie d'un solide en chute verticale avec frottement. |
+| 2.3) | $v_\tau = 5 \text{ m.s}^{-1}$ | 0,25 | - Connaître et exploiter les deux modèles de frottement fluide: $\vec{F} = -k\vec{v}$ et $\vec{F} = -k v^2 \vec{v}$ |
+| 2.4) | $\alpha = 40 (\text{SI})$ | 0,25 | - Exploiter la courbe $v_G = f(t)$ pour déterminer : |
+| | | | * la vitesse limite $v_\tau$ |
+| 3) | méthode | 0,25 | * le temps caractéristique $\tau$ |
+| | $d = 400 \text{ m}$ | 0,25 | * le régime initial et le régime permanent |
+| | | | - Connaître le référentiel galiléen. |
+
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+Aucune figure, schéma, circuit, tableau de mesures ou courbe n'est présent sur ces pages (pages 10, 11 et 12). Ces pages contiennent exclusivement des tableaux de correction (barèmes) pour les exercices II, III, IV et V.
+
+-- 4 of 4 --
+
