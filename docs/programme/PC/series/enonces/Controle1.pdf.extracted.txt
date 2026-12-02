@@ -121,3 +121,59 @@ Exercice : (6,5 points)
 
 -- 2 of 2 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 1)] ---
+- **Contexte de l'exercice** : Ondes (Propagation d'une onde à la surface de l'eau ou dispositif physique, ici QCM sur le phénomène de diffraction)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Représentation schématique de fronts d'ondes rectilignes arrivant sur une ouverture (fente) de largeur $a$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure de la courbe : 
+    - Figure 1 : Les ondes traversent l'ouverture sans modification notable (faible ou nulle diffraction).
+    - Figure 2 : Les ondes traversent une ouverture et deviennent circulaires (phénomène de diffraction prononcé).
+    - Figure 3 : Les ondes contournent les bords de manière asymétrique ou inadéquate.
+    - Figure 4 : Obstacle bloquant ou configuration incorrecte.
+- **Formules et équations exploitables déduites de la figure** :
+  * Condition de diffraction : La diffraction est observable si la taille de l'ouverture $a$ est inférieure ou du même ordre de grandeur que la longueur d'onde $\lambda$ ($a \le \lambda$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 2)] ---
+- **Contexte de l'exercice** : Ondes (Détermination de la vitesse de propagation d'une onde ultrasonore dans l'air)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un émetteur d'ondes ultrasonores $E$, relié ou fixe, face à deux récepteurs $R_1$ et $R_2$ alignés selon l'axe de propagation. 
+  * Branchements & oscilloscope : Le récepteur $R_1$ est relié à la voie $Y_1$ de l'oscilloscope, le récepteur $R_2$ est relié à la voie $Y_2$. La distance séparant $R_1$ de $R_2$ est notée $d$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 2)] ---
+- **Contexte de l'exercice** : Ondes (Oscillogramme des signaux captés par $R_1$ et $R_2$)
+- **Description du dispositif ou montage** :
+  * Oscillogramme représentant deux tensions sinusoïdales déphasées (signaux captés par les récepteurs).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension en volts (divisions standards de l'oscilloscope).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$.
+  * Échelle horizontale explicite : $S_H = 10 \, \mu\text{s/div}$ (ou $10 \, \mu\text{s}\cdot\text{div}^{-1}$).
+  * Valeurs remarquables & points clés :
+    - Permet de mesurer le décalage temporel $\tau$ entre les deux signaux ou de vérifier la coïncidence de phase lorsque $R_1$ et $R_2$ sont déplacés de $d = 3,4 \, \text{cm}$ pour la quatrième fois en phase.
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation entre distance, longueur d'onde et déphasage en phase : $d = k \cdot \lambda$ (avec $k = 4$ ici, donc $d = 4\lambda$).
+  * Période $T$ déterminée par l'axe horizontal ($T = n_T \times S_H$), fréquence $N = \frac{1}{T}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 2)] ---
+- **Contexte de l'exercice** : Ondes (Propagation comparative des ultrasons dans l'air et dans l'eau de mer)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un émetteur $E$ unique face à deux tubes de longueur $\ell$ :
+    - Un tube supérieur contenant de l'air, dont la sortie est captée par le récepteur $R_1$ (relié à la voie $Y_1$).
+    - Un tube inférieur rempli d'eau de mer, dont la sortie est captée par le récepteur $R_2$ (relié à la voie $Y_2$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Page 2)] ---
+- **Contexte de l'exercice** : Ondes (Exploitation du retard temporel en fonction de la distance $\ell$)
+- **Description du dispositif ou montage** :
+  * Graphe représentant le retard temporel $\Delta t$ en fonction de la distance $\ell$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Retard temporel $\Delta t$ en millisecondes ($\text{ms}$). Échelle graphique : $1 \, \text{div} = 1 \, \text{ms}$ (points repérés à $1 \, \text{ms}$, $2 \, \text{ms}$).
+  * Grandeur en abscisse (Axe horizontal X) : Distance $\ell$ en mètres ($\text{m}$). Échelle graphique : $0{,}2 \, \text{m}$ par division (points repérés à $0{,}2 \, \text{m}$, $0{,}4 \, \text{m}$).
+  * Allure de la courbe : Fonction affine croissante de type $\Delta t = A \cdot \ell + B$.
+  * Valeurs remarquables & points clés :
+    - À $\ell = 0$, $\Delta t$ présente une ordonnée à l'origine non nulle (liée au décalage initial des dispositifs ou des capteurs).
+    - Pente de la droite : $\frac{\Delta(\Delta t)}{\Delta \ell}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Expression théorique du retard : $\Delta t = t_{\text{air}} - t_{\text{eau}} = \frac{\ell}{V_a} - \frac{\ell}{V_e} = \ell \left( \frac{1}{V_a} - \frac{1}{V_e} \right)$.
+  * Déduction de la vitesse dans l'eau de mer $V_e$ à partir de la pente de la droite et de la valeur connue de $V_a$ ($V_a = 340 \, \text{m}\cdot\text{s}^{-1}$).

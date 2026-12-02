@@ -304,3 +304,56 @@ On donne 𝑚( 𝑁𝑝	93
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Balance du Défaut de Masse - Page 3] ---
+- **Contexte de l'exercice** : Physique nucléaire - Énergie de liaison et défaut de masse d'un noyau.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Illustration schématique d'une balance comparant la masse des nucléons séparés à la masse du noyau assemblé. Du côté gauche (plateau de gauche), on trouve les constituants séparés et au repos : $2p + 2n$ (2 protons rouges et 2 neutrons gris). Du côté droit (plateau de droite), on trouve le noyau assemblé ${}_2^4\text{He}$ constitué de 4 nucléons liés.
+  * Branchements & oscilloscope : Non applicable (schéma conceptuel).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Non applicable (schéma qualitatif montrant le déséquilibre de la balance).
+  * Grandeur en abscisse (Axe horizontal X) : Non applicable.
+  * Allure de la courbe : Le plateau gauche (nucléons isolés $2p + 2n$) est plus haut (masse totale plus grande) que le plateau droit ($_2^4\text{He}$, masse plus faible), illustrant le défaut de masse $\Delta m > 0$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\sum m_{\text{nucléons}} > m(\text{noyau})$
+  * $\Delta m({}_2^4\text{He}) = 2m_p + 2m_n - m({}_2^4\text{He}) > 0$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma de la Fission et de la Fusion Nucléaires - Page 5] ---
+- **Contexte de l'exercice** : Physique nucléaire - Fission et Fusion nucléaires (Partie III).
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Schéma supérieur (Fusion) : Deux noyaux légers (Tritium ${}^3_1\text{H}$ et Deutérium ${}^2_1\text{H}$) fusionnent lors d'une collision pour donner un noyau d'Hélium ${}^4_2\text{He}$ et un neutron libre ${}^1_0\text{n}$, avec libération d'énergie (éclat lumineux).
+    - Schéma inférieur (Fission) : Un neutron incident (${}^1_0\text{n}$) percute un noyau lourd fissile (représenté sous forme de sphère bigarrée de nucléons), ce qui provoque sa scission (fission) en deux noyaux plus légers (nouveaux noyaux) et l'émission de plusieurs neutrons (particules incidentes secondaires).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation de fusion : ${}_1^2\text{H} + {}_1^3\text{H} \rightarrow {}_2^4\text{He} + {}_0^1\text{n}$
+  * Équation de fission : ${}_{92}^{235}\text{U} + {}_0^1\text{n} \rightarrow {}_{56}^{144}\text{Ba} + {}_{36}^{89}\text{Kr} + 3 {}_0^1\text{n}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Diagramme d'énergie d'une transformation nucléaire - Page 6] ---
+- **Contexte de l'exercice** : Physique nucléaire - Bilan énergétique d'une transformation nucléaire (Partie IV).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Diagramme énergétique vertical représentant l'axe de l'Énergie $E$.
+  * Niveaux énergétiques :
+    - Niveau initial (réactifs) : $E_{\text{initiale}} = E(X_1) + E(X_2)$ (masse des réactifs au repos).
+    - Niveau intermédiaire (nucléons isolés séparés) : $A_1 + A_2 \text{ nucléons} : E_{\text{protons} + \text{neutrons}}$.
+    - Niveau final (produits) : $E_{\text{finale}} = E(X_3) + E(X_4)$ (masse des produits au repos).
+  * Double flèche de variation : $\Delta E < 0$ entre l'état initial et l'état final (système libérant de l'énergie vers le milieu extérieur).
+- **Formules et équations exploitables déduites de la figure** :
+  * $\Delta E = E_{\text{finale}} - E_{\text{initiale}} = \sum E_{\text{produits}} - \sum E_{\text{réactifs}} = \Delta m \cdot c^2 < 0$
+  * Énergie libérée : $E_{\text{libérée}} = |\Delta E| = E_{\text{initiale}} - E_{\text{finale}}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphe de $\ln\left(\frac{m_0}{m}\right)$ en fonction du temps - Exercice 3, Page 7] ---
+- **Contexte de l'exercice** : Physique nucléaire - Loi de décroissance radioactive et détermination de la constante radioactive $\lambda$ (Exercice 3).
+- **Description du dispositif ou montage** :
+  * Courbe expérimentale de type affine passant par l'origine $(0, 0)$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : $\ln\left(\frac{m_0}{m}\right)$, sans unité, avec une échelle graduée de $0$ à $0,6$ (divisions principales tous les $0,1$ unités).
+  * Grandeur en abscisse (Axe horizontal X) : Temps en jours (Temps [jours]), avec une échelle graduée de $0$ à $2,5$ jours (divisions principales tous les $0,5$ jours).
+  * Allure de la courbe : Droite linéaire passant par l'origine, ce qui traduit la loi mathématique $\ln\left(\frac{m_0}{m}\right) = \lambda \cdot t$.
+  * Valeurs remarquables & points clés :
+    - Point initial : à $t = 0\text{ jours}$, $\ln\left(\frac{m_0}{m}\right) = 0$.
+    - Point de lecture graphique précis : à $t = 2\text{ jours}$, la droite atteint exactement la valeur en ordonnée $\ln\left(\frac{m_0}{m}\right) = 0,5$ (ou point lisible sur le quadrillage de la grille pour calculer la pente).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation théorique : $m(t) = m_0 \cdot e^{-\lambda \cdot t} \Rightarrow \frac{m_0}{m(t)} = e^{\lambda \cdot t} \Rightarrow \ln\left(\frac{m_0}{m}\right) = \lambda \cdot t$
+  * Calcul de la pente (constante radioactive $\lambda$) : 
+    $$\lambda = \frac{\Delta \left[\ln\left(\frac{m_0}{m}\right)\right]}{\Delta t} = \frac{0,5 - 0}{2 - 0} = 0,25\text{ jour}^{-1}$$

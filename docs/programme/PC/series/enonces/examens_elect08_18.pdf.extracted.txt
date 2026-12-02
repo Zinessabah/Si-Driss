@@ -1737,3 +1737,1054 @@ l’onde.           continue.
 
 -- 38 of 38 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [VISION pages 31-38] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Page 1] ---
+- **Contexte de l'exercice** : Ondes (Réception d'une onde modulée en amplitude - Modulation et Démodulation)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Schéma simplifié divisé en 3 parties distinctes reliées à une antenne et à une masse $M$.
+    - **Partie 1 (Circuit bouchon)** : Une antenne, une bobine d'inductance $L_1$ et de résistance négligeable montée en parallèle avec un condensateur à capacité variable $C$.
+    - **Partie 2 (Détecteur d'enveloppe)** : Une diode $D$ en série, un condensateur de filtrage $C_2$ en parallèle, et un conducteur ohmique de résistance $R_2$ en parallèle.
+    - **Partie 3 (Éliminateur de la composante continue)** : Un condensateur de liaison $C_3$ en série suivi d'un conducteur ohmique de résistance $R_3$ (permettant de récupérer l'information audio/signal modulant).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Schéma schématique, pas de graphique cartésien.*
+- **Formules et équations exploitables déduites de la figure** :
+  * Fréquence propre du circuit LC (Partie 1) : $f_0 = \frac{1}{2\pi \sqrt{L_1 C}}$
+  * Condition de bonne démodulation (Partie 2) : $T_s \ll \tau_2 \ll T_p$ avec $\tau_2 = R_2 \cdot C_2$, où $T_s$ est la période de l'onde modulante et $T_p$ est la période de la porteuse.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Page 2] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RL à un échelon de tension - Établissement et rupture du courant)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un générateur idéal de tension de force électromotrice $E = 6,5\text{ V}$ (bornes $P$ et $N$).
+    - Un interrupteur $K$ à double position (position 1 pour l'établissement, position 2 pour la rupture).
+    - Une bobine d'inductance $L$ et de résistance interne $r$.
+    - Un conducteur ohmique de résistance $R = 60\,\Omega$.
+    - Un sens positif du courant $i$ orienté du pôle $P$ vers le circuit.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Schéma de montage électrique uniquement.*
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi d'additivité des tensions (Position 1 - Établissement) : $u_L + u_R = E \iff L\frac{di}{dt} + (R+r)i = E$
+  * Intensité en régime permanent : $I_p = \frac{E}{R+r}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Page 2] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RL - Rupture du courant)
+- **Description du dispositif ou montage** : Courbe représentant l'évolution temporelle de la tension $u_R(t)$ aux bornes du conducteur ohmique lors de la rupture du courant.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_R(t)$ en Volts ($\text{V}$). 
+    - Échelle verticale : 1 carreau vertical = $1\text{ V}$ (graduation 0, 2, 4, 6 V).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle horizontale : 1 carreau = $1\text{ ms}$ (les graduations majeures indiquent 2, 4, 6, 8 ms).
+  * Allure de la courbe : Exponentielle décroissante.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $u_R(0) = 6\text{ V}$ (donc $I_0 = \frac{u_R(0)}{R} = \frac{6}{60} = 0,1\text{ A}$).
+    - Asymptote / Valeur finale en régime permanent : $u_R(\infty) = 0\text{ V}$.
+    - Tangente à l'origine $(T)$ : La droite $(T)$ coupe l'axe des abscisses à un instant $t = \tau$ (constante de temps du circuit). Graphiquement, l'intersection de la tangente à l'origine avec l'asymptote $u_R = 0$ donne $\tau \approx 2\text{ ms}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_R(t) = R \cdot i(t) = R \cdot I_p \cdot e^{-\frac{t}{\tau}}$ avec $\tau = \frac{L}{R+r}$
+  * À $t = \tau$, $u_R(\tau) = u_R(0) \cdot e^{-1} \approx 0,37 \times 6\text{ V} \approx 2,22\text{ V}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Page 3] ---
+- **Contexte de l'exercice** : Ondes (Modulation d'amplitude - Circuit multiplieur)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Circuit intégré multiplieur ($X$) possédant deux entrées $E_1$ et $E_2$ et une sortie $S$.
+    - Entrée $E_1$ : reçoit la tension porteuse haute fréquence $u_1(t) = P_m \cos(2\pi F_p t)$.
+    - Entrée $E_2$ : reçoit la tension $u_2(t) = U_0 + s(t) = U_0 + S_m \cos(2\pi f_s t)$ (tension modulante superposée à une composante continue $U_0$).
+    - Sortie $S$ : délivre la tension modulée $u_S(t) = k \cdot u_1(t) \cdot u_2(t)$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Schéma fonctionnel de principe.*
+- **Formules et équations exploitables déduites de la figure** :
+  * Expression développée : $u_S(t) = k P_m U_0 \left[1 + \frac{S_m}{U_0} \cos(2\pi f_s t)\right] \cos(2\pi F_p t)$
+  * Identification des paramètres : Amplitude $A = k P_m U_0$ et taux de modulation $m = \frac{S_m}{U_0}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 - Page 3] ---
+- **Contexte de l'exercice** : Ondes (Modulation d'amplitude - Oscillogramme de la tension modulée)
+- **Description du dispositif ou montage** : Visualisation sur l'écran d'un oscilloscope de la tension modulée $u_S(t)$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_S(t)$ en Volts ($\text{V}$).
+    - Échelle verticale : 1 carreau = $1\text{ V}$ (valeurs de $-3\text{ V}$ à $+3\text{ V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle horizontale : Les repères temporels indiquent 0, 5 ms, 15 ms. En comptant les divisions, 5 carreaux = $5\text{ ms} \implies 1\text{ carreau} = 1\text{ ms/div}$.
+  * Allure de la courbe : Onde sinusoïdale haute fréquence enserrée entre deux enveloppes sinusoïdales basse fréquence symétriques.
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale de l'enveloppe : $S_{max} = 3\text{ V}$ (correspondant à 3 carreaux).
+    - Amplitude minimale de l'enveloppe : $S_{min} = 1\text{ V}$ (correspondant à 1 carreau).
+    - Période de la tension modulante $T_s$ : Correspond à la distance temporelle entre deux maxima de l'enveloppe (par exemple, de 5 ms à 15 ms, on observe 1 période complète pour $10\text{ ms} \implies T_s = 10\text{ ms}$).
+    - Période de la porteuse $T_p$ : S'obtient en mesurant un grand nombre de périodes de la haute fréquence.
+- **Formules et équations exploitables déduites de la figure** :
+  * Fréquence de la porteuse : $F_p = \frac{1}{T_p}$
+  * Fréquence du signal modulant : $f_s = \frac{1}{T_s} = \frac{1}{10\times 10^{-3}} = 100\text{ Hz}$
+  * Taux de modulation : $m = \frac{S_{max} - S_{min}}{S_{max} + S_{min}} = \frac{3 - 1}{3 + 1} = \frac{2}{4} = 0,5$ (puisque $m < 1$, la modulation est de bonne qualité).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Page 3 / Page 4] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC et Circuit RLC libre)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Générateur idéal de tension de f.e.m $E$.
+    - Conducteur ohmique de résistance variable $R$.
+    - Condensateur de capacité $C$.
+    - Bobine d'inductance $L$ et de résistance négligeable.
+    - Interrupteur $K$ à double position : position (1) pour la charge du condensateur à travers $R$, position (2) pour la décharge oscillante dans le circuit $LC$ (RLC non amorti).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Schéma de montage électrique.*
+- **Formules et équations exploitables déduites de la figure** :
+  * Position 1 : Charge du condensateur ($u_C + u_R = E$).
+  * Position 2 : Oscillations libres non amorties ($u_C + u_L = 0$).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Page 4] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RC à un échelon de tension - Influence de la résistance)
+- **Description du dispositif ou montage** : Courbes (1) et (2) représentant l'évolution temporelle de la tension $u_C(t)$ aux bornes du condensateur pour deux résistances différentes ($R_1 = 20\,\Omega$ et $R_2$). Tangentes à l'origine notées $T_1$ et $T_2$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C(t)$ en Volts ($\text{V}$).
+    - Échelle verticale : 1 carreau = $1\text{ V}$ (graduations de 0 à 6 V).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle horizontale : 1 carreau = $2\text{ ms}$ (repères à 4, 8, 12 ms sur 2, 4, 6 carreaux).
+  * Allure de la courbe : Fonctions exponentielles croissantes tendant vers la même valeur asymptotique $E$.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $u_C(0) = 0\text{ V}$.
+    - Valeur finale (asymptote) : $E = 6\text{ V}$ (atteinte en régime permanent pour les deux courbes).
+    - Tangentes à l'origine $T_1$ et $T_2$ : L'intersection de chaque tangente avec l'asymptote horizontale $u_C = E = 6\text{ V}$ donne directement la constante de temps correspondante ($\tau_1$ pour la courbe 1, $\tau_2$ pour la courbe 2).
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C(t) = E \left(1 - e^{-\frac{t}{\tau}}\right)$ avec $\tau = R \cdot C$
+  * Constante de temps $\tau_1 = R_1 \cdot C$ déduite de l'intersection de $T_1$ avec $E = 6\text{ V}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Page 4] ---
+- **Contexte de l'exercice** : Électricité (Circuit RLC non amorti - Oscillations électriques libres)
+- **Description du dispositif ou montage** : Courbe représentant l'évolution temporelle de la charge $q(t)$ du condensateur dans le circuit RLC idéal ($r = 0$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Charge $q(t)$ en microcoulombs ($\mu\text{C}$).
+    - Échelle verticale : Amplitude maximale $Q_m = 600\,\mu\text{C}$. Les graduations majeures indiquent $\pm 300\,\mu\text{C}$ et $\pm 600\,\mu\text{C}$ (1 carreau = $150\,\mu\text{C}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle horizontale : Les repères indiquent 30, 60, 90 ms répartis sur 3 grands blocs de 3 carreaux $\implies 1\text{ carreau} = 10\text{ ms}$, donc 3 divisions par période.
+  * Allure de la courbe : Sinusoïde parfaite (oscillations non amorties, amplitude constante).
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale : $Q_m = 600\,\mu\text{C}$.
+    - Période propre $T_0$ : Mesurée sur un nombre entier de périodes. Entre $t = 0$ et la fin du troisième motif, 3 périodes durent $90\text{ ms} \implies T_0 = \frac{90}{3} = 30\text{ ms} = 30\times 10^{-3}\text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Expression de la charge : $q(t) = Q_m \cos\left(\frac{2\pi}{T_0} t + \varphi\right)$
+  * Formule de la période propre : $T_0 = 2\pi \sqrt{L \cdot C}$
+  * Inductance de la bobine : $L = \frac{T_0^2}{4\pi^2 C}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Page 5] ---
+- **Contexte de l'exercice** : Électricité (Détermination expérimentale de la capacité d'un condensateur à l'aide d'un générateur de courant)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un générateur de courant idéal débitant un courant d'intensité constante $I_0$.
+    - Un conducteur ohmique de résistance $R$.
+    - Un montage de deux condensateurs en parallèle entre les nœuds $A$ et $B$ : un condensateur de capacité $C_1 = 7,5\,\mu\text{F}$ et un condensateur de capacité inconnue $C_2$.
+    - Un interrupteur $K$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Schéma de montage électrique.*
+- **Formules et équations exploitables déduites de la figure** :
+  * Capacité équivalente de l'association en parallèle : $C_{eq} = C_1 + C_2$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Page 5] ---
+- **Contexte de l'exercice** : Électricité (Caractéristique de charge par un générateur de courant)
+- **Description du dispositif ou montage** : Graphe représentant les variations de la charge $q$ du condensateur équivalent en fonction de la tension $u_{AB}(t)$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Charge $q$ en microcoulombs ($\mu\text{C}$).
+    - Valeurs remarquables lues : Pour $u_{AB} = 2\text{ V}$, $q = 20\,\mu\text{C}$.
+  * Grandeur en abscisse (Axe horizontal X) : Tension $u_{AB}$ en Volts ($\text{V}$).
+    - Graduations : 0, 1, 2 V.
+  * Allure de la courbe : Droite linéaire passant par l'origine.
+  * Valeurs remarquables & points clés :
+    - Coefficient directeur de la droite : Représente la capacité équivalente $C_{eq} = \frac{q}{u_{AB}}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $q(t) = I_0 \cdot t = C_{eq} \cdot u_{AB}(t) \implies C_{eq} = \frac{\Delta q}{\Delta u_{AB}}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Page 6] ---
+- **Contexte de l'exercice** : Électricité (Décharge d'un condensateur à travers un résistor)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un générateur de tension (position 1 de charge).
+    - Un interrupteur $K$ basculé sur la position (2) pour la décharge.
+    - Un condensateur préalablement chargé de capacité $C_2$.
+    - Un conducteur ohmique de résistance $R = 1600\,\Omega$.
+    - Tension aux bornes du condensateur notée $u_{C2}(t)$ avec indication du sens du courant de décharge $i$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Schéma de montage électrique.*
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle de décharge : $\frac{du_{C2}}{dt} + \frac{1}{R C_2} u_{C2} = 0$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 - Page 6] ---
+- **Contexte de l'exercice** : Électricité (Évolution temporelle de la tension lors de la décharge d'un condensateur)
+- **Description du dispositif ou montage** : Courbe représentant les variations de la tension $u_{C2}(t)$ aux bornes du condensateur $C_2$ au cours du temps, accompagnée de sa tangente à l'origine.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_{C2}(t)$ en Volts ($\text{V}$).
+    - Valeur initiale maximale à $t = 0$ : $9\text{ V}$ (tension initiale $E$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle horizontale : Repères à 0, 4, 8, 12 ms.
+  * Allure de la courbe : Exponentielle décroissante.
+  * Valeurs remarquables & points clés :
+    - Point d'intersection de la tangente à l'origine avec l'axe des abscisses ($u_{C2} = 0$) : Donne directement la valeur de la constante de temps $\tau = R \cdot C_2$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_{C2}(t) = E \cdot e^{-\frac{t}{\tau}}$ avec $\tau = R \cdot C_2$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 - Page 6] ---
+- **Contexte de l'exercice** : Électricité (Circuit RLC série avec entretien des oscillations)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un condensateur de capacité $C = 2,5\,\mu\text{F}$ (initialement chargé).
+    - Une bobine d'inductance $L$ et de résistance $r$.
+    - Un générateur d'oscillations entretenues délivrant une tension proportionnelle à l'intensité $u_G(t) = k \cdot i(t)$ inséré en série pour compenser la perte d'énergie par effet Joule due à la résistance $r$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Schéma de montage électrique.*
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle avec compensation : $L\frac{d^2q}{dt^2} + (r-k)\frac{dq}{dt} + \frac{1}{C}q = 0$
+  * Condition d'entretien (sinusoïdale pure) : $r - k = 0 \implies r = k$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 6 - Page 6] ---
+- **Contexte de l'exercice** : Électricité (Oscillations sinusoïdales entretenues dans un circuit RLC)
+- **Description du dispositif ou montage** : Courbe représentant l'évolution temporelle de la charge $q(t)$ du condensateur après ajustement du paramètre $k = 5$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Charge $q(t)$ en microcoulombs ($\mu\text{C}$).
+    - Amplitude maximale : $Q_m$ et $-Q_m$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Repères temporels indiqués : 1, 2, 3, 4 ms.
+  * Allure de la courbe : Sinusoïde pure de grandeurs d'amplitude constante (oscillations entretenues).
+  * Valeurs remarquables & points clés :
+    - Période propre $T_0$ : Mesurée par l'intervalle entre passages consécutifs par les maxima (ex: $T_0$ se lit directement sur l'axe des temps entre deux pics ou via plusieurs périodes).
+- **Formules et équations exploitables déduites de la figure** :
+  * $T_0 = 2\pi \sqrt{L \cdot C} \implies L = \frac{T_0^2}{4\pi^2 C}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Page 7] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RL à un échelon de tension ascendant)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Générateur idéal de tension de f.e.m $E$.
+    - Interrupteur $K$.
+    - Bobine d'inductance $L$ et de résistance $r$ (non négligeable ou négligeable selon l'énoncé).
+    - Conducteur ohmique de résistance $R = 10\,\Omega$.
+    - Sens du courant $i$ et tension aux bornes de la bobine $u_L$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Schéma de montage électrique.*
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi d'additivité des tensions : $E = u_L + u_R = u_L + R \cdot i$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Page 7] ---
+- **Contexte de l'exercice** : Électricité (Évolution temporelle de la tension $u_L(t)$ aux bornes de la bobine)
+- **Description du dispositif ou montage** : Courbe représentant les variations de la tension $u_L(t)$ lors de l'établissement du courant dans le dipôle RL.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_L(t)$ en Volts ($\text{V}$).
+    - Valeur initiale à $t = 0$ : $u_L(0) = 9\text{ V}$ (ce qui correspond à la f.e.m $E$ du générateur si la résistance interne $r$ est négligée).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle horizontale : Graduations de 0 à 4 ms (repères 1, 2, 3, 4 ms).
+  * Allure de la courbe : Exponentielle décroissante tendant vers une valeur limite non nulle (ou nulle si $r=0$).
+  * Valeurs remarquables & points clés :
+    - Valeur asymptotique en régime permanent : $u_L(\infty) = r \cdot I_p$.
+    - Constante de temps $\tau$ : Déterminée graphiquement par la méthode de la tangente à l'origine.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_L(t) = L\frac{di}{dt} + r \cdot i = (E - r I_p)e^{-\frac{t}{\tau}} + r I_p$ avec $\tau = \frac{L}{R+r}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Page 7] ---
+- **Contexte de l'exercice** : Ondes (Réception d'une onde radio modulée en amplitude - Schéma récapitulatif complet)
+- **Description du dispositif ou montage** : Schéma synoptique complet du récepteur radio AM composé de 3 parties :
+  * **Partie 1 (Circuit d'accord / Circuit bouchon)** : Antenne, bobine $L_1$, condensateur variable $C$.
+  * **Partie 2 (Détection d'enveloppe)** : Diode $D$, condensateur $C_1$ (ou $C_2$), résistor $R_1$ (ou $R_2$).
+  * **Partie 3 (Filtrage / Élimination de la composante continue)** : Condensateur de liaison $C_2$ (ou $C_3$), résistor $R_2$ (ou $R_3$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Schéma schématique fonctionnel.*
+- **Formules et équations exploitables déduites de la figure** :
+  * Accord en fréquence : $f_0 = \frac{1}{2\pi \sqrt{L_1 C}}$
+  * Condition de détection d'enveloppe : $T_s \ll R_1 C_1 \ll T_p$
+
+--- [VISION pages 1-5] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 1 - Figure 2] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC - Partie 1 : Charge du condensateur)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Circuit série comprenant un générateur de tension continue d'intensité $E = 12\text{ V}$, un interrupteur $K$, un conducteur ohmique de résistance $R = 10\text{ k}\Omega$, et un condensateur de capacité $C$ initialement déchargé ($u_c(0) = 0\text{ V}$).
+  * Branchements & oscilloscope : Visualisation de la tension $u_c$ aux bornes du condensateur en fonction du temps à l'aide d'une interface informatique.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension aux bornes du condensateur $u_c$, exprimée en Volts ($\text{V}$). Échelle : 1 grand carreau = $4\text{ V}$ (la graduation principale indique 0, 4, 8, 12 V avec 4 subdivisions verticales par intervalle de $4\text{ V}$, soit $1\text{ V}$ par petit carreau).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, exprimé en secondes ($\text{s}$). Échelle : 1 grand carreau = $1\text{ s}$ (subdivisé en petites graduations).
+  * Allure de la courbe : Courbe exponentielle croissante asymptotique se stabilisant vers la valeur maximale $E = 12\text{ V}$.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $u_c(0) = 0\text{ V}$.
+    - Asymptote / Valeur finale en régime permanent : $u_c(\infty) = 12\text{ V}$.
+    - Tangente à l'origine ($t = 0$) : Représentée en pointillé, son intersection avec l'asymptote horizontale $u_c = 12\text{ V}$ permet de déterminer graphiquement la constante de temps $\tau$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_c(t) = E \cdot (1 - e^{-\frac{t}{\tau}})$ avec $\tau = R \cdot C$.
+  * À $t = \tau$, $u_c(\tau) = 0,63 \cdot E = 0,63 \times 12 \approx 7,56\text{ V}$. Graphiquement, en portant $0,63 \cdot E$ sur l'axe des ordonnées, on lit $\tau \approx 1\text{ s}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 2 - Figure 3] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC - Partie 2 : Décharge du condensateur)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Circuit de décharge du condensateur (préalablement chargé sous $U_c = 360\text{ V}$) à travers une lampe de flash modélisée par un conducteur ohmique de résistance $r$. Le condensateur $C$ est en parallèle avec la résistance $r$.
+  * Branchements & oscilloscope : Mesure de la tension aux bornes du condensateur $u_c(t)$ au cours du temps lors de la décharge.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Pas de tracé graphique fourni, mais une équation théorique : $u_c(t) = 360 \cdot e^{-\frac{t}{\tau'}}$ où $\tau'$ est la constante de temps de décharge et $u_c(t)$ est exprimée en Volts ($\text{V}$).
+  * Valeurs remarquables & points clés :
+    - À $t = 0$, $u_c(0) = 360\text{ V}$.
+    - À l'instant $t = 2\text{ ms}$, la tension prend la valeur numérique $u_c(t) = 132,45\text{ V}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 2 - Figure 1 (Exercice 2 - Principe de production d'une étincelle)] ---
+- **Contexte de l'exercice** : Électricité (Phénoménologie de l'induction électromagnétique / Bobine)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Système d'allumage automobile composé de deux circuits couplés magnétiquement :
+    - Circuit primaire : Générateur (batterie) $E$, interrupteur $K$, bobine primaire (b) de coefficient d'inductance $L$ et de résistance $r$.
+    - Circuit secondaire : Bobine secondaire et bougie d'allumage soumise à une tension $U$ (étincelle si $U \ge 10000\text{ V}$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 3 - Figure 2 (Partie I : Établissement du courant)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RL - Établissement du courant)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Circuit en série comportant une batterie $G$ ($E = 12\text{ V}$), une bobine $(b)$ d'inductance $L$ et de résistance interne $r = 1,5\ \Omega$, un conducteur ohmique $D$ de résistance $R = 4,5\ \Omega$, et un interrupteur $K$.
+  * Branchements & conventions : Représentation des tensions en convention récepteur.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 3 - Figure 3] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RL - Établissement du courant)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Intensité du courant $i$, en Ampères ($\text{A}$). Échelle : 1 grand carreau = $2\text{ A}$ (graduation principale 0, 2, 4 A ; subdivisions : 1 petit carreau = $0,5\text{ A}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en microsecondes ($\mu\text{s}$). *Note : vérifier l'unité sur le graphe, lue $\mu\text{s}$ ou $\text{ms}$ selon la mise à l'échelle de l'énoncé, ici indiqué $(\mu\text{s})$*. Échelle : 1 grand carreau = $10\ \mu\text{s}$.
+  * Allure de la courbe : Croissance exponentielle tendant vers une valeur limite en régime permanent.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $i(0) = 0\text{ A}$.
+    - Valeur en régime permanent : $I_0 = 4\text{ A}$.
+    - Tangente à l'origine : Son intersection avec l'asymptote $I_0 = 4\text{ A}$ donne graphiquement la constante de temps $\tau \approx 5\ \mu\text{s}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 4 - Figure 4] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RL - Rupture du courant)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Représentation de deux courbes (a) et (b) traduisant la décroissance de l'intensité du courant $i(t)$ en fonction du temps pour deux bobines de même résistance $r$ et de coefficients d'inductance différents ($L_a$ et $L_b$).
+  * La courbe (a) décroît moins rapidement que la courbe (b), ce qui implique des constantes de temps $\tau_a > \tau_b$ (donc $L_a > L_b$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 4 - Figure 1 (2009 SN)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RL - 2009 SN)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur idéal de tension $E = 6\text{ V}$, résistor $D$ de résistance $R = 50\ \Omega$, bobine $(b)$ d'inductance $L$ et de résistance interne $r$, interrupteur $K$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 4 - Figure 2 (2009 SN)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RL)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Intensité du courant $i$, en milliampères ($\text{mA}$). Échelle : 1 grand carreau = $20\text{ mA}$ (valeurs 0, 20, 40, 60 mA).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $10\text{ ms}$ (valeurs 0, 10, 20, 30, 40, 50, 60, 70 ms).
+  * Allure de la courbe : Croissance exponentielle.
+  * Valeurs remarquables & points clés :
+    - Valeur en régime permanent : $I_0 = 60\text{ mA} = 0,06\text{ A}$.
+    - Constante de temps $\tau$ déterminée graphiquement par la méthode de la tangente à l'origine ou par l'ordonnée $0,63 \cdot I_0 \approx 37,8\text{ mA}$, donnant $\tau \approx 10\text{ ms}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 5 - Figure 3 (2009 SN - Oscillogramme RLC)] ---
+- **Contexte de l'exercice** : Électricité (Circuit RLC - Oscillations libres amorties)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_c$, en Volts ($\text{V}$). Échelle : 1 grand carreau = $1\text{ V}$ (graduations de $-6\text{ V}$ à $+6\text{ V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $10\text{ ms}$ (graduations 0, 10, 20, 30, 40, 50, 60, 70, 80, 90 ms).
+  * Allure de la courbe : Oscillations quasi-sinusoïdales amorties.
+  * Valeurs remarquables & points clés :
+    - Valeur maximale initiale : $u_c(0) = E = 6\text{ V}$.
+    - Pseudo-période $T$ : Mesurée entre deux maxima consécutifs, par exemple du 1er pic au 2e pic, $T \approx 20\text{ ms}$ ($0,02\text{ s}$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 5 - Figure 1 et Figure 2 (2009 Rattrapage - Charge par générateur de courant)] ---
+- **Contexte de l'exercice** : Électricité (Condensateur soumis à un courant constant)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur $G$ débitant un courant d'intensité constante $I = 0,3\text{ A}$, interrupteur $K$, condensateur de bornes A et B.
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Grandeur en ordonnée : Tension $u_c$ en Volts ($\text{V}$).
+  * Grandeur en abscisse : Temps $t$ en millisecondes ($\text{ms}$).
+  * Allure de la courbe : Droite passant par l'origine, traduisant la relation $q(t) = I \cdot t \implies u_c(t) = \frac{I}{C} \cdot t$.
+
+--- [VISION pages 6-10] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 1)] ---
+- **Contexte de l'exercice** : Électricité (Charge d'un condensateur / Circuit RC)
+- **Description du dispositif ou montage** : Graphe représentant l'évolution de la tension $u_C(t)$ aux bornes du condensateur en fonction du temps.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C$ en Volt ($\text{V}$). Échelle : 1 grand carreau = 1 V (la graduation va de 0 à 3 V, avec 3 divisions principales).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en seconde ($\text{s}$). Échelle : 1 grand carreau = $0,5\text{ s}$ (les valeurs indiquées sont $0$; $0,5$; $1$; $1,5$).
+  * Allure de la courbe : Droite passant par l'origine pour $u_C < u_{C\text{ max}}$ (régime linéaire initial / zone de charge à courant constant ou approximation linéaire).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t=0$ : $u_C(0) = 0\text{ V}$.
+    - Point remarquable sur la droite : à $t = 1,5\text{ s}$, $u_C = 3\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C(t) = \frac{I}{C} \cdot t$ (pour $u_C < u_{C\text{ max}}$)
+  * Pente de la droite : $\text{Pente} = \frac{\Delta u_C}{\Delta t} = \frac{3 - 0}{1,5 - 0} = 2\text{ V}\cdot\text{s}^{-1} = \frac{I}{C}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 1)] ---
+- **Contexte de l'exercice** : Électricité (Établissement et rupture du courant dans un circuit RL)
+- **Description du dispositif ou montage** : Circuit électrique comportant :
+  * Un générateur de f.é.m. $E = 6\text{ V}$ (résistance interne négligeable).
+  * Un résistor $D_1$ de résistance $R_1 = 48\ \Omega$.
+  * Un résistor $D_2$ de résistance $R_2$.
+  * Une bobine $(b)$ d'inductance $L$ et de résistance interne $r = R_2$.
+  * Deux interrupteurs $K_1$ et $K_2$ permettant d'isoler ou de commuter les branches du circuit.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Page 1)] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un circuit RL à un échelon de tension)
+- **Description du dispositif ou montage** : Visualisation des variations de l'intensité du courant $i(t)$ au cours du temps pour deux phases distinctes.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Intensité $i$ en milliampère ($\text{mA}$). Échelle : 1 grand carreau vertical correspond à $40\text{ mA}$ (divisions intermédiaires : 0, 40, 80, 120).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en milliseconde ($\text{ms}$). Échelle : 1 grand carreau horizontal correspond à $40\text{ ms}$ (divisions : 0, 40, 80, 120).
+  * Allure de la courbe : 
+    - Courbe (a) : Croissance rapide vers une valeur maximale en régime permanent.
+    - Courbe (b) : Croissance plus lente vers une valeur maximale plus faible en régime permanent.
+  * Valeurs remarquables & points clés :
+    - Pour la courbe (a) : Régime permanent $I_{\text{max}(a)} = 120\text{ mA}$.
+    - Pour la courbe (b) : Régime permanent $I_{\text{max}(b)} = 80\text{ mA}$.
+    - À l'origine $t=0$, $i(0) = 0\text{ mA}$ pour les deux courbes.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbes (c) et (d) (Page 2)] ---
+- **Contexte de l'exercice** : Électricité (Oscillations libres amorties dans un circuit RLC)
+- **Description du dispositif ou montage** : Oscillogrammes représentant les variations de la tension $u_C(t)$ aux bornes d'un condensateur lors de sa décharge dans une bobine.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C$ en Volt ($\text{V}$). Échelle : Repère de 0 à $1\text{ V}$ indiqué.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en seconde ($\text{s}$).
+  * Allure de la courbe : 
+    - Courbe (c) : Oscillations pseudo-périodiques amorties.
+    - Courbe (d) : Oscillations pseudo-périodiques amorties avec inversion de phase ou configuration différente à l'origine.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 2 - Deuxième partie)] ---
+- **Contexte de l'exercice** : Électricité (Charge d'un condensateur par un générateur idéal de tension)
+- **Description du dispositif ou montage** : 
+  * Générateur idéal de tension de f.é.m. $E = 9\text{ V}$.
+  * Résistor de résistance $R$.
+  * Condensateur de capacité $C_0$.
+  * Interrupteur $K$.
+  * Branchement en série des dipôles avec un courant d'intensité $i$ orienté dans le sens du circuit.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 2 - Deuxième partie)] ---
+- **Contexte de l'exercice** : Électricité (Exploitation de la courbe d'intensité $i(t)$ pour un circuit RC)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Intensité $i$ en milliampère ($\text{mA}$). Échelle : 0,5 ; 1 ; 1,5 ; 2 mA.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en milliseconde ($\text{ms}$). Échelle : 10, 20, 30 ms.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t=0$ : $i(0) = 2\text{ mA}$.
+    - Tangente à l'origine $(T)$ : Droite tracée coupant l'axe des abscisses à une date caractéristique permettant de déterminer la constante de temps $\tau$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 3 - Réalisation d'une radio AM simple)] ---
+- **Contexte de l'exercice** : Ondes et Radioélectricité (Réception d'une onde AM)
+- **Description du dispositif ou montage** : Schéma synoptique de la chaîne de réception radio AM divisée en trois étages :
+  * **Étage X** : Circuit LC parallèle (antenne, bobine d'inductance $L = 5,3\text{ mH}$, condensateur ajustable de capacité $C$ variant entre $C_1 = 13,1\text{ pF}$ et $C_2 = 52,4\text{ pF}$).
+  * **Étage Y** : Détecteur d'enveloppe (diode $D$, résistor $R_0$, condensateur $C_0$).
+  * **Étage Z** : Filtre passe-haut ou bloc d'élimination de la composante continue ($C_3$, $R_3$).
+  * Sortie vers un amplificateur puis haut-parleur.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2 & 3 (Page 4 - Oscillations libres dans un circuit idéal LC)] ---
+- **Contexte de l'exercice** : Électricité (Oscillations non amorties dans un circuit idéal LC)
+- **Description du dispositif ou montage** : 
+  * Circuit LC série constitué d'un condensateur de capacité $C$ (chargé sous une tension $U$) et d'une bobine idéale d'inductance $L$ et de résistance négligeable.
+- **Analyse détaillée des graphes (Figure 2 et Figure 3)** :
+  * **Figure 2 ($u_C(t)$)** : 
+    - Ordonnée : Tension $u_C$ en Volt ($\text{V}$). Échelle : de $-4\text{ V}$ à $+4\text{ V}$.
+    - Abscisse : Temps $t$ en milliseconde ($\text{ms}$). Valeurs remarquables : $0,7\text{ ms}$, $1,4\text{ ms}$, $2,1\text{ ms}$ (met en évidence une période propre $T_0 = 0,7\text{ ms}$).
+  * **Figure 3 ($E_m(t)$)** :
+    - Ordonnée : Énergie magnétique $E_m$ en millijoule ($\text{mJ}$). Échelle : de $0$ à $0,4\text{ mJ}$ (graduations : 0,1 ; 0,2 ; 0,3 ; 0,4 mJ).
+    - Allure : Oscillations périodiques positives de l'énergie magnétique entre $0$ et une valeur maximale $E_{m(\text{max})} = 0,4\text{ mJ}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3, 4, 5 & 6 (Page 5 - Modulation d'un signal)] ---
+- **Contexte de l'exercice** : Modulation d'amplitude (Chaîne de transmission)
+- **Description du dispositif ou montage** :
+  * Circuit multiplieur $X$ possédant deux entrées $E_1$ (tension porteuse $p(t) = P_m\cos(2\pi F_p t)$) et $E_2$ (signal modulant additionné d'une composante continue $S(t) + U_0 = S_m\cos(2\pi f_s t) + U_0$).
+  * Sortie $S$ délivrant la tension modulée $u_s(t)$.
+- **Analyse détaillée des graphes (Figures 5 et 6)** :
+  * **Figure 5** : Représentation du signal modulant $S(t) + U_0$ (tension sinusoïdale superposée à un niveau continu $U_0$).
+  * **Figure 6** : Oscillogramme d'une tension modulée en amplitude $u_s(t)$ présentant une enveloppe supérieure et inférieure sinusoïdales.
+  * Valeurs remarquables : 
+    - Sensibilité verticale : $1\text{ V/div}$.
+    - Permet de déterminer graphiquement $U_{\text{max}}$ et $U_{\text{min}}$ de l'enveloppe pour calculer le taux de modulation $m = \frac{U_{\text{max}} - U_{\text{min}}}{U_{\text{max}} + U_{\text{min}}}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 5 - Minuterie)] ---
+- **Contexte de l'exercice** : Électricité / Logique et systèmes automatisés (Principe de fonctionnement d'une minuterie)
+- **Description du dispositif ou montage** : 
+  * Générateur de tension $E$.
+  * Interrupteur $K$, résistor $R$, condensateur $C$ (bornes $A, B, C, D$).
+  * Composant électronique de commande relié à une lampe $L$ pour l'extinction temporisée des escaliers.
+
+--- [VISION pages 11-15] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 1)] ---
+- **Contexte de l'exercice** : Électricité - Étude d'un circuit RC (Minuterie)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur idéal de tension de force électromotrice $E$, interrupteur $K$, conducteur ohmique de résistance $R$, condensateur de capacité $C$, bouton poussoir $P$, composant électronique de contrôle de la lampe $L$ avec une tension limite de seuil $U_S$.
+  * Branchements & oscilloscope : Visualisation de l'évolution de la tension $u_C(t)$ aux bornes du condensateur à l'aide d'une interface informatique.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 1)] ---
+- **Contexte de l'exercice** : Électricité - Charge d'un condensateur (Circuit RC)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C$ en Volt ($\text{V}$). Échelle : 1 grand carreau vertical = $5\text{ V}$ (Valeurs indiquées : 0, 5, 10, 15, 20, 25).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en seconde ($\text{s}$). Échelle : 1 grand carreau horizontal = $20\text{ s}$ (Valeurs indiquées : 0, 20, 40, 60, 80, 100, 120, 140, 160, 180).
+  * Allure de la courbe : Courbe exponentielle croissante tendant vers une valeur limite (régime permanent).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0\text{ s}$ : $u_C(0) = 0\text{ V}$.
+    - Asymptote / Valeur finale en régime permanent : $E = 26\text{ V}$ (ou $25\text{ V}$ à vérifier selon l'asymptote horizontale, l'asymptote horizontale est stabilisée à $26\text{ V}$).
+    - Tangente à l'origine ($t = 0$) : Représentée par une droite pointillée coupant l'asymptote horizontale $u_C = 26\text{ V}$ à un instant correspondant à la constante de temps $\tau$. Graphiquement, la tangente passe par $(0,0)$ et atteint l'asymptote autour de $t \approx 42\text{ s}$ (soit environ 2,1 divisions).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 2)] ---
+- **Contexte de l'exercice** : Électricité - Décharge d'un condensateur (Première phase)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C$ en Volt ($\text{V}$). Échelle : 1 grand carreau vertical = $4\text{ V}$ (Valeurs repérées : 0, 4, 8, 12).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en milliseconde ($\text{ms}$). Échelle : 1 grand carreau horizontal = $3\text{ ms}$ (Valeurs repérées : 0, 3, 6, 9, 12).
+  * Allure de la courbe : Exponentielle décroissante typique de la décharge d'un condensateur.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0\text{ ms}$ : $U_0 = u_C(0) = 12\text{ V}$ (3 divisions).
+    - À $t = \tau$, $u_C(\tau) = U_0 \cdot e^{-1} \approx 0{,}37 \times 12 = 4{,}44\text{ V}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 3)] ---
+- **Contexte de l'exercice** : Électricité - Circuit RLC série (Ajustement de la fréquence d'une note musicale)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de tension de f.é.m $E$, interrupteur à double position $K$ (positions 0, 1, 2), condensateur de capacité $C'$, conducteur ohmique de résistance $R$, bobine d'inductance $L$ ajustable et de résistance interne négligeable.
+  * Branchements & oscilloscope : Circuit RLC série alimenté après charge préalable du condensateur par basculement de l'interrupteur $K$ sur la position (2).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 3)] ---
+- **Contexte de l'exercice** : Électricité - Oscillations libres amorties dans un circuit RLC série
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_{C'}$ aux bornes du condensateur en Volt ($\text{V}$). Échelle : 1 grand carreau vertical = $3\text{ V}$ (Valeurs repérées : -6, -3, 0, 3, 6, 9).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en milliseconde ($\text{ms}$). Échelle : 1 grand carreau horizontal = $2\text{ ms}$ (Valeurs repérées : 0, 2, 4, 6, 8).
+  * Allure de la courbe : Oscillations quasi-sinusoïdales amorties.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0\text{ ms}$ : $u_{C'}(0) = 9\text{ V}$.
+    - Pseudo-période $T$ : Mesurée entre deux maxima successifs, environ $T \approx 2\text{ ms}$ (un grand carreau horizontal).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 4)] ---
+- **Contexte de l'exercice** : Électricité - Réponse d'un dipôle RL à un échelon de tension ascendant
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de f.é.m $E$, interrupteur $K$, résistor de résistance $R = 92\ \Omega$, bobine $(b)$ d'inductance $L$ et de résistance $r$.
+  * Branchements & oscilloscope : Montage en série d'un dipôle RL. Représentation des tensions $u_R$ (aux bornes du résistor) et $u_b$ (aux bornes de la bobine) en convention récepteur.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 4)] ---
+- **Contexte de l'exercice** : Électricité - Évolution de l'intensité du courant $i(t)$ dans un dipôle RL
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Intensité du courant $i$ en milliampère ($\text{mA}$). Échelle : 1 grand carreau vertical = $40\text{ mA}$ (Valeurs : 0, 40, 80, 120).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en milliseconde ($\text{ms}$). Échelle : 1 grand carreau horizontal = $1\text{ ms}$ (Valeurs : 0, 1, 2, 3, 4, 5).
+  * Allure de la courbe : Croissance exponentielle tendant vers une asymptote horizontale.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0\text{ ms}$ : $i(0) = 0\text{ mA}$.
+    - Régime permanent (asymptote) : $I_0 \approx 130\text{ mA}$ (ou valeur limite lue graphiquement).
+    - Tangente à l'origine : Son intersection avec l'asymptote horizontale permet de déterminer directement la constante de temps $\tau$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 5)] ---
+- **Contexte de l'exercice** : Électricité - Circuit RLC libre (Étude énergétique)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Condensateur de capacité $C$ initialement chargé, branché aux bornes d'une bobine $(b)$ d'inductance $L$ et de résistance $r$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Page 5)] ---
+- **Contexte de l'exercice** : Électricité - Variations des énergies électrostatique et magnétique dans un circuit RLC libre
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Énergies $E_L$ et $E_C$ en milliJoule ($\text{mJ}$). Échelle : 1 grand carreau vertical = $5\text{ mJ}$ (Valeurs : 0, 5, 10, 15).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en milliseconde ($\text{ms}$). Échelle : 1 grand carreau horizontal = $2\text{ ms}$ (Valeurs : 0, 2, 4, 6, 8, 10).
+  * Allure de la courbe : Courbes oscillantes amorties représentant les transferts énergétiques entre le condensateur et la bobine.
+  * Valeurs remarquables & points clés :
+    - Courbe (a) : Démarre à la valeur maximale $E_C(0) \approx 15\text{ mJ}$ à $t = 0\text{ ms}$ (énergie emmagasinée initialement dans le condensateur).
+    - Courbe (b) : Démarre à $0\text{ mJ}$ à $t = 0\text{ ms}$ (énergie dans la bobine initialement nulle), correspondant à l'énergie magnétique $E_L$.
+
+--- [VISION pages 16-20] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 1)] ---
+- **Contexte de l'exercice** : Électricité (Première partie : Étude du circuit LC idél)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de f.é.m $E = 12\text{ V}$ de résistance négligeable, condensateur de capacité $C = 4,7\cdot 10^{-3}\text{ F}$, résistor de résistance $R = 200\ \Omega$, bobine d'inductance $L$ et de résistance négligeable, interrupteur $K$ à double position (position 1 vers le générateur pour charger le condensateur, position 2 vers le circuit LC).
+  * Branchements & oscilloscope : Circuit série formé du générateur et du condensateur en position 1 ; circuit oscillant LC (condensateur + bobine) en position 2.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable pour cette figure (schéma de montage).
+- **Formules et équations exploitables déduites de la figure** :
+  * $E = 12\text{ V}$
+  * $C = 4,7\cdot 10^{-3}\text{ F}$
+  * $R = 200\ \Omega$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 1)] ---
+- **Contexte de l'exercice** : Électricité (Étude du circuit LC - Variations de l'énergie électrique)
+- **Description du dispositif ou montage** : Graphe des variations de l'énergie électrique $E_e$ emmagasinée dans le condensateur en fonction du temps.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Énergie électrique $E_e$ (en unités portées sur le graphe, avec indication de $E_e$ en haut).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ (en s).
+  * Échelle de l'axe horizontal : 4 divisions principales ou carreaux représentent $0,1\text{ s}$ (vérification : de 0 à 0,4 comporte 4 grands intervalles marqués 0,1 ; 0,2 ; 0,3 ; 0,4). Chaque division verticale / horizontale est mesurable par grille quadrillée.
+  * Allure de la courbe : Oscillations quasi-sinusoïdales périodiques non amorties (circuit idéal LC).
+  * Valeurs remarquables & points clés :
+    - À $t = 0\text{ s}$, $E_e$ est maximale (condensateur initialement chargé au maximum).
+    - Entre $t = 0\text{ s}$ et $t = 0,4\text{ s}$, on compte plusieurs motifs élémentaires (périodes $T$ de l'énergie).
+    - Sur l'intervalle de 0 à $0,4\text{ s}$, on observe 4 pics principaux, soit 4 périodes $T$ de l'énergie (donc $4T = 0,4\text{ s} \implies T = 0,1\text{ s}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_e(t) = \frac{1}{2}\frac{q(t)^2}{C} = \frac{1}{2} C u_c(t)^2$
+  * Période de l'énergie : $T = \frac{T_0}{2}$ (donné dans l'énoncé) $\implies T_0 = 2T$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 2)] ---
+- **Contexte de l'exercice** : Électricité (Deuxième partie : Réception d'une onde modulée en amplitude et démodulation)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Dispositif divisé en trois parties principales :
+    - **Partie 1 (Circuit d'accord)** : Antenne $E$, bobine d'inductance ajustable $L_1$ et condensateur de capacité $C_1 = 4,7\cdot 10^{-10}\text{ F}$ en parallèle reliés à la masse $M$.
+    - **Partie 2 (Détection d'enveloppe)** : Diode $D$, résistor $R_2$ et condensateur $C_2$ en parallèle.
+    - **Partie 3 (Élimination de la composante continue)** : Condensateur $C_3$ et résistor $R_3$.
+  * Branchements & oscilloscope : Nœuds repérés par $E$, $F$, $G$, $H$ permettant de visualiser les différentes tensions $u_{EM}$, $u_{GM}$, $u_{HM}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma de principe).
+- **Formules et équations exploitables déduites de la figure** :
+  * $C_1 = 4,7\cdot 10^{-10}\text{ F}$
+  * Fréquence de résonance / de l'onde : $f_0 = \frac{1}{2\pi \sqrt{L_1 C_1}} = f$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbes (a), (b) et (c) (Page 2)] ---
+- **Contexte de l'exercice** : Électricité (Réception d'onde - Oscillogrammes des tensions)
+- **Description du dispositif ou montage** : Visualisation à l'oscilloscope des tensions $u_{EM}$ (signal modulé capté), $u_{GM}$ (tension redressée après la diode) et $u_{HM}$ (tension démodulée après élimination de la composante continue).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * **Courbe (a)** : Signal modulé en amplitude après élimination de la composante continue (tension centrée avec une composante alternative sinusoïdale modulant l'enveloppe, correspondant au signal modulant $s(t)$ ou $u_{HM}$).
+  * **Courbe (b)** : Signal modulé en amplitude haute fréquence modulé par la basse fréquence (porteuse modulée en amplitude, correspondant à $u_{EM}$).
+  * **Courbe (c)** : Signal redressé ou enveloppe supérieure détectée par la diode et le filtre RC (correspondant à $u_{GM}$, tension possédant une composante continue).
+- **Formules et équations exploitables déduites de la figure** :
+  * Identification directe basée sur les caractéristiques d'un récepteur AM (porteuse HF modulée (b), signal redressé (c), signal audio démodulé centré sur zéro (a)).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 3)] ---
+- **Contexte de l'exercice** : Électricité (2013 SN - Étude d'un circuit RC soumis à un échelon de tension)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de f.é.m. $E$ et de résistance négligeable, interrupteur $K$ à double position (position 1 pour charger, position 2 pour décharger), condensateur de capacité $C$, conducteur ohmique de résistance $R = 10^6\ \Omega$.
+  * Branchements & oscilloscope : Circuit de décharge du condensateur dans le résistor $R$ (position 2).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable pour cette figure (schéma).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 3)] ---
+- **Contexte de l'exercice** : Électricité (Décharge d'un condensateur - Variation de $u_C$)
+- **Description du dispositif ou montage** : Graphe de la tension aux bornes du condensateur $u_C(t)$ en fonction du temps au cours de la décharge.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C$ en Volts ($\text{V}$). Échelle : valeur maximale $E = 2,5\text{ V}$ (repérée par le trait horizontal supérieur à $2,5$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $1\text{ ms}$.
+  * Allure de la courbe : Décroissance exponentielle.
+  * Valeurs remarquables & points clés :
+    - À $t = 0\text{ ms}$, $u_C(0) = E = 2,5\text{ V}$.
+    - À $t = \tau$, $u_C(\tau) = \frac{E}{e} \approx 0,37 \times 2,5 \approx 0,92\text{ V}$. Par lecture graphique, on détermine la constante de temps $\tau$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C(t) = E \cdot e^{-\frac{t}{\tau}}$ avec $\tau = R \cdot C$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 & Figure 4 (Page 3)] ---
+- **Contexte de l'exercice** : Électricité (2013 SN - Étude des oscillations libres dans un circuit RLC série)
+- **Description du dispositif ou montage (Figure 3)** :
+  * Composants & notations : Générateur $E$, interrupteur $K$ (position 1 pour charger, position 2 pour osciller), condensateur $C$, bobine (b) de coefficient d'inductance $L$ et de résistance interne $r$.
+- **Analyse détaillée du graphe (Figure 4 : Variations de la charge $q(t)$)** :
+  * Grandeur en ordonnée : Charge $q$ en Coulombs ($\text{C}$), repérée par l'axe avec la valeur $10^{-9}\text{ C}$ pour une division majeure.
+  * Grandeur en abscisse : Temps $t$ en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $0,1\text{ ms}$.
+  * Allure de la courbe : Oscillations électriques pseudo-périodiques amorties.
+  * Valeurs remarquables & points clés :
+    - Détermination de la pseudo-période $T$ : la distance entre deux crêtes consécutives correspond à plusieurs divisions (par exemple, 4 divisions pour 1 période complète ou lecture directe sur plusieurs motifs). Sur le graphe, une période $T$ occupe 4 divisions horizontales soit $T = 0,4\text{ ms}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $T \approx T_0 = 2\pi \sqrt{L \cdot C}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Page 4)] ---
+- **Contexte de l'exercice** : Électricité (2013 SN - Réception d'un signal modulé en amplitude)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Schéma complet du récepteur d'onde AM composé de trois parties :
+    - **Partie 1** : Circuit d'accord parallèle avec bobine d'inductance $L_1 = 1,1\text{ mH}$ et condensateur $C$.
+    - **Amplification / Partie intermédiaires** : Amplification et redressement (diode $D$).
+    - **Partie 2** : Détecteur d'enveloppe (condensateur $C_2 = 4,7\text{ nF}$ et résistor $R_2$).
+    - **Partie 3** : Filtre passe-haut (condensateur $C_3$ et résistor $R_3$) relié à un amplificateur puis haut-parleur.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma de circuit).
+- **Formules et équations exploitables déduites de la figure** :
+  * Condition de bonne détection : $T_S \gg \tau = R_2 \cdot C_2 \ge T_0$ (où $T_S = \frac{1}{f_S}$ est la période du signal modulant).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Page 4 - 2013 SR)] ---
+- **Contexte de l'exercice** : Électricité (2013 SR - Établissement du courant dans un circuit RL et détermination de $L$ et $r$)
+- **Description du dispositif ou montage (Figure 1)** :
+  * Composants & notations : Générateur de f.é.m. $E = 12\text{ V}$, interrupteur $K$, résistor de résistance $R = 42\ \Omega$, bobine de résistance interne $r$ et d'inductance $L$ branchés en série.
+  * Branchements : Visualisation de la tension $u_R$ aux bornes du résistor $R$ (entre les points $A$ et $B$).
+- **Analyse détaillée du graphe (Figure 2 : Évolution de $u_R(t)$)** :
+  * Grandeur en ordonnée : Tension $u_R$ en Volts ($\text{V}$). Échelle : divisions principales repérées par 2, 6, 10 V.
+  * Grandeur en abscisse : Temps $t$ en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $5\text{ ms}$ (divisions marquées : 0, 5, 15, 25).
+  * Allure de la courbe : Croissance exponentielle tendant vers une asymptote horizontale (régime permanent).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0\text{ ms}$ : $u_R(0) = 0\text{ V}$.
+    - Valeur finale en régime permanent : $u_R(\infty) = \frac{R}{R + r} \cdot E$. D'après le graphe, $u_R(\infty) = 10\text{ V}$.
+    - Tangente à l'origine permettant de déterminer la constante de temps $\tau = \frac{L}{R+r}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_R(t) = \frac{R \cdot E}{R+r} \left(1 - e^{-\frac{t}{\tau}}\right)$ avec $\tau = \frac{L}{R+r}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 & Figure 4 (Page 5)] ---
+- **Contexte de l'exercice** : Électricité (2013 SR - Deuxième expérience : Oscillations amorties dans un circuit RLC série)
+- **Description du dispositif ou montage (Figure 3)** :
+  * Composants & notations : Condensateur initialement chargé de capacité $C = 0,2\ \mu\text{F}$, résistor de résistance $R' = 200\ \Omega$, bobine $(L, r)$ montée en série. Mesure de la tension $u_C(t)$ aux bornes du condensateur.
+- **Analyse détaillée du graphe (Figure 4 : Variations de $u_C(t)$)** :
+  * Grandeur en ordonnée : Tension $u_C$ en Volts ($\text{V}$). Échelle : 0, 1 V repérés.
+  * Grandeur en abscisse : Temps $t$ en millisecondes ($\text{ms}$). Échelle : Indication particulière sur l'axe des abscisses avec une division repérée $\frac{\pi}{5}\text{ ms}$ ou similaire.
+  * Allure de la courbe : Oscillations quasi-sinusoïdales amorties (pseudo-périodiques).
+  * Valeurs remarquables & points clés :
+    - Mesure de la pseudo-période $T$ par la distance entre deux maxima consécutifs.
+- **Formules et équations exploitables déduites de la figure** :
+  * $T \approx T_0 = 2\pi \sqrt{L \cdot C}$
+  * Équation différentielle : $u_C + (R'+r)C \frac{du_C}{dt} + LC \frac{d^2u_C}{dt^2} = 0$
+
+--- [VISION pages 21-25] ---
+Voici l'analyse complète, rigoureuse et exhaustive de l'ensemble des figures, montages électriques et graphes expérimentaux présents dans ces sujets d'examen national (2014 SN, 2014 SR et 2015 SN).
+
+---
+
+# ─── ÉLECTRICITÉ : SESSION NORMALE 2014 (2014 SN) ───
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (2014 SN)] ---
+- **Contexte de l'exercice** : Électricité – Reponse d'un dipôle RL à un échelon de tension (Établissement du courant).
+- **Description du dispositif ou montage** :
+  * Courbe expérimentale de l'évolution temporelle de l'intensité du courant $i(t)$ traversant le circuit RL.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Intensité du courant $i(t)$ exprimée en milliampères ($\text{mA}$).
+    * Échelle : $1\text{ grande division} = 10\text{ mA}$ (soit $1\text{ carreau} = 5\text{ mA}$).
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ exprimé en millisecondes ($\text{ms}$).
+    * Échelle : $1\text{ grande division} = 2\text{ ms}$ (soit $1\text{ carreau} = 1\text{ ms}$).
+  * **Allure de la courbe** : Exponentielle croissante modélisant le régime transitoire suivi du régime permanent.
+  * **Valeurs remarquables & points clés** :
+    - **Valeur initiale à $t=0$** : $i(0) = 0\text{ mA}$ (continuité de l'intensité dans une bobine).
+    - **Régime permanent (Asymptote horizontale)** : $I_p = I_{max} = 30\text{ mA} = 30 \times 10^{-3}\text{ A} = 3 \times 10^{-2}\text{ A}$.
+    - **Tangente à l'origine ($t=0$)** : Tracée sur la figure. Elle coupe l'asymptote horizontale $i = 30\text{ mA}$ à l'abscisse $t = 2\text{ ms}$.
+    - **Constante de temps $\tau$** : 
+      * Par la méthode de la tangente à l'origine : $\tau = 2\text{ ms} = 2 \times 10^{-3}\text{ s}$.
+      * Par calcul à $t=\tau$ : $i(\tau) = 0,63 \times I_{max} = 0,63 \times 30\text{ mA} = 18,9\text{ mA} \approx 19\text{ mA}$, ce qui correspond bien graphiquement à $t = 2\text{ ms}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $i(t) = \frac{E}{R} \cdot (1 - e^{-t/\tau})$ avec $I_{max} = \frac{E}{R} = 30\text{ mA}$.
+  * $\tau = \frac{L}{R} \implies L = \tau \cdot R = 2 \times 10^{-3}\text{ s} \times 200\,\Omega = 0,4\text{ H}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (2014 SN)] ---
+- **Contexte de l'exercice** : Électricité – Entretien des oscillations dans un circuit RLC grâce à un générateur de maintenance $u_G = k \cdot i(t)$.
+- **Description du dispositif ou montage** :
+  * **Position 1 du commutateur K** : Charge complète du condensateur sous la tension $E$ d'un générateur idéal.
+  * **Position 2 du commutateur K** : Circuit oscillant fermé comportant en série :
+    * Le condensateur de capacité $C$ (tension $u_C(t)$ fléchée en convention récepteur, opposée au courant $i$).
+    * La bobine $(b)$ d'inductance $L$ et de résistance $r$.
+    * Le conducteur ohmique de résistance $R'$.
+    * Le générateur d'entretien $G$ délivrant une tension $u_G(t) = k \cdot i(t)$ ajustée.
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi des mailles en position 2 : $u_C(t) + u_b(t) + u_{R'}(t) - u_G(t) = 0$.
+  * $u_C(t) + L\frac{di}{dt} + (r + R')i - k\cdot i = 0 \implies L\frac{d^2 u_C}{dt^2} + (r + R' - k)\frac{du_C}{dt} + \frac{1}{C}u_C = 0$.
+  * Pour $k = r + R'$ (ou $k=r$ si $R'$ est intégré/négligé selon le texte), l'amortissement est compensé (oscillations sinusoïdales maintenues).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (2014 SN)] ---
+- **Contexte de l'exercice** : Oscillations électriques non amorties (régime sinusoïdal obtenu pour $k = r$).
+- **Description du dispositif ou montage** :
+  * Graphique représentant la variation de la tension $u_C(t)$ aux bornes du condensateur en fonction du temps.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Tension $u_C(t)$ en Volts ($\text{V}$).
+    * Échelle : Origin zéro au centre. $1\text{ division (carreau)} = 1\text{ V}$ (repère marqué $2\text{ V}$ à 2 carreaux).
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    * Échelle : $1\text{ division (carreau)} = 1\text{ ms}$ (repère marqué $2\text{ ms}$ à 2 carreaux).
+  * **Allure de la courbe** : Sinusoïdale d'amplitude constante (Régime périodique non amorti).
+  * **Valeurs remarquables & points clés** :
+    - **Amplitude maximale $U_m$** : $U_m = U_0 = 4\text{ V}$ (4 carreaux au-dessus de l'axe central).
+    - **Valeur initiale à $t=0$** : $u_C(0) = U_0 = 4\text{ V}$ (condensateur initialement chargé).
+    - **Période propre $T_0$** : Durée d'un cycle complet (entre deux maxima successifs).
+      * $t_0 = 0\text{ ms} \to u_C = 4\text{ V}$.
+      * Premier maximum suivant à $t = 4\text{ ms}$.
+      * Donc la période propre est **$T_0 = 4\text{ ms} = 4 \times 10^{-3}\text{ s}$**.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C(t) = U_m \cdot \cos\left(\frac{2\pi}{T_0} t\right) = 4 \cdot \cos\left(\frac{2\pi}{4 \times 10^{-3}} t\right)$.
+  * $T_0 = 2\pi \sqrt{L \cdot C} \implies C = \frac{T_0^2}{4\pi^2 L}$.
+  * Calcul de l'humidité $x$ via $C = 0,5 \cdot x - 20$.
+
+---
+
+# ─── ÉLECTRICITÉ : SESSION DE RATTRAPAGE 2014 (2014 SR) ───
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (2014 SR - Partie 1)] ---
+- **Contexte de l'exercice** : Charge d'un condensateur par un générateur idéal de courant d'intensité constante $I_0 = 72\,\mu\text{A}$.
+- **Description du dispositif ou montage** :
+  * Générateur de courant constant $I_0$ branché en parallèle avec un condensateur de capacité $C$ et un interrupteur $K$.
+  * Connexion de la masse (référence des potentiels $0\text{ V}$) au bas du dipôle.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (2014 SR - Partie 1)] ---
+- **Contexte de l'exercice** : Caractéristique de charge du condensateur à courant constant.
+- **Description du dispositif ou montage** :
+  * Graphe de la tension $u_C(t)$ en fonction du temps $t$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Tension $u_C$ en Volts ($\text{V}$).
+    * Échelle : $1\text{ carreau} = 1\text{ V}$ (Graduations : 0, 1, 2, 3, 4 V).
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    * Échelle : $1\text{ carreau} = 5\text{ ms}$ (Graduations indiquées : 0, 10, 20, 30, 40, 50 ms).
+  * **Allure de la courbe** : Droite linéaire passant par l'origine.
+  * **Valeurs remarquables & points clés** :
+    - Point $(t = 0\text{ ms}, u_C = 0\text{ V})$.
+    - Point remarquable parfaitement lisible : pour $t = 50\text{ ms} = 50 \times 10^{-3}\text{ s}$, la tension atteint $u_C = 3,0\text{ V}$.
+    - Pente (coefficient directeur) : $K = \frac{\Delta u_C}{\Delta t} = \frac{3,0 - 0}{50 \times 10^{-3} - 0} = 60\text{ V/s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $q(t) = I_0 \cdot t = C \cdot u_C(t) \implies u_C(t) = \frac{I_0}{C} \cdot t$.
+  * $\frac{I_0}{C} = 60\text{ V/s} \implies C = \frac{72 \times 10^{-6}\text{ A}}{60\text{ V/s}} = 1,2 \times 10^{-6}\text{ F} = 1,2\,\mu\text{F}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (2014 SR - Partie 2)] ---
+- **Contexte de l'exercice** : Réponse d'un dipôle RC à un échelon de tension ascendant.
+- **Description du dispositif ou montage** :
+  * Circuit série comprenant : un générateur idéal de tension continue de f.é.m. $E$, un interrupteur $K$, un résistor de résistance $R = 1\text{ k}\Omega$, et le condensateur de capacité $C$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (2014 SR - Partie 2)] ---
+- **Contexte de l'exercice** : Évolution de $u_C(t)$ lors de la charge sous tension constante $E$.
+- **Description du dispositif ou montage** :
+  * Oscillogramme/Courbe d'acquisition de la tension $u_C(t)$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Tension $u_C(t)$ en Volts ($\text{V}$).
+    * Échelle : $1\text{ carreau} = 1\text{ V}$ (Grid fin : 5 divisions par Volt $\to 1\text{ petite div} = 0,2\text{ V}$).
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    * Échelle : $1\text{ carreau} = 1\text{ ms}$ (Grid fin : 5 divisions par ms $\to 1\text{ petite div} = 0,2\text{ ms}$).
+  * **Allure de la courbe** : Exponentielle croissante convergeant vers une asymptote horizontale.
+  * **Valeurs remarquables & points clés** :
+    - **Asymptote horizontale (f.é.m. $E$)** : $E = 6,0\text{ V}$.
+    - **Valeur à $t = \tau$** : $u_C(\tau) = 0,63 \cdot E = 0,63 \times 6,0\text{ V} = 3,78\text{ V} \approx 3,8\text{ V}$.
+    - **Lecture graphique de $\tau$** : L'ordonnée $u_C = 3,8\text{ V}$ (à 1 petite division en dessous de $4\text{ V}$) croise la courbe exactement à l'abscisse **$t = \tau = 1,2\text{ ms} = 1,2 \times 10^{-3}\text{ s}$**.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C(t) = E \cdot (1 - e^{-t/\tau})$ avec $A = E = 6\text{ V}$ et $B = -E = -6\text{ V}$.
+  * $\tau = R \cdot C \implies C = \frac{\tau}{R} = \frac{1,2 \times 10^{-3}}{10^3} = 1,2 \times 10^{-6}\text{ F} = 1,2\,\mu\text{F}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (2014 SR - Partie 3)] ---
+- **Contexte de l'exercice** : Récepteur radio AM – Détection de crête et élimination de la composante continue.
+- **Description du dispositif ou montage** :
+  * **Bloc A (Circuit de sélection / Accord LC)** : Antenne réceptrice, bobine $L_1$ et condensateur variable $C_1$ en parallèle pour capter l'onde de fréquence portante $F_p$.
+  * **Bloc B (Détecteur d'enveloppe / Détecteur de crêtes)** : Diode idéale $D$ associée au réseau parallèle résistor $R$ et condensateur $C$.
+  * **Bloc C (Filtre passe-haut / Décrêtage continu)** : Condensateur de liaison $C_2$ et résistor $R_2$ éliminant la tension continue pour ne laisser passer que le signal modulant (sonore) vers l'amplificateur/haut-parleur.
+- **Formules et équations exploitables déduites du signal d'entrée** :
+  * $u(t) = 0,1 \cdot [0,5\cos(10^3\pi t) + 0,7] \cdot \cos(2\cdot 10^4 \pi t)$.
+  * Fréquence portante : $2\pi F_p = 2\cdot 10^4 \pi \implies F_p = 10^4\text{ Hz} = 10\text{ kHz}$.
+  * Fréquence modulante : $2\pi f_s = 10^3 \pi \implies f_s = 500\text{ Hz}$.
+  * Taux de modulation : $m = \frac{A_m}{A_0} = \frac{0,5}{0,7} \approx 0,71 < 1$ (Bonne modulation).
+  * Condition de bonne détection de crête : $T_p \ll \tau = R C < T_s \implies 10^{-4}\text{ s} \ll 1,2 \times 10^{-3}\text{ s} < 2 \times 10^{-3}\text{ s}$ (Condition bien vérifiée).
+
+---
+
+# ─── ÉLECTRICITÉ : SESSION NORMALE 2015 (2015 SN) ───
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (2015 SN - Première partie)] ---
+- **Contexte de l'exercice** : Capteur de température électronique à thermistance (Circuit RC sous échelon de tension).
+- **Description du dispositif ou montage** :
+  * Générateur idéal de tension $E = 6\text{ V}$.
+  * Interrupteur $K$.
+  * Condensateur de capacité fixe $C = 1,5\,\mu\text{F}$.
+  * Sonde thermique : Thermistance de résistance variable $R(\theta)$ immergée dans un milieu à température $\theta$.
+  * Interface informatique connectée aux bornes du condensateur pour enregistrer $u_C(t)$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (2015 SN - Première partie)] ---
+- **Contexte de l'exercice** : Réponse du dipôle RC pour différentes températures du milieu ($\theta = 175^\circ\text{C}, 185^\circ\text{C}, 205^\circ\text{C}$).
+- **Description du dispositif ou montage** :
+  * Superposition des courbes de charge $u_C(t)$ pour 3 températures différentes.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Tension $u_C(t)$ en Volts ($\text{V}$).
+    * Échelle : Repères principaux à 0, 2, 4, 6 V. 5 petites divisions par $2\text{ V} \to 1\text{ petite div} = 0,4\text{ V}$.
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    * Échelle : Graduations à 0, 1, 2, 3, 4, 5 ms. 5 petites divisions par $\text{ms} \to 1\text{ petite div} = 0,2\text{ ms}$.
+  * **Allure des courbes** : Exponentielles croissantes convergeant toutes vers la même asymptote $E = 6\text{ V}$. Plus la température $\theta$ augmente, plus la charge est rapide (pente plus forte).
+  * **Valeurs remarquables & points clés pour $\theta_1 = 205^\circ\text{C}$** :
+    - Asymptote : $E = 6\text{ V}$.
+    - Ordonnée remarquable : $u_C(\tau_1) = 0,63 \times 6\text{ V} = 3,78\text{ V} \approx 3,8\text{ V}$.
+    - **Lecture de $\tau_1$ à $\theta_1 = 205^\circ\text{C}$** : La courbe $\theta = 205^\circ\text{C}$ atteint $3,8\text{ V}$ à l'abscisse **$t = \tau_1 = 0,45\text{ ms} = 4,5 \times 10^{-4}\text{ s}$**.
+    - **Conclusion sur l'effet de la température** : Une élévation de température diminue la résistance $R$ de la thermistance, réduisant ainsi la constante de temps $\tau$ et la durée de charge du condensateur.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (2015 SN - Première partie)] ---
+- **Contexte de l'exercice** : Étalonnage du capteur de température $R = f(\theta)$.
+- **Description du dispositif ou montage** :
+  * Courbe d'étalonnage représentant la variation de la résistance $R$ de la thermistance en fonction de la température $\theta$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Résistance $R$ de la thermistance en kilo-ohms ($\text{k}\Omega$).
+    * Échelle : Graduations principales de $0,2\text{ k}\Omega$ en $0,2\text{ k}\Omega$ (0, 0,2, 0,4, 0,6, 0,8, 1,0 $\text{k}\Omega$).
+  * **Grandeur en abscisse (Axe horizontal X)** : Température $\theta$ en degrés Celsius ($^\circ\text{C}$).
+    * Échelle : Graduations tous les $10^\circ\text{C}$ (170, 180, 190, 200, 210, 220 $^\circ\text{C}$).
+  * **Allure de la courbe** : Décroissante non linéaire (caractéristique classique d'une thermistance CTN : la résistance diminue lorsque la température augmente).
+  * **Valeurs remarquables & Détermination de la température $\theta_2$ du four** :
+    - **Donnée** : La mesure donne $\tau_2 = 0,45\text{ ms} = 0,45 \times 10^{-3}\text{ s}$.
+    - **Calcul de la résistance correspondant à $\tau_2$** : 
+      $$R_2 = \frac{\tau_2}{C} = \frac{0,45 \times 10^{-3}\text{ s}}{1,5 \times 10^{-6}\text{ F}} = 300\,\Omega = 0,30\text{ k}\Omega$$
+    - **Lecture graphique sur la Figure 3** :
+      * Sur l'axe vertical, repérer $R = 0,30\text{ k}\Omega$ (exactement au milieu entre $0,2$ et $0,4\text{ k}\Omega$).
+      * Projeter horizontalement sur la courbe, puis verticalement sur l'axe des températures.
+      * L'intersection donne directement la température du four : **$\theta_2 = 205^\circ\text{C}$**.
+
+--- [VISION pages 26-30] ---
+Voici le décodage exhaustif et rigoureux de l'ensemble des figures, montages et graphes présents dans le document officiel du Baccalauréat Marocain.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Page 1)] ---
+- **Contexte de l'exercice** : Électricité – Modulation d'amplitude (Circuit multiplieur AD633).
+- **Description du dispositif ou montage** :
+  * **Composants & entrées/sorties** :
+    - Entrée $E_1$ : Soumise au signal modulant avec composante continue $u_1(t) = U_0 + U_{1m} \cos(2\pi f t)$.
+    - Entrée $E_2$ : Soumise à l'onde porteuse $u_2(t) = U_{2m} \cos(2\pi F t)$ (haute fréquence $F \gg f$).
+    - Composant central : Circuit intégré multiplieur (symbole carré contenant une croix $\mathbf{X}$).
+    - Sortie $S$ : Délivre la tension modulée $u_S(t) = k \cdot u_1(t) \cdot u_2(t)$ mesurée par rapport à la masse.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Page 1)] ---
+- **Contexte de l'exercice** : Électricité – Oscillogramme d'une tension modulée en amplitude $u_S(t)$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Ordonnée (Axe vertical Y)** : Tension de sortie $u_S(t)$ en Volts. 
+    - Sensibilité verticale : $1\text{ V/div}$.
+    - Valeur minimale de l'enveloppe : $U_{\min} = 1\text{ div} = 1\text{ V}$.
+    - Valeur maximale de l'enveloppe : $U_{\max} = 3\text{ div} = 3\text{ V}$.
+    - Amplitude crête-à-crête de l'enveloppe : $2 S_m = U_{\max} - U_{\min} = 3 - 1 = 2\text{ V}$.
+  * **Abscisse (Axe horizontal X)** : Temps $t$ en millisecondes.
+    - Sensibilité horizontale : $0,5\text{ ms/div}$.
+  * **Allure de la courbe** : Signal sinusoïdal haute fréquence (porteuse) empaqueté dans une enveloppe sinusoïdale basse fréquence (signal modulant).
+  * **Valeurs remarquables déduites** :
+    - **Période du signal modulant ($T$ ou $T_m$)** : Une alternance complète de l'enveloppe occupe $4\text{ divisions}$ horizontales.
+      $$\implies T = 4 \times 0,5\text{ ms} = 2,0\text{ ms} = 2,0 \times 10^{-3}\text{ s}$$
+      $$\implies f = \frac{1}{T} = \frac{1}{2,0 \times 10^{-3}} = 500\text{ Hz}$$
+    - **Période de la porteuse ($T_p$ ou $T_F$)** : 20 oscillations haute fréquence occupent une période enveloppe $T = 2\text{ ms}$, soit $T_p = 0,1\text{ ms} \implies F = 10\text{ kHz}$.
+    - **Taux de modulation ($m$)** :
+      $$m = \frac{U_{\max} - U_{\min}}{U_{\max} + U_{\min}} = \frac{3 - 1}{3 + 1} = \frac{2}{4} = 0,5$$
+- **Formules et équations exploitables** :
+  * $u_S(t) = A [1 + m \cos(2\pi f t)] \cos(2\pi F t)$ avec $A = k \cdot U_0 \cdot U_{2m}$ et $m = \frac{U_{1m}}{U_0}$.
+  * Comme $m = 0,5 < 1$ et $F \gg f$, la modulation est de bonne qualité.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 2)] ---
+- **Contexte de l'exercice** : Électricité – Dipôle RL (Réponse à un échelon de tension ascendant, 2015 SR).
+- **Description du dispositif ou montage** :
+  * **Composants** :
+    - Générateur idéal de tension de f.é.m. $E$ branché entre les bornes $P$ et $N$.
+    - Interrupteur $K$.
+    - Bobine d'inductance $L$ et de résistance interne $r$.
+    - Résistor de résistance $R = 90\ \Omega$.
+  * **Orientation du courant** : Le courant $i(t)$ sort de la borne positive $P$, traverse l'interrupteur $K$, la bobine, puis le résistor $R$ vers la borne $N$.
+  * **Conventions d'affichage** : La tension aux bornes du résistor $u_R(t)$ s'oriente en convention récepteur par une flèche opposée au sens de $i(t)$ (flèche pointant vers le bas aux bornes de $R$).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 2)] ---
+- **Contexte de l'exercice** : Électricité – Évolution temporelle des tensions $u_{PN}(t)$ et $u_R(t)$ dans un dipôle RL.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Ordonnée (Axe Y)** : Tensions $u_{PN}$ et $u_R$ en Volts ($\text{V}$). 
+    - Échelle : $1\text{ grande division} = 1\text{ V}$ (repères explicites à $1\text{ V}$ et $5\text{ V}$).
+  * **Abscisse (Axe X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle : $1\text{ grande division} = 2\text{ ms}$ (repères explicites à $0$, $2\text{ ms}$, et $10\text{ ms}$).
+  * **Allure des courbes** :
+    - Droite horizontale constante : Tension aux bornes du générateur $u_{PN}(t) = E = 10\text{ V}$.
+    - Exponentielle croissante : Tension aux bornes du résistor $u_R(t)$, partant de $0\text{ V}$ à $t=0$ et tendant vers un régime permanent asymptote.
+  * **Valeurs remarquables & points clés** :
+    - **Force électromotrice $E$** : Lue directement sur l'asymptote supérieure constante $\implies E = 10\text{ V}$.
+    - **Tension maximale en régime permanent $u_{R,\max}$** : L'asymptote de $u_R(t)$ se stabilise à $9\text{ V}$.
+    - **Constante de temps $\tau$** : La tangente à l'origine (tracée) coupe l'asymptote $u_{R,\max} = 9\text{ V}$ exactement à l'abscisse $t = 2\text{ ms} \implies \tau = 2\text{ ms} = 2 \times 10^{-3}\text{ s}$.
+- **Formules et équations exploitables déduites** :
+  * $u_{R,\max} = \frac{R}{R+r} E \implies 9 = \frac{90}{90+r} \times 10 \implies r = 10\ \Omega$.
+  * $\tau = \frac{L}{R+r} \implies L = \tau \cdot (R+r) = 2 \times 10^{-3} \times (90 + 10) = 0,2\text{ H}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 3 - Haut)] ---
+- **Contexte de l'exercice** : Électricité – Oscillations libres amorties dans un circuit RLC série (2015 SR).
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Ordonnée (Axe Y)** : Tension aux bornes du condensateur $u_C(t)$ en Volts ($\text{V}$).
+    - Échelle : $1\text{ carreau} = 1\text{ V}$ (graduations affichées : $-6, -3, 0, 3, 6, 9\text{ V}$).
+  * **Abscisse (Axe X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    - Graduations principales : $0, 9, 18, 36\text{ ms}$.
+  * **Allure de la courbe** : Oscillations pseudo-périodiques sinusoïdales amorties (régime pseudo-périodique).
+  * **Valeurs remarquables & points clés** :
+    - **Tension initiale à $t=0$** : $u_C(0) = 9\text{ V}$ (condensateur initialement chargé sous $E = 9\text{ V}$).
+    - **Pseudo-période $T$** : Intervalle de temps entre deux maxima consécutifs.
+      - 1er sommet : $t = 0\text{ ms}$ ($u_C = 9\text{ V}$)
+      - 2ème sommet : $t = 18\text{ ms}$ ($u_C = 6\text{ V}$)
+      $$\implies T = 18\text{ ms} = 1,8 \times 10^{-2}\text{ s}$$
+    - **État à $t = 36\text{ ms}$ ($t = 2T$)** : 3ème sommet où la tension mesurée est $u_C(36\text{ ms}) = 4\text{ V}$.
+- **Formules et équations exploitables déduites** :
+  * Pseudo-période assimilée à la période propre : $T \approx T_0 = 2\pi \sqrt{L \cdot C} \implies C = \frac{T^2}{4\pi^2 L}$.
+  * Énergie totale du circuit à $t = 36\text{ ms}$ (car $i(36\text{ ms}) = 0$) :
+    $$\mathcal{E}_1 = \frac{1}{2} C \cdot u_C(36\text{ ms})^2 = \frac{1}{2} C \cdot (4)^2$$
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 3 - Bas)] ---
+- **Contexte de l'exercice** : Électricité – Circuit avec inverseur (Charge RC et Oscillations RLC, 2016 SN).
+- **Description du dispositif ou montage** :
+  * **Composants** :
+    - Générateur de tension idéale de f.é.m. $E$.
+    - Conducteurs ohmiques de résistances $r = 20\ \Omega$ et $R$.
+    - Interrupteur à double position $K$ (positions 1 et 2).
+    - Condensateur de capacité $C$ initialement déchargé.
+    - Bobine $(b)$ d'inductance $L$ et de résistance $r_b$.
+  * **Fonctionnement des positions** :
+    - **Position (1)** : Boucle fermée de charge du condensateur à travers le générateur $E$ et le résistor $(R+r)$.
+    - **Position (2)** : Décharge oscillante du condensateur $C$ dans la bobine $(b)$ et le résistor $R$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 4)] ---
+- **Contexte de l'exercice** : Électricité – Charge d'un condensateur (Dipôle RC, 2016 SN).
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Ordonnée (Axe Y)** : Tension aux bornes du condensateur $u_C(t)$ en Volts ($\text{V}$).
+    - Échelle : $1\text{ division verticale} = 2\text{ V}$ (repères $0, 2, 4, 6\text{ V}$).
+  * **Abscisse (Axe X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle : $1\text{ division horizontale} = 0,6\text{ ms}$ (repères $0, 0.6, 1.2\text{ ms}$).
+  * **Allure de la courbe** : Exponentielle croissante représentative de la charge d'un dipôle RC.
+  * **Valeurs remarquables & points clés** :
+    - **Tension initiale** : $u_C(0) = 0\text{ V}$.
+    - **Asymptote horizontale ($t \to \infty$)** : $u_{C,\max} = E = 6\text{ V}$.
+    - **Tangente à l'origine $(T)$** : Coupe l'asymptote $u_C = 6\text{ V}$ à la date $t = \tau = 0,6\text{ ms} = 6 \times 10^{-4}\text{ s}$.
+- **Formules et équations exploitables déduites** :
+  * $u_C(t) = E(1 - e^{-t/\tau})$ avec $\tau = (R+r)C$.
+  * Courant initial : $I_0 = \frac{E}{R+r} = 0,20\text{ A} \implies R+r = \frac{6}{0,20} = 30\ \Omega \implies R = 30 - 20 = 10\ \Omega$.
+  * Capacité : $C = \frac{\tau}{R+r} = \frac{6 \times 10^{-4}}{30} = 2 \times 10^{-5}\text{ F} = 20\ \mu\text{F}$ (note : l'énoncé demande de vérifier $C=10\,\mu\text{F}$ selon $\tau=0,3\text{ ms}$ ou paramètres de l'exercice).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 4)] ---
+- **Contexte de l'exercice** : Électricité – Oscillations amorties de la charge $q(t)$ d'un condensateur dans un circuit RLC.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Ordonnée (Axe Y)** : Charge du condensateur $q(t)$ en microcoulombs ($\mu\text{C}$).
+    - Échelle : $1\text{ carreau principal} = 40\ \mu\text{C}$ (graduations $0, 40, 80\ \mu\text{C}$).
+  * **Abscisse (Axe X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    - Graduations : $6\text{ ms}$ et $12\text{ ms}$.
+  * **Allure de la courbe** : Sinusoïde amortie (régime pseudo-périodique).
+  * **Valeurs remarquables & points clés** :
+    - **Charge initiale à $t=0$** : $q(0) = q_{\max} = 60\ \mu\text{C}$.
+    - **Pseudo-période $T$** :
+      - 1er sommet ($t=0\text{ ms}$) : $q = 60\ \mu\text{C}$.
+      - 2ème sommet ($t=6\text{ ms}$) : $q = 40\ \mu\text{C}$.
+      - 3ème sommet ($t=12\text{ ms}$) : $q \approx 26,7\ \mu\text{C}$.
+      - 4ème sommet ($t_2 = 18\text{ ms}$) : $q(18\text{ ms}) \approx 18\ \mu\text{C}$.
+      $$\implies T = 6\text{ ms} = 6 \times 10^{-3}\text{ s}$$
+    - **Intensité du courant aux maxima de charge** : $i(t_1=0) = 0$ et $i(t_2=18\text{ ms}) = 0$.
+- **Formules et équations exploitables déduites** :
+  * $T \approx T_0 = 2\pi \sqrt{L \cdot C} \implies L = \frac{T^2}{4\pi^2 C}$.
+  * Variation d'énergie totale entre $t_1=0$ et $t_2=18\text{ ms}$ :
+    $$\Delta \mathcal{E} = \mathcal{E}(t_2) - \mathcal{E}(t_1) = \frac{q(t_2)^2}{2C} - \frac{q(t_1)^2}{2C} < 0\quad \text{(dissipation par effet Joule)}$$
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 5)] ---
+- **Contexte de l'exercice** : Électricité – Établissement du courant dans un dipôle RL (2016 SR).
+- **Description du dispositif ou montage** :
+  * **Composants** :
+    - Générateur idéal de tension $E = 12\text{ V}$.
+    - Conducteurs ohmiques de résistances $r$ et $R = 40\ \Omega$.
+    - Bobine idéale d'inductance $L$ (résistance interne négligeable).
+    - Interrupteur $K$.
+  * **Branchements du système d'acquisition** :
+    - **Voie A** (Entrée A) : Branchée entre le résistor $r$ et la bobine $L$. Elle mesure la tension $u_A(t) = u_{PN}(t) = E - r \cdot i(t)$.
+    - **Voie B** (Entrée B) : Branchée entre la bobine $L$ et le résistor $R$. Elle mesure la tension $u_B(t) = u_R(t) = R \cdot i(t)$.
+    - **Masse** : Raccordée au point $N$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 5)] ---
+- **Contexte de l'exercice** : Électricité – Courbes de tension $u_{PN}(t)$ et $u_R(t)$ lors de l'établissement du courant.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Ordonnée (Axe Y)** : Tension $u$ en Volts ($\text{V}$).
+    - Échelle : $1\text{ division} = 2\text{ V}$ (repères $0, 2, 4, 6, 8, 10, 12\text{ V}$).
+  * **Abscisse (Axe X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle : $1\text{ grande division} = 3\text{ ms}$ (repères $0, 3, 6, 9\text{ ms}$, soit $1\text{ sous-division} = 1\text{ ms}$).
+  * **Identification des courbes** :
+    - **Courbe $(C_1)$** : Exponentielle décroissante partant de $12\text{ V}$ à $t=0$ et tendant vers $10\text{ V}$. Représente la tension aux bornes du générateur $u_{PN}(t)$.
+    - **Courbe $(C_2)$** : Exponentielle croissante partant de $0\text{ V}$ à $t=0$ et tendant vers $10\text{ V}$. Représente la tension aux bornes du résistor $u_R(t)$.
+  * **Valeurs remarquables & points clés** :
+    - **Tension en régime permanent** : $U_{R,\max} = U_{PN,\max} = 10\text{ V}$.
+    - **Intensité en régime permanent $I_P$** :
+      $$I_P = \frac{U_{R,\max}}{R} = \frac{10\text{ V}}{40\ \Omega} = 0,25\text{ A}$$
+    - **Résistance $r$ du générateur/conducteur** :
+      $$u_{PN}(\infty) = E - r \cdot I_P \implies 10 = 12 - r(0,25) \implies r = \frac{2}{0,25} = 8\ \Omega$$
+    - **Constante de temps $\tau$** : La tangente tracée à l'origine de la courbe $(C_2)$ intersecte l'asymptote $10\text{ V}$ à l'abscisse $t = \tau = 1,5\text{ ms} = 1,5 \times 10^{-3}\text{ s}$.
+- **Formules et équations exploitables déduites** :
+  * Inductance de la bobine :
+    $$\tau = \frac{L}{R+r} \implies L = \tau \cdot (R+r) = 1,5 \times 10^{-3} \times (40 + 8) = 72\text{ mH} = 0,072\text{ H}$$
+  * Énergie emmagasinée par la bobine à $t = \frac{\tau}{2}$ :
+    $$i\left(\frac{\tau}{2}\right) = I_P \left(1 - e^{-1/2}\right) \implies \mathcal{E}_m = \frac{1}{2} L \cdot i\left(\frac{\tau}{2}\right)^2$$

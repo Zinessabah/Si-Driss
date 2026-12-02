@@ -133,3 +133,97 @@ D. Zinessabah
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1 - Graphe de uc(t)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC - Charge à courant constant)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de courant constant ($I = 12\,\mu\text{A}$), condensateur de capacité $C$.
+  * Branchements & oscilloscope : Graphe représentant la variation de la tension $u_C(t)$ en fonction du temps.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C(t)$, en Volts ($\text{V}$). Échelle : 10 V par division (graduation de 0 à 80 V par pas de 10).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en secondes ($\text{s}$). Échelle : 1 seconde par division (graduation de 0 à 7 s).
+  * Allure de la courbe : Droite linéaire croissante (car $i = C \frac{du_C}{dt} = I \implies u_C(t) = \frac{I}{C} t$).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à t=0 : $u_C(0) = 0\,\text{V}$
+    - Points remarquables lissés sur le graphe :
+      * À $t = 1,5\,\text{s}$ : $u_C = 18\,\text{V}$
+      * À $t = 3\,\text{s}$ : $u_C = 36\,\text{V}$
+      * À $t = 4,5\,\text{s}$ : $u_C = 54\,\text{V}$
+      * À $t = 6\,\text{s}$ : $u_C = 72\,\text{V}$
+- **Formules et équations exploitables déduites de la figure** :
+  * $q(t) = I \cdot t = C \cdot u_C(t)$
+  * $u_C(t) = \frac{I}{C} \cdot t \implies \text{Pente de la droite} : a = \frac{\Delta u_C}{\Delta t} = \frac{72 - 0}{6 - 0} = 12\,\text{V}\cdot\text{s}^{-1}$
+  * $C = \frac{I}{a} = \frac{12 \times 10^{-6}}{12} = 1\,\mu\text{F}$ (ou calcul direct via un point du graphe).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2 (Partie I) - Schéma du circuit RC] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC - Charge et Décharge)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de tension $E$, interrupteur K à double position (1 et 2), résistor de résistance $R$, condensateur de capacité $C$.
+  * Branchements & oscilloscope : Schéma topologique montrant une boucle série comprenant le générateur $E$, le résistor $R$ (avec la tension $u_R$ fléchée en convention récepteur) et le condensateur $C$ (avec la tension $u_C$ fléchée en convention récepteur). Présence d'un ampèremètre ($A$) mesurant l'intensité $i$ et d'un voltmètre ($V$) aux bornes du condensateur.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Pas de graphe quantitatif dans cette partie, uniquement des tracés qualitatifs demandés (allures exponentielles).
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi d'additivité des tensions (Charge - Position 1) : $u_R(t) + u_C(t) = E$
+  * Loi d'additivité des tensions (Décharge - Position 2) : $u_R(t) + u_C(t) = 0$
+  * Relations constitutives : $u_R = R \cdot i$ et $i = \frac{dq}{dt} = C \frac{du_C}{dt}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Schéma du montage et Graphe uc(t)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC - Charge sous tension constante $E$)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Figure 1 : Générateur idéal de tension $E$, interrupteur K, conducteur ohmique $R$, condensateur $C$.
+  * Branchements & oscilloscope : Circuit série classique pour la charge d'un condensateur.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C$, en Volts ($\text{V}$). Échelle : 2 V par division (graduations 0, 2, 4, 6, 8, 10, 12).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en secondes ($\text{s}$). Échelle : 1 seconde par division (graduations de 0 à 6 s).
+  * Allure de la courbe : Exponentielle croissante tendant vers une asymptote horizontale.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à t=0 : $u_C(0) = 0\,\text{V}$
+    - Asymptote / Valeur finale en régime permanent : $E = 12\,\text{V}$ (valeur maximale lue sur le graphe).
+    - Constante de temps $\tau$ : Déterminée par la méthode de la tangente à l'origine ou par l'intersection avec l'asymptote $E$ ($u_C(\tau) = 0,63 \times 12 \approx 7,56\,\text{V}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C(t) = E \cdot (1 - e^{-\frac{t}{\tau}})$
+  * Équation différentielle : $u_C + \tau \frac{du_C}{dt} = E$ avec $\tau = R \cdot C$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Graphe de ln(uc)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC - Décharge d'un condensateur)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Condensateur préalablement chargé déchargé dans un résistor $R = 2\,\text{k}\Omega$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : $\ln(u_C)$ (sans unité). Échelle : 0,5 par division (valeurs de 0 à 2, avec des graduations à 0,5; 1; 1,5; 2).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en millisecondes ($\text{ms}$). Échelle : 1 ms par division (graduations de 0 à 6 ms).
+  * Allure de la courbe : Fonction affine décroissante de type $y = a \cdot t + b$.
+  * Valeurs remarquables & points clés :
+    - Ordonnée à l'origine ($t = 0$) : $\ln(E) \approx 1,6$ (ce qui donne $E = e^{1,6} \approx 5\,\text{V}$).
+    - Point final à $t = 6\,\text{ms}$ : $\ln(u_C) = 0 \implies u_C = 1\,\text{V}$ (ou intersection avec l'axe des abscisses).
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi de décharge : $u_C(t) = E \cdot e^{-\frac{t}{\tau}}$
+  * Fonction logarithmique : $\ln(u_C(t)) = -\frac{1}{\tau} \cdot t + \ln(E)$
+  * Pente de la droite : $-\frac{1}{\tau} = \frac{\Delta \ln(u_C)}{\Delta t}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 5 - Schéma de la minuterie et Graphe uc(t)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC - Application pratique : Minuterie d'immeuble)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur $E$, interrupteur K, résistance $R$, bouton poussoir P, condensateur $C$, composant électronique de seuil $U_S$, et lampe L.
+  * Branchements & oscilloscope : Circuit RC connecté à un dispositif logique commandant l'allumage d'une lampe.
+- **Analyse détaillée du graphe / de la courbe (si applicable) [Figure 2]** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C$, en Volts ($\text{V}$). Échelle : 5 V par division (graduations de 0 à 30 V par pas de 5).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en secondes ($\text{s}$). Échelle : 20 secondes par division (graduations de 0 à 180 s).
+  * Allure de la courbe : Exponentielle croissante (charge du condensateur).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à t=0 : $u_C(0) = 0\,\text{V}$
+    - Asymptote / Valeur finale en régime permanent : $E = 25\,\text{V}$ (la courbe se stabilise à 25 V).
+    - Tangente à l'origine : Tracée en pointillé, elle coupe l'asymptote $E = 25\,\text{V}$ à l'abscisse $t = \tau \approx 40\,\text{s}$.
+    - Tension seuil limite : $U_S = 15\,\text{V}$ (permettant de déterminer graphiquement le temps $t_S$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C(t) = A \cdot (1 - e^{-\frac{t}{\tau}})$ avec $A = E = 25\,\text{V}$
+  * Constante de temps graphique : $\tau \approx 40\,\text{s}$
+  * Valeur de la résistance $R$ déduite : $\tau = R \cdot C \implies R = \frac{\tau}{C} = \frac{40}{220 \times 10^{-6}} \approx 1,82 \times 10^5\,\Omega$.

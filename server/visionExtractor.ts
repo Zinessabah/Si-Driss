@@ -17,15 +17,18 @@ export interface VisionExtractionOutcome {
 }
 
 /**
- * Vérifie rapidement si une clé API correspond au format attendu pour Google Gemini (AIza...).
+ * Vérifie rapidement si une clé API correspond au format attendu pour Google Gemini.
  * Évite d'envoyer des clés Groq (gsk_), OpenAI (sk-proj-), Anthropic (sk-ant-), etc. vers Gemini Vision.
+ *
+ * Deux formats sont acceptés :
+ * - les clés historiques Google AI Studio `AIza...` ;
+ * - les clés Gemini récentes `AQ....` (format court introduit pour l'API Gemini).
  */
 export function isLikelyGeminiKey(apiKey?: string): boolean {
   const clean = String(apiKey || '').trim();
   if (!clean) return false;
   if (/^(gsk_|sk-ant-|sk-or-|sk-proj-|xai-|nvapi-)/i.test(clean)) return false;
-  // Durcissement : exiger le préfixe 'AIza' caractéristique des clés Google AI Studio
-  // et une longueur minimale de 35 caractères (longueur réelle des clés Gemini)
+  if (clean.startsWith('AQ.')) return clean.length >= 40;
   return clean.startsWith('AIza') && clean.length >= 35;
 }
 

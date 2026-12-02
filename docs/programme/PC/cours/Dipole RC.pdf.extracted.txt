@@ -565,3 +565,160 @@ EXERCICE 5
 
 -- 8 of 8 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie du baccalauréat marocain (2BAC BIOF), voici l'analyse minutieuse et exhaustive de tous les schémas, montages, circuits et graphes contenus dans ce document de cours et de TD sur le **Dipôle RC**, mise à disposition pour aider Si Driss à résoudre les exercices avec une exactitude mathématique et physique absolue.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma du condensateur (Page 1)] ---
+- **Contexte de l'exercice** : Électricité - Définition microscopique et macroscopique du condensateur (Dipôle RC).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Condensateur constitué de deux armatures métalliques parallèles séparées par un diélectrique (isolant), tension $U$ aux bornes, charges $+q$ et $-q$ sur les armatures, sens du courant $i$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Non applicable (Schéma conceptuel).*
+- **Formules et équations exploitables déduites de la figure** :
+  * $q = C \cdot U$
+  * $i = \frac{\mathrm{d}q}{\mathrm{d}t} = C \cdot \frac{\mathrm{d}u_C}{\mathrm{d}t}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Sens conventionnel du courant (Page 1)] ---
+- **Contexte de l'exercice** : Électricité - Convention réceptrice et sens du courant.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Armature $A$ portant la charge $+q_A$ et armature $B$ portant la charge $+q_B$. Sens positif du courant indiqué par une flèche orientée vers l'armature positive.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Association des condensateurs (Page 1 & 2)] ---
+- **Contexte de l'exercice** : Électricité - Associations en parallèle et en série de condensateurs.
+- **Description du dispositif ou montage** :
+  * Association en parallèle : Deux condensateurs de capacités $C_1$ et $C_2$ soumis à la même tension $u_{AB}$. Capacité équivalente : $C = C_1 + C_2$.
+  * Association en série : Deux condensateurs de capacités $C_1$ et $C_2$ traversés par le même courant $i$ avec des tensions $u_1$ et $u_2$. Capacité équivalente : $\frac{1}{C} = \frac{1}{C_1} + \frac{1}{C_2} \iff C = \frac{C_1 \cdot C_2}{C_1 + C_2}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Montage de la charge du condensateur (Page 2)] ---
+- **Contexte de l'exercice** : Électricité - Réponse d'un dipôle RC à un échelon de tension ascendant.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur idéal de tension de f.e.m. $E$, résistor de résistance $R$, interrupteur $K$ en position (1), condensateur de capacité $C$ (tension aux bornes $u_C(t)$, tension aux bornes du résistor $u_R(t)$, intensité $i(t)$). Un résistor additionnel $R_2$ est présent sur la branche (2).
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi d'additivité des tensions : $u_R(t) + u_C(t) = E$
+  * Équation différentielle : $u_C + R \cdot C \frac{\mathrm{d}u_C}{\mathrm{d}t} = E$
+  * Solution générale (équation horaire) : $u_C(t) = E \left(1 - e^{-\frac{t}{\tau}}\right)$ avec $\tau = R \cdot C$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Représentation graphique $u_C = f(t)$ de la charge (Page 3)] ---
+- **Contexte de l'exercice** : Électricité - Étude expérimentale de la charge d'un condensateur.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée : Tension $u_C$ en Volts ($V$). Asymptote horizontale supérieure : $u_C(\infty) = E$.
+  * Grandeur en abscisse : Temps $t$ en millisecondes ($ms$).
+  * Allure de la courbe : Exponentielle croissante passant par l'origine ($u_C(0) = 0$).
+  * Régimes : 
+    - Régime transitoire : de $t = 0$ jusqu'à environ $t = 5\tau$.
+    - Régime stationnaire (ou permanent) : pour $t > 5\tau$, $u_C(t) = E$.
+  * Valeurs remarquables & points clés :
+    - À $t = 0$, $u_C(0) = 0$.
+    - À $t = \tau$, $u_C(\tau) = 0{,}63 \cdot E$. Méthode graphique : intersection de la droite horizontale à $0{,}63E$ avec la courbe, ou intersection de la tangente à l'origine avec l'asymptote $u_C = E$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphe de l'intensité du courant $i(t)$ lors de la charge (Page 3)] ---
+- **Contexte de l'exercice** : Électricité - Évolution temporelle du courant dans un circuit RC lors de la charge.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée : Intensité $i$ en milliampères ($mA$). Valeur maximale initiale à $t = 0$ : $I_0 = \frac{E}{R}$.
+  * Grandeur en abscisse : Temps $t$ en millisecondes ($ms$).
+  * Allure de la courbe : Exponentielle décroissante tendant vers 0.
+  * Formule exploitable : $i(t) = I_0 \cdot e^{-\frac{t}{\tau}}$ avec $\tau$ abscisse caractéristique.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Montage de la décharge du condensateur (Figure 4, Page 3 & 4)] ---
+- **Contexte de l'exercice** : Électricité - Réponse d'un dipôle RC à un échelon de tension descendant.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Interrupteur $K$ basculé en position (2). Le circuit comporte le condensateur $C$ préalablement chargé et un conducteur ohmique de résistance $R$ (ou $R_2$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi d'additivité des tensions : $u_R(t) + u_C(t) = 0 \implies R \cdot i + u_C = 0$
+  * Équation différentielle : $u_C + R \cdot C \frac{\mathrm{d}u_C}{\mathrm{d}t} = 0$
+  * Solution générale : $u_C(t) = E \cdot e^{-\frac{t}{\tau}}$ (avec $u_C(0) = E$).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Représentation graphique $u_C = f(t)$ de la décharge (Page 4)] ---
+- **Contexte de l'exercice** : Électricité - Décharge d'un condensateur.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée : Tension $u_C$ en Volts ($V$). Valeur initiale à $t = 0$ : $u_C(0) = E$.
+  * Grandeur en abscisse : Temps $t$ en millisecondes ($ms$).
+  * Allure de la courbe : Exponentielle décroissante tendant asymptotiquement vers 0 pour $t > 5\tau$.
+  * Valeurs remarquables & points clés :
+    - À $t = 0$, $u_C(0) = E$.
+    - À $t = \tau$, $u_C(\tau) = 0{,}37 \cdot E$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Influence de $\tau$ sur la décharge (Page 4)] ---
+- **Contexte de l'exercice** : Électricité - Étude comparative de deux constantes de temps $\tau_1 > \tau_2$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Courbes (1) et (2) : Deux décroissances exponentielles issues du même point $u_C(0) = E$.
+  * Paramètres : $R_1 = 100\,\Omega$, $C_1 = 220\,\mu F$ donc $\tau_1 = R_1 C_1$ ; $R_2 = 100\,\Omega$, $C_2 = 150\,\mu F$ donc $\tau_2 = R_2 C_2$.
+  * Interprétation : Plus la constante de temps $\tau$ est grande ($\tau_1 > \tau_2$), plus la décharge du condensateur est lente (courbe (1) au-dessus de la courbe (2)).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 1 - Circuit de décharge (Page 5)] ---
+- **Contexte de l'exercice** : Électricité - Étude théorique et graphique d'une décharge de condensateur.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Condensateur $C$ (armatures $A$ et $B$), résistor de résistance $R$, tensions $u_C$ et $u_R$. Condition initiale : $u_C(0) = U_0 = 10\,V$.
+- **Analyse détaillée des Courbes 1 et 2 (Page 5)** :
+  * Courbe 1 : Décroissance de $u_C$ de $12\,V$ vers $0\,V$ avec des oscillations ou une allure non-standard (attention aux échelles : axe des abscisses $t$ en secondes de $0{,}00$ à $0{,}40\,s$).
+  * Courbe 2 : Croissance de $u_C$ (allure de charge) de $0$ vers $10\,V$. 
+  * Identification : Pour une décharge avec $u_C(0) = U_0 = 10\,V$, la courbe adéquate est une exponentielle décroissante partant de $10\,V$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 2 - Minuterie et circuit RC (Page 6 & 7)] ---
+- **Contexte de l'exercice** : Électricité - Application pratique du dipôle RC (minuterie d'éclairage).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur idéal de tension $E = 25\,V$, interrupteur $K$, bouton poussoir $P$, résistor $R = 200\,k\Omega$, condensateur $C = 200\,\mu F$, composant électronique $M$ (seuil $U_\lambda = 20\,V$), lampe $L$.
+- **Analyse détaillée du graphe (Figure 2, Page 6)** :
+  * Grandeur en ordonnée : $u_C(V)$, échelle graduée de $5$ en $5\,V$ (valeur maximale $25\,V$ représentant $E$).
+  * Grandeur en abscisse : $t(s)$, échelle de $20$ en $20\,s$.
+  * Points remarquables :
+    - Tension $E = 25\,V$ (asymptote horizontale).
+    - Seuil $U_\lambda = 20\,V$ (permet de déterminer graphiquement la durée $t_0$ d'allumage de la lampe par projection sur l'axe des temps).
+    - Détermination de $\tau$ par la méthode de la tangente à l'origine coupant l'asymptote $u_C = E$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 3 - Charge par générateur idéal de courant et décharge RC (Page 7)] ---
+- **Contexte de l'exercice** : Électricité - Charge d'un condensateur à courant constant et décharge à travers un résistor.
+- **Description du dispositif ou montage** :
+  * Figure 1 : Générateur idéal de courant $I_0 = 2 \cdot 10^{-5}\,A$, résistor $R_0$, condensateur $C$, tension $u_C$.
+  * Figure 2 : Graphe $u_C = f(t)$ de la charge à courant constant.
+    - Ordonnée : $u_C(V)$, graduée (repère $2\,V$).
+    - Abscisse : $t(s)$, échelle : $0{,}1\,s$ par division. Allure : Droite linéaire (car $i = C \frac{\mathrm{d}u_C}{\mathrm{d}t} = I_0 \implies u_C(t) = \frac{I_0}{C} t$).
+  * Figure 3 & Figure 4 : Réponse à un échelon descendant (décharge).
+    - $E = \text{f.e.m.}$, $R = 2 \cdot 10^3\,\Omega$.
+    - Graphe 4 : Décroissance exponentielle de $u_C(t)$ avec tangente à l'origine permettant d'extraire $\tau$ (abscisse $2\,ms$ indiquée).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 4 - Circuit combiné RC et RL (Page 8)] ---
+- **Contexte de l'exercice** : Électricité - Étude d'un circuit comportant un dipôle RC et un dipôle RL.
+- **Description du dispositif ou montage** :
+  * Figure 1 : Générateur $E$, résistor $r = 20\,\Omega$ et résistor $R$, bobine $(L, r_b)$, condensateur $C$, interrupteur $K$ à double position (1 pour la charge du condensateur, 2 pour le circuit RL).
+  * Figure 2 (Courbe d'évolution de $u_C(t)$ lors de la charge) :
+    - Ordonnée : $u_C(V)$ (graduations $2$, $4$, etc.).
+    - Abscisse : $t(ms)$ (graduations $0{,}6$, $1{,}2\,ms$).
+    - Tangente (T) à l'origine permettant de déterminer la constante de temps $\tau$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 5 - Réponse d'un dipôle RC à un échelon ascendant - Intensité $i(t)$ (Page 8)] ---
+- **Contexte de l'exercice** : Électricité - Étude de l'évolution de l'intensité du courant lors de la charge d'un condensateur.
+- **Description du dispositif ou montage** :
+  * Figure 1 : Générateur $E = 12\,V$, résistor $R_1$, condensateur $C$, interrupteur $K$.
+  * Figure 2 (Graphe de l'intensité $i(t)$) :
+    - Ordonnée : $i(mA)$, échelle avec $0{,}5\,mA$.
+    - Abscisse : $t(ms)$, avec un point caractéristique repéré à $38\,ms$.
+    - Allure : Exponentielle décroissante caractéristique de l'intensité lors de la mise sous tension d'un circuit RC.

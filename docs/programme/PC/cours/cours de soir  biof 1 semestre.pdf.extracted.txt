@@ -7451,3 +7451,382 @@ pH
 
 -- 98 of 98 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [VISION pages 1-20] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 9 - Exercice 1 - Propagation des ondes ultrasonores)] ---
+- **Contexte de l'exercice** : Ondes (Propagation des ondes ultrasonores et des ondes lumineuses, oscilloscope)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Oscillogramme visualisant l'onde émise (a) et l'onde reçue (b) après réflexion sur un obstacle situé à la distance $d = 42,5\text{ cm}$.
+  * Branchements & oscilloscope : Axe vertical sans graduation numérique explicite de tension, axe horizontal gradué en temps ($t$ en ms). Origine des temps à l'extrême gauche ($0$).
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Amplitude du signal (en unités arbitraires).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en millisecondes ($\text{ms}$). Échelle horizontale : 5 divisions principales pour $3,5\text{ ms}$ (soit $0,5\text{ ms}$ par division entre 0 et 3,5, avec les graduations intermédiaires à $0$, $0,5$, $1$, $1,5$, $2$, $2,5$, $3$, $3,5$).
+  * Allure de la courbe : Salves de signaux sinusoïdaux amortis. Signal (a) émis à l'origine, signal (b) reçu après un certain retard temporel $\tau$.
+  * Valeurs remarquables & points clés :
+    - Début du signal émis (a) : $t_1 = 0\text{ ms}$.
+    - Début du signal reçu (b) : lecture directe du décalage temporel $\tau$ sur l'axe des abscisses entre le début de (a) et le début de (b).
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = t_{\text{reçu}} - t_{\text{émis}}$
+  * $v = \frac{2d}{\tau}$ (où $d$ est la distance aller-retour à l'obstacle).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 9 - Exercice 1 - Propagation des ondes ultrasonores dans l'eau)] ---
+- **Contexte de l'exercice** : Ondes (Propagation des ondes ultrasonores dans l'eau)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Oscillogramme visualisant l'onde émise (a) et l'onde reçue (b) dans l'eau.
+  * Branchements & oscilloscope : Axe horizontal en $\text{ms}$. Graduations principales : $0$, $0,5$, $1$, $1,5$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Amplitude.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en millisecondes ($\text{ms}$). Échelle : 1 carreau = $0,5\text{ ms}$.
+  * Allure de la courbe : Salves de signaux sinusoïdaux. Le signal (b) est plus rapproché du signal (a) que dans l'air, traduisant une célérité plus grande dans l'eau.
+  * Valeurs remarquables & points clés :
+    - Début de (a) : $0\text{ ms}$.
+    - Début de (b) : lu directement sur le graphique pour déterminer le nouveau retard $\tau_{\text{eau}}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $v_{\text{eau}} = \frac{2d}{\tau_{\text{eau}}}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Page 9 - Exercice 2 - Célérité des ultrasons avec deux récepteurs)] ---
+- **Contexte de l'exercice** : Ondes (Détermination de la vitesse de propagation d'une onde ultrasonore dans l'air)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Émetteur $E$, deux récepteurs $R_1$ et $R_2$ espacés d'une distance $d$, reliés respectivement aux voies $Y_1$ et $Y_2$ d'un oscilloscope.
+  * Branchements & oscilloscope : Voie $Y_1$ capte $R_1$, voie $Y_2$ capte $R_2$.
+- **Analyse détaillée du graphe / de la courbe (Figure 2, page 10)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tensions aux bornes des voies $Y_1$ et $Y_2$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$.
+  * Allure de la courbe : Courbes sinusoïdales superposées ou décalées en phase. Sensibilité horizontale : $S_H = 10\ \mu\text{s}\cdot\text{div}^{-1}$.
+  * Valeurs remarquables & points clés :
+    - Condition de concordance de phase (en phase pour la 4ème fois) : $d = 4\lambda$ ou relation générale $d = k\lambda$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\lambda = \frac{v}{N}$
+  * $\Delta t = \frac{d}{v}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 & Figure 4 (Page 10 - Exercice 2 - Ondes ultrasonores dans l'eau de mer)] ---
+- **Contexte de l'exercice** : Ondes (Propagation comparative air / eau de mer)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Émetteur $E$, tube d'air et tube d'eau de mer de longueur $\ell$, récepteurs $R_1$ (air) et $R_2$ (eau de mer).
+- **Analyse détaillée du graphe (Figure 4, page 10)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Retard temporel $\Delta t$ en millisecondes ($\text{ms}$). Échelle : 1 division principale = $1\text{ ms}$ (valeurs 1, 2, 3).
+  * Grandeur en abscisse (Axe horizontal X) : Distance $\ell$ en mètres ($\text{m}$). Échelle : 1 division = $0,2\text{ m}$ (valeurs $0$, $0,2$, $0,4$).
+  * Allure de la courbe : Droite passant par l'origine.
+  * Valeurs remarquables & points clés :
+    - Pente de la droite : $\frac{\Delta t}{\ell} = \frac{1}{V_{\text{air}}} - \frac{1}{V_e}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\Delta t = \ell \left( \frac{1}{V_{\text{air}}} - \frac{1}{V_e} \right)$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Doc. 1 & Doc. 2 (Page 10 & 11 - Exercice 3 - Échographie fœtale)] ---
+- **Contexte de l'exercice** : Ondes (Échographie médicale, ultrasons)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Sonde émettrice/réceptrice, fœtus, distances $d_1$ (surface-fœtus) et $d_2$ (épaisseur du fœtus).
+- **Analyse détaillée du graphe (Doc. 2, page 10)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Amplitude des signaux électriques (échos).
+  * Grandeur en abscisse (Axe horizontal X) : Temps en microsecondes ($\mu\text{s}$).
+  * Valeurs remarquables & points clés :
+    - Pic 0 (émission) : $t_0 = 0\ \mu\text{s}$.
+    - Pic 1 (première interface) : $t_1 = 90\ \mu\text{s}$.
+    - Pic 2 (seconde interface) : $t_2 = 140\ \mu\text{s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $d_1 = \frac{v \cdot t_1}{2}$
+  * $d_2 = \frac{v \cdot (t_2 - t_1)}{2}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Page 11 - Exercice 3 - Examen d'un cerveau)] ---
+- **Contexte de l'exercice** : Ondes (Échographie crânienne par ultrasons)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Console d'acquisition ExAO, sonde, hémisphère gauche et droit du cerveau. Pics $P_0$, $P_1$, $P_2$, $P_3$ sur l'échogramme.
+- **Analyse détaillée du graphe (Fig. 5)** :
+  * Grandeur en ordonnée : Amplitude ($P_0$, $P_1$, $P_2$, $P_3$).
+  * Grandeur en abscisse : Temps $t$ en microsecondes ($\mu\text{s}$). Valeurs clés lues sur l'axe : $0$, $10$, $150$, $310\ \mu\text{s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Retours d'ondes associés aux différentes parois traversées (caisse crânienne, ventricules/milieux de propagation).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Page 12 - Exercice 1 - Vagues à la surface de la mer)] ---
+- **Contexte de l'exercice** : Ondes mécaniques progressives (Vagues, diffraction par une ouverture)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source $S$, front d'onde $M$, distance inter-crêtes $\lambda$, ouverture de largeur $a$ entre deux quais ($quai\ 1$ et $quai\ 2$).
+- **Analyse détaillée du schéma (Figure 1 & 2)** :
+  * Figure 1 : Représentation de la distance $d = SM$ et de la longueur d'onde $\lambda$.
+  * Figure 2 : Représentation d'ondes planes arrivant sur une ouverture de largeur $a$ et subissant une diffraction (ondes circulaires après l'ouverture).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Page 10 / Page 12 - Exercice 2 - Tsunami)] ---
+- **Contexte de l'exercice** : Ondes (Propagation d'un tsunami, modélisation par ondes mécaniques)
+- **Analyse détaillée du graphe de l'Exercice 2 (Page 10, Figure 4)** :
+  * Grandeur en ordonnée : $\Delta t$ en millisecondes ($\text{ms}$). Échelle : graduations $0$, $1$, $2$.
+  * Grandeur en abscisse : $\ell$ en mètres ($\text{m}$). Échelle : graduations $0$, $0,2$, $0,4$.
+  * Allure : Droite linéaire passant par l'origine.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2, Figure 3, Figure 4 (Page 13 - Exercice 4 - Prospection pétrolière)] ---
+- **Contexte de l'exercice** : Ondes (Échographie ultrasonore, couche de pétrole souterraine)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Émetteur $E$, récepteurs $R_1$ et $R_2$ séparés de $d = 0,5\text{ m}$. Sonde émettant vers une couche de pétrole d'épaisseur $L$ délimitée par une surface libre et un fond.
+- **Analyse détaillée des graphes (Figure 2 et Figure 4)** :
+  * Figure 2 (Oscillogramme Air) : Impulsions $A$ et $B$ séparées par un balayage temporel ($0,2\text{ ms}$ par division).
+  * Figure 4 (Amplitude des raies) : Raie $P_1$ à $t_1 = 1\text{ s}$ (ou unité correspondante) et raie $P_2$ à $t_2 = 2,2\text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $L = \frac{v \cdot (t_2 - t_1)}{2}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Page 17 - Exercice 1 - Diffraction par un fil)] ---
+- **Contexte de l'exercice** : Ondes lumineuses (Diffraction par un fil fin de diamètre $a$, mesure de longueur d'onde)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source laser, plaque porte-fil de diamètre $a$ (perpendiculaire au plan de figure), écran distant de $D$, axes $xx'$ et $yy'$.
+- **Analyse détaillée du graphe (Tableau et courbe $L = f(x)$)** :
+  * Variables : $a$ en $\text{mm}$, $L$ en $\text{mm}$, $x = \frac{1}{a}$ en $\text{mm}^{-1}$.
+  * Allure de la courbe : Droite passant par l'origine, traduisant la relation de proportionnalité $L = k \cdot \frac{1}{a}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\theta = \frac{\lambda}{a} \approx \frac{L}{2D} \implies L = \frac{2\lambda D}{a} = (2\lambda D) \cdot x$
+  * Pente de la droite : $p = 2\lambda D$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Figure 2 & Figure 3 (Page 18 - Exercice 2 - Diffraction par une fente rectangulaire et Prisme)] ---
+- **Contexte de l'exercice** : Ondes lumineuses (Diffraction et dispersion par un prisme)
+- **Description du dispositif ou montage** :
+  * Figure 1 : Banc optique avec laser, fente de largeur $a$, écran à la distance $D$.
+  * Figure 2 : Graphe $L = f\left(\frac{1}{a}\right)$. Ordonnée $L$ (en $\text{mm}$, graduée de $0$ à $70$ avec un pas de $14$). Abscisse $\frac{1}{a}$ (en $\text{mm}^{-1}$, graduée de $0$ à $10$ avec un pas de $2$).
+  * Figure 3 : Prisme d'angle au sommet $A$, angle d'incidence $i$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Exploitation de la pente de la droite de la Figure 2 pour déterminer $\lambda$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Page 19 - Exercice 3 - Milieu dispersif et demi-cylindre)] ---
+- **Contexte de l'exercice** : Ondes lumineuses (Réfraction, dispersion, demi-cylindre en verre)
+- **Description du dispositif ou montage** :
+  * Figure 1 : Expérience de diffraction avec fente de largeur $a = 1,00\text{ mm}$, écran à $D = 1,00\text{ m}$, largeur de la tache centrale $L = 1,40\text{ mm}$.
+  * Figure 2 : Demi-cylindre en verre, rayon incident $R_1$ avec angle d'incidence $i = 60^\circ$, point d'incidence $I$, écran vertical positionné à l'arrière. Rayon $R_2$ arrivant sous le même angle $i = 60^\circ$ mais de fréquence $\nu_2$ différente, provoquant un écart angulaire $\alpha = 0,563^\circ$ entre les deux rayons réfractés.
+- **Formules et équations exploitables déduites de la figure** :
+  * Lois de Descartes en $I$ : $1 \cdot \sin(i) = n_1 \cdot \sin(r_1)$ et $1 \cdot \sin(i) = n_2 \cdot \sin(r_2)$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Figure 2 & Figure 3 (Page 20 - Exercice 4 - Diffraction et bloc de verre)] ---
+- **Contexte de l'exercice** : Ondes lumineuses (Diffraction par une fente, insertion d'un bloc de verre, laser hélium-néon)
+- **Description du dispositif ou montage** :
+  * Figure 1 : Dispositif de diffraction standard (source, fente, écran à distance $D$, tache centrale $L_1$).
+  * Figure 2 : Insertion d'un bloc de verre parallélépipédique d'indice $n = 1,61$ entre la fente et l'écran, modifiant la largeur de la tache centrale à $L_2$.
+  * Figure 3 : Schéma du montage laser avec diaphragme pour l'étude de l'écart angulaire $\theta$.
+- **Formules et équations exploitables déduites de la figure** :
+  * L'insertion du bloc de verre d'indice $n$ modifie la longueur d'onde de la lumière dans le milieu matériel ($\lambda_{\text{verre}} = \frac{\lambda_{\text{air}}}{n}$), modifiant ainsi l'angle de diffraction et la largeur de la tache centrale $L_2$.
+
+--- [VISION pages 41-60] ---
+En tant que professeur agrégé et inspecteur national de Physique-Chimie du baccalauréat marocain (2BAC BIOF), voici l'analyse rigoureuse, exhaustive et détaillée de l'ensemble des figures, schémas, circuits électriques, graphes et oscillogrammes présents dans ce document, afin de permettre à Si Driss d'exploiter chaque document graphique avec une exactitude absolue.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 1 - Graphique $u_C(t)$ de la charge du dipôle RC] ---
+- **Contexte de l'exercice** : Électricité - Dipôle RC (Réponse à un échelon de tension montant)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tension aux bornes du condensateur $u_C$ en fonction du temps $t$ (exprimé en millisecondes, ms).
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C(V)$, valeur maximale atteinte en régime permanent $E$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($ms$).
+  * Allure de la courbe : Exponentielle croissante concave, asymptote horizontale en régime permanent.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t=0$ : $u_C(0) = 0\text{ V}$.
+    - Valeur finale en régime permanent ($t \to \infty$) : $u_C(\infty) = E$.
+    - Point caractéristique à $t = \tau$ : $u_C(\tau) = 0{,}37E$ (représenté sur le graphique comme l'intersection de la tangente à l'origine avec la valeur finale $E$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C(t) = E \cdot \left(1 - e^{-\frac{t}{\tau}}\right)$ avec $\tau = R \cdot C$.
+  * À $t = \tau$, $u_C(\tau) \approx 0{,}63E$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 1 - Graphique de l'influence de $\tau$ sur la décharge] ---
+- **Contexte de l'exercice** : Électricité - Dipôle RC (Influence de la constante de temps $\tau$ lors de la décharge)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbes de décharge pour deux paires de résistances/capacités : $(R_1 = 100\,\Omega, C_1 = 220\,\mu\text{F})$ et $(R_2 = 100\,\Omega, C_2 = 150\,\mu\text{F})$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : $u_C(V)$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ (ms).
+  * Allure de la courbe : Deux décroissances exponentielles (courbe (1) plus lente que la courbe (2)).
+  * Valeurs remarquables & points clés :
+    - Plus $\tau = R \cdot C$ est grand, plus la décharge est lente (la courbe s'étale vers la droite).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 2 - Exercice 1 (Schéma du circuit RC & Courbe $u_C(t)$)] ---
+- **Contexte de l'exercice** : Électricité - Dipôle RC (Charge d'un condensateur)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur idéal de tension $E = 12\text{ V}$, condensateur $C = 120\,\mu\text{F}$ initialement déchargé, conducteur ohmique de résistance $R$, interrupteur $K$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : $u_C(V)$, graduée de $0$ à $12\text{ V}$ avec un pas de $2\text{ V}$ par division.
+  * Grandeur en abscisse (Axe horizontal X) : $t(s)$, graduée de $0$ à $6\text{ s}$ avec un pas de $1\text{ s}$ par division.
+  * Valeurs remarquables & points clés :
+    - Régime permanent atteint vers $t \approx 5\text{ s}$, où $u_C(\infty) = 12\text{ V} = E$.
+    - À $t = 0\text{ s}$ : $u_C(0) = 0\text{ V}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 2 - Exercice 2 (Générateur de courant & Charge)] ---
+- **Contexte de l'exercice** : Électricité - Charge d'un condensateur par un générateur idéal de courant
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de courant constant $I_0 = 200\text{ mA} = 0{,}2\text{ A}$, condensateur de capacité $C$, interrupteur $K$ à bascule (position 1 : charge par générateur de courant, position 2 : décharge dans $R$). Armatures $A$ et $B$ du condensateur.
+- **Analyse détaillée du graphe / de la courbe (Figure 2)** :
+  * Grandeur en ordonnée (Axe vertical Y) : $u_C(V)$, de $0$ à $3\text{ V}$ (valeur $2$ repérée sur l'axe).
+  * Grandeur en abscisse (Axe horizontal X) : $t(s)$, de $0$ à $3\text{ s}$ (valeur $3$ repérée sur l'axe).
+  * Allure de la courbe : Droite affine passant par l'origine ($u_C(t) = a \cdot t$).
+  * Valeurs remarquables & points clés :
+    - Pente $a = \frac{\Delta u_C}{\Delta t} = \frac{I_0}{C}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 3 - Exercice 3 (Circuit RLC/RC avec bobine réelle & Oscillogramme)] ---
+- **Contexte de l'exercice** : Électricité - Établissement du courant dans un dipôle RL (avec résistance interne $r$ et résistance $R$)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de tension $E$, bobine d'inductance $L$ et de résistance interne $r$, conducteur ohmique de résistance $R$, condensateur $C_0 = 10\,\mu\text{F}$ (selon les sous-parties), interrupteur $K$.
+- **Analyse détaillée du graphe / de la courbe (Figure 2)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Intensité $i(mA)$, graduée de $0$ à $2\text{ mA}$ (ou selon l'échelle graphique, graduations de $0{,}5\text{ mA}$ en $0{,}5\text{ mA}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t(ms)$, gradué de $0$ à $60\text{ ms}$ (divisions de $10\text{ ms}$).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale : $i(0) = 0\text{ mA}$.
+    - Valeur maximale en régime permanent : $I_0 = 0{,}20\text{ A}$ (ou valeur lue sur le graphique).
+    - Tangente à l'origine $(T)$ permettant de déterminer graphiquement la constante de temps $\tau$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 3 - Exercice 4 (Montage double position & Courbes $i(t)$ et $\ln(u_C)$)] ---
+- **Contexte de l'exercice** : Électricité - Étude de la charge (position 1) puis de la décharge (position 2) d'un dipôle RC.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de tension $E = 12\text{ V}$, interrupteur $K$ basculant entre la position 1 (circuit de charge avec $R$) et la position 2 (circuit de décharge avec $R'$), condensateur $C$.
+- **Analyse détaillée des graphes (Figure 2 et Figure 3)** :
+  * **Figure 2 ($i(t)$)** :
+    - Ordonnée : $i(mA)$, de $0$ à $80\text{ mA}$ (pas de $20\text{ mA}$).
+    - Abscisse : $t(ms)$, de $0$ à $70\text{ ms}$. Présence de deux régimes distincts (régime 1 et régime 2).
+  * **Figure 3 ($\ln(u_C)$ en fonction de $t$)** :
+    - Ordonnée : $\ln(u_C)$, de $0$ à $2$ (pas de $0{,}5$).
+    - Abscisse : $t(ms)$, de $0$ à $6\text{ ms}$.
+    - Allure : Droite décroissante de la forme $\ln(u_C(t)) = \ln(U_0) - \alpha t$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 4 - Exercice 1 (Sonde thermique et dipôle RC)] ---
+- **Contexte de l'exercice** : Électricité - Influence de la température sur la constante de temps d'un dipôle RC.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur $E = 6\text{ V}$, condensateur $C = 1{,}5\,\mu\text{F}$, résistance $R$ variable (sonde thermique placée dans un milieu à température $\theta$), interrupteur $K$.
+- **Analyse détaillée des graphes (Figure 2 et Figure 3)** :
+  * **Figure 2 ($u_C(t)$ pour différentes températures)** :
+    - Ordonnée : $u_C(V)$, de $0$ à $7\text{ V}$.
+    - Abscisse : $t(ms)$, de $0$ à $5\text{ ms}$.
+    - Courbes paramétrées par la température $\theta$ : $175^\circ\text{C}$, $185^\circ\text{C}$, $205^\circ\text{C}$. Plus la température est élevée, plus la vitesse de charge change (constante de temps $\tau_1$ à $205^\circ\text{C}$).
+  * **Figure 3 ($R(\theta)$)** :
+    - Ordonnée : $R(k\Omega)$, de $0$ à $1{,}4\text{ k}\Omega$.
+    - Abscisse : $\theta(^\circ\text{C})$, de $150^\circ\text{C}$ à $230^\circ\text{C}$.
+    - Allure : Courbe non linéaire décroissante donnant la résistance de la sonde thermique en fonction de la température $\theta$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 5 - Exercice 1 (Minuterie d'éclairage)] ---
+- **Contexte de l'exercice** : Électricité - Application pratique du dipôle RC (minuterie d'escalier).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur $E$, condensateur $C = 220\,\mu\text{F}$, résistor $R$, bouton poussoir $P$, composant électronique déclenchant l'allumage des lampes $L_1, L_2$ tant que $u_C \le U_S$.
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Ordonnée : $u_C(V)$, de $0$ à $12\text{ V}$.
+  * Abscisse : $t(s)$, de $0$ à $80\text{ s}$.
+  * Valeurs remarquables & points clés : Seuil de tension $U_S = 15\text{ V}$ (ou valeur lue), détermination graphique de $\tau$ et de la durée $\Delta t = 80\text{ s}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 6 - Résumé Dipôle RL] ---
+- **Contexte de l'exercice** : Cours - Étude du dipôle RL (Bobine d'inductance $L$ et résistance interne $r$).
+- **Description du dispositif ou montage** :
+  * Symboles : Représentation symbolique de la bobine (spires), schéma équivalent $(L, r)$.
+  * Montage d'établissement du courant avec une diode de roue libre en parallèle (rôle de protection contre les surtensions $L \frac{di}{dt}$ et élimination des étincelles à l'ouverture).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 7 - Établissement du courant dans un dipôle RL et Courbe $i(t)$] ---
+- **Contexte de l'exercice** : Électricité - Réponse d'un dipôle RL à un échelon de tension.
+- **Analyse détaillée du graphe ($i(t)$)** :
+  * Ordonnée : $i(mA)$, asymptote horizontale $I_0 = \frac{E}{R+r}$.
+  * Abscisse : $t(ms)$.
+  * Points clés : 
+    - Régime transitoire pour $t \in [0, 5\tau]$.
+    - Régime permanent pour $t > 5\tau$ où $i(t) = I_0 = \text{constante}$.
+    - Tangente à l'origine : son intersection avec l'asymptote $I_0$ donne directement la constante de temps $\tau$.
+    - Point particulier à $t = \tau$ : $i(\tau) = 0{,}63 I_0$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 8 - Rupture de courant dans un dipôle RL et Courbe $u_B(t)$] ---
+- **Contexte de l'exercice** : Électricité - Rupture (ou coupure) du courant dans un circuit RL.
+- **Analyse détaillée du graphe ($u_B(t)$)** :
+  * Ordonnée : Tension aux bornes de la bobine $u_B(V)$.
+  * Abscisse : $t(ms)$.
+  * Allure : Décroissance exponentielle rapide à partir d'une valeur initiale négative ou positive selon la convention d'orientation, tendant vers $r \cdot I_0$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 9 - Exercice 1 & 2 (Bobine et GBF / Circuit RL)] ---
+- **Contexte de l'exercice** : Électricité - Étude dynamique d'une bobine soumise à une tension alternative triangulaire (Exercice 1) ou continue (Exercice 2).
+- **Description du dispositif ou montage** :
+  * **Exercice 1** : GBF délivrant une tension triangulaire de période $T$, bobine d'inductance $L$ et résistance négligeable, conducteur ohmique $R = 1{,}5 \cdot 10^3\,\Omega$. Visualisation sur oscilloscope (Voie $Y_A$ pour $u_R$, Voie $Y_B$ pour $u_b$).
+  * **Exercice 2** : Générateur $E = 12\text{ V}$, bobine $(L, r)$, résistor $R = 90\,\Omega$. Courbe $i(t)$ de $0$ à $140\text{ mA}$ sur un intervalle de $0$ à $5\text{ ms}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 10 - Exercice 3 & 4 (Circuits RL)] ---
+- **Contexte de l'exercice** : Électricité - Réponse d'un circuit RL avec prise de tensions $u_R(t)$ et $u_{PQ}(t)$.
+- **Description du dispositif ou montage** :
+  * **Exercice 3** : Générateur $E = 12\text{ V}$, bobine $L$ (résistance négligeable), deux conducteurs ohmiques $R = 40\,\Omega$ et $r$. Courbes $C_1$ et $C_2$ représentant des évolutions de tensions de $0$ à $14\text{ V}$ sur $18\text{ ms}$.
+  * **Exercice 4** : Bobine $(L, r)$, conducteur ohmique $R$, ampèremètre $I = 0{,}1\text{ A}$. Oscillogramme des tensions $u_{PQ}$ et $u_R$. Tangente à l'origine sur la courbe $u_R(t)$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 11 - Exercice 5 (Régime transitoire dans une bobine et tableau comparatif)] ---
+- **Contexte de l'exercice** : Électricité - Influence de $L$ et $R$ sur l'établissement du courant.
+- **Description du dispositif ou montage** :
+  * Circuit $(AB)$ avec $E = 6\text{ V}$, résistance $R = 50\,\Omega$, bobine $(L, r)$.
+  * **Figure 2** : Courbe $i(t)$ avec la tangente à l'origine $(T)$ dont le coefficient directeur est $a = 100\text{ A}\cdot\text{s}^{-1}$.
+  * **Figure 3** : Courbes (a), (b), (c) correspondant à trois cas différents du tableau :
+    - Cas 1 : $L_1 = 6{,}0 \cdot 10^{-2}\text{ H}$, $R_1 = 50\,\Omega$, $r = 10\,\Omega$.
+    - Cas 2 : $L_2 = 1{,}2 \cdot 10^{-1}\text{ H}$, $R_2 = 50\,\Omega$, $r = 10\,\Omega$.
+    - Cas 3 : $L_3 = 4{,}0 \cdot 10^{-2}\text{ H}$, $R_3 = 30\,\Omega$, $r = 10\,\Omega$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 12 & 13 - Résumé Circuit LC Libre] ---
+- **Contexte de l'exercice** : Cours - Oscillations électriques libres non amorties dans un circuit idéal LC.
+- **Analyse détaillée des courbes (Tension $u_C(t)$, Charge $q(t)$, Intensité $i(t)$)** :
+  * Allure : Sinusoïdes parfaites non amorties.
+  * Période propre : $T_0 = 2\pi\sqrt{L \cdot C}$.
+  * Déphasage : $i(t)$ est en quadrature de phase par rapport à $u_C(t)$ (l'intensité est maximale lorsque la tension est nulle, et vice-versa).
+  * Conservation de l'énergie totale : $E_T = E_e + E_m = \text{constante}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 14 & 15 - Résumé Circuit RLC Libre (Amorti)] ---
+- **Contexte de l'exercice** : Cours - Oscillations électriques libres amorties dans un circuit RLC réel.
+- **Analyse détaillée des courbes** :
+  * Allure : Pseudo-périodiques (amplitude décroissante exponentiellement au cours du temps à cause de la dissipation d'énergie par effet Joule dans la résistance totale $R = R_0 + r$).
+  * Relation temporelle : Période des énergies $T_E = \frac{T_0}{2}$ (l'énergie passe par un maximum deux fois par période).
+  * Dérivée de l'énergie totale : $\frac{dE_T}{dt} = -R \cdot i^2 < 0$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 16 - Entretien des oscillations & Exercices 1 et 2] ---
+- **Contexte de l'exercice** : Électricité - Entretien des oscillations dans un circuit RLC / Oscillations libres non amorties.
+- **Description du dispositif ou montage** :
+  * Générateur de tension délivrant $u_{AM} = (R+r) \cdot i$ pour compenser les pertes par effet Joule.
+  * **Exercice 2 (Figure 2)** : Graphe de $u_C(t)$ montrant des oscillations amorties sur un intervalle de $0$ à $120\text{ ms}$ avec une tension maximale initiale de $4\text{ V}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 17 - Exercice 3 & 4 (Circuit RLC)] ---
+- **Contexte de l'exercice** : Électricité - Exploitation des courbes de charge $q(t)$ dans un circuit RLC.
+- **Description du dispositif ou montage** :
+  * **Figure 2 (Exercice 3)** : Évolution de $q(t)$ en $\mu\text{C}$ de $0$ à $36\text{ ms}$. Amplitude initiale $Q = 150\,\mu\text{C}$ décroissant au cours du temps (régime pseudo-périodique).
+  * **Exercice 4** : QCM portant sur la localisation de l'énergie totale à $t=0$, l'évolution de $E_T$, et le calcul de la pseudo-période.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 18 - Exercice 5 & 6 (Suivi énergétique RLC et Circuit LC)] ---
+- **Contexte de l'exercice** : Électricité - Étude énergétique expérimentale d'un circuit RLC (Exercice 5) et d'un circuit LC idéal (Exercice 6).
+- **Description du dispositif ou montage** :
+  * **Exercice 5 (Figure 2)** : Graphes d'énergie $E_L$ (énergie magnétique) et $E_C$ (énergie électrique) en fonction du temps (en $\text{mJ}$) de $0$ à $8\text{ ms}$. Repérage de la pseudo-période des énergies $\frac{T}{2}$.
+  * **Exercice 6** : 
+    - Figure 2 : $u_C(t)$ sinusoïdale pure (de $-6\text{ V}$ à $+6\text{ V}$) avec une période $T_0$ mesurable graphiquement.
+    - Figure 3 : Évolution de l'énergie magnétique $E_m(t)$ en $\text{mJ}$ (valeur maximale $0{,}4\text{ mJ}$).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Page 19 & 20 - Résumé Modulation d'Amplitude] ---
+- **Contexte de l'exercice** : Ondes & Communications - Chaîne de transmission et modulation d'amplitude.
+- **Description du dispositif ou montage** :
+  * Schéma bloc du modulateur (Circuit multiplieur AD633) :
+    - Entrée $E_1$ : Signal modulant $s(t) + U_0$.
+    - Entrée $E_2$ : Onde porteuse $p(t) = P_m \cos(2\pi F_p t)$.
+    - Sortie $S$ : Tension modulée $u_S(t) = k \cdot (U_0 + s(t)) \cdot p(t)$.
+  * **Oscillogrammes caractéristiques** :
+    - Enveloppe supérieure de la tension modulée permettant de mesurer directement $U_{m,max}$ et $U_{m,min}$ pour calculer le taux de modulation $m = \frac{U_{m,max} - U_{m,min}}{U_{m,max} + U_{m,min}}$.

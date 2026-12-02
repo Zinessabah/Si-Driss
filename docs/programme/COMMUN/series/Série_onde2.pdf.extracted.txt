@@ -109,3 +109,104 @@ Exercice 7 :
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1 - Oscillogramme] ---
+- **Contexte de l'exercice** : Ondes (Ondes mécaniques progressives périodiques - Son)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Microphone relié à la voie A d'un oscilloscope.
+  * Réglages de l'oscilloscope :
+    - Sensibilité de la voie A : $100\text{ mV/div}$
+    - Balayage horizontal : $0,5\text{ ms/div}$
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u(t)$ en $\text{mV}$ (Sensibilité : $100\text{ mV/div}$)
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en $\text{ms}$ (Sensibilité : $0,5\text{ ms/div}$)
+  * Allure de la courbe : Signal sinusoïdal périodique.
+  * Valeurs remarquables & points clés :
+    - Mesure de la période $T$ : Sur l'oscillogramme, on compte le nombre de divisions horizontales pour une période complète (ou plusieurs pour plus de précision). Le motif élémentaire se répète sur une durée $T$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $T = X_{\text{div}} \times \text{sensibilité horizontale}$
+  * $f = \frac{1}{T}$
+  * $\lambda = v \times T = \frac{v}{f}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2 - Coupe verticale de la surface de l'eau] ---
+- **Contexte de l'exercice** : Ondes (Propagation d'une onde mécanique à la surface de l'eau)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Cuve à ondes, source $S$, surface de l'eau, règle graduée en $\text{cm}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en abscisse (Axe horizontal X) : Distance $x$ mesurée par la règle graduée en $\text{cm}$.
+  * Valeurs remarquables & points clés :
+    - La distance entre plusieurs crêtes consécutives permet de déterminer directement la longueur d'onde $\lambda$. Sur le schéma, on observe plusieurs motifs (longueur d'onde $\lambda$ entre deux crêtes successives ou creux successifs). La double flèche au-dessus de la règle indique une distance globale couvrant $n$ longueurs d'onde.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\lambda = \frac{D}{n}$ ou lecture directe de la distance entre crêtes successives.
+  * $v = \lambda \cdot N$
+  * Retard temporel : $\tau = \frac{SM}{v} = \frac{d}{v} = \frac{SM}{\lambda} \cdot T = n \cdot T$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Photographie de la corde] ---
+- **Contexte de l'exercice** : Ondes (Propagation d'une onde le long d'une corde)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Vibreur à l'extrémité gauche relié à une corde élastique. Photographie prise à l'instant $t = 0,060\text{ s}$. Célérité $v = 2,0\text{ m/s}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure de la courbe : Aspect de la corde présentant une sinusoïde amortie ou périodique issue du vibreur.
+- **Formules et équations exploitables déduites de la figure** :
+  * Distance parcourue par le front d'onde à l'instant $t$ : $d = v \times t$
+  * Longueur d'onde : $\lambda = \frac{v}{f}$ (ou déterminée via l'aspect de la corde si une échelle spatiale est fournie).
+  * Sens du mouvement initial du vibreur déterminé par la position du premier point perturbé par rapport au front d'onde (vers le haut si la déformation initiale est dirigée vers le haut).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Coupe verticale de la surface de l'eau] ---
+- **Contexte de l'exercice** : Ondes (Cuve à ondes, onde progressive sinusoïdale)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source $S$, front d'onde en $M$, distance $d = SM$ repérée par une double flèche indiquant $1,5\text{ cm}$. Fréquence $N = 20\text{ Hz}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Échelle spatiale : La distance $1,5\text{ cm}$ couvre un certain nombre de longueurs d'onde entre $S$ et $M$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\lambda = \frac{1,5\text{ cm}}{n}$ (avec $n$ le nombre de longueurs d'onde entre $S$ et $M$).
+  * $V = \lambda \cdot N$
+  * $\tau = \frac{SM}{V}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 et Figure 2 (Exercice 5)] ---
+- **Contexte de l'exercice** : Ondes (Détermination de la célérité d’une onde ultrasonore dans un liquide)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur GBF, émetteurs $E_1$ (air) et $E_2$ (pétrole), récepteurs $R_1$ et $R_2$ séparés de la même distance $L = 1,84\text{ m}$ des émetteurs, oscilloscope affichant les voies A et B.
+  * Oscilloscope (Figure 2) : 
+    - Voie A : Signal reçu par $R_1$ (air).
+    - Voie B : Signal reçu par $R_2$ (pétrole).
+    - Sensibilité horizontale : $2\text{ ms}\cdot\text{div}^{-1}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en abscisse : Temps $t$ (Sensibilité : $2\text{ ms/div}$).
+  * Allure des courbes : Salves d'ultrasons reçues décalées dans le temps. Le signal dans le pétrole arrive avant (ou après) celui dans l'air selon la célérité, le décalage horizontal entre le début des deux signaux correspond au retard temporel $\tau$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = X_{\text{div}} \times \text{sensibilité horizontale}$
+  * $\tau = \frac{L}{V_{\text{air}}} - \frac{L}{V_p}$ (ou $\frac{L}{V_p} - \frac{L}{V_{\text{air}}}$ selon l'ordre d'arrivée).
+  * $V_p = \frac{L}{\frac{L}{V_{\text{air}}} - \tau}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 6 - Propagation du Tsunami et Détroit entre les îles] ---
+- **Contexte de l'exercice** : Ondes (Tsunami, ondes à la surface de l'océan, diffraction)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Îles A et B séparées par un détroit de largeur $d = 100\text{ km}$. Ondes de tsunami rectilignes de longueur d'onde $\lambda = 120\text{ km}$. Profondeur $h = 6000\text{ m}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Condition de diffraction : La largeur de l'ouverture (détroit $d$) doit être du même ordre de grandeur ou inférieure à la longueur d'onde $\lambda$ ($d \le \lambda$). Ici, $d = 100\text{ km}$ et $\lambda = 120\text{ km}$, donc $d < \lambda$ : la diffraction est observable.
+  * Écart angulaire : $\theta = \frac{\lambda}{d}$ (ou formule adaptée selon le cours).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Figure 2, Figure 3 et Figure 4 (Exercice 7)] ---
+- **Contexte de l'exercice** : Ondes (Échographie, ultrasons, épaisseur d'une couche de pétrole)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Émetteur/récepteur (sonde) émettant à $t_0 = 0$. Récepteurs $R_1$ et $R_2$ séparés d'une distance $d = 0,5\text{ m}$ pour la détermination de $V_{\text{air}}$. Couche de pétrole d'épaisseur $L$.
+  * Figure 1 (Oscillogramme air) : 
+    - Balayage horizontal : $0,2\text{ ms/div}$.
+    - Signal d'émission $A$ et signal de réception $B$.
+  * Figure 3 : Schéma de propagation dans la couche de pétrole (réflexion sur la surface libre et sur le fond de la couche de pétrole).
+  * Figure 4 (Diagramme des deux raies réfléchies) :
+    - Amplitude des raies en fonction du temps $t$ (en secondes).
+    - Raie $P_1$ à $t_1 = 1\text{ s}$ (réflexion sur la surface libre).
+    - Raie $P_2$ à $t_2 = 2,2\text{ s}$ (réflexion sur le fond).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Figure 1 : Mesure du retard $\tau$ entre $A$ et $B$ sur l'axe horizontal avec une sensibilité de $0,2\text{ ms/div}$.
+  * Figure 4 : 
+    - $t_1 = 1\text{ s}$ (durée de l'aller-retour entre la sonde et la surface libre).
+    - $t_2 = 2,2\text{ s}$ (durée totale pour l'aller-retour traversant la couche de pétrole jusqu'au fond et retour).
+- **Formules et équations exploitables déduites de la figure** :
+  * $V_{\text{air}} = \frac{d}{\tau}$
+  * Durée de parcours dans la couche de pétrole d'épaisseur $L$ (aller-retour) : $\Delta t = t_2 - t_1 = \frac{2L}{v}$
+  * Épaisseur $L = \frac{v \times (t_2 - t_1)}{2}$
+

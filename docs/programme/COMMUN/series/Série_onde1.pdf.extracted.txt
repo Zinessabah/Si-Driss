@@ -76,3 +76,79 @@ séparant la source des récepteurs en fonction de la durée t et des célér
 
 -- 2 of 2 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure - Exercice 1 (Page 1)] ---
+- **Contexte de l'exercice** : Mécanique (Ondes mécaniques progressives le long d'une corde élastique)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source de l'onde $S$, front d'onde $A$, corde élastique horizontale.
+  * Repère spatial : Axe horizontal gradué représentant la position $x$ en centimètres ($\text{cm}$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Élongation de la corde (aspect qualitatif de la perturbation).
+  * Grandeur en abscisse (Axe horizontal X) : Position $x$ le long de la corde en $\text{cm}$.
+  * Échelle de l'axe des abscisses : 
+    - L'intervalle entre deux grandes graduations numérotées (de $0$ à $10$, $10$ à $20$, etc.) correspond à $10\text{ cm}$.
+    - Entre chaque grande division numérotée, il y a $5$ subdivisions (petites divisions). Chaque petite division vaut donc $\frac{10\text{ cm}}{5} = 2\text{ cm}$.
+  * Allure de la courbe : Impulsion (perturbation) triangulaire/trapézoïdale se propageant de gauche à droite.
+  * Valeurs remarquables & points clés :
+    - Position de la source $S$ : $x_S = 0\text{ cm}$.
+    - Position du front d'onde $A$ (pointe avant de la perturbation) : d'après la figure, le point $A$ se situe exactement sur la graduation correspondant à $35\text{ cm}$ (situé au milieu entre la grande division $30\text{ cm}$ et $40\text{ cm}$).
+    - Arrière de la perturbation : situé à $x = 55\text{ cm}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Célérité : $v = \frac{d}{\Delta t} = \frac{x_A}{t_1}$ avec $x_A = 35\text{ cm} = 0,35\text{ m}$ et $t_1 = 100\text{ ms} = 0,1\text{ s}$.
+  * Retard temporel d'un point $M$ d'abscisse $x_M$ : $\tau = \frac{x_M}{v}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure - Exercice 2 (Page 1)] ---
+- **Contexte de l'exercice** : Mécanique (Propagation d'une onde mécanique progressive sur une corde)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source $S$ à l'origine ($x = 0\text{ m}$), arrière de l'onde $P_1$, crête/amplitude maximale $N_1$, front d'onde $M_1$.
+  * Repère spatial : Axe horizontal gradué en mètres ($\text{m}$), avec des graduations de $0$ à $16\text{ m}$ (chaque carreau/division principale représente $1\text{ m}$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée : Élongation verticale des points de la corde à l'instant $t_1 = 2,4\text{ s}$.
+  * Grandeur en abscisse : Position $x$ en mètres ($\text{m}$).
+  * Allure de la courbe : Onde de forme triangulaire.
+  * Valeurs remarquables & points clés (lectures graphiques directes à l'instant $t_1 = 2,4\text{ s}$) :
+    - Position de la source $S$ : $x_S = 0\text{ m}$.
+    - Position de l'arrière de la perturbation $P_1$ : $x_{P_1} = 4\text{ m}$.
+    - Position du sommet (amplitude maximale) $N_1$ : $x_{N_1} = 6\text{ m}$.
+    - Position du front d'onde $M_1$ : $x_{M_1} = 7\text{ m}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Longueur de la perturbation : $L = x_{M_1} - x_{P_1} = 7 - 4 = 3\text{ m}$.
+  * Célérité de l'onde : $v = \frac{x_{M_1}}{t_1} = \frac{7}{2,4}\text{ m}\cdot\text{s}^{-1}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma - Exercice 4 (Page 2)] ---
+- **Contexte de l'exercice** : Ondes ultrasonores (Échographie d'un fœtus dans le corps humain)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Une sonde émettrice/réceptrice placée sur le "Ventre" de la mère.
+    - Une tête de fœtus représentée schématiquement par une forme ovale/circulaire avec deux parois rencontrées par les ultrasons :
+      * $d_1$ : distance entre la sonde et la paroi la plus proche de la tête du fœtus.
+      * $d_2$ : distance entre la sonde et la paroi la plus éloignée de la tête du fœtus.
+  * Trajet des ondes : Les signaux ultrasonores font un aller-retour entre la sonde et les différentes parois de la tête du fœtus.
+- **Formules et équations exploitables déduites du schéma** :
+  * Pour la paroi la plus proche : $2d_1 = v \cdot \Delta t_1 \implies d_1 = \frac{v \cdot \Delta t_1}{2}$.
+  * Pour la paroi la plus éloignée : $2d_2 = v \cdot \Delta t_2 \implies d_2 = \frac{v \cdot \Delta t_2}{2}$.
+  * Diamètre de la tête du fœtus : $d = d_2 - d_1 = \frac{v \cdot (\Delta t_2 - \Delta t_1)}{2}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma - Exercice 6 (Page 2)] ---
+- **Contexte de l'exercice** : Propagation des ondes sonores dans différents milieux (Air et Eau)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Une source sonore $S$ émettant un bruit intense (située à gauche).
+    - Deux milieux de propagation superposés ou distincts : l'air (en haut) et l'eau (en bas).
+    - Un récepteur $R_1$ placé dans l'air à une distance $d$ de la source.
+    - Un récepteur $R_2$ placé dans l'eau à la même distance $d$ de la source.
+    - Flèche rouge horizontale indiquant la "direction de la propagation" sur une distance $d$.
+- **Formules et équations exploitables déduites du schéma** :
+  * Date d'arrivée du son dans l'air au récepteur $R_1$ : $t_1 = \frac{d}{V_{air}}$.
+  * Date d'arrivée du son dans l'eau au récepteur $R_2$ : $t_2 = \frac{d}{V_{eau}}$.
+  * Puisque $V_{eau} > V_{air}$, le son arrive d'abord dans l'eau ($R_2$ détecte le premier le bruit).
+  * Décalage temporel : $\Delta t = t_1 - t_2 = \frac{d}{V_{air}} - \frac{d}{V_{eau}} = d \left( \frac{1}{V_{air}} - \frac{1}{V_{eau}} \right)$.
+  * Expression de la distance $d$ : $d = \frac{\Delta t}{\frac{1}{V_{air}} - \frac{1}{V_{eau}}} = \frac{V_{air} \cdot V_{eau} \cdot \Delta t}{V_{eau} - V_{air}}$.
+

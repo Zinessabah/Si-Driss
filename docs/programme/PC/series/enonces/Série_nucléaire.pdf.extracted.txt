@@ -145,3 +145,15 @@ c = 3 × 108 m.s-1 ; 1 an ≈ 365 jours
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie (spécialité 2BAC BIOF), j'ai procédé à l'analyse minutieuse des documents fournis. 
+
+Après une inspection exhaustive des 4 pages du document officiel (Fiche d'exercices n°36004 : *Réactions nucléaires - Énergie du noyau*), **aucun schéma de montage électrique, aucun dispositif mécanique, aucun oscillogramme ni aucun graphe expérimental (courbe) ne figure dans ce document.** 
+
+Toutes les données présentées dans cette fiche consistent exclusivement en :
+- Des énoncés textuels de réactions nucléaires (fissions, fusions, désintégrations $\alpha$ et $\beta$).
+- Des tableaux de valeurs textuelles (énergies de liaison par nucléon, masses isotopiques).
+- Des questions littérales et numériques nécessitant des calculs algébriques directs (bilans massiques, équivalence masse-énergie $E = \Delta m \cdot c^2$, lois de décroissance radioactive).
+
+Par conséquent, aucun bloc d'analyse visuelle ou graphique n'est requis pour ce document textuel pur, permettant à Si Driss de s'attaquer directement aux résolutions algébriques et littérales des exercices proposés.

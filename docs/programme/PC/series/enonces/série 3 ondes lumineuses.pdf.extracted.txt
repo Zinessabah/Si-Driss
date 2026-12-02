@@ -237,3 +237,72 @@ EXERCICE 6
 
 -- 6 of 6 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 1 - Page 1)] ---
+- **Contexte de l'exercice** : Ondes (Étude de la diffraction de la lumière par une fente)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source laser émettant un faisceau horizontal, fente horizontale de largeur $a$, écran vertical situé à une distance $D$, angle d'écart angulaire $\theta$, largeur de la tache centrale lumineuse $L$.
+  * Branchements & oscilloscope : Dispositif optique pure (pas d'oscilloscope).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Exercice 2 - Pages 1 et 2)] ---
+- **Contexte de l'exercice** : Ondes (Mesure du diamètre d'un fil / fente par diffraction)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Plaque (P) munie d'une fente de largeur $a_1$ (ou d'un fil de diamètre $d$), écran E placé à une distance $D = 1,6\text{ m}$, faisceau incident horizontal, figure d'interférence/diffraction sur l'écran constituée d'une tache centrale brillante de largeur $L_1$ et de taches secondaires.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Écart angulaire $\theta$ (en rad). Échelle : une division correspond à $0,1\text{ rad}$ (la graduation principale marquée est $0,1$ sur le premier grand carreau vertical au-dessus de l'origine).
+  * Grandeur en abscisse (Axe horizontal X) : Inverse de la largeur de la fente ou du diamètre du fil $\frac{1}{a}$ (en $\text{m}^{-1}$). Échelle : la valeur $10^5\text{ m}^{-1}$ est indiquée sur l'axe horizontal, marquant la position de la première grande division non nulle.
+  * Allure de la courbe : Droite linéaire passant par l'origine (proportionnalité entre $\theta$ et $\frac{1}{a}$).
+  * Valeurs remarquables & points clés :
+    - Pour $\frac{1}{a} = 0$, $\theta = 0\text{ rad}$.
+    - La pente de la droite correspond à la longueur d'onde $\lambda$ (puisque $\theta = \frac{\lambda}{a} = \lambda \cdot \frac{1}{a}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $\theta = \frac{\lambda}{a}$
+  * $\theta = \frac{L_1}{2D}$ (pour les petits angles, $\tan\theta \approx \theta \approx \frac{L_1/2}{D}$)
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Exercice 3 - Page 3)] ---
+- **Contexte de l'exercice** : Ondes (Propagation d'un signal lumineux dans une fibre optique et mesure du retard temporel)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source Laser, fibre optique de longueur $L = 200\text{ m}$, capteurs $R_1$ (relié à l'Entrée 1 de l'oscilloscope) et $R_2$ (relié à l'Entrée 2 de l'oscilloscope) transformant l'onde lumineuse en tension électrique.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension électrique (en V).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$. Sensibilité horizontale : $S_H = 0,2\ \mu\text{s}\cdot\text{div}^{-1}$.
+  * Allure de la courbe : Oscillogramme montrant deux signaux décalés temporellement (impulsions de tension issues de $R_1$ et $R_2$).
+  * Valeurs remarquables & points clés :
+    - Le décalage horizontal (retard temporel $\tau$) entre les fronts montants ou sommets des deux signaux correspond à un certain nombre de divisions horizontales (à multiplier par $S_H$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = \Delta X \times S_H$
+  * Vitesse de propagation : $v = \frac{L}{\tau}$
+  * Indice de réfraction : $n = \frac{c}{v}$
+  * Longueur d'onde dans le milieu : $\lambda = \frac{\lambda_0}{n}$ ou $\lambda = \frac{v}{N}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Exercice 4 - Page 4)] ---
+- **Contexte de l'exercice** : Ondes (Détermination du diamètre d'un cheveu par diffraction de la lumière)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source laser, fil fin de diamètre $a$, écran E, distance $D = 5,54\text{ m}$, largeur de la tache centrale $L$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Largeur de la tache centrale $L$ (en mm). Échelles des graduations principales : $14$, $28$, $42$, $56\text{ mm}$. Chaque grand carreau vertical représente $14\text{ mm}$.
+  * Grandeur en abscisse (Axe horizontal X) : Inverse du diamètre ou de la largeur $\frac{1}{a}$ (en $\text{mm}^{-1}$). Graduation : $0, 2, 4, 6, 8\text{ mm}^{-1}$.
+  * Allure de la courbe : Droite passant par l'origine.
+  * Valeurs remarquables & points clés :
+    - Pour $\frac{1}{a} = 8\text{ mm}^{-1}$, $L$ atteint la valeur lue sur le graphique (environ $56\text{ mm}$).
+    - Pente de la droite : $P = \frac{L}{1/a} = L \cdot a = 2\lambda D$, ce qui permet d'extraire $\lambda$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $L = \frac{2\lambda D}{a} = 2\lambda D \cdot \frac{1}{a}$
+  * Énergie du photon : $E = h \cdot \nu = \frac{h \cdot c}{\lambda}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (PHYSIQUE 5 - Page 5)] ---
+- **Contexte de l'exercice** : Ondes (Diffraction de la lumière, fente et bloc de verre)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source lumineuse monochromatique de fréquence $\nu$, fente verticale de largeur $a$, écran vertical à distance $D = 50,0\text{ cm}$, angle $\theta$, largeur de la tache centrale $L_1$. Figure 2 : Insertion d'un bloc de verre parallélépipédique d'indice de réfraction $n = 1,61$ entre la fente et l'écran, modifiant la largeur de la tache centrale à $L_2$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\theta = \frac{\lambda}{a} = \frac{L_1}{2D}$
+  * $\lambda = \frac{c}{\nu}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma (Exercice 6 - Page 6)] ---
+- **Contexte de l'exercice** : Ondes (Étude du phénomène de diffraction de la lumière par une fente et un fil métallique)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source Laser, plaque comportant une fente verticale de largeur $a = 0,06\text{ mm}$, écran vertical à distance $D = 1,5\text{ m}$, largeur de la frange centrale $L_1 = 3,5\text{ cm}$, angle de diffraction $\theta$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\theta \approx \tan\theta = \frac{L_1}{2D}$
+  * $\lambda = a \cdot \theta = \frac{a \cdot L_1}{2D}$

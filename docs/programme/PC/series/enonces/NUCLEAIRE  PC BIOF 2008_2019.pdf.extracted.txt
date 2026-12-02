@@ -515,3 +515,38 @@ le sodium est uniformément réparti dans le sang. (4. Spts)
 EL GOUFIFA Jihad                      elgoufifa. jihad@gmail.com
 
 -- 8 of 8 --
+
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe de désintégration radioactive ou graphique d'évolution] ---
+- **Contexte de l'exercice** : Physique nucléaire (Décroissance radioactive, Datation par le Carbone 14 ou autres nucléides)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Représentation graphique semi-logarithmique de la décroissance radioactive $\ln(N)$ ou de l'activité $a(t)$.
+  * Branchements & oscilloscope : Aucun (donnée graphique d'exercice d'examen national).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : $\ln(N)$ ou $\ln(a(t))$ sans unité (ou activité $a$ en Bq selon les cas). Par exemple, sur la session normale 2015 :
+    - Valeur initiale à $t = 0\text{ h}$ : $\ln(N_0) = 37,94$
+    - Valeur à $t = 3\text{ h}$ : $\ln(N) = 37,65$
+  * Grandeur en abscisse (Axe horizontal X) : Le temps $t$ (exprimé en heures $\text{h}$ ou en années selon l'exercice). Échelle : graduée par divisions régulières (ex: $1\text{ division} = 1\text{ h}$).
+  * Allure de la courbe : Droite décroissante (car $\ln(N(t)) = \ln(N_0) - \lambda t$), caractéristique d'une loi de décroissance exponentielle visualisée en échelle semi-logarithmique.
+  * Valeurs remarquables & points clés :
+    - Ordonnée à l'origine : $\ln(N_0) = 37,94$
+    - Point de coordonnées : $(3\text{ h} \,,\, 37,65)$ permettant de déterminer graphiquement ou par calcul la constante radioactive $\lambda$ ou la demi-vie $t_{1/2}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation de la droite : $\ln(N(t)) = -\lambda t + \ln(N_0)$
+  * Pente de la droite : $\text{pente} = -\lambda = \frac{37,65 - 37,94}{3 - 0} = -\frac{0,29}{3} \approx -0,0967\text{ h}^{-1}$
+  * Relation avec la demi-vie : $t_{1/2} = \frac{\ln(2)}{\lambda}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma énergétique / Niveaux d'énergie (Session Rattrapage 2016)] ---
+- **Contexte de l'exercice** : Physique nucléaire (Transition énergétique d'un noyau fils excité après désintégration $\beta^-$)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Diagramme des niveaux d'énergie du noyau de magnésium ${}^{24}_{12}\text{Mg}$ et de son état excité ${}^{24}_{12}\text{Mg}^*$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Énergie en MeV.
+  * Valeurs remarquables & points clés :
+    - Niveau fondamental : $E = 0\text{ MeV}$ correspondant à ${}^{24}_{12}\text{Mg}$
+    - Niveau excité : $E = 1,37\text{ MeV}$ correspondant à ${}^{24}_{12}\text{Mg}^*$
+- **Formules et équations exploitables déduites de la figure** :
+  * Variation d'énergie lors de la désexcitation par émission d'un photon gamma ($\gamma$) : 
+    $\Delta E = E_{\text{excité}} - E_{\text{fondamental}} = 1,37 - 0 = 1,37\text{ MeV} = 1,37 \times 10^6 \times 1,6 \times 10^{-13}\text{ J}$
+  * Relation de Planck-Einstein : $\Delta E = h \cdot \nu = \frac{h \cdot c}{\lambda}$ permettant de calculer la fréquence $\nu$ ou la longueur d'onde $\lambda$ du rayonnement émis.

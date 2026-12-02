@@ -228,3 +228,132 @@ réfraction n
 
 -- 8 of 8 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Dispositif expérimental de diffraction par une fente fine et un trou circulaire (Page 2)] ---
+- **Contexte de l'exercice** : Ondes (Propagation des ondes lumineuses - Phénomène de diffraction)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source laser rouge émettant un faisceau lumineux de longueur d'onde $\lambda = 633\text{ nm}$, fente fine verticale de largeur $a$ (ou fil très fin), petit trou circulaire de diamètre $a$, support, et écran situé à une distance $D$ des ouvertures.
+  * Branchements & oscilloscope : Dispositif optique d'alignement horizontal (laser, ouverture, écran).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Non applicable (schéma optique qualitatif).
+  * Grandeur en abscisse (Axe horizontal X) : Distance $D$ entre l'ouverture et l'écran.
+  * Allure de la courbe : Figure de diffraction observée sur l'écran :
+    - Pour la fente fine verticale : Alternance de taches claires et sombres disposées horizontalement (perpendiculairement à la direction de la fente), avec une tache centrale très lumineuse et plus large.
+    - Pour le trou circulaire : Anneaux lumineux concentriques (taches claires circulaires) séparés par des anneaux sombres.
+  * Valeurs remarquables & points clés :
+    - Longueur d'onde du laser rouge : $\lambda = 633\text{ nm}$.
+    - La luminosité des taches diminue lorsqu'on s'éloigne de la tache centrale.
+    - La largeur de la tache centrale est inversement proportionnelle à la largeur $a$ de l'ouverture ($a \propto \frac{1}{L}$).
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Comparaison entre la propagation rectiligne et la diffraction (Page 3)] ---
+- **Contexte de l'exercice** : Ondes (Propagation des ondes lumineuses - Nature ondulatoire de la lumière)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Faisceau lumineux incident traversant une ouverture de largeur $a$.
+  * Branchements & oscilloscope : Schéma comparatif montrant le contraste entre le modèle géométrique (propagation rectiligne) et le modèle ondulatoire (diffraction).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure de la courbe : 
+    - À gauche (Propagation rectiligne) : La lumière passe à travers l'ouverture sans étalement latéral significatif (géométrique).
+    - À droite (Diffraction) : La lumière s'étale largement après avoir traversé l'ouverture de taille comparable à $\lambda$ ($10\lambda < a < 100\lambda$), mettant en évidence la nature ondulatoire de la lumière et la non-validité de la propagation rectiligne dans ces conditions.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Schéma géométrique de la diffraction par une fente (Page 3)] ---
+- **Contexte de l'exercice** : Ondes (Étude quantitative de la diffraction par une fente)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Lumière incidente arrivant sur une fente de largeur $a$.
+    - Écran placé à la distance $D$.
+    - Largeur de la tache centrale notée $L$.
+    - Écart angulaire noté $\theta$ (demi-largeur angulaire de la tache centrale).
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tan(\theta) = \frac{L/2}{D} = \frac{L}{2D}$
+  * Approximation des petits angles ($\theta \ll 1\text{ rad}$ en radians) : $\tan(\theta) \approx \theta$
+  * Formule géométrique de l'écart angulaire : $\theta = \frac{L}{2D}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe 1 - Écart angulaire en fonction de l'inverse de la largeur de la fente $\theta = f\left(\frac{1}{a}\right)$ (Page 4)] ---
+- **Contexte de l'exercice** : Ondes (Exploitation expérimentale de la diffraction de la lumière)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Distance fente-écran : $D = 1{,}77\text{ m}$.
+    - Longueur d'onde du laser rouge : $\lambda = 633\text{ nm}$.
+    - Points expérimentaux mesurés :
+      * $a = 380\text{ nm} \implies L = 5{,}5\text{ mm} \implies \theta = 1{,}55 \times 10^{-3}\text{ rad} \implies \frac{1}{a} = 2{,}6 \times 10^3\text{ m}^{-1}$
+      * $a = 250\text{ nm} \implies L = 8{,}5\text{ mm} \implies \theta = 2{,}4 \times 10^{-3}\text{ rad} \implies \frac{1}{a} = 4 \times 10^3\text{ m}^{-1}$
+      * $a = 110\text{ nm} \implies L = 20\text{ mm} \implies \theta = 5{,}65 \times 10^{-3}\text{ rad} \implies \frac{1}{a} = 9{,}09 \times 10^3\text{ m}^{-1}$
+      * $a = 90\text{ nm} \implies L = 25\text{ mm} \implies \theta = 7{,}06 \times 10^{-3}\text{ rad} \implies \frac{1}{a} = 11{,}1 \times 10^3\text{ m}^{-1}$
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Écart angulaire $\theta$ en $\text{mrad}$ (ou $10^{-3}\text{ rad}$). Échelle de 0 à 8 mrad.
+  * Grandeur en abscisse (Axe horizontal X) : $\frac{1}{a}$ en $10^3\text{ m}^{-1}$. Échelle de 0 à 12 ($10^3\text{ m}^{-1}$).
+  * Allure de la courbe : Droite linéaire passant par l'origine (ou s'en approchant très près), traduisant une proportionnalité entre $\theta$ et $\frac{1}{a}$.
+  * Valeurs remarquables & points clés :
+    - Équation théorique de la droite : $\theta = k \cdot \frac{1}{a}$
+    - Calcul du coefficient directeur $k$ à partir de deux points de la droite :
+      $k = \frac{5{,}65 \cdot 10^{-3} - 1{,}55 \cdot 10^{-3}}{9{,}09 \cdot 10^3 - 2{,}6 \cdot 10^3} = 6{,}4 \times 10^{-7}\text{ m} = 640\text{ nm}$
+    - Identification physique : $k \approx \lambda$, d'où la relation fondamentale : $\theta = \frac{\lambda}{a}$ et par suite $\frac{L}{2D} = \frac{\lambda}{a}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 - Onde électromagnétique lumineuse (Page 5)] ---
+- **Contexte de l'exercice** : Ondes (L'onde lumineuse et ses caractéristiques)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Représentation spatiale d'une onde électromagnétique sinusoïdale se propageant selon l'axe $(Oz)$, constituée d'un champ électrique $\vec{E}$ (oscillant selon $(Ox)$) et d'un champ magnétique $\vec{B}$ (oscillant selon $(Oy)$), tous deux perpendiculaires entre eux et à la direction de propagation $\vec{v}$.
+- **Formules et équations exploitables** :
+  * $\lambda = \frac{V}{\nu} = \frac{c}{\nu_0}$ (dans le vide : $\lambda_0 = \frac{c}{\nu}$)
+  * Indice de réfraction d'un milieu transparent : $n = \frac{c}{V} = \frac{\lambda_0}{\lambda}$ (avec $n \ge 1$)
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 - Spectre de la lumière visible et blanche (Page 5)] ---
+- **Contexte de l'exercice** : Ondes (Lumière monochromatique et polychromatique)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Spectre électromagnétique de la lumière visible étalé en fonction de la longueur d'onde $\lambda$ (en nm) et de la fréquence $\nu$ (en $10^{14}\text{ Hz}$).
+- **Analyse détaillée du graphe / de la courbe** :
+  * Domaine visible : S'étend approximativement de $\lambda = 400\text{ nm}$ (violet/ultraviolets) à $\lambda = 800\text{ nm}$ (rouge/infrarouges).
+  * Fréquence associée : De $7{,}5 \times 10^{14}\text{ Hz}$ (ultraviolets/violet) à $3{,}75 \times 10^{14}\text{ Hz}$ (infrarouges/rouge).
+  * Ordre des couleurs dans le spectre visible (des plus courtes aux plus grandes longueurs d'onde) : Violet $\to$ Indigo $\to$ Bleu $\to$ Vert $\to$ Jaune $\to$ Orange $\to$ Rouge.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 6 - Lois de Descartes pour la réfraction (Page 6)] ---
+- **Contexte de l'exercice** : Optique géométrique / Ondes (Dispersion de l'onde lumineuse)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Milieu 1 d'indice $n_1$ (ex: air, $n_1 = 1$) et Milieu 2 d'indice $n_2$ (ex: eau, $n_2 = 1{,}33$).
+    - Surface de séparation des deux milieux.
+    - Normale $NN'$ au point d'incidence $I$.
+    - Rayon incident $SI$ faisant l'angle d'incidence $i_1$ avec la normale.
+    - Rayon réfracté $IR$ faisant l'angle de réfraction $i_2$ avec la normale.
+- **Formules et équations exploitables** :
+  * Deuxième loi de Descartes de la réfraction : 
+    $n_1 \cdot \sin(i_1) = n_2 \cdot \sin(i_2)$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 7 - Trajectoire d'un rayon lumineux à travers un prisme (Page 7)] ---
+- **Contexte de l'exercice** : Optique / Ondes (Dispersion de la lumière par un prisme)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Prisme en verre d'indice $n$, limité par deux dioptres plans sécante formant l'angle au sommet $A$. La face opposée est la base du prisme.
+    - Rayon incident $SI$ frappant le premier dioptre au point $I$ sous l'angle d'incidence $i$.
+    - Réfraction au point $I$ avec l'angle de réfraction $r$.
+    - Incidences et réfractions au second dioptre au point $J$ : angle d'incidence $r'$ et angle d'émergence $i'$.
+    - Rayon émergent $JR'$ dévié d'un angle global $D$ (angle de déviation).
+- **Formules et équations exploitables (Formules du prisme)** :
+  1. $\sin(i) = n \cdot \sin(r)$
+  2. $\sin(i') = n \cdot \sin(r')$
+  3. $A = r + r'$
+  4. $D = i + i' - A$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 8 - Dispersion de la lumière blanche par un prisme (Page 7)] ---
+- **Contexte de l'exercice** : Ondes (Dispersion de la lumière blanche)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Faisceau de lumière blanche incident traversant un prisme en verre, produisant sur un écran situé à la sortie un spectre continu coloré (de l'arc-en-ciel).
+- **Analyse détaillée du graphe / de la courbe** :
+  * Constatations expérimentales :
+    - La lumière blanche est polychromatique (composée de multiples radiations monochromatiques).
+    - La déviation subie par la lumière bleue est supérieure à celle de la lumière rouge ($D_{\text{bleu}} > D_{\text{rouge}}$).
+    - Conséquence : L'indice de réfraction du verre dépend de la longueur d'onde (ou de la fréquence) de la radiation : $n_{\text{bleu}} > n_{\text{rouge}}$.
+    - Tableau de données numériques du verre (Page 8) :
+      * Rouge : $\lambda = 768\text{ nm} \implies n = 1{,}618$
+      * Bleu : $\lambda = 486\text{ nm} \implies n = 1{,}641$
+      * Violet : $\lambda = 434\text{ nm} \implies n = 1{,}652$
+    - Le verre est un **milieu dispersif** car la célérité de l'onde lumineuse y dépend de sa fréquence (ou de sa longueur d'onde dans le vide) : $V_{\text{rouge}} \neq V_{\text{bleu}}$ (car $n_{\text{rouge}} \neq n_{\text{bleu}} \implies \frac{c}{V_{\text{rouge}}} \neq \frac{c}{V_{\text{bleu}}}$).

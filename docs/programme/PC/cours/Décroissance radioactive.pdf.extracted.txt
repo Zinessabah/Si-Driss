@@ -466,3 +466,53 @@ La demi-vie de 𝑈	92
 
 -- 10 of 10 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma de la datation au Carbone 14 (Page 1)] ---
+- **Contexte de l'exercice** : Physique Nucléaire / Datation par le Carbone 14 (Décroissance radioactive)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Illustration séquentielle de la désintégration du Carbone 14 ($^{14}\text{C}$) en Azote 14 ($^{14}\text{N}$) au cours du temps dans un organisme vivant puis mort (poisson).
+  * Représentation visuelle : 
+    - À $T_0$ (mort) : Présence d'atomes de Carbone 14 (cercles noirs) et de noyaux stables (cercles blancs), sans atome d'azote $^{14}\text{N}$.
+    - À $T + 5730\text{ a}$ (une demi-vie $t_{1/2}$) : Disparition de la moitié des noyaux de $^{14}\text{C}$ et apparition de noyaux d'Azote 14 ($^{14}\text{N}$, cercles verts).
+    - À $T + 11460\text{ a}$ (deux demi-vies $2t_{1/2}$) : Réduction supplémentaire de moitié des noyaux de $^{14}\text{C}$ restants et augmentation proportionnelle des noyaux d'$^{14}\text{N}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma explicatif conceptuel).
+- **Formules et équations exploitables déduites de la figure** :
+  * $t_{1/2} = 5730\text{ ans}$ (valeur pédagogique illustrée pour la demi-vie du Carbone 14).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Diagramme de Segré (N,Z) - Pages 3 et 5] ---
+- **Contexte de l'exercice** : Physique Nucléaire / Stabilité et instabilité des noyaux (Radioactivité $\alpha$, $\beta^-$, $\beta^+$)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Représentation graphique des nucléides dans le plan (N, Z) où $N$ est le nombre de neutrons en ordonnée et $Z$ le numéro atomique (nombre de protons) en abscisse.
+  * Zones remarquables :
+    - Première bissectrice : Droite $N = Z$.
+    - Vallée de stabilité (zone centrale colorée en rouge) : Rassemble les noyaux stables. Pour $Z \le 20$, la vallée suit la droite $N=Z$. Pour $Z > 20$, la vallée s'incurve au-dessus de $N=Z$ (excès de neutrons).
+    - Noyaux lourds (en vert) : Situés au-delà de $Z > 80$, émetteurs de particules $\alpha$ ($^4_2\text{He}$).
+    - Zone au-dessus de la vallée de stabilité (en bleu) : Noyaux présentant un excès de neutrons, émetteurs $\beta^-$.
+    - Zone en dessous de la vallée de stabilité (en jaune) : Noyaux présentant un excès de protons, émetteurs $\beta^+$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe de décroissance radioactive de l'isotope $^{14}\text{C}$ (Page 6)] ---
+- **Contexte de l'exercice** : Physique Nucléaire / Décroissance radioactive et datation
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe exponentielle décroissante représentant le nombre d'atomes radioactifs de $^{14}\text{C}$ en fonction du temps en années (exprimé en abscisse) et le pourcentage de noyaux radioactifs restants ($100\%, 50\%, 25\%, 12{,}5\%, 6{,}5\%$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Pourcentage de noyaux radioactifs restants ($\%$) ou nombre d'atomes radioactifs $^{14}\text{C}$ (avec $N_0$ la concentration initiale, $N_0/2$, $N_0/4$, $N_0/8$, $N_0/16$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps en années (ans).
+  * Valeurs remarquables & points clés :
+    - À $t = 0$ : 100% de noyaux radioactifs ($N = N_0$).
+    - À $t = T = 5600\text{ ans}$ ($t_{1/2}$) : 50% de noyaux restants ($N_0/2$).
+    - À $t = 2T = 11200\text{ ans}$ : 25% de noyaux restants ($N_0/4$).
+    - À $t = 3T = 16800\text{ ans}$ ($12{,}5\%$) et $t = 4T = 22400\text{ ans}$ ($6{,}25\%$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphe de l'Exercice 2 : $m = f(t)$ (Page 9)] ---
+- **Contexte de l'exercice** : Physique Nucléaire / Exercice d'application sur le Sodium 24 ($^{24}_{11}\text{Na}$)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe de variation de la masse restante $m$ (en mg) d'un échantillon de sodium 24 en fonction du temps $t$ (en heures).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Masse $m$ en $\text{mg}$. Échelle : 4 divisions principales de 0 à 40 mg (chaque grand carreau correspond à $10\text{ mg}$).
+    - Valeur initiale à $t = 0\text{ h}$ : $m(0) = m_0 = 40\text{ mg}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en heures ($\text{h}$). Échelle : 4 divisions principales de 0 à 60 h (chaque division de 15 units correspond à $15\text{ h}$).
+  * Allure de la courbe : Exponentielle décroissante asymptote à l'axe des abscisses.
+  * Valeurs remarquables & points clés :
+    - À $t = 0\text{ h}$ : $m = 40\text{ mg}$ ($m_0$).
+    - À la demi-vie $t_{1/2}$ : La masse vaut $m_0 / 2 = 20\text{ mg}$. En projetant sur l'axe des abscisses, on lit graphiquement la valeur de $t_{1/2}$ (intersection de l'ordonnée $20\text{ mg}$ avec la courbe).

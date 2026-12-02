@@ -197,3 +197,100 @@ Remarque : L’air est un milieu non dispersif pour les ondes sonores.
 
 -- 8 of 8 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 1)] ---
+- **Contexte de l'exercice** : Ondes (Spectre sonore / Domaines de fréquences)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Représentation graphique d'un signal audio en couleur avec échelle de fréquence en abscisse.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Amplitude de l'onde sonore.
+  * Grandeur en abscisse (Axe horizontal X) : Fréquence en Hertz (Hz).
+  * Valeurs remarquables & points clés :
+    - Domaine des infrasons : de 0 Hz à 20 Hz (ex: baleines, tornades).
+    - Domaine du son audible : de 20 Hz à 20 000 Hz (20 kHz).
+    - Domaine des ultrasons : au-delà de 20 000 Hz (ex: chauves-souris, échographies).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Photo 1 (Page 2)] ---
+- **Contexte de l'exercice** : Ondes (Visualisation de l'onde sonore d'un diapason sur oscilloscope)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Diapason, microphone relié à un oscilloscope bifilaire, amplificateur/base de temps.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure de la courbe : Sinusoïdale pure (périodique sinusoïdale).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Photo 2 (Page 2)] ---
+- **Contexte de l'exercice** : Ondes (Visualisation de l'onde sonore d'une flûte sur oscilloscope)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Flûte, microphone, oscilloscope.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure de la courbe : Onde progressive périodique non sinusoïdale (complexe).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma du dispositif de la corde élastique (Page 2)] ---
+- **Contexte de l'exercice** : Ondes mécaniques progressives périodiques (Stroboscopie)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Électro-aimant alimenté par courant alternatif.
+    - Lame vibrante $S$.
+    - Corde élastique tendue verticalement par un corps suspendu.
+    - Points $M_0, M_1, M_2, M_3, M_4$ le long de la corde.
+    - Stroboscope réglé à la fréquence $N_s$.
+    - Bac d'eau au fond pour absorber les vibrations et éviter les ondes réfléchies.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Aspect de la corde vibrante (Page 3)] ---
+- **Contexte de l'exercice** : Ondes mécaniques progressives (Comparaison du mouvement des points)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Axe spatial horizontal $x$ et axe vertical des élongations $y$. Points $M_1, M_2, M_3, M'_1, M'_2$ positionnés le long de la sinusoïdale spatiale.
+- **Formules et équations exploitables déduites de la figure** :
+  * Distance entre deux points en phase : $d = M_1M_2 = k \cdot \lambda$ ($k \in \mathbb{N}$).
+  * Distance entre deux points en opposition de phase : $d = M_1M_2 = (2k + 1)\frac{\lambda}{2}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe de l'exercice d'application - Aspect de la corde à $t = 0,05\text{ s}$ (Page 4)] ---
+- **Contexte de l'exercice** : Ondes mécaniques progressives périodiques sur une corde
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée : Élongation $y$ en $\text{cm}$. Échelle : 1 division = $1\text{ cm}$ (la valeur maximale $y_{max} = 2\text{ cm}$).
+  * Grandeur en abscisse : Position $x$ en $\text{cm}$. Échelle : Origine $S$ à $x = 0\text{ cm}$. Les divisions majeures sont $2, 4, 6, 8, 10\text{ cm}$.
+  * Valeurs remarquables & points clés :
+    - Longueur d'onde $\lambda$ : Distance parcourue pour un motif complet. Sur le graphe, un motif complet (ou une sinusoïde complète) s'étend de $x = 0$ à $x = 4\text{ cm}$ (ou de $2$ à $6$, de $4$ à $8$, etc.). Donc **$\lambda = 4\text{ cm} = 0,04\text{ m}$**.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Montage expérimental de l'onde mécanique sonore avec microphones (Page 5 & 6)] ---
+- **Contexte de l'exercice** : Ondes mécaniques sonores (Interférences / Détermination de la longueur d'onde)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - GBF (Générateur Basse Fréquence).
+    - Haut-parleur émetteur d'ondes sonores.
+    - Microphone $M_1$ (fixe).
+    - Microphone $M_2$ (mobile horizontalement d'une distance $d$).
+    - Oscilloscope bifilaire visualisant simultanément les signaux reçus par $M_1$ (voie 1) et $M_2$ (voie 2).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en abscisse (oscillogramme) : Sensibilité horizontale $S_h = 0,1\text{ ms/div}$.
+  * Valeurs remarquables & points clés :
+    - Condition d'en phase : Les sinusoïdes sont en phase lorsque la distance entre $M_1$ et $M_2$ est $d = k \cdot \lambda$.
+    - Première coïncidence en phase (pour $k=1$) : $d_1 = 10,2\text{ cm}$.
+    - Deuxième coïncidence en phase (pour $k=2$) : $d_2 = 20,4\text{ cm}$.
+    - Longueur d'onde : $\lambda = d_2 - d_1 = 20,4 - 10,2 = 10,2\text{ cm} = 0,102\text{ m}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Cuve à ondes - Ondes circulaires et rectilignes (Page 7)] ---
+- **Contexte de l'exercice** : Ondes mécaniques progressives (Ondes à la surface de l'eau)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Dispositif expérimental de cuve à ondes avec vibreur, source lumineuse (écran de la cuve à ondes) permettant d'observer des fronts d'ondes circulaires ou rectilignes par stroboscopie.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schémas de diffraction (Fig. a et Fig. b) (Page 7)] ---
+- **Contexte de l'exercice** : Phénomène de diffraction des ondes mécaniques
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Onde incidente plane (rectiligne).
+    - Fente de largeur $a$.
+    - Fig. a ($a > \lambda$) : Onde diaphragmée (pas de diffraction notable, propagation rectiligne avec ombres géométriques).
+    - Fig. b ($a \le \lambda$) : Onde diffractée (l'ouverture se comporte comme une source secondaire d'ondes circulaires).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau de mesure de la dispersion (Page 8)] ---
+- **Contexte de l'exercice** : Phénomène de dispersion (Ondes à la surface de l'eau)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Tableau de données expérimentales :
+    - $N (\text{Hz})$ : $20 \quad | \quad 25 \quad | \quad 30 \quad | \quad 35$
+    - $4\lambda (\text{m})$ : $4 \quad | \quad 3,6 \quad | \quad 3,2 \quad | \quad 2,8$
+    - $\lambda (\text{m})$ : $1 \quad | \quad 0,9 \quad | \quad 0,8 \quad | \quad 0,7$
+    - $V (\text{m}\cdot\text{s}^{-1})$ : $20 \quad | \quad 22,5 \quad | \quad 24 \quad | \quad 24,5$
+- **Formules et équations exploitables déduites de la figure** :
+  * $V = \lambda \cdot N$.
+  * Puisque la célérité $V$ dépend de la fréquence $N$ de la source, le milieu est qualifié de **dispersif**.

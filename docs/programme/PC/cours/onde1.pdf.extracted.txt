@@ -144,3 +144,71 @@ modification.
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Activité 1 : Perturbation transversale et longitudinale sur une corde] ---
+- **Contexte de l'exercice** : Ondes (Ondes mécaniques progressives le long d'une corde)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Une corde tendue horizontalement, une source de perturbation $S$ à l'extrémité gauche, un point $P$ situé sur la corde au repos puis en mouvement.
+  * Branchements & oscilloscope : Non applicable (Étude cinématique et qualitative d'une onde mécanique).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Élongation verticale du point $P$ (déplacement vertical).
+  * Grandeur en abscisse (Axe horizontal X) : Position horizontale le long de la corde / sens de propagation orienté vers la droite.
+  * Allure de la courbe : Impulsion (crête ou bosse) se propageant de gauche à droite au cours du temps ($t=0$, $t=t_1$, $t=t_2$).
+  * Valeurs remarquables & points clés :
+    - À $t = 0$ : Le point $P$ est au repos, la perturbation n'a pas encore atteint le point $P$.
+    - À $t = t_1$ : Le point $P$ est en mouvement (la crête de l'onde passe par $P$).
+    - À $t = t_2$ : Le point $P$ revient au repos après le passage de la perturbation.
+    - Direction et sens de la perturbation : Perpendiculaire à la direction de propagation (mouvement vertical haut/bas).
+    - Direction et sens de la propagation : Horizontale vers la droite.
+- **Formules et équations exploitables déduites de la figure** :
+  * Onde transversale : $\vec{u}_{\text{perturbation}} \perp \vec{v}_{\text{propagation}}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Activité 2 : Perturbation le long d'un ressort] ---
+- **Contexte de l'exercice** : Ondes (Ondes mécaniques progressives le long d'un ressort)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Ressort long tendu horizontalement, zone de compression (spires rapprochées).
+  * Branchements & oscilloscope : Non applicable.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Non applicable (schéma spatial de spires).
+  * Grandeur en abscisse (Axe horizontal X) : Axe de propagation le long du ressort orienté vers la droite.
+  * Allure de la courbe : Zone de compression des spires se déplaçant de gauche à droite aux instants $t=0$, $t=t_1$ et $t=t_2$.
+  * Valeurs remarquables & points clés :
+    - Direction et sens de la perturbation : Parallèle à la direction de propagation (mouvement de compression/dilatation horizontal).
+    - Direction et sens de la propagation : Horizontale vers la droite.
+- **Formules et équations exploitables déduites de la figure** :
+  * Onde longitudinale : $\vec{u}_{\text{perturbation}} \parallel \vec{v}_{\text{propagation}}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Activité 3 : Onde à la surface de l'eau] ---
+- **Contexte de l'exercice** : Ondes (Ondes à la surface de l'eau)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Cuve contenant de l'eau, point d'impact de la pierre (source ponctuelle $S$).
+  * Branchements & oscilloscope : Non applicable.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée / Abscisse : Ondes circulaires concentriques se propageant à deux dimensions (bidimensionnelle) à partir de la source.
+  * Valeurs remarquables & points clés :
+    - Onde bidimensionnelle se propageant dans toutes les directions du plan horizontal de la surface de l'eau.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 - Section II.2 : Retard temporaire $\tau$ et Célérité le long d'une corde] ---
+- **Contexte de l'exercice** : Ondes (Propagation d'une onde le long d'une corde et retard temporel)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source $S$, points $M_1$ et $M_2$ sur la corde, distance $d = M_1M_2$, instants $t_1$ et $t_2$ ($t_2 > t_1$).
+  * Branchements & oscilloscope : Non applicable.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure de la courbe : Impulsion se propageant de la source $S$ vers la droite, atteignant successivement le point $M_1$ puis le point $M_2$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Célérité de l'onde : $v = \frac{M_1M_2}{t_2 - t_1} = \frac{d}{\Delta t}$
+  * Retard temporaire d'un point $M$ par rapport à la source $S$ : $\tau = \frac{SM}{v}$
+  * Retard temporaire du point $M_2$ par rapport au point $M_1$ : $\tau = \frac{M_1M_2}{v}$
+  * Relation entre élongations : $y_M(t) = y_S(t - \tau)$ et $y_S(t) = y_M(t + \tau)$
+  * Célérité sur une corde tendue : $v = \sqrt{\frac{T}{\mu}}$ avec $\mu = \frac{m}{L}$ ($\mu$ : masse linéique en kg/m, $T$ : tension en N).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 - Section II.5 : Superpositions de deux ondes mécaniques] ---
+- **Contexte de l'exercice** : Ondes (Superposition et croisement de deux ondes mécaniques)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Deux impulsions de sens opposés se propageant sur la même corde.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure de la courbe :
+    - Avant le croisement : Deux impulsions distinctes se déplacent l'une vers l'autre.
+    - Pendant le croisement : Superposition des amplitudes (interférence constructive temporaire formant une amplitude maximale).
+    - Après le croisement : Les deux ondes continuent à se propager sans modification de leur forme ni de leur célérité initiale.
