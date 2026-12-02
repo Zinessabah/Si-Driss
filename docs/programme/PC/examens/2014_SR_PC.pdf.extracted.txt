@@ -1,0 +1,330 @@
+1
+L’usage des calculatrices programmables ou d’ordinateurs n’est pas autorisé
+Donner les expressions littérales avant les applications numériques
+Le sujet se compose de quatre exercices :
+Un exercice de chimie et trois exercices de physique
+Chimie : (07 points)
+ Reconnaitre un acide carboxylique à travers sa constante d’acidité (04,5 points);
+ Etude simplifiée de la pile Nickel-Cadmium (02,5 points).
+Physique : (13 points)
+ Physique nucléaire : (02,5 points)
+ Méthode de datation Potassium-Argon.
+ Electricité (04,5 points) :
+ Détermination de la capacité d’un condensateur ;
+ Modulation et démodulation.
+ Mécanique (06 points) :
+ Etude du mouvement d’un projectile dans le champ de pesanteur uniforme (03,5 points) ;
+ Etude énergétique d’un pendule simple (02,5 points).
+
+-- 1 of 7 --
+
+2
+Barème
+0,5
+1
+0,75
+0,5
+0,5
+0,75
+0,5
+Chimie : (07 points)
+L’exercice comprent deux partie indépendantes
+Première partie (04,5 pts) : Identification d’un acide par sa constante d’acidité.
+Les acides carboxyliques entrent commes élements essentiels dans la composition
+de plusieurs produits utilisés dans notre quotidien, comme les médicament, les
+parfuns, les aliments et autres.
+Le but de cette partie est l’étude de la réactivité d’un acide AH avec l’eau, et la
+détermination de sa formule.
+Données :
+ On néglige l’influence des ions HO- sur la conductivité de la solution, et on écrit
+l’expression de la conductivité σ d’une solution aqueuse diluée d’un acide AH
+comme suit :3 3	A H O
+σ λ A λ H O	 
+ 
+   	     .
+ Les conductivités molaires ionique à θ = 25°C :3 2 1
+A
+λ 3, 23.10 S.m .mol	
+ 
+	
+;3
+3 2 1
+H O
+λ 35.10 S.m .mol	
+ 
+
+ Valeurs des pKA de quelques couples (acide / base) :
+AH/A- NH4+ / NH3 HF / F- HCℓO / CℓO- C6H5COOH / C6H5COO-
+pKA 9,2 3,2 7,3 4,2
+Une bouteille au laboratoire contient une solution aqueuse (S) d’un acide
+carboxylique AH de concentration molaire C = 5.10-3mol.L-1 et de volume V = 1 L.
+Pour reconnaitre cet acide, un technicien de laboratoire mesure la conductivité de la
+solution (S), il trouve la valeur : σ = 2,03.10-2 S.m-1.
+On modélise la transformation ayant lieu entre l’acide AH et l’eau par l’équation
+chimique suivante : AH(aq) + H2O(ℓ) ⇌ H3O+(aq) + A-(aq)
+1- Recopier sur votre copie le tableau descriptif suivant et le compléter.
+Equation chimique AH(aq) + H2O(ℓ) ⇌ H3O+(aq) + A-(aq)
+Etat du
+système
+Avancement
+(mol) Quantités de matière (mol)
+Initial x = 0 ni(AH)
+En excès	Intermédiaire x
+Final x = xeq
+2- Trouver la valeur de l’avancement xeq à l’équilibre.
+3- Calculer la valeur du taux d’avancement final de la réaction étudiée. Conclure.
+4- S’assurer que la valeur du pH de la solution (S) est : pH = 3,27.
+5- Exprimer le quotient de réaction Qr,eq à l’équilibre en fonction de pH et C.
+6- En déduire la valeur de pKA du couple (AH/A-) et identifier l’acide étudié.
+7- Laquelle des deux espèces AH et A- domine dans la solution (S)? Justifier.
+Deuxième partie (02,5 pts) : Etude de la pile Nicket – Cadmium :
+Alessandro Volta déclara l’invention de la première pile en 1800, et au début du
+XXème siècle, le savant Adisson inventa une pile rechargeable plusieurs fois
+(l’accumulateur Nickel-Cadmium), caractérisée par sa légèreté et sa longue durée
+de fonctionnement.
+
+-- 2 of 7 --
+
+3
+0,5
+0,75
+0,5
+0,75
+Le but de cet exercice est l’étude simplifiée de l’accumulateur (Nickel-Cadmium) au
+cours de son fonctionnement comme générateur.
+Données :
+ La constante d’équilibre associée à la réaction spontanée se produisant au cours du
+fonctionnement de la pile est : K = 4,5.105 ;
+ La constante de Faraday : 1 F = 9,65.104 C.mol-1,
+On réalise, à 25°C, la pile Nickel-Cadmium, constituée de deux compartiments reliés
+par un pont salin tel que :
+ Le premier compartiment est constitué par une plaque de Nickel immérgée
+dans une solution ionique de sulfate de Nickel2 2
+(aq) 4(aq)	(Ni SO ) 
+	 ,
+ Le deuxième compartiment est constitué par une plaque de Cadmium
+immérgée dans une solution ionique de sulfate de Cadmium2 2
+(aq) 4(aq)	(Cd SO ) 
+	 .
+ Les deux solutions ioniques ont :
+ Même volume V = 0,2 L ;
+ Même concentration molaire initiale : [Cd2+]0 = [Ni2+]0 = 0,1 mol.L-1.
+On relie les deux pôles de la pile à travers un résistor et un ampèremètre qui indique
+la valeur I = 0,2 A.
+Sachant que la plaque du Nickel est la borne positive de la pile, répondre aux
+questions suivantes :
+1- Représenter le schéma du dispositif expérimental de la pile réalisée.
+2- Ecrire l’équation de la réaction se produisant au voisinage de chaque électrode,
+et l’équation bilan au cours du fonctionnement de la pile.
+3- Calculer la valeur du quotient de réaction Qr,i du système étudié, et s’assurer de
+son sens d’évolution.
+4- Calculer la valeur de la concentration des ions2
+(aq )	Ni  , restants dans la solution du
+premier compartiment, après une durée Δt = 60 min de fonctionnement de la pile.
+Physique : (13 points)
+Physique nucléaire : (02,5 points)
+Les géologues et les astronomes, utilisent la méthode de datation Potassium-Argon,
+pour déterminer l’age de roches anciennes et des météorites…
+Le but de cet exercice est l’étude du nucléide Patassium 40, et la détermination
+approchée de l’âge d’une roche volcanique.
+Données :
+ La masse d’un noyau de Potassium :40
+19	m( K) 39,9740u		 ;
+ La masse d’un noyau d’Argon :40
+18	m( Ar) 39,9624u		 ;
+ La masse d’un positron :0
+1	m( e) 0,0005u		 ;
+ Les masses molaires : M(40K) = M(40Ar) ;
+ La demi-vie du nucléide40
+19 K	 est t1/2 = 1,3.109 ans ;
+ 1 u = 931,5 MeV.c-2.
+
+-- 3 of 7 --
+
+4
+0,75
+0,75
+0,25
+0,5
+0,5
+1- Etude de la désintégration du nucléide Potassium 40 :
+Le noyau de Potassium 40 est radioactif, duquel résulte un noyau d’Argon40
+18 Ar	 .
+1-1- Ecrire l’équation de désintégration du noyau de Potassium 40, en indiquant
+le type de radioactivité résultante.
+1-2- Calculer, en MeV, l’énergie libérée au cours de cette transformation
+nucléaire.
+2- Détermination de l’âge d’une roche en basalte :
+L’analyse d’un échantillon d’une roche en basalte, a révélé qu’il contient à un
+instant t, une masse mK = 1,57 mg de Potassium 40 et mAr = 0,025 mg d’Argon 40.
+On considère que la roche de basalte est formée à l’instant t0 = 0, et que l’Argon 40
+qu’elle contient résulte seulement de la désintégration du Potassium 40.
+Montrer que l’expression de l’âge de cette roche est :1/ 2 Ar
+K
+t m
+t .Ln 1
+Ln(2) m
+ 
+ 	 
+  , puis
+calculer sa valeur en ans.
+Electricité : (04,5 points)
+Un professeur demande à ses élèves de déterminer la capacité d’un condensateur,
+pour l’utiliser dans le circuit de détection des crêtes, qui est l’un des constituants
+essentiels dans un poste radio AM. Pour cela il leur propose les activités suivantes :
+ Déterminer de la capacité d’un condensateur par utilisation d’un générateur
+idéal de courant;
+ S’assurer de cette capacité à travers l’étude de la réponse du circuit RC à un
+échelon de tension ascendant ;
+ Utiliser le condensateur étudié et un résistor dans le circuit détecteur de crêtes.
+1- Etude de la charge d’un condensateur :
+Un groupe d’élèves ont réalisé le dispositif expérimental de la figure 1, et à l’aide
+d’une interface informatique, ils ont visualisé la tension uC(t) aux bornes du
+condensateur au cours de sa charge par le générateur idéal de courant, délivrant un
+courant d’intensité constante I0 = 72 μA.
+Figure 1
+Figure 2
+1-1- Recopier le schéma de la figure 1, et représenter dessus la desion uC(t), en
+convension récepteur ;
+1-2- La figure 2 représente les variations de la tension uC ainsi visualusée.
+a- Exprimer la tension uC(t) en fonction de I0, t et la capacité C du
+condensateur.
+b- Vérifier que la valeur de cette capacité est C = 1,2 μF.
+
+-- 4 of 7 --
+
+5
+0,5
+0,25
+0,5
+0,5
+2- Etude de la réponse du dipôle RC à un échelon de tension assendant :
+Pour s’assurer de la capacité du condensateur précédent, un
+groupe d’élèves a réalisé le montage représenté sur la figure 3,
+en utilisant :
+ Le condensateur précédent ;
+ Un résistor de résistance R = 1 kΩ ;
+ Un générateur idéal de tension de f.é.m. E ;
+ Un interrupteur K. Figure 3
+A l’intant t = 0, l’un des élèves a férmé l’interrupteur pour charger le condensateur
+initialement déchargé.
+La visualisation des variations de la tension uC(t), a été réalisée à l’aide d’une
+interface informatique.
+2-1- Montrer que l’équation différentielle vérifiée par la tension uC(t), s’écrit
+sous la forme :	C
+C
+du (t)
+u (t) τ 0
+dt
+ 	 , en précisant l’expression de τ en
+fonction de R et C.
+2-2- Montrer par analyse dimensionnelle que τ est homogène à un temps.
+2-3- Déterminer l’expression de chcune des constante A et B, pour que la
+solution de l’équation différentielle s’écrive sous la forme :t
+τ
+C	u A Be 
+ 	 .
+2-4- La courbe de la figure 4, représente la tension uC(t) ainsi visualisée.
+Déterminer la valeur de τ, et s’assurer de la valeur de la capacité C du
+condensateur.
+Figure 4
+3- Utilisation du condensateur dans un circuit détecteur de crêtes :
+La figure 5 représente le dispositif simple utilisé par les élèves pour recevoir une
+onde radio AM.
+L’expression, dans le système international d’unités (SI), de la tension à la sortie du
+circuit de sélection, s’écrit : u(t) = 0,1.[0,5.cos(103.π.t) + 0,7].cos(2.104.π.t)
+
+-- 5 of 7 --
+
+6
+0,5
+0,5
+0,5
+1
+0,75
+0,75
+1
+3-1- Déterminer la fréquence FP de la tension porteuse et fS du signal modulant.
+3-2- Calculer la valeur du taux de modulation m. Que conclure ?
+3-3- Le circuit de détection des crêtes du circuit réalisé, est constitué
+du condensateur et du résistor précédents : C = 1,2 μF et R = 1 kΩ.
+Les élèves ont-ils obtenu une bonne détection de crêtes ou non ? Justifier.
+Figure 5
+Mécanique : (06 points)
+Les deux parties sont indépendantes
+Première partie (03,5 points) : Etude du mouvement d’une balle dans le champ de pesanteur.
+Le championat du monde est la plus célèbre compétition organisée par la FIFA.
+Le but de cet exercice est l’étude du mouvement d’une balle de football dans le
+champ de pesanteur uniforme.
+Au cours d’un match de foot, l’un
+des joueurs effectue un coup franc, à
+partir d’un point O, pour marquer un
+but, sans que la balle ne soit
+interrompue, au cours de son
+mouvement, par un obstacle
+constitué de quelques joueurs
+adversaires. Figure 1 Figure 1
+Le point O est situé à une distance L de la ligne de but, et à une distance D de
+l’obstacle, de hauteur maximale hm.
+Données :
+ On néglige l’action de l’air, et les dimensions de la balle devant les autres distances;
+ On prendra : l’intensité de pesanteur g = 10 m.s-2 ;
+ L = 20 m , hm = 2,2 m , D = 9,2 m.
+A l’instant t = 0, un joueur tire la balle, à partir du point O, avec une vitesse initiale
+0	V	
+inclinée d’un angle α = 32° par rapport à l’horizontale, et de module V0 = 16 m.s-1.
+On étudie le mouvement de la balle dans un repère terrestre orthonormé	(O,i, j)
+supposé galiléen.
+1- Par application de la 2ème loi de Newton, établir les équations horaires x(t) et y(t)
+du mouvement de la balle.
+2- En déduire l’équation de la trajectoire dans le repère(O,i, j)	 .
+3- Vérifier que la balle passe au dessus de l’obstacle.
+4- Déterminer la vitesse de la balle au moment d’entrée dans le filet.
+
+-- 6 of 7 --
+
+7
+0,5
+0,5
+0,25
+0,5
+0,75
+Deuxième partie (02,5 points) : Etude énergétique du mouvement d’un pendule simple.
+Pour étudier quelques lois physiques régissant le mouvement d’un pendule simple,
+considéré comme cas particulier du pendule pesant, une enseignante utilise avec ses
+élèves un pendule simple constitué de :
+ Un fil inextensible de longuur ℓ et de masse négligeable ;
+ Une bille sopposée ponctuelle, de masse m = 0,1 kg ;
+A l’instant t = 0, un élève écarte le pendule de sa position
+d’équilibre d’un petit angle θm, et il le libère sans vitesse
+initiale. A l’aide d’une caméra numérique, une élève
+enregistre la bille au cours de son mouvement.
+Le mouvement du pendule s’effectue dans un plan vertical,
+autour d’un axe fixe (Δ), horizontal et passant par l’éxtrémité
+O du fil.
+La position du pendule est repérée, à tout instant, par
+l’abscisse angulaire θ. (Figure 2) Figure 2
+Données :
+ On néglige tous les frottements ;
+ On prendra g = 10 m.s-2 ;
+ Le plan horizontal passant par la position d’équilibre de la balle est choisi comme
+état de référence de l’énergie potentielle de pesanteur EPP.
+ L’étude du mouvement se fait dans un repère terrestre supposé galiléen.
+Après traitement informatique du film, l’enseignante obtient les deux courbes EPP(t) et
+θ(t) représentées sur la figure 3.
+Figure 3
+1- Déterminer graphiquement, la valeur de l’angle maximal θm et celle la période
+T0 de l’oscillateur.
+2- Choisir, par analyse dimensionnelle, l’expression juste, parmi les deux
+expressions suivantes :	0
+g
+T 2π		 et	0	T 2π g
+	 .
+3- Calculer la longueur ℓ du pendule simple étudié.
+4- En exploitant le diagramme d’énergie, déterminer :
+4-1- L’éneregie mécanique Em du pendule simple.
+4-2- La valeur absolue de la vitesse linéaire de la bille au passage par sa position
+d’équilibre.
+
+-- 7 of 7 --
+

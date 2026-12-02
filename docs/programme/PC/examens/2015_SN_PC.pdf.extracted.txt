@@ -1,414 +1,331 @@
-|  الصفحة 1 7 | **الإمتحان الوطني الموحد للبكالوريا** **الدورة العادية 2015** **- الموضوع -** |   | المملكة المغربية وزارة التربية الوطنية والتكوين المهني المركز الوطني للتقويم والامتحانات والتوجيه  |
-| --- | --- | --- | --- |
-|  NS 28  |   |   |   |
-|  3 | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-|  7 | المعامل | شعبة العلوم التجريبية: مسلك العلوم الفيزيائية | الشعبة أو المسلك  |
-
-يسمح باستعمال الآلة الحاسبة العلمية غير القابلة للبرمجة
-تعطى التعابير الحرفية قبل إنجاز التطبيقات العددية
-لا يقبل التطبيق العددي غير المقرون بوحدته الملائمة
-يتضمن الموضوع أربعة تمارين
-
-التمرين الأول (7 نقط) :
-- الجزء الأول: التحليل الكهربائي لمحلول كلورور الصوديوم
-- الجزء الثاني: دراسة تفاعل حمض البنزويك مع الماء ومع كحول
-
-التمرين الثاني (3 نقط) :
-- الموجات: انتشار الموجات الضوئية في وسط شفاف
-- التحولات النووية: التناقص الإشعاعي للأستات 211
-
-التمرين الثالث (4,5 نقط) :
-- الجزء الأول: دراسة ثنائي القطب RC.
-- الجزء الثاني: دراسة تضمين الوسع .
-
-التمرين الرابع (5,5 نقط) :
-- الجزء الأول: دراسة حركة كرة الغولف في مجال الثقالة المنتظم
-- الجزء الثاني: دراسة حركة متذبذب أفقي خاضع لاحتكاك مانع
+1
+L’usage des calculatrices programmables ou d’ordinateurs n’est pas autorisé
+Les expressions littérales doivent être données avant les applications numériques
+Une application numérique non associée de son unité est non acceptée
+Le sujet comporte quatre exercices
+Exercice 1 : (07 points)
+ Partie 1 : Electrolyse d’une solution de chlorure de sodium ;
+ Partie 2 : Etude de la réaction de l’acide benzoïque avec l’eau et avec un alcool.
+Exercice 2 : (03 points)
+ Ondes : propagation des ondes lumineuses dans un milieu transparent ;
+ Physique nucléaire : Décroissance radioactive de l’Astate 211.
+Exercice 3 : (04,5 points)
+ Partie 1 : Etude du circuit RC ;
+ Partie 2 : Etude de la modulation d’amplitude.
+Exercice 4 : (05,5 points)
+ Partie 1 : Etude du mouvement d’une balle de golf dans le champ de pesanteur uniforme ;
+ Partie 2 : Etude d’un oscillateur horizontal soumi aux actions de frottements fluides.
 
 -- 1 of 7 --
 
-الصفحة
 2
-7
-
-NS 28
-
-الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2015 - الموضوع
-- مادة: الفيزياء والكيمياء - شعبة العلوم التجريبية: مسلك العلوم الفيزيائية
-
-التمرين الأول (7 نقط)
-
-التنقيط
-
-الجزآن الأول والثاني مستقلان
-
-الجزء الأول: التحليل الكهربائي لمحلول كلورور الصوديوم (2,25 نقط)
-
-يُمكن التحليل الكهربائي من الحصول على غازات ذات نقاوة عالية.
-ننجز التحليل الكهربائي لمحلول مركز لكلورور الصوديوم $Na_{(aq)}^+ + Cl_{(aq)}^-$، فيتكون على مستوى أحد الإلكتروليتين غاز ثنائي الكلور وعلى مستوى الإلكتروليتين الآخر غاز ثنائي الهيدروجين؛ كما يصير الوسط التفاعلي قاعديا خلال التحول الكيميائي.
-
-معطيات:
-
-- المزدوجتان المتدخلتان في التحول الكيميائي: $H_2O_{(l)} / H_{2(g)}$ و $Cl_{2(g)} / Cl_{(aq)}^-$.
-
-- ثابتة فرادي: $1F = 9,65 \cdot 10^4 \text{ C.mol}^{-1}$.
-
-- الحجم المولي في ظروف التجربة: $V_m = 25,0 \text{ L.mol}^{-1}$.
-
-يمثل الشكل جانبه تبيان التركيب التجريبي المستعمل لإنجاز هذا التحليل الكهربائي.
-
-1- حدد، معلا جوابك، من بين الإلكتروليتين
-
-(A) و (B) الإلكتروليتين الذي يلعب دور الأنود
-
-والإلكتروليتين الذي يلعب دور الكاثود.
-
-2- أكتب معادلة التفاعل الحاصل عند كل إلكتروليتين والمعادلة الحصيلة.
-
-3- يزود المولد الدارة بتيار كهربائي شدته ثابتة $I = 3A$.
-
-أحسب حجم غاز ثنائي الكلور المتكون خلال المدة $\Delta t = 25 \text{ min}$.
-
-[FIGURE NON TRANSCRITE : img-0.jpeg — consulter la page PDF]
-
-الجزء الثاني: دراسة تفاعل حمض البنزويك مع الماء ومع الإيثانول (4,75 نقط)
-
-يُستعمل حمض البنزويك كمادة حافظة في تعليب بعض المواد الغذائية والمشروبات الغازية غير الكحولية، كما يدخل في تصنيع مجموعة من المركبات العضوية.
-
-يهدف هذا الجزء إلى تحديد ثابتة الحمضية للمزدوجة $C_6H_5COOH / C_6H_5COO^-$ وإلى دراسة تفاعل حمض البنزويك مع الإيثانول.
-
-معطيات:
-
-- تمت القياسات عند درجة الحرارة $25^\circ \text{C}$
-
-- الكتلة المولية لحمض البنزويك: $M(C_6H_5COOH) = 122 \text{ g.mol}^{-1}$
-
-- الكتلة المولية للإيثانول: $M(C_2H_5OH) = 46 \text{ g.mol}^{-1}$
-
-- الكتلة الحجمية للإيثانول الخالص: $\rho = 0,78 \text{ g.mL}^{-1}$
-
-- الكتلة المولية لبنزوات الإيثيل: $M(C_6H_5COOC_2H_5) = 150 \text{ g.mol}^{-1}$
-
-- الموصلتين الموليتين الأيونيتين: $\lambda_{C_6H_5COO^-} = 3,23 \cdot 10^{-3} \text{ S.m}^2 \cdot \text{mol}^{-1}$ و $\lambda_{H_2O^-} = 35 \cdot 10^{-3} \text{ S.m}^2 \cdot \text{mol}^{-1}$.
-
-- تعبير الموصلية $\sigma$ لمحلول مخفف هو $\sigma = \sum_i \lambda_i [X_i]$ حيث $[X_i]$ التركيز المولي الفعلي لكل نوع أيوني
-
-موجود في المحلول و $\lambda_i$ موصليته المولية الأيونية.
-
-- نهمل تأثير الأيونات $HO^-$ على موصلية المحلول.
+Barème
+0,5
+0,75
+1
+Exercice 1 (07 points)
+Les deux parties sont indépendantes
+Première Partie (2,25 points) : Electrolyse d'une solution de chlorure de sodium.
+L'électrolyse permet d'obtenir des gaz d'une grande pureté.
+On réalise l'électrolyse d'une solution concentrée de chlorure de sodium
+(aq) (aq)	(Na C ) 
+	
+, on obtient un dégagement de dichlore au voisinage de l’une des
+électrodes, et dégagement de dihydrogène au voisinage de l'autre électrode, de plus
+que le milieu réactionnel devient basique au cours de la transformation chimique.
+Données:
+ Les couples intervenants dans la transformation chimique :
+(H2O(ℓ) / H2(g)) et (Cℓ2(g) / Cℓ-(aq))
+ Le faraday : F = 9,65.104 C.mol-1 ;
+ Le volume molaire dans les conditions de l’expérience : Vm = 25,0 L.mol-1.
+La figure ci-contre représente le
+dispositif expérimental utilisé pour
+réaliser cette électrolyse.
+1- Déterminer laquelle parmi les
+électrodes (A) et (B) celle qui
+joue le rôle de l'anode et celle
+qui joue le rôle de la cathode.
+2- Ecrire l’équation de la réaction
+ayant lieu au voisinage de
+chaque électrode, et l'équation
+bilan de cette électrolyse.
+3- Le générateur alimente le circuit avec un courant électrique d'intensité constante
+I = 3A. Calculer le volume du dichlore formé pendant la durée ∆t = 25 min.
+Deuxième Partie(4,75 points):Etude de la réaction de l'acide benzoïque avec l'eau et avec l'éthanol.
+L'acide benzoïque est utilisé dans la conservation des aliments et des boissons non
+alcooliques, ainsi que dans la fabrication de plusieurs composés organiques.
+Le but de cette partie est de déterminer la constante d'acidité du couple
+(C6H5COOH/C6H5COO-) et l’étude de la réaction de l'acide benzoïque avec l’éthanol.
+Données:
+ Toutes les mesures ont été faites à 25°C ;
+ La masse molaire de l'acide benzoïque : M(C6H5COOH) = 122 g.mol-1 ;
+ La masse molaire de l'éthanol : M(C2H5OH) = 46g.mol-1 ;
+ La masse volumique de l'éthanol pur : ρ = 0;78g.L-1 ;
+ La masse molaire du benzoate d'éthyle : M(C6H5COOC2H5) = 150 g.mol-1 ;
+ Les conductivités molaires ioniques:
+5	6
+3 2 1
+C H COO
+λ 3, 23.10 S.m .mol	
+ 
+	
+,3
+3 2 1
+H O
+λ 35.10 S.m .mol	
+ 
+	 ;
+ L'expression de la conductivité σ d'une solution diluée : σ = ∑λi.[Xi] :
+Avec [Xi] : la concentration molaire effective de chaque espèce ionique dans la
+solution, et λi : sa conductivité molaire ionique.
+ On néglige l'action des ions HO- sur la conductivité de la solution.
 
 -- 2 of 7 --
 
-الصفحة
 3
-7
-
-NS 28
-
-الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2015 - الموضوع
-- مادة: الفيزياء والكيمياء - شعبة العلوم التجريبية: مسلك العلوم الفيزيائية
-
-1- دراسة تفاعل حمض البنزويك مع الماء
-
-نعتبر محلولاً مائياً (S) لحمض البنزويك تركيزه المولي $C = 10 \text{ mol.m}^{-3}$ وحجمه $V$.
-أعطى قياس موصلية المحلول (S) القيمة $\sigma = 2,76 \cdot 10^{-2} \text{ S.m}^{-1}$ عند درجة الحرارة $25^\circ\text{C}$.
-نمنح التحول الكيميائي الذي يحدث بين حمض البنزويك والماء بالمعادلة الكيميائية التالية :
-
-$$\text{C}_6\text{H}_5\text{COOH}_{(\text{aq})} + \text{H}_2\text{O}_{(\text{t})} \rightleftharpoons \text{C}_6\text{H}_5\text{COO}^-_{(\text{aq})} + \text{H}_3\text{O}^+_{(\text{aq})}$$
-
-1.1- بين أن نسبة التقدم النهائي $\tau$ للتفاعل تساوي 0,072.
-
-1.2- أوجد تعبير خارج التفاعل $Q_{r,aq}$ عند التوازن بدلالة $C$ و $\tau$.
-
-1.3- استنتج قيمة الثابتة $pK_A$ للمزدوجة $\text{C}_6\text{H}_5\text{COOH}_{(\text{aq})} / \text{C}_6\text{H}_5\text{COO}^-_{(\text{aq})}$.
-
-2- دراسة تفاعل حمض البنزويك مع الإيثانول
-
-يتميز بنزوات الإيثيل بنكهة فاكهة الكرز، لذا يستعمل في الصناعة الغذائية لإضفاء هذه النكهة على المواد الغذائية المصنعة.
-
-لتحضير بنزوات الإيثيل في المختبر، نمزج في حوجلة الكتلة $m_{ac} = 2,44 \text{ g}$ من حمض البنزويك مع الحجم $V_{at} = 10 \text{ mL}$ من الإيثانول الخالص ونضيف بعض القطرات من حمض الكبريتيك المركز الذي يلعب دور الحفاز، ثم نسخن بالارتداد الخليط التفاعلي تحت درجة حرارة ثابتة.
-
-2.1- ما دور الحفاز في هذا التفاعل؟
-
-2.2- أكتب المعادلة الكيميائية الممنحة للتحول الحاصل بين حمض البنزويك والإيثانول مستعملاً الصيغ نصف المنشورة.
-
-2.3- تكونت عند نهاية التفاعل الكتلة $m_c = 2,25 \text{ g}$ من بنزوات الإيثيل. حدد قيمة $r$ مردود التفاعل.
-
-2.4- للرفع من مردود تفاعل تصنيع بنزوات الإيثيل، نعوض حمض البنزويك بمفاعل آخر. أعط اسم هذا المتفاعل واكتب صيغته نصف المنشورة.
-
-التمرين الثاني (3 نقط)
-
-يتضمن التمرين خمسة أسئلة، حيث تم اقتراح أربعة أجوبة لكل سؤال.
-
-انقل(ي) على ورقة التحرير رقم السؤال واكتب(ي) بجانبه الجواب الصحيح من بين الأجوبة الأربعة المقترحة دون إضافة أي تعليل أو تفسير.
-
-الموجات : ( 1,5 نقط )
-
-تمكن الألياف البصرية من نقل المعلومات الرقمية بسرعة فائقة وبسبب كبير مقارنة مع باقي الوسائط الأخرى.
-
-لتحديد معامل الانكسار للوسط الشفاف الذي يكون قلب ليف بصري، طوله $L$، تم إنجاز تركيب تجريبي تبيانته ممثلة في الشكل 1، حيث يمكن اللاقطان $R_1$ و $R_2$ من تحويل الموجة الضوئية الأحادية اللون المنبعثة من جهاز اللازر إلى توتر كهربائي نعاينه على شاشة راسم التذبذب كما هو مبين في الشكل 2.
-
-[FIGURE NON TRANSCRITE : img-1.jpeg — consulter la page PDF]
-
-الشكل 2
-
-[FIGURE NON TRANSCRITE : img-2.jpeg — consulter la page PDF]
-
-معطيات:
-
-- الحساسية الأفقية : $0,2 \mu\text{s} / \text{div}$.
-- سرعة الضوء في الفراغ : $c = 3.10^8 \text{ m.s}^{-1}$.
-- ثابتة بلانك : $h = 6,63 \cdot 10^{-34} \text{ J.s}$.
+0,75
+0,75
+0,75
+0,5
+0,5
+1
+0,5
+1- Etude de la réaction de l'acide benzoïque avec l'eau:
+On considère une solution (S) d'acide benzoïque de concentration molaire
+C = 10 mol.m-3 et de volume V.
+La mesure de la conductivité σ de la solution (S) donne : σ = 2,76.10-2 S.m-1 à 25°C.
+On modélise la transformation qui se produit entre l'eau et l'acide benzoïque par
+l’équation de la réaction : C6H5COOH(aq) + H2O(ℓ) ⇌ C6H5COO-(aq) + H3O+(aq)
+1-1- Montrer que le taux d'avancement final de la réaction est τ = 0,072.
+1-2- Trouver l'expression du quotient de la réaction à l'équilibre Qr,éq en fonction
+de C et τ.
+1-3- Déduire la valeur de la constante pKA du couple (C6H5COOH/C6H5COO-).
+2- Etude de la réaction de l’acide benzoïque avec l’éthanol.
+Le benzoate d’éthyle est caractérisé par le gout des cerises, c’est pourquoi il est
+utilisé dans l’industrie alimentaire pour donner ce gout aux aliments synthétisés.
+Pour préparer le benzoate d’éthyle au laboratoire, on mélange dans un ballon, un
+échantillon d’acide benzoïque de masse mac = 2,44 g, avec un volume Vaℓ = 10 mL
+d’éthanol pur, puis on y ajoute quelques gouttes d’acide sulfurique concentré jouant le
+rôle d’un catalyseur. Le mélange est chauffé à reflux à température constante.
+2-1- Quel est le rôle du catalyseur dans cette réaction ?
+2-2- Ecrire, en utilisant les formules semi-développées, l’équation modélisant la
+transformation ayant lieu entre l’acide benzoïque et l’éthanol.
+2-3- On obtient à la fin de la réaction une quantité de masse me = 2,25 g de
+benzoate d’éthyle. Calculer le rendement de cette réaction.
+2-4- Pour améliorer le rendement de synthèse de benzoate d’éthyle, on remplace
+l’acide benzoïque par un autre réactif. Donner le nom de ce réactif et écrire
+da formule semi-développée.
+Exercice 2 (03 points)
+ Ondes (01,5 points)
+Les fibres optiques permettent la transmission d’informations numériques avec des
+vitesses très grandes et à haut débits en comparaison avec d’autres milieux.
+Pour déterminer l’indice de réfraction du milieu transparent constituant le cœur
+d’une fibre optique, on a réalisé un dispositif expérimental représenté sue la
+figure 1, où les récepteurs R1 et R2 permettent de transformer l’onde lumineuse
+monochromatique issue de la source laser, en tension électrique qu’on affiche sur
+l’écran d’un oscilloscope comme indiqué sur la figure 2.
+Figure 1
+On donne :
+ Sensibilité horizontale : SH = 0,2 μs.div-1 ; Figure 2
+ Célérité de propagation de la lumière dans le vide : c = 3.108 m.s-1 ;
+ Constante de Planck : h = 6,63.10-34 J.s.
 
 -- 3 of 7 --
 
-الصفحة
 4
-7
-
-NS 28
-
-الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2015 - الموضوع
-- مادة: الفيزياء والكيمياء - شعبة العلوم التجريبية: مسلك العلوم الفيزيائية
-
 0,5
-
-1- التأخر الزمني $\tau$ المسجل بين $R_1$ و $R_2$ هو :
-
-$$\tau = 1,0 \text{ ms} \quad \tau = 1,4 \text{ \textmu s} \quad \tau = 0,6 \text{ \textmu s} \quad \tau = 1,0 \text{ \textmu s}$$
-
 0,5
-2- علما أن سرعة انتشار الموجة الضوئية في قلب الليف البصري تساوي $v \approx 1,87 \cdot 10^8 \text{ m.s}^{-1}$ ، إذن معامل الانكسار $n$ للوسط الشفاف الذي يكون قلب الليف البصري هو :
-
-$$n \approx 0,63 \quad n \approx 1,5 \quad n \approx 1,6 \quad n \approx 1,7$$
-
 0,5
-3- إذا كان طول موجة ضوء اللازر في الفراغ هو $\lambda = 530 \text{ nm}$ ، فإن قيمة طاقة فوتون واحد من هذا الإشعاع تساوي بالوحدة حول (J) :
-
-$$E \approx 3,75 \cdot 10^{-28} \quad E \approx 3,75 \cdot 10^{-19} \quad E \approx 3,75 \cdot 10^{-19} \quad E \approx 3,75 \cdot 10^{-28}$$
-
-التحولات النووية: (1,5 نقط)
-
-يستعمل الأستات 211 ، إشعاعي النشاط $\alpha$ ، في الطب النووي لتشخيص وتتبع تطور بعض الأورام السرطانية.
-
-ينتج عن تفتت نواة الأستات $^{211}_{85}At$ النظير $Bi$ لعنصر البيزموث.
-
-يمثل الشكل جانبه منحنى تغيرات $\ln(N)$ بدلالة الزمن $t$ ، مع $N$ عدد نوى الأستات 211 المتبقية عند اللحظة $t$.
-
-[FIGURE NON TRANSCRITE : img-3.jpeg — consulter la page PDF]
-
 0,5
-4- نواة البيزموث الناتجة عن تفتت النواة $^{211}_{85}At$ هي :
-
-$$^{208}_{84}Bi \quad ^{207}_{83}Bi \quad ^{207}_{82}Bi \quad ^{206}_{81}Bi$$
-
 1
-5- يساوي عمر النصف $t_{1/2}$ للأستات 211 :
-
-$$t_{1/2} \approx 27,30 \text{ h} \quad t_{1/2} \approx 5,50 \text{ h} \quad t_{1/2} \approx 4,19 \text{ h}$$
-
-التمرين الثالث (4,5 نقط)
-
-الجزء الأول والثاني مستقلان
-
-الجزء الأول: دراسة ثنائي القطب RC خاضع لرتبة توتر صاعدة (2,5 نقط)
-
-تمكن المحارير الإلكترونية من قياس درجة الحرارة المرتفعة جدا التي لا يمكن قياسها بواسطة المحارير الكحولية أو الزنبقية. تعتمد بعض هذه المحارير في اشتغالها على تصرف ثنائي القطب RC خاضع لرتبة توتر صاعدة. حيث تتغير المقاومة R مع درجة الحرارة.
-
-لمعرفة العلاقة بين المقاومة الكهربائية R ودرجة الحرارة $\theta$ ، أنجزت أستاذة الفيزياء تركيا تجريبيا تبياناته ممثلة في الشكل 1 والمكون من :
-
-- مكثف سعته $C = 1,5 \text{ \textmu F}$ ؛
-
-- مجس حراري، وهو عبارة عن ثنائي قطب مقاومته الكهربائية R تتغير مع درجة الحرارة $\theta$ ؛
-
-- مولد مؤمّل للتوتر، قوته الكهرمحركة $E = 6 \text{ V}$ ؛
-
-- قاطع التيار K ؛
-
-- وسيط معلوماتي يمكن من تتبع تطور التوتر $u_c$ بين مربطي المكثف بدلالة الزمن.
-
-[FIGURE NON TRANSCRITE : img-4.jpeg — consulter la page PDF]
+1- Le retard temporel τ enregistré entre R1 et R2 est :
+ τ = 0,6 μs  τ = 1,0 μs  τ = 1,4 μs  τ = 1,0 ms
+2- Sachant que la célérité de propagation de l’onde lumineuse à l’intérieur du cœur
+de la fibre optique est v = 1,87.108 m.s-1, l’indice de réfraction n du milieu
+transparent constituant le cœur d’une fibre optique est :
+ n = 0,63  n = 1,5  n = 1,6  n = 1,7
+3- Sachant que la longueur d’onde de l’onde lumineuse issue du laser est
+λ = 530 nm, l’énergie d’un photon dans cette radiation (en J) est :
+ E ≈ 1,17.10-48  E ≈ 3,75.10-19  E ≈ 35,7.10-19  E ≈ 3,75.10-28
+ Physique nucléaire (01,5 points) :
+L’astate 211, radioemetteur α, est utilisé en
+medecine nucléaire, pour diagnostiquer et suivre
+l’évolution de quelques tumeurs cancéreuses.
+La radioactivité de ce noyau donne naissance à
+un noyau de Bismuthx
+y Bi	 .
+La courbe de la figure ci-contre représente les
+variations de Ln(N) en fonction du temps.
+N : Nombre de noyaux d’Astate 211 restants à
+l’instant t.
+4- Le noyau de Bismuth résultant de la désintegration de211
+85 At	 est :
+206
+83 Bi	 207
+82 Bi	 207
+83 Bi	 208
+84 Bi
+5- La demi-vie t1/2 de l’Astate 211 est :
+ t1/2 = 4,19 h  t1/2 = 5,50 h  t1/2 = 7,17 h  t1/2 = 27,30 h
+Exercice 3 (04,5 points)
+Les deux parties sont indépendantes
+Première partie (02,5 points) : Etude d’un dipôle RC soumis à un échelon de tension ascendant
+Les thérmomètres électroniques permettent le repérage des hautes températures non
+repérables à l’aide des thérmomètres à mercure ou à alcool. Le fonctionnent de
+certains de ces thérmomètres utilise le comportement du circuit RC soumis à un
+échelon de tension ascendant, où R est la résistance d’une thermistance.
+Pour établir la relation entre la résistance R
+et la température θ, une enseignante réalise
+le montage expérimental représenté sur la
+figure 1, et constitué de :
+ Un condensateur de capacité C = 1,5 μF ;
+ Une sonde thermique, sous forme d’une
+thérmistance de résistance variable avec θ;
+ Interrupteur K ; Figure 1
+ Générateur idéal de tension de f.é.m. E = 6 V ;
+ Interface informatique permettant de suivre l’évolution de la tension uC aux bornes
+du condensateur en fonction du temps.
 
 -- 4 of 7 --
 
-الصفحة
 5
-7
-
-NS 28
-
-الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2015 - الموضوع
-- مادة: الفيزياء والكيمياء - شعبة العلوم التجريبية: مسلك العلوم الفيزيائية
-
-بعد وضع المجس الحراري في وسط درجة حرارته $\theta$ قابلة للضبط و غلق قاطع التيار $K$ ؛ قامت الأستاذة بشحن المكثف عند درجات حرارة مختلفة ، فحصلت على المنحنيات التجريبية الممثلة في الشكل 2.
-
-[FIGURE NON TRANSCRITE : img-5.jpeg — consulter la page PDF]
-
-0,5 1.1. انقل تبيان الشكل 1 على ورقة التحرير ومثل عليها التوتر بين مربطي المكثف $u_c(t)$ والتوتر بين مربطي المجس الحراري $u_R(t)$ في الاصطلاح مستقبلاً.
-
-0,5 1.2. أثبت المعادلة التفاضلية التي يحققها التوتر $u_c(t)$.
-
-0,5 1.3. يكتب حل هذه المعادلة التفاضلية على شكل $u_c(t)=A+Be^{-\frac{t}{RC}}$ ، أوجد الثابتين A و B.
-
-0,5 1.4. حدد ثابتة الزمن $\tau_1$ عند درجة الحرارة $\theta_1=205^\circ C$ ، ثم استنتج تأثير ارتفاع درجة الحرارة
-
-على مدة شحن المكثف .
-
-0,5 1.5. لقياس درجة الحرارة $\theta_2$ لفرن كهربائي ، وضعت
-
-الأستاذة المجس الحراري المدروس في الفرن، ثم حددت تجريبياً ثابتة الزمن $\tau_2$ باستعمال نفس التركيب السابق (الشكل 1)، فوجدت القيمة $\tau_2=0,45\text{ms}$ .
-
-يعطي منحنى الشكل 3 تغيرات مقاومة المجس الحراري $R$ بدلالة درجة الحرارة $\theta$ .
-
-أوجد قيمة درجة الحرارة $\theta_2$ داخل الفرن الكهربائي.
-
-[FIGURE NON TRANSCRITE : img-6.jpeg — consulter la page PDF]
-
-الجزء الثاني: دراسة تضمين الوسع (2 نقط)
-
-ناجحاً إلى عملية التضمين لنقل المعلومات لمسافات كبيرة جداً بواسطة موجات كهرمغناطيسية . من بين المركبات الإلكترونية المعتمدة في تضمين الوسع ، نستعمل دائرة متكاملة منجزة للجداء.
-
-يهدف هذا الجزء من التمرين إلى دراسة تضمين الوسع.
-
-[FIGURE NON TRANSCRITE : img-7.jpeg — consulter la page PDF]
-
-خلال حصة الأشغال التطبيقية، طبقت مجموعة من التلاميذ توتراً جيبياً تعبيره $u_1(t)=U_0+U_{m1}\cos(2\pi ft)$ عند المدخل $E_1$ لدارة متكاملة منجزة للجداء، حيث $U_0$ توتر المركبة المستمرة، وتوتراً جيبياً تعبيره $u_2(t)=U_{m2}\cos(2\pi ft)$ الموافق لموجة حاملة عند المدخل $E_2$ . (الشكل 4)
+0,5
+0,5
+0,5
+0,5
+0,5
+Après immersion de la sonde thermique dans un milieu de température θ ajustable et
+fermeture de l’interrupteur, l’enseignante charge le condensateur à différentes
+température. Les courbes de la figure 2 résument les résultats obtenus.
+Figure 2
+1-1- Recopier, sur la copie de rédaction, le montage de la figure 1, et représenter
+dessus la tension uC(t) aux bornes du condensateur, et uR(t) aux bornes de la
+sonde thermique, en convension récepteur.
+1-2- Etablir l’équation différentielle vérifiée par uC(t).
+1-3- La solution de cette équation différentielle s’écrit sous la forme :t
+τ
+C	u (t) A B.e
+ 	
+. Trouver les constantes A et B.
+1-4- Déterminer la constante de temps τ1 à la température θ1 = 205 °C, puis en
+déduire l’influence d’une élévation de température sur la durée de charge
+du condensateur.
+1-5- Pour mesurer la température θ2 d’un four électrique, l’enseignante
+pose la sonde précédente dans le four, puis elle détermine, par utilisation
+du même montage précédent (Figure 1), la constante de temps τ2.
+Elle trouve comme valeur :
+τ2 = 0,45 ms.
+La courbe de la figure 3,
+représente les variations de la
+résistance R de la sonde
+thermique en fonction de la
+température θ.
+Déterminer la valeur de la
+température θ2 à l’intérieur du
+four électrique.
+Figure 3
+Deuxième partie (02 points) : Etude de la modulation d’amplitude
+La transmission d’informations sur de grandes distances à l’aides d’ondes
+électromagnétique, nécessite la modulation d’amplitude. Parmis les composants
+adoptées dans cette opération : le circuit multiplieur.
+Le but de cette partie de l’exercice est l’étude de la modulation d’amplitude.
 
 -- 5 of 7 --
 
-الصفحة
 6
-7
-
-NS 28
-
-الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2015 - الموضوع
-- مادة: الفيزياء والكيمياء - شعبة العلوم التجريبية: مسلك العلوم الفيزيائية
-
-0,75 يكون تعبير التوتر $u_s(t)$ عند مخرج الدارة المتكاملة هو: $u_s(t)=k.u_1(t).u_2(t)$، مع $k$ ثابتة تتعلق بالدارة المتكاملة.
-
-بين أن وسع التوتر $u_s(t)$ يكتب على الشكل :
-
-$U_s = A [1 + m \cos(2\pi ft)]$ محددًا تعبير كل من $A$ و $m$.
-
-0,5 بعد ضبط كاشف التذبذب على الحساسيتين $1V/div$ و $0,5 ms/div$، عاين التلاميذ توتر الخروج $u_s(t)$ المحصل عليه والممثل في الشكل 5.
-
-حدد التردد $f$ للإشارة المضمنة والتردد $F$ للموجة الحاملة.
-
-0,75 بحساب نسبة التضمين $m$، بين أن التضمين جيد.
-
-[FIGURE NON TRANSCRITE : img-8.jpeg — consulter la page PDF]
-
-الشكل 5
-
-التمرين الرابع (5,5 نقط)
-
-الجزء الأول والثاني مستقلان
-
-الجزء الأول: دراسة حركة كرة الغولف في مجال الثقالة المنتظم ( 3 نقط )
-
-يتكون أحد مدارات ملعب الغولف من ثلاثة أجزاء:
-
-- جزء أفقي $OA$ طوله $OA = 2,2 m$،
-- جزء $AB$ طوله $AB = 4 m$ ومائل بزاوية $\alpha = 24^\circ$ بالنسبة للمستوى الأفقي،
-- جزء $BC$ أفقي به حفرة مركزها $T$ يبعد عن النقطة $B$ بالمسافة $BT = 2,1 m$.
-
-توجد النقط $B$ و $T$ و $C$ على استقامة واحدة.
-
-نهمل تأثير الهواء وأبعاد كرة الغولف.
-
-نأخذ $g = 10 m.s^{-2}$.
-
-[FIGURE NON TRANSCRITE : img-9.jpeg — consulter la page PDF]
-
-تتم دراسة حركة الكرة في المعلم $(O, \vec{i}, \vec{j})$ المرتبط بالأرض والذي نعتبره غاليليا.
-
-عند اللحظة $t = 0$، تم إرسال كرة الغولف من النقطة $O$ نحو المركز $T$ للحفرة بسرعة بدنية $V_0 = 10 m.s^{-1}$.
-
-تكون المتجهة $\vec{V}_0$ زاوية $\theta = 45^\circ$ مع المحور الأفقي $(Ox)$. ( الشكل 1)
-
-1- بتطبيق القانون الثاني لنيوتن، أوجد المعادلتين الزمنيتين $x(t)$ و $y(t)$ لحركة الكرة.
-
-0,5 استنتج معادلة مسار الكرة.
-
-0,75 حدد قيمة $x_s$ أفصول قمة مسار الكرة.
-
-0,75 تحقق من أن الكرة تمر من النقطة $T$ مركز الحفرة.
+0,75
+0,5
+0,75
+Au cours d’une séance de travaux pratiques, un
+groupe d’élèves applique à l’entrée E1 du circuit
+multiplieur une tension sinusoïdale d’expression
+u1(t) = U0 + U1m cos (2π.f.t), et à l’entrée E2 du
+circuit multiplieur une tension sinusoïdale
+d’expression u2(t) = U2m cos (2π.F.t) correspondante
+à une onde porteuse. (Figure 4)
+(U0 est la composante continue de tension)
+Figure 4
+2-1- L’expression de la tension uS(t) à la sortie du circuit multiplieur est :
+uS(t) = k.u1(t).u2(t), avec k une constante caractérisant le circuit multiplieur.
+Montrer que l’amplitude de la tension uS(t) s’écrit sous la forme :
+US = A[1 + m cos (2π.f.t)] en précisant les expresions de A et m.
+2-2- Après réglage des sensibilités de
+l’oscilloscope sur : 1V/div et
+0,5 ms/div, les élèves ont visualisé
+la tension de sortie uS(t) obtenue. La
+figure 5 représente les variations de
+cette tension.
+Déterminer la fréquence f du signal
+modulant, et la fréquence F de
+l’onde porteuse.
+2-3- Montrer, en calculant la valeur du
+taux de modulation m, que la
+modulation est bonne. Figure 5
+Exercice 4 (05,5 points)
+Les deux parties sont indépendantes
+Première partie (03 points) :
+Etude du mouvement d’une balle de golf dans le champ de pesanteur uniforme
+Un circuit dans le terrain de golf est constitué de trois parties :
+ Partie horizontale OA de longueur OA = 2,2 m ;
+ Partie AB de longueur AB = 4 m, inclinée d’un angle α = 24° par rapport au plan
+horizontal.
+ Partie BC horizontale contenant un trou de centre T situé à la distance BT = 2,1 m
+du point B.
+Les points B, T et C sont alignés.
+On néglige l’action de l’air et les dimensions de la balle. On prendra g = 10 m.s-2.
+L’étude du mouvement de la balle se fait dans un repère	(O,i, j)	 lié à la terre et
+supposé galiléen.
+On lance, à l’instant t = 0, à
+partir du point O, la balle vers le
+trou T, avec une vitesse initiale
+de valeur V0 = 10 m.s-1.
+Le vecteur	0	V	 est incliné d’un
+angle θ = 45° par rapport à l’axe
+horizontal (O,x).(Figure 1)
+Figure 1
 
 -- 6 of 7 --
 
-الصفحة
 7
-
-NS 28
-
-الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2015 - الموضوع
-- مادة: الفيزياء والكيمياء - شعبة العلوم التجريبية: مسلك العلوم الفيزيائية
-
-الجزء الثاني : دراسة متذبذب أفقي ( 2,5 نقط )
-
-ندرس في هذا الجزء تذبذبات مجموعة ميكانيكية (جسم صلب- نابض) في وضعية تكون فيها الاحتكاكات المانعة غير مهملة.
-
-نعتبر جسما صلبا (S)، كتلته m ومركز قصوره G، مثبتا بطرف نابض كتلته مهملة ولفاته غير متصلة وصلابته $K = 20 \text{ N.m}^{-1}$. الطرف الآخر للنابض مرتبط في النقطة A بحامل ثابت. بواسطة ساق، تثبت صفيحة بالجسم (S) ثم نغمر جزءا منها في سائل لزج كما يبين الشكل 2.
-
-[FIGURE NON TRANSCRITE : img-10.jpeg — consulter la page PDF]
-
-- نهمل كتلة كل من الساق والصفيحة أمام كتلة الجسم (S).
-- نمعلم موضع G عند اللحظة t بالأفصول x على المحور (Ox).
-- يطابق أفصول $G_0$ ، موضع G عند التوازن ، النقطة O أصل المحور (Ox).
-- ندرس حركة G في معلم أرضي نعتبره غالبا.
-- نختار الموضع $G_0$ مرجعا لطاقة الوضع المرنة للمتذبذب والمستوى الأفقي المار من G مرجعا لطاقة الوضع التقالية.
-- يكون النابض غير مشوه عند التوازن.
-- نزيح الجسم (S) بمسافة d عن موضع توازنه ثم نحرره بدون سرعة بدنية.
-- مكن جهاز مسك معلوماتي مناسب من خط منحنى تغيرات أفصول مركز القصور G بدلالة الزمن، الشكل 3.
-
-[FIGURE NON TRANSCRITE : img-11.jpeg — consulter la page PDF]
-
+1
 0,5
-1- أي نظام للتذبذب يبرزه المنحنى الممثل في الشكل 3 ؟
-1- 2- بحساب تغير طاقة الوضع المرنة للمتذبذب بين اللحظتين $t_0 = 0$ و $t_1 = 1,2 \text{ s}$ ، أوجد الشغل $W(\overline{F})$ لقوة الارتداد التي يطبقها النابض بين هاتين اللحظتين.
-1- 3- حدد تغير الطاقة الميكانيكية $\Delta E_m$ للمجموعة بين اللحظتين $t_0$ و $t_1$ وأعط تفسيرا للنتيجة المحصل عليها.
+0,75
+0,75
+0,5
+1
+1
+1- Par application de la deuxième loi de Newton, établir les équations horaires
+x(t) et y(t) du mouvement de la balle.
+2- En déduire l’équation de la trajectoire de la balle.
+3- Déterminer la valeur de xS, abscisse du sommet de la trajectoire de la balle.
+4- S’assurer que la balle passe au centre T du trou.
+Deuxième partie (02,5 points) : Etude d’un oscillateur horizontal
+On étudie dans cette partie, les oscillations d’un système mécanique (solide-ressort)
+dans une situation où les frottements fluides ne sont pas négligeables.
+On considère un solide (S) de masse m et de centre d’inertie G, fixé à l’extrémité
+d’un ressort, de masse négligeable, à spires non jointives et de raideur k = 20 N.m-1,
+dont l’autre extrémité est fixée à un support A fixe. On fixe à (S), à l’aide d’une tige,
+une plaque qu’on immerge partiellement dans un liquide visqueux, comme indiqué
+sur la figure 2.
+Figure 2
+ On néglige les masses de la tige et de la plaque devant la masse du solide (S) ;
+ On repère la position de G sur l’axe (O,x) à l’instant t, par l’abscisse x ;
+ La position G0 de G à l’équilibre, coincïde avec l’origine O de l’axe (O,x) ;
+ On étudie le mouvement de G dans un repère terrestre supposé galiléen ;
+ On choisit la position G0 comme état de référence de l’énergie potentielle
+d’élasticité de l’oscillateur, et le plan horizontal passant par G comme état de
+référence de l’énergie potentielle de pesanteur.
+ Le ressort est non déformé à l’équilibre.
+On écarte le solide (S) de sa position d’équilibre, d’un distance d et on le lâche sans
+vitesse initiale. Une carte d’aquisition informatique permet de tracer les variations de
+l’abscisse de G en fonction du temps. (Figure 3)
+Figure 3
+1- Quel régime des oscillations mis en évidence par la courbe de la figue 3 ?
+2- En calculant la variation de l’énergie potentielle d’élasticité de l’oscillateur entre
+les instants t0 = 0 et t1 = 1,2 s, trouver le travail	W(F)	 de la force de rappel
+appliquée par le ressort entre ces deux instants.
+3- Déterminer la variation de l’ énergie mécanique ΔEm du système entre les
+instants t0 et t1. Donner une explication du résultat obtenu.
 
 -- 7 of 7 --
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
-
---- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2 - Ondes lumineuses dans une fibre optique (SN 2015 PC)] ---
-- Type : Dispositif expérimental et oscillogramme de propagation d'une impulsion lumineuse dans une fibre optique.
-- Schéma 1 (Dispositif expérimental) :
-  * Émetteur Laser envoyant une onde lumineuse monochromatique de longueur d'onde dans le vide \lambda = 530 nm dans le cœur d'une fibre optique de longueur L.
-  * Capteur R_1 placé à l'entrée de la fibre optique, branché sur la voie 1 de l'oscilloscope.
-  * Capteur R_2 placé à la sortie de la fibre optique (après parcours de la longueur L), branché sur la voie 2 de l'oscilloscope.
-- Figure 2 (Oscillogramme de l'écran de l'oscilloscope) :
-  * Sensibilité horizontale (balayage) : S_h = 0,2 \mu s / div.
-  * Signal 1 (issu de R_1) : pic ou impulsion nette située sur une graduation de référence.
-  * Signal 2 (issu de R_2) : pic ou impulsion identique mais retardée dans le temps.
-  * Décalage horizontal précis entre les deux signaux sur l'écran : exactement 5 divisions (5 div).
-  * Retard temporel officiel déduit : \Delta t = 5 \text{ div} \times 0,2\text{ }\mu\text{s/div} = 1,0\text{ }\mu\text{s}.
-  * Réponses officielles du QCM :
-    - Question 1 : \Delta t = 1,0 \mu s (la proposition exacte est \Delta t = 1,0 \mu s).
-    - Question 2 : Indice de réfraction du cœur : n = c / v = (3,00 \times 10^8 m/s) / (1,87 \times 10^8 m/s) \approx 1,60 (proposition exacte : n \approx 1,6).
-    - Question 3 : Énergie du photon : E = (h \cdot c) / \lambda = (6,63 \times 10^{-34} \times 3,00 \times 10^8) / (530 \times 10^{-9}) \approx 3,75 \times 10^{-19} J (proposition exacte : E \approx 3,75 \cdot 10^{-19} J).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2 - Décroissance radioactive de l'Astate 211 (SN 2015 PC)] ---
-- Type : Courbe de décroissance radioactive ln(N) = f(t).
-- Axes & Unités : Axe horizontal t en heures (h), Axe vertical ln(N) sans unité.
-- Points remarquables sur la droite décroissante :
-  * À t = 0 : ln(N_0) = 37,94.
-  * À t = 30 h : ln(N) = 37,65.
-- Pente de la droite : coefficient directeur p = -\lambda = (37,65 - 37,94) / 30 = -0,29 / 30 \approx -9,67 \times 10^{-3} h^{-1}.
-- Constante radioactive : \lambda \approx 9,67 \times 10^{-3} h^{-1}.
-- Demi-vie officielle déduite : t_{1/2} = ln(2) / \lambda = 0,693 / (9,67 \times 10^{-3}) \approx 7,17 h (proposition exacte : t_{1/2} \approx 7,17 h).
-- Équation de désintégration alpha de l'Astate : ^{211}_{85}At -> ^{4}_{2}He + ^{207}_{83}Bi (noyau fils : Bismuth 207).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Électricité RC & Modulation d'amplitude (SN 2015 PC)] ---
-- Circuit RC : Générateur idéal de tension E, thermistance de résistance R(\theta) dépendant de la température, condensateur C = 1,5 \mu F.
-- Modulation d'amplitude AM :
-  * Figure 4 : Oscillogramme de la tension modulée u(t) montrant l'enveloppe supérieure et inférieure.
-  * Figure 5 : Méthode du trapèze sur l'oscilloscope en mode XY montrant la grande base B et la petite base b pour déterminer le taux de modulation m = (B - b)/(B + b).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Mécanique Balle de golf & Oscillateur horizontal (SN 2015 PC)] ---
-- Figure 1 (Golf) : Balle de golf lancée du point O avec vitesse v_0 sous un angle \alpha dans le champ de pesanteur uniforme g.
-- Figure 2 & 3 (Oscillateur horizontal amorti) :
-  * Solide (S) attaché à un ressort de raideur K = 20 N/m, muni d'une tige et plaque immergée dans un liquide visqueux.
-  * Courbe x(t) : Régime pseudo-périodique amorti d'amplitude initiale x_0 = 1 cm et de pseudo-période T = 0,4 s.

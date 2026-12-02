@@ -1,0 +1,333 @@
+1
+L’usage des calculatrices programmables ou d’ordinateurs n’est pas autorisé
+Donner les expressions littérales avant les applications numériques
+Le sujet se compose de quatre exercices :
+Un exercice de chimie et trois exercices de physique
+Chimie : (07 points)
+ Etude d’une solution d’acide méthanoïque ;
+ Evolution d’un système chimique.
+Physique : (13 points)
+ Les ondes (02,5 points) :
+ Détermination de la célérité de propagation d’une onde ultrasonore dans l’air ;
+ Détermination de l’épaisseur d’une nappe souterraine de pétrole.
+ Electricité (05 points) :
+ Ajustage d’une note musicale de fréquence déterminée à l’aide d’un circuit RLC série;
+ Mécanique (05,5 points) :
+ Etude dynamique d’une grue ;
+ Etude d’un oscillateur mécanique.
+
+-- 1 of 7 --
+
+2
+Barème
+0,5
+1
+0,5
+0,5
+1
+0,5
+0,5
+0,5
+Chimie : (07 points)
+Partie I : Etude d’une solution d’acide méthanoïque :
+L’acide méthanoïque est l’un des médicaments efficaces pour débarrasser les
+abeilles productrices de miel des parasites prédateurs.
+Le but de cette partie est l’étude de la réaction de l’acide méthanoïque avec l’eau est
+avec une solution d’hydroxyde de sodium.
+Données :
+ Toutes les mesures ont été faites à 25°C ;
+ Le produit ionique de l’eau : Ke = 10-14 ;
+ Le tableau suivant présente quelques indicateurs colorés et leurs zones de virage.
+L’indicateur coloré Hélianthine Rouge de méthyle Phénolphtaléine
+Zone de virage 3,1 – 4,4 4,2 – 6,2 8,2 - 10
+1- Réaction de l’acide méthanoïque avec l’eau :
+On considère une solution (Sa) d’acide méthanoïque de volume V et de concentration
+molaire Ca = 10-2 mol.L-1. La mesure du pH de cette solution donne : pH = 2,9.
+On modélise la réaction entre l’acide méthanoïque et l’eau par l’équation suivante :- +
+(aq) 2 (aq) (aq) 3 (aq)	HCOOH + H O HCOO + H O
+1-1- Construire le tableau d’avancement de l’évolution du système.
+1-2- Montrer que le taux d’avancement final de cette transformation s’écrit sous
+la forme :-pH
+a
+10
+τ = C . Calculer la valeur de τ, et conclure.
+1-3- Exprimer le quotient de réaction Qr,éq à l’équilibre en fonction de Ca et τ.
+1-4- Déterminer la valeur de la constante pKa du couple-
+(aq) (aq)	(HCOOH / HCOO )	 .
+2- Réaction de l’acide méthanoïque avec une solution d’hydroxyde de sodium:
+Le dispositif de la figure ci-contre est utilisé
+pour titrer un volume Va = 20 mL de la solution
+(Sa) précedente par une solution (Sb)
+d’hydroxyde de sodium de concentration
+molaire Cb = 10-2 mol.L-1.
+2-1- Ecrire les noms correspondants aux
+numéros (1), (2) et (3) des
+composants du dispositif, et le nom
+de la solution correspondante au
+numéro (4).
+2-2- Le pH du mélange prend la valeur pH = 3,74, lorsque le volume de la
+solution (Sb) vérsé est Vb = 10 mL. A l’aide du tableau d’avancement,
+s’assurer, en calculant le taux d’avancement final, que cette réaction
+est totale.
+2-3- Calculer le volume VbE qu’on doit verser pour atteindre l’équivalence ?
+2-4- Préciser en justifiant, parmi les indicateurs colorés indiqués dans le tableau
+précédent, celui le plus convenable à ce dosage.
+
+-- 2 of 7 --
+
+3
+0,5
+0,5
+1
+0,5
+0,5
+0,5
+Partie II : Etude de la pile Nickel-Zinc :
+On réalise la pile constituée des couples2+
+(aq) (S)	(Ni / Ni )	 et2 +
+(aq) (S)	(Zn / Zn )	 en immergeant :
+ L’électrode de Nickel dans une solution de sulfate de Nickel2+ 2
+(aq) 4(aq)	(Ni +SO ) de
+volume V = 150 mL et de concentration molaire initiale2+ -2 -1
+(aq) i
+Ni =10 mol.L	   ;
+ L’électrode de Zinc dans une solution de sulfate de Zinc2+ 2
+(aq) 4(aq)	(Zn +SO ) de volume
+V = 150 mL et de concentration molaire initiale2+ -2 -1
+(aq) i
+Zn =10 mol.L	   ;
+On relie les deux compartiments par un pont ionique.
+Données :
+ La constante d’équilibre associée à l’équation de la réaction suivante est K = 1018.2+ 2+
+(S) (aq) (aq) (S)	Zn + Ni Zn Ni	
+ 1F = 9,65.104 mol-1 ;
+1- Préciser, en calculant le quotient de réaction Qri à l’état initial, le sens spontané
+d’évolution du système constituant la pile.
+2- Donner le schéma conventionnel de la pile étudiée.
+3- Au cours du fonctionnement de la pile, le circuit extérieur est traversé par un
+courant d’intensité I = 0,1 A.
+Trouver la durée maximale Δt max de fonctionnement de la pile en fonction de :2+
+(aq) i
+Zn	  
+, V, F et I. Calculer Δt max.
+Les ondes : (02,5 points)
+L’échographie utilisant les ondes ultrasonores est une méthode de détermination des
+épaisseurs des nappes souterraines.
+Cet exercice vise à déterminer, la célérité de propagation des ondes ultrasonores
+dans l’air, ainsi que l’épaisseur d’une nappe souterraine de pétrole.
+1- Détermination de la célérité des ondes ultrasonores dans l’air :
+On place sur un banc rectiligne un émetteur E d’ondes ultrasonores, et deux
+récepteurs R1 et R2 distants de d = 0,5 m (Figure 1).
+On visualise sur l’écran d’un oscilloscope, aux entrées Y1 et Y2, les signaux reçus par
+les deux récepteurs, On obtient l’oscillogramme représenté sur la figure 2.
+A représente le début du signal reçu par R1, et B le début de celui reçu par R2.
+1-1- Déterminer à partir de l’oscillogramme de la figure 2, le retard horaire τ
+entre les deux signaux reçus par les deux récepteurs R1 et R2.
+1-2- Calculer vair la vitesse de propagation des ondes ultrasonores dans l’air.
+1-3- Ecrire l’expression de l’élongation yB (t) du point B à l’instant t, en fonction
+de l’élongation du point A.
+
+-- 3 of 7 --
+
+4
+1
+0,5
+2- Détermination de l’épaisseur d’une nappe souterraine de pétrole :
+Pour déterminer l’épaisseur L d’une nappe souterraine de pétrole, un ingénieur utilise
+la sonde d’un appareil d’échographie.
+La sonde envoie, perpendiculairement à la surface
+libre de la couche de pétrole, à l’instant t0 = 0, un
+signal ultrasonore de très courte durée.
+Une partie du signal se réfléchie sur cette surface,
+tandis que l’autre partie continue la propagation dans
+la couche de pétrole pour se réfléchir une deuxième
+fois sur son fond, et revenir vers la sonde, pour être
+transformée à nouveau en un signal de très courte
+durée aussi (Figure 3).
+A l’instant t1, la sonde révèle la raie P1
+correspondante à l’onde réfléchie sur la surface libre
+de la couche de pétrole, et à l’instant t2 elle révèle la
+raie P2 correspondante à l’onde réfléchie sur le fond
+de la couche du pétrole (Figure 4).
+Déterminer l’épaisseur L de la couche de pétrole,
+sachant que la célérité de propagation des ondes
+ultrasonores dans le pétrole brut est : v = 1,3 km.s-1.
+Figure 3
+Figure 4
+Electricité (05 points)
+Le piano génère un ensemble de notes musicales classées selon une échelle
+musicale constituée de sept notes musicales essentielles.
+Le tableau suivant donne les fréquences correspondantes aux notes musicales
+essentielles:
+Note Do Ré Mi Fa Sol La Si
+Fréquence 262 294 330 349 392 440 494
+Le but de cet exercice est d’ajuster une note musicale de fréquence déterminée en
+utilisant un circuit RLC série.
+Pour ajuster la note souhaitée, un groupe d’élèves a réalisé une expérience sur deux
+étapes.
+ Première phase : Détermination de la capacité C d’un condensateur à l’aide d’un
+montage convenable ;
+ Deuxième phase : Ajustement de la fréquence de la note à l’aide d’un circuit RLC
+série.
+1- Détermination de la capacité d’un condensateur :
+A l’instant t = 0, les élèves commencent la
+décharge d’un condensateur de capacité C,
+initialement chargé, à travers un conducteur
+ohmique de résistance R = 200 Ω.
+La courbe de la figure 1, traduit les variations de la
+tension uC(t) aux bornes du condensateur.
+1-1- Représenter le schéma du dispositif
+expérimental permettant d’obtenir cette
+courbe. Figure 1
+
+-- 4 of 7 --
+
+5
+0,5
+0,5
+0,5
+0,5
+0,5
+0,25
+0,5
+1-2- Trouver l’équation différentielle verifiée par la tension uC(t) au bornes du
+condensateur au cours de la décharge.
+1-1- Vérifier que la solution de l’équation différentielle précédente est :t
+	- RC
+C 0	u = U .e	
+, où U0 est une constante.
+1-3- Par analyse dimensionnelle, montrer que le produit RC est homogène à un
+temps.
+1-4- Déterminer graphiquement la constante de temps τ, et déduire la valeur de
+la capacité C du condensateur étudié.
+2- Ajustement de la fréquence de la note musicale
+Les élèves ont réalisé le montage expérimental représenté sur
+le Figure2, et qui est constitué de :
+ Générateur de tension de f.é.m E = 12 V et de résistance
+interne négligeable.
+ Conducteur ohmique de résistance R = 200 Ω.
+ Bobine de coefficient d’inductance L ajustable et de
+résistance interne négligeable.
+ Condensateur de capacité C’= 0,5 μF.
+ Interrupteur K à double position.
+Figure 2
+Après avoir chargé le condensateur, les élèves ont basculé l’interrupteur à la position
+(2) à un instant choisi comme origine des temps. Ils ont obtenus par l’intermédiaire
+d’une interface informatique la courbe représentée sur la Figure 3.
+Figure 3
+2-1- Etablir l’équation différentielle vérifiée par la tension uC’ entre les bornes
+du condensateur.
+2-2- Déterminer graphiquement la valeur de la pseudopériode T.
+2-3- On considère que la valeur de la pseudopériode T est égale à la valeur de la
+période propre T0 de l’oscillateur LC. En déduire la valeur de L.
+
+-- 5 of 7 --
+
+6
+0,5
+0,25
+0,5
+1,5
+0,75
+2-4- Calculer la valeur de l’énergie totale emmagasinée dans le circuit à l’instant
+t = 3,4 ms.
+3- Les élèves ont ajouté au montage RLC’ précèdent, un appareil d’entretien des
+oscillations, et ils ont relié le circuit à un haut-parleur qui transforme l’onde
+électrique de fréquence N0 en une onde sonore de même fréquence.
+3-1- Quel est le rôle de l’appareil d’entretien de point de vue énergétique.
+3-2- En se basant sur le tableau des fréquences des notes déterminer la note
+musicale émise par le haut-parleur.
+Mécanique (05 points)
+Les études dynamique et énergétique, des sysyèmes mécaniques, dans différentes
+situations, permettent la détermination de quelques caractéristiques du sustème
+étudié et de suivre son évolution temporelle.
+Le but de cet exercice est d’étudier deux situations mécaniques indépendantes.
+On néglige tous les frottements et on prendra : g =10 m.s-2.
+Les poulies jouent un rôle principal dans un certain nombre d’appareils mécaniques et
+électromécaniques, en particulier, les grues pouvant soulever des charges trop lourdes
+qu’on ne peut pas soulever manuellement ou à l’aides d’appareils traditionnels.
+On modélise une grue par une poulie (P ) homogène de rayon
+r = 20 cm, susceptible de tourner autour d’un axe horizontal (Δ)
+fixe confondu avec son axe de symétrie, et un solide (S1) de
+masse m1 = 50 kg, relié à la poulie (P ) par un fil inextensible,
+de masse négligeable, passant sans glisser sur la gorge de la
+poulie, au cours du mouvement.
+JΔ : désigne le moment d’inertie de la poulie (P ) par rapport à
+l’axe de rotation (Δ).
+1- Première situation :
+La poulie (P ) tourne sous l’action d’un moteur
+lui communiquant un couple moteur de moment constant
+M = 104,2 N.m, entrainant le solide (S1) vers le haut.
+Figure 1
+On repère la position du centre d’inertie G1 du solide (S1) à un instant t par l’ordonnée
+z dans le repère(O, k)	 supposé Galiléen (Figure 1).
+G1 coïncide avec l’origine O du repère à l’instant t0 = 0.
+1-1- En appliquant la deuxième loi de Newton et la R.F.D en cas de rotation sur
+le système (Poulie , S1 , fil), montrer que l’accélération aG1 du mouvement
+de G1 est :2
+1
+G1 2
+1 Δ
+M.r - m .g.r
+a = m .r + J .
+1-2- L’étude Expérimentale du mouvement de G1, a permis d’établir l’équation
+horaire z = 0,2.t2, avec z en mètre et t en seconde. Déterminer le moment
+d’inertie JΔ.
+
+-- 6 of 7 --
+
+7
+0,75
+0,75
+0,75
+1
+2- Deuxième situation :
+On fixe à l’extrémité libre d’un ressort de masse
+négligeable, à spires non jointives et de raideur K,
+un solide (S2) de masse m2 = 182 g. l’autre
+extrémité est fixée à un support fixe (Figure 2).
+Le solide (S2) est susceptible de glisser sur un plan
+horizontal.
+Figure 2
+On écarte le solide (S2) de sa position d’équilibre, d’une distance Xm, et on
+l’abandonne sans vitesse initiale.
+Pour étudier le mouvement du centre de gravité G2 du solide (S2), on choisit un repère
+galiléen(O,i)	 , tel que G2 coïncide à l’équilibre avec l’origine O.
+On repère la position de G2 à un instant t dans le repère(O,i)	 , par son abscisse x.
+L’équation différentielle du mouvement de G2
+s’écrit sous la forme :2
+K
+x + x = 0
+m , et sa solution
+est :	m
+0
+2π
+x(t) = X cos( t + )
+T
+	 .
+Une étude expérimentale a permis de tracer la
+courbe représentée sur la figure 3.
+2-1- Déterminer graphiquement les
+grandeurs suivantes :
+L’amplitude Xm, la période propre T0 et la phase
+φ à l’origine des dates.
+Figure 3
+2-2- En déduire la valeur de la raideur K du ressort.
+2-3- On choisit comme état de référence de l’énergie potentielle de pesanteur, le
+plan horizontal auquel appartient G2 à l’équilibre, et comme état de
+référence de l’énergie potentielle d’élasticité, lorsque le ressort est non
+déformé.
+a- Montrer que l’expression de l’énergie cinétique EC du solide (S2)
+s’écrit sous la forme :2 2
+C m
+K
+E (X x )
+2
+ 	 .
+b- Trouver l’expression de l’énergie mécanique Em du système
+{solide (S2) – ressort} en fonction de Xm et K, et déduire la valeur de
+la vitesse VG2 au passage de G2 à la position d’équilibre dans le sens
+positif.
+
+-- 7 of 7 --
+

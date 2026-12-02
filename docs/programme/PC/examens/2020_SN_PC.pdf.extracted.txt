@@ -1,381 +1,484 @@
-|  الصفحة 1 8 *1 | **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة العادية 2020** **- الموضوع -** |   | المملكة المغربية وزارة التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المركز الوطني للتقويم والامتحانات  |
-| --- | --- | --- | --- |
-|   | SSSSSSSSSSSSSSSSSS | NS 30E |   |
-|  4 | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-|  7 | المعامل | شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية) | الشعبة أو المسلك  |
-
-*The use of the non-programmable scientific calculator is allowed.
-
-* The literal formula must be given before the numerical application and the result must be accompanied by its unit.
-
-*The exercises can be treated separately according to choice of the candidate.
-
-The subject includes four exercises; one in Chemistry and three in Physics.
-
-Exercise 1 : Chemistry (6,5 points)
-**First part** : Titration of the lactic acid in milk
-
-**Second part** : Chromium-Silver electrochemical cell
-
-Exercise 2 : Waves (2,5 points) – Nuclear transformations (2,25 points)
-**I-** Diffraction of the light
-
-**II-** Decay of the oxygen 15
-
-Exercise 3 : Electricity (5,5 points)
-- Charge of a capacitor
-
-- Discharge of a capacitor through an inductor
-
-- Forced oscillations in RLC series circuit
-
-Exercise 4 : Mechanics (3,25 points)
-**Part I** : Motion of a skier
-
-**Part II** : Motion of a charged sphere in the gravitational field and in an electric field
-
--- 1 of 8 --
-
-|  الصفحة | 2 | NS 30E | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - الموضوع - مادة: الفيزياء والكيمياء - شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية)  |
-| --- | --- | --- | --- |
-|  8 |  |  |   |
-
-Exercise 1 : Chemistry (6,5 points)
-
-The two parts are independent
-
-First part : Titration of the lactic acid in milk
-
-The acidity of milk increases by fermentation of lactic in case of bad conservation. The titration of the lactic acid of formula CH₃ – CHOH – COOH allows, therefore, appreciating the state of conservation of milk.
-
-The lesser fresh the milk is, the more lactic acid it contains.
-
-We propose to titrate the lactic acid presents in a cow's milk, which has not undergone any treatment, with an aqueous solution of sodium hydroxide. We will assume that the acidity of milk is due only to the lactic acid.
-
-The lactic acid will be simply denoted by HA.
-
-Given : - All measurements are performed at 25°C ;
-
-- The ionic product of water: K_w = 10⁻¹⁴ ;
-- Molar mass of the lactic acid is: 90 g.mol⁻¹ ;
-
-1- Preparation of the aqueous solution of sodium hydroxide:
-
-We prepare an aqueous solution (S_B) of sodium hydroxide Na⁺(aq) + HO⁻(aq) of volume V=1,0L and of molar concentration C_B, by dissolving a mass of caustic soda in distilled water. The measurement of the pH of the solution (S_B) gives pH=12,70.
-
-1-1-Establish the expression of the pH of the solution (S_B) in terms of K_w and C_B. (0,5pt)
-
-1-2-Verify that C_B ≈ 5,0.10⁻² mol.L⁻¹. (0,25pt)
-
-2-Control of the quality of a cow's milk
-
-A laboratory technician titrates the acidity of a cow's milk. He performs the pH-metric titration by using an aqueous solution (S_B) of sodium hydroxide of molar concentration C_B. For this he introduces, in a beaker a volume V_A = 25,0 mL of milk, then he gradually pours a volume V_B of the solution (S_B) and notes for each volume poured the pH of the reaction mixture.
-
-We denote V_BE the volume of the solution of sodium hydroxide poured in the equivalence and K_A the acidity constant of the pair HA_(aq) / A_(aq).
-
-2-1- Write the chemical equation of the titration reaction. (0,5pt)
-
-2-2- Establish the relationship used to determine the concentration C_A of lactic acid of milk in terms of V_A, C_B and V_BE. (0,5pt)
-
-2-3- Establish the relationship: V_B . 10⁻ᵖᴴ = K_A . (V_BE - V_B) with 0 < V_B < V_BE. (0,75pt)
-
-2-4- The curve in figure 1 represents the variations of 10⁻ᵖᴴ.V_B in function of V_B : 10⁻ᵖᴴ.V_B = f(V_B).
-
-With the help of the curve in figure1:
-
-2-4-1-Determine the volume V_BE and deduce the concentration C_A. (0,5pt)
-
--- 2 of 8 --
-
-|  الصفحة3 | NS 30E | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية) |   |
-| --- | --- | --- | --- |
-|  8  |   |   |   |
-
-2-4-2-Determine the  $ pK_{A} $  of the pair  $ HA_{(aq)}/A_{(aq)}^{-}.(0,5pt) $
-
-2-5- In the food industry, the acidity of milk is expressed in Dornic degree, denoted  $ {}^{\circ} $ D. One Dornic degree (1 $ {}^{\circ} $ D) is equal to 1,0.10 $ ^{-1} $ g of lactic acid per liter of milk. Milk is considered fresh if it has an acidity between 15 $ {}^{\circ} $ D and 18 $ {}^{\circ} $ D. Can the milk studied be considered fresh? Justify the answer. (0,75 pt)
-
-[FIGURE NON TRANSCRITE : img-0.jpeg — consulter la page PDF]
-
-Second part: Chromium-Silver electrochemical cell
-
-The Chromium-Silver electrochemical cell consists of two half-cells connected with a salt bridge. The half-cell (1) consists of chromium electrode immersed in a volume V=100 mL of an aqueous solution of chromium (III) nitrate  $ Cr_{(aq)}^{3+}+3NO_{3(aq)}^{-} $  of initial molar concentration  $ \left[\mathrm{Cr}_{(\mathrm{aq})}^{3+}\right]_{\mathrm{i}}=\mathrm{C}_{1}=0,100\mathrm{mol.L}^{-1} $ . The half cell (2) consists of a silver electrode immersed in the volume V of an aqueous solution of silver nitrate  $ Ag_{(aq)}^{+}+NO_{3(aq)}^{-} $  of initial molar concentration  $ \left[Ag_{(aq)}^{+}\right]_{i}=C_{1} $ .
-
-Given:
-
-- The pairs involved in the reaction: $\mathrm{Cr}_{(\mathrm{aq})}^{3+}/\mathrm{Cr}_{(\mathrm{s})}$; $\mathrm{Ag}_{(\mathrm{aq})}^{+}/\mathrm{Ag}_{(\mathrm{s})}$;
--The faraday constant:  $ 1F=9,65.10^{4}C.mol^{-1} $ ;
-- The molar mass:  $ M(Cr)=52g.mol^{-1} $ .
-
-We mount in series with the electrochemical cell a conductor (D), an ammeter (A) and a switch K.
-
-At an instant of date  $ t_{0}=0 $  we close the circuit, the ammeter indicates the flow of the electric current of positive constant intensity  $ I_{0} $  when the terminal COM is linked to the chromium electrode.
-
-During the operation of the electrochemical cell, the mass of one of the electrodes decreases by 52mg after a period of  $ \Delta t = t_{1} - t_{0} $  of operation.
-
-1- Write the overall equation during the operation of the electrochemical cell.(0,5pt)
-2- Determine the progress of the reaction of the operation of the electrochemical cell at the instant  $ t_{1} $ . (0,5 pt)
-3- Deduce at the instant  $ t_{1} $  the molar concentration of chromium ions  $ Cr^{3+} $ . (0,5 pt)
-4- Knowing that the current intensity is  $ I_{0}=50mA $ , find out the value of the instant  $ t_{1} $ . (0,75 pt)
-
--- 3 of 8 --
-
-|  الصفحة4 | NS 30E | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية) |   |
-| --- | --- | --- | --- |
-|  8  |   |   |   |
-
-Exercise 2: Waves (2,5 points) – Nuclear Transformations (2,25 points)
-
-I- Diffraction of the light
-
-We take  $ c = 3.10^{8} m.s^{-1} $  the speed of a light wave in the air.
-
-The diagram in the figure bellow represents the experimental mounting for the study of the diffraction of the light.
-
-A slit of width a is illuminated with laser light, red, of wavelength  $ \lambda_{1}=632.8nm $ , then with a yellow light, by a mercury lamp, of unknown wavelength  $ \lambda_{2} $ . On a screen
-
-located at the distance D from the slit, we visualize successively the patterns of obtained diffraction. With the red light, the width of the central spot is  $ X_{1}=6.0cm $  and with the yellow light the width is  $ X_{2}=5.4cm $ .
-
-1- Give the number of the false statements from the following: (0,5 pt)
-
-a- the experience shown in the figure highlights the phenomenon of the dispersion of the light.
-b- If a wave of wavelength $\lambda$ passes through a slit of $a = \frac{\lambda}{2}$ in the same medium, then its speed changes.
-c- If a wave of wavelength $\lambda$ passes through a slit of $a = \frac{\lambda}{2}$ in the same medium, then its wavelength is divided by 2.
-d- In a dispersive medium, if the wavelength of the wave decreases, then the speed of the signal increases.
-
-2- We limit ourselves in the case of small angular deviations where  $ \tan\theta\approx\theta $  with  $ \theta $  is expressed in radian.
-
-2-1- Give the expression used to determine the angle $\theta$ using exclusively the quantities shown in the figure. (0,25pt)
-
-2-2- Show that the ratio $\frac{\lambda}{X}$ is constant for a given experimental device and deduce the wavelength $\lambda_{2}$. (0,75pt)
-
-3- If we perform the same experiment by using the white light, we observe a white central spot and iridescent lateral spots. Interpret the appearance of the observed figure. (0,5pt)
-
-4- Calculate the wavelength of the red light of the used laser when it propagates in a medium of refractive index $ n = 1,5 $ as well as its speed of propagation in this medium. (0,5pt)
-
-II-Decay of the oxygen 15
-
-The positron emission tomography (PET), (In French TEP «tomographie par émission de positrons »), is a medical scanning technique practiced in nuclear medicine which allows to obtain precise 3D images of some organs of the body which can be affected by diseases like cancer.
-
-Among the radioactive substances used we can cite the fluorine, the oxygen, the nitrogen...
-
-In this exercise we use the oxygen  $ 15(^{15}_{8}\mathrm{O}) $  which is one of the oxygen isotopes.
-
-In PET, we detect the water molecules (found in large quantities in the brain) using the radioactive water (the oxygen  $ 15\left(^{15}_{8}\mathrm{O}\right) $  labeled water) which is injected into the subject intravenously.
-
-[FIGURE NON TRANSCRITE : img-1.jpeg — consulter la page PDF]
-
--- 4 of 8 --
-
-|  الصفحة | 5 | NS 30E | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - الموضوع - مادة: الفيزياء والكيمياء - شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية)  |
-| --- | --- | --- | --- |
-
-Oxygen 15 decays to nucleus $^A_Z X$ with the emission of a positron.
-
-Given:
-- Avogadro constant: $N_A = 6,022.10^{23} \text{ mol}^{-1}$ ; $l_u = 931,494 \text{ MeV.c}^{-2}$ ;
-- Molar mass of water de : $M = 18 \text{ g.mol}^{-1}$ ; Density of water : $\rho = 1 \text{ g.cm}^{-3}$ ;
-- The masses: $m(^A_Z X) = 15,000109 \text{ u}$ ; $m(^15_8 O) = 15,003066 \text{ u}$ ; $m(^0_1 e) = 5,486.10^{-4} \text{ u}$ ;
-- The Half-life of the oxygen 15: $t_{1/2} = 122 \text{ s}$ .
-
-1- Write the equation of the decay reaction of the nucleus of oxygen $15(^15_8 O)$ by determining A and Z. (0,5 pt)
-2- Determine, in MeV unit, $|\Delta E|$ the energy released by one nucleus of oxygen 15. (0,5 pt)
-3- Admitting that the volume of the injection of initial activity $a_0 = 3,7.10^7 \text{ Bq}$ is $V = 5 \text{ cm}^3$, find out the proportion of molecules of labeled water in the injection. (0,75 pt)
-4- To continue the PET examination, we assume that a new injection is necessary when the activity $a(t_1)$ of the remaining nucleus of oxygen 15 at the instant of date $t_1$ is of order of $0,15\%$ of initial activity $a_0$ of the injection at $t = 0$.
-
-Justify, by calculation, that we can make a new injection after a time close to $t = 20 \text{ min}$. (0,5 pt)
-
-Exercise 3 : Electricity(5,5 points)
-
-The components such as resistors, capacitors, conductors, diodes ... are used in different circuits of electric apparatus and electronics...
-
-In this exercise, we propose to study,
-
-- the response of the RC to an increasing step of voltage;
-- the free and the forced oscillations in RLC series circuit.
-
-We perform the mounting shown in figure 1 which consists of:
-
-- An ideal generator of voltage of e.m.f E;
-- A resistor of variable resistance R ;
-- A capacitor of capacitance C , without initial charge;
-- A switch K;
-- An inductor (b) of inductance L and of resistance $r = 12 \Omega$ .
-
-1- Charge of the capacitor
-
-We adjust the value of the resistance R to the value $R = R_0 = 40 \Omega$ .
-
-At an instant $t=0$, we put the switch K at position (1).
-
-**1-1-** Establish the deferential equation verified by the charge $q(t)$ of the capacitor. (0,5pt)
-
-**1-2-** The curve of figure 2 represents the variations of the intensity $i(t)$ in function of $q(t)$ .
-
-[FIGURE NON TRANSCRITE : img-2.jpeg — consulter la page PDF]
-
+االمتحان الوطني الموحد للبكالوريا
+المسالك	الدولية
+الدورةالعادية	0202 -	الموضوع	–
+شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+ا	لصفحة
+1
+7
+الفيزياء	والكيمياء المادة
+الشعبة	أو	ا	لمسلك
+مدة اإلنجاز
+المعامل
+3
+7
+*I
+SSSSSSSSSSSSSSSSSSSS NS 28F
+L’usage de la calculatrice scientifique non programmable est autorisé.
+On donnera les expressions littérales avant de passer aux applications numériques.
+Le sujet comporte 5 exercices
+Exercice I (7 points) :
+- Etude d’une solution aqueuse d’ammoniac
+- Etude de la pile argent-chrome
+Exercice II (3 points) :
+- Propagation des ondes
+Exercice III (2,5 points) :
+- Désintégration du polonium 210
+Exercice IV (5 points) :
+- Réponse d’un dipôle RL à un échelon de tension
+- Etude de l’amortissement et de l’entretien des oscillations dans un circuit RLC série
+Exercice V (2,5 points) :
+- Etude du mouvement de chute verticale d’une bille dans un liquide visqueux
+
+-- 1 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+2
+7
+EXERCICE I ( 7 points)
+Les parties 1 et 2 sont indépendantes
+Partie 1 : Etude d’une solution aqueuse d’ammoniac
+L'ammoniac NH3 est un gaz qui, dissous dans l’eau, donne une solution basique d'ammoniac. Des
+solutions commerciales d'ammoniac sont utilisées, après dilution, comme produits de nettoyage.
+Cette partie de l’exercice se propose d’étudier une solution aqueuse d’ammoniac.
+On prépare une solution aqueuse Sb, de volume V, en diluant 100 fois une solution commerciale
+d’ammoniac S0 de concentration C0.
+Données :
+ toutes les mesures sont effectuées à
+25°C ;
+ le produit ionique de l’eau : .
+1. Dosage de la solution Sb
+On réalise un dosage pH-métrique d’un
+volume Vb = 15 mL de la solution Sb de
+concentration Cb par une solution aqueuse
+Sa d'acide chlorhydrique
+de concentration .
+La courbe de la figure1 représente les
+variations du pH du mélange en fonction
+du volume Va versé de la solution Sa:
+ 	a	pH f V		
+.
+1.1. Ecrire l’équation de la réaction de dosage.
+1.2. Ecrire, à l'équivalence, la relation entre Cb, Ca, Vb et VaE le volume versé de la solution Sa à
+l'équivalence.
+1.3. Montrer que la concentration de la solution Sb est:2 1
+b	C 10 mol.L 
+	 . En déduire C0.
+1.4. Choisir, parmi les indicateurs colorés suivants, l’indicateur adéquat pour réaliser ce dosage.
+Justifier votre réponse.
+Indicateur coloré hélianthine rouge de méthyle phénolphtaléine
+Zone de virage 3,1 – 4,4 4,2 – 6,2 8,2 – 10
+2. Etude de la solution Sb
+La mesure du pH de la solution aqueuse Sb donne: pH = 10,6.
+2.1. Ecrire l’équation de la réaction de l’ammoniac avec l’eau.
+2.2. Calculer la concentration molaire effective des ions hydroxyde dans la solution Sb.
+2.3. Calculer le taux d’avancement final de cette réaction.
+2.4. Vérifier que le quotient de la réaction à l’équilibre est: .
+2.5. En déduire la valeur du pKA du couple NH4+/ NH3.
+14
+e	K 10
+
+–
+aq( ) ( )	aq	3	H O Cl 
+2 1
+a	C 10 mol.L 
+
+HO
+-5
+r,éq	Q =1,65.10
+Barème
+0,5
+0,5
+0,5
+0,5
+0,75
+0,5
+0,5
+0,5
+0,5
 Figure 1
+3 6 9 12 15 18 21 Va(mL)
+0
+2
+4
+6
+8
+10
+12
+pH
 
-[FIGURE NON TRANSCRITE : img-3.jpeg — consulter la page PDF]
+-- 2 of 7 --
 
--- 5 of 8 --
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+3
+7
+Partie 2 : Etude de la pile argent-chrome
+Cette partie se propose d’étudier une pile électrochimique.
+Cette pile est constituée :
+- d’une électrode en chrome (Cr) plongée dans
+une solution aqueuse de nitrate de chrome (III)3
+(aq) 3(aq)	Cr + 3NO 
+;
+- d’une électrode en argent (Ag) plongée dans
+une solution aqueuse de nitrate d’argent
+(aq) 3(aq)	Ag + NO 
+;
+- d’un pont salin qui relie les deux solutions.
+On branche un conducteur ohmique en série avec
+un ampèremètre, et on place le dipôle, ainsi constitué, entre les pôles de la pile (figure 2).
+L’ampèremètre indique le passage d’un courant électrique, d’intensité constante, dans le circuit.
+Après une durée	t		 de fonctionnement de la pile, on observe un dépôt sur l’électrode d’argent et une
+diminution de la masse de l’électrode de chrome.
+Données :
+ Masse molaire du chrome : M(Cr) = 52 g.mol-1 ;
+ 1F= 96500 C.mol-1.
+1. Préciser l’anode de la pile. Justifier.
+2. Représenter le schéma conventionnel de la pile.
+3. Ecrire les équations aux électrodes ainsi que l’équation bilan lors du fonctionnement de la pile.
+4. Sachant que la quantité d'électricité débitée par la pile pendant la durée	t		 est :Q 5,79C		 ,
+déterminer la variation	m		 de la masse de l’électrode de chrome.
+EXERCICE II ( 3 points)
+Propagation des ondes
+I - Recopier le numéro de la question et écrire, parmi les affirmations proposées, la lettre qui
+correspond à la réponse juste.
+1. Lors de la propagation d'une onde:
+A il y a transport de la matière et il
+n’y a pas transport de l’énergie C il n’y a ni transport de la matière ni transport
+de l’énergie
+B il y a transport de l’énergie et il
+n’y a pas transport de la matière D il y a transport de la matière et de l’énergie
+2. Une onde est dite transversale si:
+A la perturbation se fait dans la même
+direction que celle de la propagation C la perturbation se fait perpendiculairement
+à la direction de la propagation
+B elle se propage dans le vide D la propagation se fait sans amortissement
+3. Le son est une onde :
+A électromagnétique C mécanique longitudinale
+B mécanique transversale D qui se propage dans le vide
+4. Lors de la diffraction d’une onde:
+A il y a modification de la
+fréquence C il y a modification de la célérité
+B il y a modification de la longueur
+d’onde D la fréquence, la longueur d’onde et la
+célérité ne sont pas modifiées
+0,25
+0,25
+0,25
+0,5
+0,75
+0,5
+0,5
+0,25
+Figure 2
+Cr
++
+(aq) 3(aq)	
+Ag + NO
+Ag
+3+
+(aq) 3(aq)	Cr +3NO
+A
 
-|  الصفحة | NS 30E | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - الموضوع - مادة: الفيزياء والكيمياء - شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية)  |
-| --- | --- | --- |
-|  6 8  |   |   |
+-- 3 of 7 --
 
-With the help of the graph of figure 2, find out :
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+4
+7
+5. On considère un point M de la surface de l’eau où se propage une onde progressive. Ce point M
+reprend le même mouvement que celui de la source S avec un retard temporel τ .
+La relation entre l'élongation du point M et celle de la source est:
+A	M s	y (t) y (t )	  	 C	M s	y (t) y (t 2 )	  
+B	M s	y (t) y (t 2 )	  	 D	M s	y (t) y (t )	  
+II - La pointe S d’un vibreur crée une onde progressive sinusoïdale de fréquence N à la surface libre
+de l’eau d’une cuve à ondes.
+L’onde, ainsi créée, se propage sans amortissement ni réflexion avec une
+célérité v = 0,25 m.s-1.
+La figure ci-contre reproduit l’aspect de la surface de l’eau à un instant t1.
+Les lignes circulaires représentent les crêtes.
+1. En exploitant la figure ci-contre, déterminer la longueur d’ondeλ	 .
+2. Trouver la fréquence N de l’onde.
+3. On considère un point M de la surface de l’eau situé à une distance
+d = 5cm
+de la source S. Calculer le retard temporelτ	 du mouvement de M
+par rapport à celui de la source S.
+EXERCICE III ( 2,5 points)
+Désintégration du polonium210
+Le polonium est un métal radioactif rare découvert en 1898 par Pierre Curie. Ce métal de symbole
+Po et de numéro atomique 84 est radioactif. Le polonium 210 est le seul isotope que l'on trouve
+dans la nature. La désintégration d’un noyau de polonium 210 produit un noyau de plomb avec
+émission d’une particule .
+Données :
+ La demi-vie du polonium 210 : t1/2 = 138 jours ;
+ 1u = 931,41 MeV/c2 ; 1 u = 1,66.10-27 kg.
+1. Ecrire l'équation de désintégration du polonium 210 en déterminant A et Z.
+2. A l’aide du diagramme d’énergie représenté ci-contre,
+calculer :
+2.1. l’énergie libérée lors de la désintégration d’un noyau
+de polonium 210.
+2.2. le défaut de masse du noyau de polonium 210 exprimé
+en kilogramme (kg).
+3. Calculer, en s-1, la constante radioactive du polonium 210.
+4. Un échantillon de noyaux de polonium 210 a une activité
+à un instant de date t = 0.
+Déterminer, en jours, l’instant de date t1 où l’activité de cet échantillon est: a1 = 3,7.104 Bq.
+EXERCICE IV ( 5 points)
+Les condensateurs et les bobines constituent les éléments principaux de la plupart des appareils
+électriques et électroniques.
+Cet exercice se propose d’étudier :
+ la réponse d’un dipôle RL à un échelon de tension.
+ la décharge d’un condensateur dans un dipôle RL.
+ l’entretien des oscillations dans un circuit RLC série.
+A
+Z Pb
+E ib
+m	
+λ
+11
+0	a 3,5.10 Bq	
+E(MeV)
+1,955318.105
+1,971820.105
+1,955372.105
+126n + 84p
+210
+84 Po
+E(10
+5Me
+V)
+A 4
+Z 2	Pb + He
+E(105MeV)
+0,5
+0,5
+0,5
+0,5
+0,5
+0,75
+0,5
+S
+1cm
+0,5
+0,25
 
-1-2-1-The value of E. (0,25pt)
+-- 4 of 7 --
 
-1-2-2- The value of the time-constant. (0,5pt)
-
-1-3-Verify that  $C=2,5\mu F$ . (0,25pt)
-
-2- Discharge of a capacitor through the inductor
-
-2-1- We adjust the value of the resistance  $R$  to a value  $R_1$ .
-
-When the steady state is reached; we switch the switch  $K$  in position (2), at an instant  $t$  chosen as a new origin of dates  $(t=0)$ . A suitable computing system allowed to draw the curve representing the charge  $q(t)$  of the capacitor (figure 3).
-
-2-1-1- show that the deferential equation governing the evolution of the charge  $q(t)$  of the capacitor is
-
-written as:  $\frac{d^2q(t)}{dt^2} + A \cdot \frac{dq(t)}{dt} + B \cdot q(t) = 0$  where  $A$  and
-
-$B$  are two positive constants. (0,5pt)
-
-2-1-2- Determine the value of the voltage between the terminals of the inductor just after the switch of the switch  $K$  to position (2). (0,25pt)
-
-2-1-3- Considering that the value of the pseudo-period of the oscillations is equal to the natural period of the LC circuit, verify that  $L=1,0H$ . (We take  $\pi^2=10$ ). (0,25pt)
-
-2-1-4- Calculate the energy dissipated by joule effect
-
-in the circuit between the instant  $t=0$  and the instant  $t_1$  indicated in figure 3. (0,5pt)
-
-2-2- we vary the resistance  $R$ , and we observe that for  $A > 2\sqrt{B}$  the state of the oscillation is overdumped.
-
-In this case the total resistance of the circuit is greater than a value  $R_c$ .
-
-By using the dimensional equations, verify that the expression of  $R_c$  has a dimension of a resistance and determine the minimum value of  $R$ . (0,75pt)
-
-3- The forced electric oscillations in RLC series circuit
-
-We supply the circuit, consisted of the dipoles previously used (the inductor (b), the resistor of variable resistance  $R$  and the capacitor of the capacitance  $C$ ), by a generator  $GBF$  delivering a sinusoidal alternating voltage  $u(t) = U_m \cos(2\pi N.t + \phi)$  of variable frequency  $N$  (figure 4).
-
-The intensity of the current flowing in the circuit is written as:  $i(t) = I_m \cos(2\pi N.t)$ .
-
-We adjust the value of the resistance  $R$  to the value  $R_2$ .
-
-We display, with the help of a suitable computing system, the voltage  $u_R(t)$  between the terminals of the conductor on
-
-[FIGURE NON TRANSCRITE : img-4.jpeg — consulter la page PDF]
-
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+5
+7
+I - Réponse d’un dipôle RL à un échelon de tension
+On réalise le montage schématisé sur la figure1.
+Ce montage comporte :
+- une bobine d’inductance L et de résistance r ;
+- un conducteur ohmique de résistance 
+- un générateur de force électromotrice E et de résistance
+interne négligeable ;
+- un interrupteur K.
+On ferme l’interrupteur à un instant de date t = 0.
+Un système d’acquisition informatisé permet de tracer les courbes (C1) et (C2) représentant
+successivement l’évolution de l’intensité du courant i(t) traversant le circuit et l’évolution de
+la tension uL (t) aux bornes de la bobine.
+La droite (T) représente la tangente à la courbe (C1) à t = 0. (figure 2).
+1. Montrer que l’équation différentielle vérifiée par l’intensité du courant i(t) s’écrit ainsi:
+2. En exploitant les deux courbes (C1) et (C2) , lorsque le régime permanent est atteint, déterminer
+la valeur de r.
+3. Vérifier que L = 1H.
+II - Décharge d’un condensateur dans un dipôle RL
+On monte en série, à un instant choisi comme nouvelle origine des dates t =0, un condensateur
+de capacité C, totalement chargé, avec la bobine précédente
+et un conducteur ohmique de
+résistance .(figure 3).
+R = 90Ω
+di R+r E
++ .i =
+dt L L
+R = 90 Ω
+0,5
+0,5
+0,5
+Figure 1
+(L,r)
+R
+K
+E uL
+i
 Figure 3
+R
+C (L,r)
+i
+Figure 2
+0,01 0,02 0,03 0,04 t(s)
+0
+2
+4
+6
+8
+uL(V)
+(C2)
+(T)
+(C1)
+0,01 0 ,02 0,03 0,04 0,05 t (s)
+0
+20
+40
+60
+80
+100
+i(mA)
 
-[FIGURE NON TRANSCRITE : img-5.jpeg — consulter la page PDF]
+-- 5 of 7 --
 
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+6
+7
+La courbe de la figure 4 représente l’évolution de la tension uC(t) aux bornes du condensateur.
+1. Quel est le régime d’oscillation mis en évidence par la courbe de la figure 4?
+2. Etablir l’équation différentielle vérifiée par la tension uC(t).
+3. Sachant que la pseudopériode est égale à la période propre, trouver la capacité C du
+condensateur. ( On prend:2 10	 	 ).
+III - Entretien des oscillations dans un circuit RLC série
+Pour entretenir les oscillations électriques dans le circuit précédent représenté sur la figure 3,
+on insère dans ce circuit un générateur G délivrant une tension proportionnelle à l’intensité du
+courant: . (Figure 5).
+La courbe de la figure 6 représente l’évolution de l’intensité i(t) dans le circuit dans le cas où k = k0.
+1. Trouver, dans le système international d’unités, la valeur de k0.
+2 . Sachant que l’expression de l’intensité i(t) dans le circuit s’écrit ainsi:	m
+0
+2π
+i(t) = I cos ( .t + φ)
+T ,
+déterminer les valeurs de Im , T0 et	 .
+3. Déterminer l’énergie totale Et du circuit.
+4. Trouver l’énergie électrique emmagasinée dans le condensateur à l’instant .
+  	 	G	u t k.i t	
+e1	E	1	t 16 ms	
 Figure 4
-
-[FIGURE NON TRANSCRITE : img-6.jpeg — consulter la page PDF]
-
+5 10 15 20 25 t(ms)
+0
+uC(V)
+Figure 6
+0
+5 10 15 20 25 t(ms)
+-8
+-4
+4
+8
+i(mA)
+0,5
+0,75
+0,5
+0,5
+0,25
+0,5
+0,5
+i
+(L,r)
+R
+C
+G
 Figure 5
 
--- 6 of 8 --
+-- 6 of 7 --
 
-|  الصفحة7 | NS 30E | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية) |   |
-| --- | --- | --- | --- |
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+7
+7
+j
+
+Liquide
+visqueux
+O
+y
+G
+Figure 1
+EXERCICE V ( 2,5 points)
+Etude du mouvement de chute verticale d’une bille dans un liquide visqueux
+On se propose d’étudier le mouvement de la chute verticale, avec frottement fluide, dans un
+liquide visqueux d’une bille homogène de masse m.
+A l’aide d’une caméra numérique et d’un logiciel adéquat, on suit
+l’évolution de la vitesse du centre d’inertie G de la bille lors de sa chute
+verticale dans un liquide visqueux.
+On étudie le mouvement de G dans un référentiel terrestre supposé
+galiléen.
+On repère la position de G, à chaque instant t, par son ordonnée y sur
+l’axe vertical orienté vers le bas (figure 1).
+Les forces de frottement fluide exercées sur la bille sont modélisées par
+la force : ; avec v la vitesse instantanée de G et k une
+constante positive.
+On néglige la poussée d’Archimède par rapport aux autres forces
+exercées sur la bille.
+Données :
+ accélération de la pesanteur :2
+g 10m.s
+	 ;
+-2
+m = 2,5.10 kg .
+1. En appliquant la deuxième loi de Newton sur la
+bille, montrer que l’équation différentielle du
+mouvement du centre d’inertie G s’écrit :
+dv k v g
+dt m
+ 	
+.
+2. Trouver l’expression de la vitesse limitev	 de G en
+fonction de g , m et k .
+3. La courbe de la figure 2 représente l’évolution de la
+vitesse v du centre d’inertie G de la bille.
+Déterminer graphiquement la valeur dev	 .
+4. Vérifier que, dans le système international d’unités,
+l’équation différentielle du mouvement de G s’écrit
+ainsi: .
+5. A l’aide des données du tableau ci-contre et de
+la méthode d’Euler, calculer :
+5.1. l’accélération à l’instant t1.
+5.2. la vitesse	3	v	 à l’instant t3 sachant que le pas
+de calcul est:	t 0,015s	 	 ../.
+(O, j )
+
+f k.v. j
+ 
+ 
+dv 10 6,67 v
+dt  
+1	a
+a (m.s-2)	v (m.s-1)	t
+/	/	/
+0,150	
+t1
+8,10	
+0,285	t2
+/	3	v = ...	t3
+1	a ....	
+0,5
+0,25
+0,25
+0,5 Figure 2
+0,15 0,3 0,45 0,6 t (s)
+0
+0,3
+0,6
+0,9
+1,2
+1,5
+v(m.s-1)
+0,5
+0,5
 
-the channel  $ Y_{A} $  and the voltage  $ u(t) $  between the terminals of the generator on the channel  $ Y_{B} $ . We obtain the oscillogram shown in figure 5.
-
-3-1- Determine the intensity indicated by the ammeter knowing that the measured impedance of the circuit is  $ Z \approx 390, 4\Omega $ . (0,5pt)
-3-2- Calculate the value of  $ R_{2} $ . (0,5pt)
-3-3- Write the numerical expression of the voltage  $ u(t) $ . (0,75pt)
-
-Exercise 4: Mechanics (3,25 points)
-
-Parts I and II are independent.
-
-Part I: Study of the motion of a skier
-
-In this part, we study the motion of a skier on an inclined plane in two stages:
-
-- First stage: The frictional fluids force of the air is negligible,
-- Second stage: The frictional fluids force of the air is not negligible,
-
-A skier slides on the runway inclined at an angle  $ \alpha=45^{\circ} $  to the horizontal plane (figure1).
-
-The skier and his accessories are modeled as solid (S) of mass m=75kg and of center of inertia G.
-
-We study the motion of the center of inertia G in the orthonormal frame of reference  $ (O,\vec{i},\vec{j}) $  linked to the earth assumed Galilean.
-
-At the instant t=0, the skier starts without initial velocity. At this instant, G coincides with the origin O of the frame of reference  $ (O,\vec{i},\vec{j}) $  (figure1).
-
-We take the gravitational field strength:  $ g = 10 \, m.s^{-2} $  and we neglect the action of the upthrust force.
-
-1- First stage: The motion of the skier without frictional fluids
-
-The contact between the inclined runway and the solid (S) occurs with solid friction. The runway acts on the skier by the force  $ \vec{R} $  which has a
-
-tangential component  $ \vec{T} $  and a normal component  $ \vec{N} $ . During the motion of the skier the magnitude of  $ \vec{T} $  and that of  $ \vec{N} $  are linked by the relation  $ T=k.N $  where k is a constant.
-
-1-1- By applying Newton's second law, express the acceleration of G in terms of g,  $ \alpha $  and k. (0,5pt)
-
-1-2- The curve shown in figure 2, represents the evolution of the velocity v of the center of inertia G in function of time. Determine graphically the acceleration.(0,25pt)
-
-1-3-Check that  $ k \approx 0,9 $ . (0,25pt)
-
-[FIGURE NON TRANSCRITE : img-7.jpeg — consulter la page PDF]
-
-[FIGURE NON TRANSCRITE : img-8.jpeg — consulter la page PDF]
-
--- 7 of 8 --
-
-|  الصفحة8 | NS 30E | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية) |   |
-| --- | --- | --- | --- |
-|  8  |   |   |   |
-
-2- Second stage: Study of the motion of the skier with frictional fluids
-
-In addition to the same forces acting on the solid (S) in the first stage, (S) obeys to a frictional fluids force due to the air, which is modeled by the force  $ \vec{F} = -\lambda \vec{v} $ , where v is the velocity of the center of inertia G at an instant t and  $ \lambda $  is a positive constant of value  $ \lambda = 5 $  SI units.
-
-2-1- Applying Newton's second law, show that the differential equation for the velocity of $ G $ is:
-
-$$
-\frac {\mathrm{d} \mathbf {v}}{\mathrm{d} t} + \mathrm{A}. \mathbf {v} + \mathrm{B} = 0 \text {with} \vec {\mathbf {v}} = \vec {\mathbf {v i}}, \text {and A and B are two constants. (0,5pt)}
-$$
-
-2-2- Determine the value of the terminal velocity  $ v_{\ell} $  of the motion.(0,25pt)
-
-2-3- With the help of the table on the right, and using Euler's method, determine the velocity  $ v_{2} $  of the motion of (S). (The step of the calculation is  $ \Delta t = t_{2} - t_{1} $ ).(0,5pt)
-
-|  t(s) | $ v(m.s^{-1}) $ | $ a_G(m.s^{-2}) $  |
-| --- | --- | --- |
-|  $ t_1=14 $ | $ v_1=6,30 $ | $ a_1 $  |
-|  $ t_2=15,4 $ | $ v_2 $ | $ a_2 $  |
-
-Part II: Motion of a charged sphere in the gravitational field and in an electric field
-
-Two vertical metal plates (A) and (C) are placed in the vacuum at a distance $ d $ from each other and are supplied with a positive voltage $ V_{\mathrm{A}} - V_{\mathrm{C}} = U_0 $. The length of each plate is $ \ell $. Between the two plates there is a uniform electric field $ \vec{\mathrm{E}} $ (figure 3).
-
-A small sphere (S) of mass m, carrying a positive charge q, is abandoned without initial velocity at the instant t=0 at a point  $ M_{0} $ .
-
-We study the motion of the centre of inertia G of the sphere (S) in an orthonormal frame of reference
-
-$ R(O,\vec{i},\vec{j}) $  linked to the earth assumed Galilean. The coordinates of the point  $ M_{0} $  in the frame of reference  $ R(O,\vec{i},\vec{j}) $  are  $ (x_{0}=\frac{d}{2};y_{0}=\ell) $  (figure 3).
-
-Between the two plates in addition to its weight, the sphere obeys to the electrostatic force  $ \vec{F}=q\vec{E} $ .
-
-Given: $ g = 10m.s^{-2} $; $ \ell = 1m $; $ d = 4cm $; $ \alpha = \frac{q}{m} = 10^{-6}C.kg^{-1} $.
-
-Remember that:  $ E=\frac{U_{0}}{d} $ .
-
-1- By applying Newton's second law, establish the parametric equations of the motion $ \mathrm{x(t)} $ and $ \mathrm{y(t)} $ of the centre of inertia $ \mathrm{G} $ in terms of $ \mathrm{U}_0 $ and of $ \mathrm{t} $ (in SI units). (0,5 pt)
-2- Deduce the equation of the path of the sphere. (0,25 pt)
-3- For a determined value of voltage  $ U_{0} $ , the path of the sphere passes through the point P of coordinates  $ (d,0) $ . Show that  $ U_{0}=8kV $ . (0,25 pt)
-
-[FIGURE NON TRANSCRITE : img-9.jpeg — consulter la page PDF]
-
-Figure 3
-
--- 8 of 8 --
+-- 7 of 7 --
 

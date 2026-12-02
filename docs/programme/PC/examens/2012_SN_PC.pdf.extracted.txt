@@ -1,0 +1,344 @@
+1
+L’usage des calculatrices programmables ou d’ordinateurs n’est pas autorisé
+Donner les expressions littérales avant les applications numériques
+Le sujet se compose de quatre exercices :
+Un exercice de chimie et trois exercices de physique
+Chimie : (07 points)
+ Réaction de l’acide éthanoïque avec l’ammoniac et avec un alcool ;
+ Etude de la pile Cuivre-Zinc.
+Physique : (13 points)
+ Physique nucléaire : (03 points)
+ Datation à l’aide de l’Uranium-Plomb.
+ Electricité (04,5 points) :
+ Détermination des deux caractéristiques d’une bobine et étude des oscillations libres dans
+un circuit RLC série;
+ Mécanique (05,5 points) :
+ Etude de la chute d’un solide dans un liquide visqueux.
+
+-- 1 of 6 --
+
+2
+Barème
+0,5
+1
+1
+0,5
+0,5
+1
+0,5
+Chimie : (07 points)
+Les deux parties sont indépendantes
+Première partie :
+L’acide éthanoïque de formule brute CH3COOH, est utilisé dans la conservation des
+viandes et des poissons, et dans la synyhèse de plusieurs composés aromatiques et
+solvants. Il est aussi utilisé dans la tannerie et l’industrie textile.
+On s’interessera dans cette partie à l’étude de la réaction de l’acide éthanoïque avec
+l’ammoniac NH3, et à l’étude de la réaction du même acide avec le linalol, qui est un
+alcool qu’on désignera par ROH.
+Données :
+ pKA du couple (CH3COOH/CH3COO-) : pKA1 = 4,8 ;
+ pKA du couple (NH4+/NH3) : pKA1 = 9,2 ;
+ Masse molaire de l’alcool ROH : M(ROH) = 154 g.mol-1 ;
+ Masse molaire de l’ester E : M(E) = 196 g.mol-1 ;
+1- Etude de la réaction de l’acide éthanoïque avec l’ammoniac :
+On prépare un mélange (S) de volume V, en introduisant n1 = 10-3 mol d’acide
+éthanoïque et n2 = 10-3 mol d’ammoniac, dans un récipient contenant de l’eau
+distillée. La transformation ayant lieu, est modélisée par l’équation suivante.1
+3 (aq) 3(aq) 3 (aq) 4(aq)	2
+CH COOH NH CH COO NH 
+ 
+1-1- Construire le tableau descriptif de l’évolution de cette réaction.
+1-2- Etablir l’expression du quotient de réaction à l’équilibre Qr.eq en fonction de
+pKA1 et pKA2, puis calculer sa valeur.
+1-3- Trouver le taux d’avancement final, et s’assurer que la transformation est
+totale.
+2- Etude de la réaction de l’acide éthanoïque avec l’alcool ROH :
+Pour synthétiser l’ester E (Acétate de linalyle), on chauffe à reflux un mélange
+équimolaire constitué d’acide éthanoïque et l’alcool ROH, en présence d’un
+catalyseur convenable.
+2-1- Quel est l’intêret du chauffage à reflux ?
+2-2- Ecrire l’équation modélisant la réaction entre l’acide éthanoïque et l’alcool
+ROH.
+2-3- Partant d’une masse mA = 38,5 g d’alcool ROH, on obtient à la fin de la
+réaction une masse mE = 2 g d’ester E.
+a- Calculer le rendement r de cette réaction.
+b- Proposer deux méthodes différentes permettant l’augmentation du
+rendement de cette réaction.
+Deuxième partie : Etude de la pile Cuivre-Zinc
+La première pile électrique a été inventée, à la fin du XVIIIème siècle, par le savant
+Volta, en utilisant le cuivre et le zinc et un papier imbimé d’eau salée. Dès lors, on à
+pu inventé et développé plusieurs sortes de piles électrochimiques.
+On propose dans cette partie une étude siplifiée de la pile cuivre – zinc.
+On réalise la pile constituée des couples2
+(aq) (S)	(Cu / Cu ) et2
+(aq) (S)	(Zn / Zn ) , en immérgeant
+l’électrode de cuivre dans une solution de sulfate de cuivre2 2
+(aq) 4(aq)	(Cu SO ) 
+	 de volume
+V = 200 mL et de concentration initiale2 2 1
+(aq) i
+Cu 10 mol.L  
+    , et l’électrode de zinc
+dans une solution de sulfate de zinc2 2
+(aq) 4(aq)	(Zn SO ) 
+	 de volume V = 200 mL et de
+concentration initiale2 2 1
+(aq) i
+Zn 10 mol.L  
+    .
+
+-- 2 of 6 --
+
+3
+0,5
+0,5
+1
+0,5
+0,5
+1
+Les solutions des deux compartiments de la pile sont reliées par un pont salin.
+Au cours du fonctionnement de la pile se produit une transformation modélisée par
+l’équation suivante :1	2 2
+(S) (aq) (aq) (S)	2
+Zn Cu Zn Cu 
+ 	 .
+Données :
+ La constante d’équilibre associée à la transformation étudiée est : K = 5.1036 ;
+ La constante de Faraday : F = 9,65.104 C.mol-1.
+1- Préciser le sens d’évolution spontané du système constituant la pile.
+2- Représenter le schéma conventionnel de la pile étudiée.
+3- Au cours du fonctionnement de la pile, le circuit est traversé par un courant
+d’intensité constante I = 75 mA. Trouver l’expression de la durée maximale de
+fonctionnement de la pile Δtmax, en fonction de :2
+(aq) i
+Cu 
+   , V, F et I,
+puis calculer Δtmax.
+Physique : (13 points)
+Physique nucléaire (03 points) :
+Pour dater ou suivre l’évolution de quelques phénomènes naturels, les scientifiques
+font recours aux méthodes et techniques diverses se basant essentiellement sur la loi
+de décroissance radioactive.
+Parmi ces techniques : la technique de datation par l’Uranium-Plomb.
+Données :
+ Masse du noyau d’Uranium 238
+ Masse du noyau du Plomb 206
+ Masse du proton
+ Masse du neutron
+ L’unité de masse atomique
+ Masse molaire de l’Uranium 238
+ Masse molaire du Plomb 206
+ Energie de liaison par nucléon du Plomb 206
+ Demi-vie de l’Uranium 238
+:
+:
+:
+:
+:
+:
+:
+:
+:
+238,00031 u ;
+205,92949 u ;
+1,00728 u ;
+1,00866 u ;
+1u = 931,5 Mev.c-2 ;
+M(238U) = 238 g.mol-1 ;
+M(206Pb) = 206 g.mol-1 ;
+E(Pb) = 7,87MeV/nucléon ;
+t1/2 = 4,5.109 ans.
+Le nucléide Uranium 238 est radioactif, il se transforme en nucléide de Plomb par une
+succession d’émissions de type 𝛼 et 𝛽-.
+On modélise ces transformations nucléaires par l’équation bilan suivante :238 206 0 4
+92 82 1 2	U Pb x e y He			  
+1- Etude du noyau d’Uranium238
+92 U	 :
+1-1- Par application des lois de conservation, déterminer les valeurs de x et y
+signalés dans l’équation bilan.
+1-2- Donner la composition du noyau d’Uranium 238.
+1-3- Calculer l’énergie de liaison par nucléon de l’Uranium 238, et vérifier que
+le noyau206
+82 Pb	 est plus stable que le noyau238
+92 U	 .
+2- Datation d’une roche métallique par la méthode d’Uranium-Plomb.
+Le Plomb et l’Uranium se trouvent, avec des proportions différentes, dans les roches
+métalliques selon leur date de formation.
+
+-- 3 of 6 --
+
+4
+0,75
+0,25
+0,5
+0,5
+0,5
+1
+On considère que la présence du plomb dans certaines roches métalliques est due
+seulement à la désintégration spontanée de l’Uranium 238 au cours du temps.
+On dispose d’un échantillon d’une roche métallique contenant à la date de sa
+formation, considérée comme origine des dates (t = 0), un certain nombre de noyaux
+d’Uranium238
+92 U	 . Cet échantillon métallique contient à une date t, une masse mU(t) =
+10 g d’Uranium 238 et une masse mPb(t) = 0,01 g de Plomb 206.
+2-1- Montrer que l’expression de l’âge de la roche métallique est :238
+1/ 2 Pb
+206
+U
+t m (t).M( U)
+t .Ln 1
+Ln2 m (t).M( Pb)
+ 
+ 
+ 
+ 
+2-2- Calculer t en années.
+Electricité (04,5 points) :
+Dans le cadre de la réalisation d’un projet scientifique, une enseignante encadrante
+dans un club scientifique, propose à un groupe d’élèves de s’assurer du coefficient
+d’inductance L et de la résistance r d’une bobine (b), et du taux d’influence de cette
+résistance sur l’énergie électrique totale d’un circuit série RLC libre.
+Première partie : Réponse d’un dipôle RL à un échelon de tension ascendant :
+Le groupe a réalisé le montage de la figure 1, qui
+se compose de :
+ La bobine (b) ;
+ Résistor de résistance R = 92 Ω ;
+ Générateur de force électromotrice E = 12 V et
+de résistance négligeable.
+ Interrupteur K. Figure 1
+1- Recopier la figure 1 sur votre copie, et représenter dessus, la tension uR aux
+bornes du résistor, et la tension ub aux bornes de la bobine, en convention
+récepteur.
+2- A l’aide d’un matériel informatique convenable, les élèves ont obtenu
+expérimentalement la courbe de la figure 2, représentant les variations, en
+fonction du temps, de l’intensité du courant i traversant le circuit.
+2-1- Etablir l’équation différentielle verifiée par i(t).
+Figure 2
+2-2- La solution de l’équation différentielle est :t
+τ	
+i(t) A.(1 e )
+
+ 	 , trouver les
+expressions de A et τ en fonction des paramètres du circuit ?
+2-3- Détérminer les valeurs de r et L.
+
+-- 4 of 6 --
+
+5
+0,5
+0,25
+0,5
+0,5
+0,25
+Deuxième partie : Influence de la résistance électrique sur l’énergie électrique
+totale d’un circuit série RLC libre :
+Pour mettre en évidence l’influence de la résistance r de la
+bobine (b) sur l’énergie électrique totale d’un circuit série
+RLC libre, les élèves ont monté, à un instant considéré
+comme origine des temps, un condensateur de capacité C
+totalement chargé, avec cette bobine comme l’indique la
+figure 3. Figure 3
+A l’aide d’un matériel
+informatique convenable, on
+a pu visualiser les variations
+de l’énergie emmagasinée
+dans le condensateur et celle
+emmagasinée dan la bobine
+en fonction du temps
+(Figure 4).
+1- Etablir l’équation
+différentielle verifiée
+par la charge q(t) du
+condensateur. Figure 4
+2- Preciser, parmi les courbes (a) et (b), celle correspondante à l’énergie
+emmagasinée dans la bobine.
+3- On désigne par ET, l’énergie électrique totale emmagasinée dans le circuit à un
+instant t, et elle représente la somme de l’énérgie emmagasinée dans le
+condensateur et l’énergie emmagasinée dans la bobine au même instant t.
+3-1- Ecrire l’expression de ET en fonction de : C, L, q etdq
+dt .
+3-2- Montrer que l’énergie totale décroit avec le temps selon la relation :2
+T	dE r i dt	 	
+. Expliquer la cause de cette décroissance.
+3-3- Déterminer l’énergie dissippée dans le circuit entre les instants :
+t1 = 2 ms et t2 = 3 ms.
+Mécanique (05,5 points) :
+L’étude de la chute d’un solide homogène dans un liquide visqueux permet de
+déterminer quelques caractéristiques cinétiques et la viscosité du liquide utilisé.
+On remplit un tube gradué par un liquide visqueux, transparent et
+de masse volumique ρ, puis on y laisse tomber, sans vitesse
+initiale, à l’instant t = 0, une bille homogène de masse m, et de
+centre d’inertie G.
+On étudie le mouvement de G par rapport à un repère terrestre
+supposé galiléen.
+La position de G est repérée à un instant t, par l’ordonnée z, sur
+l’axe(Oz)	 vertical descendant (Figure 1). Figure 1
+
+-- 5 of 6 --
+
+6
+1
+0,75
+0,5
+1
+1
+0,25
+1
+On considère que la position de G est confondue avec l’origine de l’axe	(Oz)	 à
+l’instant t = 0, et que la poussée d’ArchimèdeF	 n’est pas négligeable par rapport aux
+autres forces appliquées sur la bille.
+On modélise l’action du liquide sur la bille au cours du mouvement par une force de
+frottement :	G	f k.v		 .
+G	v	
+est la vitesse de G à un instant t, et k un facteur constant et positif.
+Données :  Rayon de la bille : r = 6,00.10-3 m
+ Masse de la bille : m = 4,10.10-3 kg
+On rappelle que l’intensité de la poussée d’Archimède est égale au poids du liquide
+déplacé.
+1- Par application de la deuxième loi de Newton, montrer que l’équation
+différentielle du mouvement de G s’écrit sous la forme :	G
+G
+dv + A.v = B
+dt , en
+exprimant A en fonction de k et m, et B en fonction de g (intensité de
+pesanteur), m, ρ et V (volume de la bille).
+2- Vérifier que l’expressiont
+- τ
+G
+B
+v (t) = . 1- e
+A
+ 
+ 
+ 
+ est solution de l’équation
+différentielle, où1
+τ = A est le temps caractéristique du mouvement.
+3- Ecrire l’expression de la vitesse limite Vℓim du centre d’inertie de la bille en
+fonction de A et B.
+4- On obtient, à l’aide d’un
+matériel informatique
+convenable, la courbe de
+la figure 2, représentant
+les variations de la vitesse
+vG en fonction du temps.
+Déterminer graphiquement
+les valeurs de Vℓim et τ.
+5- Déterminer la valeur du
+coefficient k. Figure 2
+6- Le coefficient k varie avec le rayon de la bille et la viscosité η du liquide selon
+la relation suivante : k = 6π.η.r.
+Déterminer la valeur de η du liquide utilisé dans cette expérience.
+7- L’équation différentielle du mouvement de G s’écrit sous la forme :
+G G
+dv = 7,57 - 5.v
+dt
+. Par application de la méthode d’Euler, et les données du
+tableau, déterminer les valeurs de a1 et v2.
+t (s) v (m.s-1) a (m.s-2)
+0 0 7,57
+0,033 0,25 a1
+0,066 v2 5,27
+
+-- 6 of 6 --
+

@@ -1,0 +1,510 @@
+االمتحان الوطني الموحد للبكالوريا
+المسالك	الدولية
+الدورة	االستدراكية	0202 -	الموضوع	–
+شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيار	فرنسية	)
+ا	لصفحة
+1
+7
+الفيزياء	والكيمياء المادة
+الشعبة	أو	ا	لمسلك
+مدة اإلنجاز
+المعامل
+3
+7
+*I
+SSSSSSSSSSSSSSSSSSSS RS 28F
+L’usage de la calculatrice scientifique non programmable est autorisé.
+On donnera les expressions littérales avant de passer aux applications numériques.
+Le sujet comporte cinq exercices
+Exercice 1 ( 7 points ):
+- Etude de quelques réactions de l’éthanoate de sodium
+- Etude de la pile aluminium-zinc
+Exercice 2 ( 2,75 points ):
+- Les ultrasons au service de la médecine
+Exercice 3 ( 2,5 points ):
+- Désintégration de l’uranium 234
+Exercice 4 ( 5,25 points ):
+- Charge et décharge d’un condensateur
+- Réception d’une onde électromagnétique
+Exercice 5 ( 2,5 points ):
+- Etude du mouvement d’un solide sur un plan horizontal
+
+-- 1 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة	االستدراكية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيار	فرنسية	)
+RS 28F
+الصفحة
+2
+7
+EXERCICE 1 (7 points)
+Les parties 1 et 2 sont indépendantes
+Partie 1 - Etude de quelques réactions de l’éthanoate de sodium
+L’éthanoate de sodium est un solide blanc de formule	3	CH COONa	 . On le trouve dans le
+commerce sous forme de pochettes vendues comme sources de chaleur portatives. Lors de sa
+dissolution dans l’eau, on obtient une solution aqueuse d’éthanoate de sodium :
+(aq) 3 (aq)	Na CH COO 
+	
+.
+Cet exercice se propose d’étudier :
+- une solution aqueuse d’éthanoate de sodium.
+- la réaction des ions éthanoate avec l’acide méthanoïque HCOOH.
+Données :
+- Toutes les mesures sont effectuées à 25°C ;
+- Le produit ionique de l’eau est :14
+Ke 10
+	 .
+I-Etude d’une solution aqueuse d’éthanoate de sodium
+On prépare une solution aqueuse S d’éthanoate de sodium de concentration3 1
+C 10 mol.L 
+	 .
+La mesure du pH de la solution S donne :pH 7,9		 .
+1. Ecrire l’équation de la réaction des ions éthanoate	3	CH COO avec l’eau.
+2. Calculer la concentration effective des ions hydroxydeHO dans la solution S.
+3. Calculer le taux d’avancement final	 de la réaction. Que peut-on déduire ?
+4. Trouver, à l’équilibre, l’expression du quotient de la réaction	r,éq	Q	 associé à cette réaction en
+fonction de C et  Calculer sa valeur.
+5. Vérifier que le pKA du couple	3 3	CH COOH / CH COO est :	A1	pK 4,8		 .
+II- Réaction entre les ions éthanoate et l’acide méthanoïque
+On prépare, à un instant de date t = 0, le mélange suivant constitué:
+- d'un volume	1	V 100 mL		 d’une solution aqueuse d’acide méthanoïque	(aq)	HCOOH	 de
+concentration1
+1	C 0,1 mol.L
+	 .
+- d'un volume	2	V 100 mL		 d’une solution aqueuse d’éthanoate de sodium
+(aq) 3 (aq)	Na CH COO 
+	
+de concentration1
+2	C 0,1 mol.L
+	 .
+- d'un volume	3	V 100mL		 d’une solution aqueuse d’acide éthanoïque	3 (aq)	CH COOH	 de
+concentration1
+3	C 0,1 mol.L
+	 .
+- d'un volume	4	V 100mL		 d’une solution aqueuse de méthanoate de sodium	(aq) (aq)	Na HCOO 
+	 de
+concentration1
+4	C 0,1 mol.L
+	 .
+1. Ecrire l’équation de la réaction entre l’acideHCOOH	 et la base	3	CH COO .
+2. Trouver l’expression de la constante d’équilibre K associée à cette réaction en fonction de la
+constante d’acidité	A1	K	 du couple	3 3	CH COOH / CH COO et la constante d’acidité	A2	K	 du
+coupleHCOOH / HCOO . Calculer sa valeur sachant que	A2	pK 3,8		 .
+3. Calculer, à l’instant t = 0, le quotient de réaction Qr,i associé à cette réaction.
+Barème
+0,5
+0,5
+0,5
+0,5
+0,5
+0,5
+0,5
+0,5
+
+-- 2 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة	االستدراكية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيار	فرنسية	)
+RS 28F
+الصفحة
+3
+7
+4. En déduire le sens d’évolution spontanée de cette réaction.
+5. Sachant que l’avancement à l’équilibre de la réaction est :	3
+éq	x 5,39.10 mol
+	 , déterminer la
+valeur du pH du mélange.
+Partie 2 - Etude de la pile aluminium-zinc
+Le fonctionnement des piles est basé sur la conversion d’une partie de l’énergie chimique en
+énergie électrique. Cet exercice se propose d’étudier le principe de fonctionnement de la pile
+aluminium-zinc.
+Cette pile est constituée des éléments suivants:
+- un bécher contenant une solution aqueuse de sulfate d’aluminium3 2
+(aq) 4(aq)	2Al 3SO 
+	 de
+volume	1	V 0,15L		 et de concentration effective initiale en
+ions3
+Al  :	3 1 1
+(aq) i
+Al 10 mol.L  	
+    ;
+- un bécher contenant une solution aqueuse de sulfate de zinc2 2
+(aq) 4(aq)	Zn SO 
+	
+de volume	2	V 0,15L		 et de concentration
+effective initiale en ions2
+Zn  :2 1 1
+(aq) i
+Zn 10 mol.L  
+    ;
+- une plaque d’aluminium;
+- une plaque de zinc;
+- un pont salin.
+Lorsqu’on monte en série, entre les pôles de la pile, un
+ampèremètre et un conducteur ohmique, un courant
+électrique, d’intensité considérée constante I = 0,2A , circule dans le circuit .(figure1).
+Donnée : 1F = 96500 C.mol-1.
+1. Représenter le schéma conventionnel de cette pile.
+2. Ecrire les équations aux électrodes ainsi que l’équation bilan lors du fonctionnement de la pile.
+3. Déterminer la concentration effective des ions2
+Zn  après une durée	t 30min	 	 de
+fonctionnement de la pile.
+EXERCICE 2 (2,75 points)
+Les ultrasons au service de la médecine
+L'échographie est une technique d'imagerie médicale
+utilisant les ondes ultrasonores.
+Cet exercice se propose de déterminer l’épaisseur du fœtus
+d’une femme enceinte grâce à l'échographie.
+Une sonde d’un appareil d’échographie, posée sur le ventre
+d’une femme enceinte, envoie, à un instant de date t=0, des
+ondes ultrasonores vers le fœtus (figure 1). L’onde
+ultrasonore se propage dans le corps de la femme enceinte
+avec une célérité v, puis s’y réfléchit chaque fois qu’elle
+change de milieu de propagation. Les signaux réfléchis sont
+détectés par la sonde.
+Donnée : On considère que la célérité des ondes ultrasonores dans le corps humain est :
+1
+v 1540 m.s
+	
+.
+1. Choisir, parmi les propositions suivantes, l’affirmation juste:
+Figure 1
+sonde
+Vers l’ordinateur
+Corps de la femme enceinte
+vu en coupe
+Fœtus
+d1
+d2
+0,5
+0,5
+0,75
+0,75
+0,5
+Figure 1
+Zn
+3+
+(aq) 4(aq)
+2
+2Al + 3SO 
+Al
+I
+A
+2
+(aq) 4(a
+2
+q)	Zn +SO 	
+
+-- 3 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة	االستدراكية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيار	فرنسية	)
+RS 28F
+الصفحة
+4
+7
+1.1. Une onde ultrasonore peut se propager :
+A. dans un milieu matériel.
+B. dans le vide.
+C. dans un milieu matériel et dans le vide.
+1.2. Dans un milieu non dispersif :
+A. la célérité de l’onde dépend de sa fréquence.
+B. la célérité de l’onde ne dépend pas de sa fréquence.
+C. la longueur d’onde d’une onde dépend de sa fréquence.
+2. L’oscillogramme de la figure 2 représente les deux signaux
+réfléchis captés par la sonde.
+On note t1 et t2 les dates auxquelles la sonde reçoit respectivement
+le premier et le second signal.
+2.1. Expliquer pourquoi la date t2 est supérieure à la date t1.
+2.2. Exprimer la distance d1 en fonction de t1 et v.
+2.3. Déterminer l’épaisseur	2	d	 du fœtus.
+EXERCICE 3 (2,5 points)
+Désintégration de l’uranium 234
+Le thorium 230(230
+90Th	 ) se trouvant dans les roches marines résulte de la désintégration spontanée de
+l’uranium 234(234
+92 U	 ) . C’est pourquoi le thorium et l’uranium se trouvent dans toutes les roches
+marines en proportions différentes selon leurs dates de formation.
+Données :
+- Masse d’un noyau d’uranium 234 :234
+92	m( U) 234,04095u		 ;
+- La constante radioactive de l’uranium 234 :	 = 2,823.10-6 an-1 ;
+- Masse du proton :	p	m 1,00728u		 ;
+- Masse du neutron :	n	m 1,00866u		 ;
+- Unité de masse atomique : 1u = 931,5 MeV.c-2.
+1. Donner la composition du noyau d’uranium 234.
+2. Calculer, en MeV, l’énergie de liaisonE	 du noyau234
+92 U	 .
+3. Le nucléide234
+92 U	 est radioactif, il se transforme spontanément en un nucléide de thorium230
+90Th	 .
+Ecrire l’équation de désintégration de234
+92 U	 et déduire le type de désintégration.
+4. On dispose d’un échantillon d’une roche marine, qui contient à l’instant de sa formation
+considéré comme origine des dates (t = 0), un nombre N0 de noyaux d’uranium234
+92 U	 . On
+suppose que cet échantillon ne contient pas du thorium à l’origine des dates.
+On se propose de déterminer le rapport
+230
+90
+234
+92
+N( Th)
+r N( U)
+	 de cet échantillon à un instant de date t.
+230
+90	N( Th)
+étant le nombre de noyaux de thorium formé à l’instant de date t et234
+92	N( U)	 le
+nombre de noyaux d’uranium restant à cet instant.
+4.1. En se basant sur la loi de décroissance radioactive, trouver l’expression du nombre de
+noyaux de thorium230
+90	N( Th)	 en fonction de N0 , t et la constante radioactive	 de
+l’uranium234.
+4.2. Montrer que l’expression de r à un instant t est:t
+r e 1
+ 	 .
+4.3. Calculer la valeur r1 de ce rapport à l’instant de date5
+1	t 2.10 ans		 .
+Figure 2
+t1=100 t2=180 t (μs)
+amplitude
+0
+0,5
+0,5
+0,5
+0,75
+0,5
+0,5
+0,5
+0,5
+0,25
+0,25
+0,5
+
+-- 4 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة	االستدراكية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيار	فرنسية	)
+RS 28F
+الصفحة
+5
+7
+EXERCICE 4 (5,25 points)
+Le condensateur est un composant électronique utilisé
+principalement pour stocker de l’énergie et traiter des
+signaux périodiques...
+Cet exercice se propose d’étudier :
+- la charge et la décharge d’un condensateur.
+- la réception d’une onde électromagnétique.
+On réalise le montage schématisé sur la figure 1.
+Ce montage comporte :
+- un générateur de courant délivrant un courant
+d’intensité I0 = 0,1mA ;
+- un condensateur de capacité C ;
+- une bobine d’inductance L et de résistancer 10	 	 ;
+- un conducteur ohmique de résistance R variable ;
+- un interrupteur K à double position.
+1. Charge du condensateur
+On met l’interrupteur sur la position (1) à un instant choisi
+comme origine des dates t=0. Un système d’acquisition
+informatisé permet d’obtenir la courbe d’évolution de la tension
+uc(t) aux bornes du condensateur (figure 2).
+1.1. Montrer que la tension uc(t) s’écrit ainsi:	0
+c
+I
+u t
+C
+	 .
+1.2. En exploitant la courbe de la figure 2, vérifier que
+C 50 F	 	
+.
+2. Décharge du condensateur
+Quand la tension uC prend une valeur U0, on bascule l’interrupteur sur la position (2), à un instant
+choisi comme nouvelle origine des dates t=0.Un système d’acquisition informatisé permet
+d’enregistrer l’évolution de la tension uc(t) aux bornes du condensateur pour une valeur R1 de la
+résistance R. On refait la même expérience en ajustant la résistance R sur une valeur R2 .
+Pour les deux expériences, on obtient les courbes C1 et C2 (figure 3).
+2.1. Recopier et compléter le tableau suivant :
+Résistance du conducteur ohmique en ohm( )		1	R 0		2	R 390	
+Courbe obtenue
+Régime des oscillations correspondant
+Figure 2
+t(s)
+uC(V)
+1 2
+0
+2
+4
+0,5
+0,5
+0,5
+Figure 1
+K
+R
+(L,r)
+(1) (2)
+I0 C
+Figure 3
+10 20 30 40 t(ms)
+-3
+0
+3
+uC(V)
+C1
+2 4 6 8 t(ms)
+0
+2
+4
+uC(V)
+C2
+
+-- 5 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة	االستدراكية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيار	فرنسية	)
+RS 28F
+الصفحة
+6
+7
+2.2. Pour	1	R 0		 , montrer que l’équation différentielle vérifiée par la tension uc(t) s’écrit sous
+la forme :
+2
+c c
+c	2
+d u du	r 1 u 0
+dt L dt LC
+  	 .
+2.3. Sachant que la pseudopériode est égale à la période propre de l’oscillateur, montrer que
+L 0, 2 H		
+. (on prend2 10	 	 ).
+3. Etude énergétique
+Pour R1 = 0 , un système d’acquisition informatisé permet d’obtenir les courbes C3 et C4. Ces
+dernières représentent l’évolution de l’énergie électrique Ee emmagasinée dans le condensateur
+ainsi que l’énergie magnétique Em emmagasinée dans la bobine (figure 4).
+3.1. Recopier puis compléter le tableau suivant où Et est l’énergie totale du circuit à déterminer
+en exploitant les courbes de la figure 4:
+t(ms) 0 13 20
+Et(mJ)
+3.2. Préciser la cause de la variation de Et au cours du temps.
+3.3. Déterminer l’intensité du courant i1 circulant dans le circuit à l’instant t1 = 13 ms.
+4. Réception d’une onde électromagnétique
+Pour capter une onde électromagnétique AM émise par une station radio, on utilise le montage
+simplifié représenté sur la figure 5. Ce montage est constitué de trois parties; la partie 1 est
+constituée d’une antenne réceptrice, d’une bobine d’inductance	0	L 100mH		 et d’un
+condensateur de capacité	0	C	 réglable.
+4.1. Quel est le rôle de la partie 1 du montage?
+4.2. Déterminer la valeur de la capacité	0	C	 qui permet de capter une onde AM de fréquence
+f 180 kHz		
+. (on prend2 10	 	 ).
+A B
+M	
+Amplification	
+Amplification	
+Sortie vers HP
+Figure 5
+figure3
+Antenne
+C0
+L0
+D C1
+R1
+Partie 3
+C R
+E
+Partie 1 Partie 2
+0,75
+0,5
+0,5
+0,25
+0,75
+0,5
+0,5
+Figure 4
+5 10 15 20 t(ms)
+0
+0,2
+0,4
+0,6
+Em(mJ)
+t(ms)
+Ee(mJ)
+5 10 15 20	0
+0,2
+0,4
+0,6
+C3 C4
+
+-- 6 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة	االستدراكية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيار	فرنسية	)
+RS 28F
+الصفحة
+7
+7
+EXERCICE 5 (2,5 points)
+Etude du mouvement d’un solide sur un plan horizontal
+Cet exercice se propose d’étudier le mouvement d’un solide sur un plan horizontal.
+Un solide S de masse m et de centre d’inertie G
+glisse sans frottement sur un plan horizontal .
+1. Le solide S est en mouvement sur la partie OA
+du plan sous l’action d’une force motrice
+horizontale constante (figure 1).
+Données :
+ m = 2 kg ;
+ OA = 2,25 m .
+On étudie le mouvement de G dans un repère(O, i )
+
+ lié à un référentiel terrestre supposé galiléen
+et on repère la position de G à chaque instant par son abscisse x(t).
+A l’instant t = 0, le centre G et l’origine O sont confondus.
+Un système d’acquisition informatisé permet de tracer la courbe
+représentant l’évolution de la vitesse de G sur la partie OA(figure 2).
+1.1. En appliquant la deuxième loi de Newton, montrer que
+l’équation différentielle vérifiée par l’abscisse x(t) est :2
+2
+d x F
+dt m
+	 .
+1.2. En exploitant le graphe de la figure 2, vérifier que l’accélération
+du mouvement de G est aG = 2 m.s-2 .
+1.3. En déduire l’intensité de .
+1.4. Montrer que l’équation horaire du mouvement de G sur la partie OA, dans le système
+international d’unités, s’écrit : x = t2 .
+2. Lors du passage de G par le point A, on élimine la force . le solide poursuit alors son
+mouvement sur la portion AB.
+2.1. Montrer que le mouvement de G sur la partie AB est rectiligne uniforme.
+2.2. Trouver alors la vitesseV	 de G sur la partie AB.
+./.
+( )	
+F
+
+F
+
+F
+
+B	G
+SF
+
+O A	i
+
+ x
+Figure 1
+( )	
+Figure 2
+0,1 0,2 0,3 t(s)
+0
+0,2
+0,4
+0,6
+v(m.s-1)
+0,5
+0,25
+0,5
+0,25
+0,5
+0,5
+
+-- 7 of 7 --
+

@@ -1,0 +1,268 @@
+الصفحة
+
+1
+7
+
+الامتحان الوطني الموحد للبكالوريا
+المسالك الدولية – خيار فرنسية
+الدورة الإستدراكية 2010
+– الموضوع –
+
+ⵜⴰⴳⴷⴰⵢⵜ ⴰⵎⴻⴳⴷⴰⵢⵜ
+ⵜⴰⵎⴻⴳⴷⴰⵢⵜ ⴰⵎⴻⴳⴷⴰⵢⵜ
+ⴰⵎⴻⴳⴷⴰⵢⵜ ⴰⵎⴻⴳⴷⴰⵢⵜ
+
+[FIGURE NON TRANSCRITE : img-0.jpeg — consulter la page PDF]
+
+المملكة المغربية
+وزارة التربية الوطنية
+والتكوين المهني
+
+المركز الوطني للتقويم
+والامتحانات والتوجيه
+
+|  3 | مدة الإنجاز : | الفيزياء والكيمياء | المادة :  |
+| --- | --- | --- | --- |
+|  7 | المعامل : | مسلك العلوم الفيزيائية (خيار فرنسية) | الشعبة / المسلك:  |
+
+*L'usage de la calculatrice scientifique non programmable est autorisé*
+
+*Le sujet comporte 4 exercices*
+
+Chimie : (7 pts) :
+- Étude de l'aspirine
+
+Physique : (13 pts) :
+*Exercice 1 : (3 pts)*
+
+- Les ondes - Étude de la propagation d'une onde dans une fibre optique.
+
+*Exercice 2 : (4,5 pts)*
+
+- Electricité - Étude d'un circuit idéal LC.
+  - Modulation d'un signal périodique
+
+*Exercice 3 : (5,5 pts)*
+
+- Mécanique - Détermination de quelques paramètres physiques caractérisant la planète Mars.
+
+Les différentes parties des exercices sont indépendantes et peuvent être traitées dans un ordre différent.
+
+-- 1 of 7 --
+
+CHIMIE
+
+Étude de l'aspirine
+
+L'aspirine ou l'acide acétylsalicylique fait partie des médicaments les plus utilisés dans le monde, il est analgésique et un anti fièvre... On suggère dans cet exercice d'étudier la méthode de la synthèse de l'aspirine et sa réaction avec l'eau.
+
+Données :
+
+- Toutes les mesures ont été effectuées à 25 °C
+- Le tableau suivant donne les noms des réactifs et des produits et quelques valeurs de leurs caractéristiques :
+
+|  Nom | Anhydride éthanoïque | Acide éthanoïque | Acide acétylsalicylique | Acide salicylique  |
+| --- | --- | --- | --- | --- |
+|  Formule brute | C_{4}H_{6}O_{3} | C_{2}H_{4}O_{2} | C_{9}H_{8}O_{4} | C_{7}H_{6}O_{3}  |
+|  Formule semi-développées |  | CH_{3}-COOH |  |   |
+|  Masse molaire (g.mol^{-1}) | 102 | 60 | 180 | 138  |
+|  Masse volumique (g.mL^{-1}) | 1,08 | - | - | -  |
+
+- On symbolise l'acide acétylsalicylique par AH et sa base conjuguée par A$^{-}$.
+- La constante d'acidité du couple (AH/A$^{-}$) : pK$_{A}$ = 3,5.
+- La constante d'équilibre de la réaction de l'acide éthanoïque avec l'acide salicylique : K = 7.0.10$^{-3}$
+
+1- Synthèse de l'aspirine :
+
+Pour synthétiser l'aspirine ou l'acide acétylsalicylique AH, deux groupes d'élèves ont réalisé deux expériences différentes :
+
+1-1. Première expérience :
+
+L'aspirine AH a été préparée par réaction de l'acide éthanoïque avec le groupement fonctionnel hydroxyde OH de l'acide salicylique qu'on symbolise par ROH.
+
+Le premier groupe a réalisé le chauffage à reflux d'un volume V constant, constitué de la quantité de matière n$_{1}$=0,2 mol d'acide éthanoïque et de la quantité de matière n$_{2}$=0,2mol d'acide salicylique, avec l'ajout de quelques gouttes de l'acide sulfurique concentré.
+
+1-1-1. En employant les formules semi-développées, donner l'équation chimique modélisant cette réaction, et donner son nom. (0,5 pts)
+
+-- 2 of 7 --
+
+1-1-2. En se basant sur le tableau descriptif, établir la relation : $$K = \left(\frac{x_{\acute{e}q}}{0,2 - x_{\acute{e}q}}\right)^2$$ ; tel que $$x_{\acute{e}q}$$ représente l'avancement de la réaction à l'équilibre. (1 pt)
+
+1-1-3. Déterminer le rendement $$r_1$$ de cette réaction. (1 pt)
+
+1-2. Deuxième expérience :
+
+Pour préparer une masse m(AH) = 15,3 g d'aspirine, le deuxième groupe a réalisé un mélange constitué d'une masse m1=13,8 g d'acide salicylique et d'un volume V=19,0 ml d'anhydride éthanoïque avec l'ajout de quelques gouttes d'acide sulfurique concentré, il se produit une réaction chimique qu'on modélise par l'équation chimique suivante :
+
+[FIGURE NON TRANSCRITE : img-1.jpeg — consulter la page PDF]
+
+Trouver le rendement $$r_2$$ de cette transformation en se basant sur le tableau descriptif. (0,75 pts)
+
+1-3. Déterminer l'expérience la plus adéquate à la synthèse commerciale de l'aspirine, justifier votre réponse. (0, 5 pts)
+
+2- Etude de la réaction de l'aspirine avec l'eau :
+
+On dessous la masse m' d'aspirine AH dans l'eau pure pour préparer une solution aqueuse (S) de concentration C et de volume V=443 ml et d'un pH=2,9.
+
+On modélise cette transformation par l'équation chimique suivante :
+
+$$\mathrm{AH}_{(\mathrm{aq})} + \mathrm{H}_2\mathrm{O}_{(\mathrm{l})} \rightleftharpoons \mathrm{A}^-_{(\mathrm{aq})} + \mathrm{H}_3\mathrm{O}^+_{(\mathrm{aq})}$$
+
+2-1-Montrer que l'expression du taux d'avancement $\tau$ est: $\tau = \frac{1}{1 + 10^{\mathrm{pK}}\mathrm{A} - \mathrm{pH}}$ (1,5 pts)
+2-2- En déduire la concentration C et calculer la masse m'. (1 pt)
+2-3-Déterminer l'espece prédominante du couple $(\mathrm{AH} / \mathrm{A}^{-})$ dans l'estomac d'une personne qui a pris un compré d'aspirine sachant que la valeur du pH d'un échantillon du suc gastrique de son estomac est $\mathrm{pH} = 2$ (0,75 pts)
+
+PHYSIQUE Exercice 1 : Les ondes - Étude de la propagation d'une onde dans une fibre optique
+
+Les fibres optiques sont utilisées dans plusieurs domaines, surtout dans le domaine de la transmission des informations et des signaux numériques de haut débit.
+
+Ces fibres sont caractérisées par leur légèreté (par comparaison aux autres conducteurs électriques), leur flexibilité et elles conservent la qualité de signal pour des longues distances.
+
+-- 3 of 7 --
+
+Le cœur de la fibre optique est constitué d'un milieu transparent comme le verre mais plus pur. Cet exercice a pour objectif de déterminer la célérité d'une onde lumineuse au cœur d'une fibre optique et de déterminer son indice de réfraction
+
+Pour déterminer la célérité d'une onde lumineuse dans une fibre optique de longueur L = 200 m, nous avons réalisé le montage représenté sur la figure 1. Les capteurs R₁ et R₂ montés aux deux extrémités de la fibre optique transforment l'onde lumineuse en onde électrique qu'on visualise sur l'écran d'un oscilloscope.
+
+(figure2)
+
+[FIGURE NON TRANSCRITE : img-2.jpeg — consulter la page PDF]
+
+On donne :
+
+- La sensibilité horizontale $0,2\mu \mathrm{s} / \mathrm{div}$
+- La célérité de la lumière dans le vide : $ c = 3.108 \, \text{m.s}^{-1} $.
+
+Figure 1
+
+On lit sur l'étiquette de la source laser : longueur d'onde dans le vide λ₀ = 600 nm.
+
+1- En exploitant la figure 2 :
+1-1-Déterminer le retard temporel enregistré entre $\mathbf{R}_1$ et $\mathbf{R}_2$ (0,5 pts)
+1-2-Calculator la celerite de l'onde lumineuse au cœur de la fibre optique. (0,5 pts)
+1-3- En déduire l'indice de réfraction n du milieu transparent qui constitue le cœur de la fibre optique. (0,5pts)
+
+[FIGURE NON TRANSCRITE : img-3.jpeg — consulter la page PDF]
+
+1-4- Calculer la longueur de l'onde lumineuse λ au cœur de la fibre optique. (0,5 pts)
+
+2- La fibre optique est un milieu transparent dont l'indice de réfraction varie avec la longueur d'onde selon la relation suivante :
+
+$$n = 1,484 + \frac{5,6 \cdot 10^{-15}}{\lambda^2} \text{ dans le système international des unités}$$
+
+On remplace la source lumineuse par une autre source monochromatique de longueur d'onde dans le vide λ₀' = 400 nm, sans aucun changement dans le montage expérimental précédent, déterminer le retard temporel τ' enregistré sur l'écran de l'oscilloscope. (1 pt)
+
+Exercice 2 : Electricité - Étude d'un circuit électrique RLC
+
+Le condensateur et la bobine sont des réservoirs d'énergie; lorsqu'ils sont montés ensemble dans un circuit électrique, il se produit un échange d'énergie entre eux. On se propose à partir de cet exercice, d'étudier un circuit idéal LC et la modulation d'un signal sinusoidal.
+
+Figure 2
+
+-- 4 of 7 --
+
+I - Les oscillations libres dans un circuit LC idéal :
+
+Un groupe d'élève a chargé complètement un condensateur de capacité C sous une tension continue U, et l'on monté avec une bobine (b) d'inductance L et de résistance interne négligeable (figure 1).
+
+1-1- Recopier le schéma de la figure 1, et représenter dessus, en adoptant la convention récepteur, les tensions U_C entre les bornes du condensateur et la tension U_L entre les bornes de la bobine. (0,25 pts)
+
+1-2- Établir l'équation différentielle vérifiée par la tension U_C. (0,25 pts)
+
+1-3- La figure 2 représente les variations de la tension U_C en fonction du temps. En exploitant la courbe, établir l'expression numérique de la tension U_C(t). (0,5 pts)
+
+1-4- L'énergie magnétique E_m emmagasinée dans la bobine varie selon la courbe représentée sur la figure 3.
+
+1-4-1- Montrer que l'énergie magnétique peut s'écrire sous la forme :
+
+$$E_m(t) = \frac{1}{4} \cdot C \cdot U^2 (1 - \cos \frac{4\pi}{T_0} t) \quad (0,5 \text{ pts})$$
+
+On rappelle que sin²x = ½ · (1 - cos 2x)
+
+1-4-2- En déduire la valeur maximale E_m,max de l'énergie magnétique en fonction de C et U. (0,5 pts)
+
+1-4-3- En se basant sur la courbe E_m=f(t), déterminé la valeur de la capacité C du condensateur utilisé. (0,5pts)
+
+1-5- Déterminer l'inductance L de la bobine. (0,5 pts)
+
+II - Modulation du signal :
+
+Afin de transmettre un signal s(t) de fréquence f_S, le groupe d'élèves précédent a réalisé dans une deuxième étape, le montage représenté sur la figure 4. Ils ont appliqué la tension p(t) = P_m.cos2πF_p t à l'entrée E_1 et la
+
+tension s(t)+U_o = S_m.cos2πf_s t + U_o à l'entrée E_2.
+
+(U_o est la composante continue de la tension);
+
+Le groupe d'élèves a visualisé sur l'écran de l'oscilloscope les tensions p(t) et s(t)+U_o, puis la tension U_S(t) à la sortie du circuit multiplieur et il a obtenu les courbes représentées sur les figures 5 et 6.
+
+[FIGURE NON TRANSCRITE : img-4.jpeg — consulter la page PDF]
+
+[FIGURE NON TRANSCRITE : img-5.jpeg — consulter la page PDF]
+
+Figure 2
+
+[FIGURE NON TRANSCRITE : img-6.jpeg — consulter la page PDF]
+
+[FIGURE NON TRANSCRITE : img-7.jpeg — consulter la page PDF]
+
+Figure 4
+
+-- 5 of 7 --
+
+[FIGURE NON TRANSCRITE : img-8.jpeg — consulter la page PDF]
+
+Figure 5
+
+[FIGURE NON TRANSCRITE : img-9.jpeg — consulter la page PDF]
+
+Figure 6
+
+2-1- Quelle est la condition que doivent satisfaire les deux fréquences f_s et F_p pour avoir une bonne modulation ? (0,25 pts)
+2-2- Relier les courbes des figures 5 et 6 aux tensions correspondantes. (0,75 pts)
+2-3- Déterminer le taux de modulation m, sachant que la sensibilité verticale de l'oscilloscope est 1 V/div. Que peut-on déduire ? (0,5 pts)
+
+Exercice 3 : Mécanique - Détermination de quelques paramètres physiques caractérisant la planète Mars
+
+La planète Mars est l'une des planètes du système solaire qu'on peut détecter facilement dans le ciel à cause de sa luminosité et de sa couleur rouge. Il a deux satellites naturels : Phobos et Déimos.
+
+Les scientifiques se sont intéressé à son étude depuis longtemps, et ils lui ont été envoyés ces dernières décennies plusieurs sondes spatiales qui ont permis d'avoir d'importantes informations sur lui. Cet exercice propose de déterminer quelques grandeurs physiques liées à cette planète.
+
+Données :
+
+- Masse du Soleil : M_S = 2.10^30 kg.
+- Rayon de Mars : R_M = 3400 km.
+- La constante gravitationnelle : G = 6,67.10^-11 (SI).
+- La période de la rotation de Mars autour du Soleil : T_M = 687 jours ; 1 jour = 86400 s.
+- Intensité de la pesanteur à la surface de la Terre : g_0 = 9,8 N. kg^-1.
+
+On considère que Mars et le Soleil ont une symétrie à répartition sphérique de masse.
+
+-- 6 of 7 --
+
+1- Détermination du rayon de la trajectoire de Mars et sa vitesse :
+
+On considère que le mouvement de Mars dans le référentiel héliocentrique est circulaire, sa vitesse est V et son rayon est r (on néglige les dimensions de Mars devant les distances le séparant du centre du Soleil et on néglige aussi les autres forces exercées sur lui devant l'attraction universelle exercée par le Soleil).
+
+1-1- Représenter sur un schéma la force exercée par le Soleil sur Mars. (0,5 pts)
+
+1-2- Écrire en fonction de G, M_S, M_M et r, l'expression de l'intensité F_S/M de la force d'attraction universelle qu'exerce le Soleil sur Mars. (M_M représente la masse de Mars) (0,5 pts)
+
+1-3- En appliquant la deuxième loi de Newton, montrer que :
+
+1-3-1- Le mouvement de Mars est circulaire uniforme. (0,5 pts)
+
+1-3-2- La relation entre la période et le rayon est : $$\frac{T_M^2}{R^3} = \frac{4.\pi^2}{G.M_s}$$, et que la valeur de r est : r ≈ 2,3.10¹¹ m. (1pt)
+
+1-4- Trouver la vitesse V. (0,5 pts)
+
+2- Détermination de la masse de Mars et l'intensité de la pesanteur à sa surface :
+
+On considère que le satellite Phobos est en mouvement circulaire uniforme autour de Mars à la distance Z=6000 km de sa surface. La période de ce mouvement est T_P = 460 min (on néglige les dimensions de Phobos devant les autres dimensions).
+
+En étudiant le mouvement de Phobos dans un référentiel dont l'origine est confondue avec le centre de Mars, et qu'on suppose galiléen, trouver :
+
+2-1- La masse M_M de Mars. (1 pt)
+
+2-2- L'intensité de la pesanteur g_0M à la surface de Mars, et comparer la avec la valeur g_Mex = 3,8 N.kg⁻¹ mesurée à sa surface à l'aide d'appareils sophistiqués. (1,5 pts)
+
+-- 7 of 7 --
+
