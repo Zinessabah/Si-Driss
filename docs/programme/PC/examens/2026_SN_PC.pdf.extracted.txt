@@ -331,3 +331,128 @@ Www.AdrarPhysic.Fr
 
 -- 9 of 9 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie (2BAC BIOF), voici l'analyse exhaustive et rigoureuse de tous les éléments visuels, schémas, circuits et graphes présents dans ce sujet d'examen national (Session Normale 2026).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1 - Courbe de la Figure (Page 2)] ---
+- **Contexte de l'exercice** : Chimie (Suivi cinétique par dosage de la réaction d'estérification - Acide butanoïque + Méthanol)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tubes à essais dans un bain-marie, dosage par l'hydroxyde de sodium $(\text{Na}^+_{\text{(aq)}} + \text{HO}^-_{\text{(aq)}})$ de concentration $C_b = 2{,}0\text{ mol.L}^{-1}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Quantité de matière de l'acide butanoïque restant, $n_{ac}$ en $\text{mmol}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en $\text{min}$.
+  * Allure de la courbe : Courbe décroissante s'incurvant progressivement pour atteindre un palier (état d'équilibre chimique).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0\text{ min}$ : $n_{ac}(0) = n_0 = 0{,}10\text{ mol} = 100\text{ mmol}$ (graphiquement la courbe débute en haut sur l'axe des ordonnées).
+    - Valeurs lues sur l'axe vertical : Graduations principales avec des repères explicites à $20$, $33$ $\text{mmol}$.
+    - Valeur finale en régime permanent (équilibre) : Lecture de la valeur asymptotique $n_{ac,\text{eq}}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence du dosage : $n_{ac}(\text{restant}) = n(\text{HO}^-_{\text{versé}}) \implies n_{ac} = C_b \cdot V_{BE}$.
+  * Temps de demi-réaction $t_{1/2}$ : $n_{ac}(t_{1/2}) = \frac{n_{ac}(0) + n_{ac,\text{eq}}}{2}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2 - Courbe de l'activité (Page 4)] ---
+- **Contexte de l'exercice** : Physique Nucléaire (Désintégration radioactive du Soufre 35)
+- **Description du dispositif ou montage** :
+  * Échantillon radioactif de Soufre 35.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Activité $a$ en $\times 10^{16}\text{ Bq}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en jours ($\text{jour}$).
+  * Allure de la courbe : Décroissance radioactive exponentielle.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : L'ordonnée à l'origine donne $a_0$.
+    - Point repère sur l'axe des abscisses : $100\text{ jours}$.
+    - Point repère sur l'axe des ordonnées : Valeur $2\ (\times 10^{16}\text{ Bq})$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi de décroissance radioactive : $a(t) = a_0 \cdot e^{-\lambda t}$.
+  * Demi-vie : $a(t_{1/2}) = \frac{a_0}{2}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Figure 1 (Page 4)] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RL à un échelon de tension)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur idéal de tension de f.é.m. $E$, interrupteur $K$, bobine d'inductance $L$ et de résistance $r$, conducteur ohmique de résistance $R$, intensité du courant $i$, tension $u_R$ aux bornes du résistor.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Schéma purement topologique (circuit série).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Figure 2 (Page 5)] ---
+- **Contexte de l'exercice** : Électricité (Évolution temporelle de la tension $u_R$ pour un dipôle RL)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_R$ en $\text{V}$ (graduations avec repères $2\text{ V}$, $4\text{ V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en $\text{ms}$ (repères numériques $1{,}25\text{ ms}$, $2{,}5\text{ ms}$).
+  * Allure de la courbe : Trois courbes exponentielles croissantes ((a), (b), (c)) tendant vers des régimes permanents distincts.
+  * Valeurs remarquables & points clés :
+    - Tangente à l'origine $(T)$ tracée pour la courbe (b) au point d'abscisse $t = 0$.
+    - Intersection de la tangente $(T)$ avec l'asymptote horizontale de la courbe (b) permettant de déterminer la constante de temps $\tau = \frac{L}{R+r}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Figure 3 & Figure 4 (Pages 5 et 6)] ---
+- **Contexte de l'exercice** : Électricité - Ondes (Transmission et réception d'un signal modulé en amplitude)
+- **Description du dispositif ou montage** :
+  * **Figure 3** : Bloc multiplicateur/générateur de signal modulé $X$ recevant les tensions $u_1(t)$ (signal informatif) et $u_2(t)$ (porteuse) pour délivrer $u_s(t)$ vers l'antenne $S$.
+  * **Figure 4** : Circuit de réception complet comprenant :
+    - Un circuit accordé (antenne, bobine $L_0$ et condensateur variable $C$).
+    - Un étage de détection d'enveloppe (diode $D$, résistor $R$ et condensateur $C'$ en parallèle).
+    - Un filtre passe-haut ou bloc de déblocage (condensateur $C_1$ et résistor $R_1$) pour éliminer la composante continue.
+    - Points clés repérés par des lettres : $A$ (entrée modulation), $D$ (diode), $Q$ (sortie enveloppe), $T$ (sortie signal démodulé), $M$ (masse).
+- **Analyse détaillée du graphe / de la courbe (Figure 5, Page 6)** :
+  * **Oscillogramme (a)** : Tension $u_{AM}$ (ou tension liée au signal modulant ou démodulé).
+    - Axe vertical : Sensibilité $1\text{ V/div}$.
+    - Axe horizontal : Base de temps $0{,}4\text{ ms/div}$.
+  * **Oscillogramme (b)** : Tension modulée en amplitude $u_QM$ (haute fréquence porteuse enserrée dans l'enveloppe basse fréquence).
+    - Sensibilités : $1\text{ V/div}$ verticalement, $0{,}4\text{ ms/div}$ horizontalement.
+  * **Oscillogramme (c)** : Tension obtenue après détection d'enveloppe $u_{TM}$ (comportant une composante continue).
+    - Sensibilités : $1\text{ V/div}$ verticalement, $0{,}4\text{ ms/div}$ horizontalement.
+  * **Formules exploitables** :
+    - Période de la porteuse $T_F$ ou période du signal modulant $T_f$ lues directement via la base de temps ($0{,}4\text{ ms/div}$).
+    - Taux de modulation : $m = \frac{U_{max} - U_{min}}{U_{max} + U_{min}}$ (déterminé à partir des amplitudes extrêmes de l'enveloppe).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Partie I, Figure 1 (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique (Chute verticale d'un corps - Saut sans parachute)
+- **Description du dispositif ou montage** :
+  * Repère cartésien vertical $(O, \vec{k})$ orienté vers le bas.
+  * Altitude initiale du saut : $H = 7620\text{ m}$.
+  * Filet de réception situé à l'altitude $h = 70\text{ m}$ du sol.
+  * Position du centre d'inertie $G$ du solide $(S)$ repérée par sa cote $z$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Partie I, Figure 2 (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique (Chute avec frottements fluides)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Dérivée de la vitesse par rapport au temps $\frac{d v_z}{dt}$ en $\text{m.s}^{-2}$ (valeur initiale à $t=0$ égale à $g = 9{,}8\text{ m.s}^{-2}$).
+  * Grandeur en abscisse (Axe horizontal X) : Carré de la vitesse $v_z^2$ en $\text{m}^2.\text{s}^{-2}$ (graduations avec repères $800$, $1600$).
+  * Allure de la courbe : Droite affine décroissante.
+  * Valeurs remarquables & points clés :
+    - Intersection avec l'axe horizontal ($v_z^2$) donnant le carré de la vitesse limite $v_{\lim}^2$ (lorsque $\frac{d v_z}{dt} = 0$).
+    - Ordonnée à l'origine : valeur de $g$.
+  * **Formules et équations exploitables** :
+    - Équation de la droite : $\frac{d v_z}{dt} = g - \frac{\mu}{m} v_z^2$.
+    - Pente et ordonnée à l'origine exploitables pour déterminer $\mu$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Partie II, Figure 3 & Figure 4 (Page 8)] ---
+- **Contexte de l'exercice** : Mécanique (Oscillations mécaniques - Pendule élastique / Système solide-ressort)
+- **Description du dispositif ou montage** :
+  * **Figure 3** : Solide $(S)$ de centre d'inertie $G$, de masse $m$, relié à un ressort de raideur $K$ et de masse négligeable. Repère $(O, \vec{i})$ horizontal. Position repérée par l'abscisse $x$. Élongation maximale $X_m = 2\text{ cm}$.
+  * **Figure 4** : Courbes énergétiques $C_1$ et $C_2$.
+    - Axe vertical : Énergies en $\text{mJ}$ (valeur remarquable notée $1{,}25\text{ mJ}$).
+    - Axe horizontal : Temps $t$ en secondes ($\text{s}$) (graduation de référence $0{,}1\text{ s}$).
+  * **Analyse détaillée des courbes d'énergie** :
+    - $C_1$ et $C_2$ représentent l'énergie cinétique $E_c(t)$ et l'énergie potentielle élastique $E_{pe}(t)$.
+    - À $t = 0$, le solide est lâché sans vitesse initiale depuis l'écartement maximal $X_m$ : donc $E_c(0) = 0$ et $E_{pe}(0) = E_m$ (maximum). Par conséquent, la courbe partant de $1{,}25\text{ mJ}$ à $t=0$ est $E_{pe}(t)$, et celle partant de $0$ est $E_c(t)$.
+    - Période propre $T_0$ lue directement entre deux maxima consécutifs de la même énergie (ou durée d'une alternance complète).
+  * **Formules exploitables** :
+    - Énergie mécanique : $E_m = E_c + E_{pe} = \text{constante} = \frac{1}{2} K X_m^2$.
+    - Période propre : $T_0 = 2\pi \sqrt{\frac{m}{K}}$.

@@ -508,3 +508,149 @@ v(m.s-1)
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1 - Partie 2, Figure 1 de la pile aluminium-zinc (Page 3)] ---
+- **Contexte de l'exercice** : Chimie (Piles et transformations spontanées, pile aluminium-zinc)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Deux béchers séparés par un pont salin.
+    - Bécher de gauche : solution aqueuse de sulfate d'aluminium contenant des ions $\text{Al}^{3+}_{(\text{aq})}$ et $\text{SO}_2^{4-}_{(\text{aq})}$, avec une plaque d'aluminium ($\text{Al}$) plongeant dedans faisant office d'électrode.
+    - Bécher de droite : solution aqueuse de sulfate de zinc contenant des ions $\text{Zn}^{2+}_{(\text{aq})}$ et $\text{SO}_2^{4-}_{(\text{aq})}$, avec une plaque de zinc ($\text{Zn}$) plongeant dedans faisant office d'électrode.
+  * Branchements & oscilloscope : Un circuit extérieur reliant les deux électrodes comporte un ampèremètre (A) mesurant l'intensité $I$ et un conducteur ohmique en série. Le sens du courant $I$ est indiqué de l'électrode $\text{Al}$ vers l'électrode $\text{Zn}$ dans le circuit extérieur.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Schéma purement conventionnel et qualitatif.
+- **Formules et équations exploitables déduites de la figure** :
+  * Quantité d'électricité : $Q = I \cdot \Delta t = n(\text{e}^-) \cdot F$
+  * Relation d'avancement pour les électrodes : 
+    - Oxydation (Anode) : $\text{Al}_{(\s)}^{(s)} \rightleftarrows \text{Al}^{3+}_{(\text{aq})} + 3\text{e}^-$
+    - Réduction (Cathode) : $\text{Zn}^{2+}_{(\text{aq})} + 2\text{e}^- \rightleftarrows \text{Zn}_{(\s)}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2 - Figure 1 (Page 3)] ---
+- **Contexte de l'exercice** : Ondes (Les ultrasons au service de la médecine - Échographie)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Représentation schématique d'une sonde d'échographie posée sur le ventre d'une femme enceinte, reliée à un ordinateur. Le corps est vu en coupe, avec le fœtus en position centrale.
+  * Chemins ultrasonores : 
+    - $d_1$ : distance séparant la sonde de la face supérieure du fœtus (premier milieu traversé + réflexion sur la première paroi).
+    - $d_2$ : épaisseur du fœtus (trajet de l'onde à l'intérieur du fœtus entre son entrée et sa sortie/réflexion sur la face arrière).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Schéma géométrique de propagation aller-retour des ondes ultrasonores.
+- **Formules et équations exploitables déduites de la figure** :
+  * Durée du trajet aller-retour pour la première réflexion : $t_1 = \frac{2d_1}{v} \implies d_1 = \frac{v \cdot t_1}{2}$
+  * Durée correspondant à la traversée et réflexion sur le fœtus d'épaisseur $d_2$ : $t_2 - t_1 = \frac{2d_2}{v} \implies d_2 = \frac{v \cdot (t_2 - t_1)}{2}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2 - Figure 2 (Page 4)] ---
+- **Contexte de l'exercice** : Ondes (Échographie médicale - Oscillogramme des signaux réfléchis)
+- **Description du dispositif ou montage** : Oscillogramme représentant l'amplitude des signaux reçus par la sonde en fonction du temps $t$ (en $\mu\text{s}$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Amplitude (en unités arbitraires).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en microsecondes ($\mu\text{s}$).
+  * Valeurs remarquables & points clés :
+    - Premier pic d'amplitude (réflexion sur la paroi externe du fœtus) : instant $t_1 = 100\,\mu\text{s} = 100 \times 10^{-6}\,\text{s}$.
+    - Second pic d'amplitude (réflexion sur la face arrière du fœtus) : instant $t_2 = 180\,\mu\text{s} = 180 \times 10^{-6}\,\text{s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\Delta t = t_2 - t_1 = 180 - 100 = 80\,\mu\text{s}$
+  * Épaisseur du fœtus : $d_2 = \frac{v \cdot (t_2 - t_1)}{2} = \frac{1540 \times 80 \times 10^{-6}}{2} = 0,0616\,\text{m} = 6,16\,\text{cm}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Figure 1 (Page 5)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC et RLC, charge et décharge d'un condensateur)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Générateur de courant idéal délivrant un courant constant $I_0$.
+    - Condensateur de capacité $C$.
+    - Bobine d'inductance $L$ et de résistance $r = 10\,\Omega$.
+    - Conducteur ohmique de résistance variable $R$.
+    - Interrupteur K à double position : position (1) connecte le générateur de courant au condensateur (charge) ; position (2) connecte le condensateur au circuit RLC série comprenant la bobine $(L, r)$ et le conducteur ohmique $R$ (décharge).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Schéma de circuit électrique.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Figure 2 (Page 5)] ---
+- **Contexte de l'exercice** : Électricité (Charge d'un condensateur par un générateur de courant)
+- **Description du dispositif ou montage** : Évolution temporelle de la tension $u_C(t)$ aux bornes du condensateur lors de sa charge à courant constant.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C$ en volts ($\text{V}$). Échelle : 1 grand carreau = $2\,\text{V}$ (divisions secondaires : 2 divisions par volt $\implies 1\,\text{div} = 1\,\text{V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$). Échelle : 1 grand carreau = $1\,\text{s}$.
+  * Allure de la courbe : Droite linéaire passant par l'origine.
+  * Valeurs remarquables & points clés :
+    - À $t = 0\,\text{s}$ : $u_C(0) = 0\,\text{V}$.
+    - À $t = 2\,\text{s}$ : $u_C(2) = 4\,\text{V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation charge/courant : $q(t) = I_0 \cdot t = C \cdot u_C(t) \implies u_C(t) = \frac{I_0}{C} \cdot t$
+  * Pente de la droite : $\frac{\Delta u_C}{\Delta t} = \frac{4 - 0}{2 - 0} = 2\,\text{V}\cdot\text{s}^{-1} = \frac{I_0}{C}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Figure 3 (Page 5)] ---
+- **Contexte de l'exercice** : Électricité (Décharge d'un condensateur dans un circuit RLC et RC)
+- **Description du dispositif ou montage** : Enregistrements oscillographiques de la tension $u_C(t)$ pour deux valeurs différentes de la résistance $R$ du circuit.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * **Courbe $C_1$ (gauche)** :
+    - Ordonnée : $u_C$ en $\text{V}$ (Échelle : 1 grand carreau = $3\,\text{V}$ en haut/bas, zéro au centre).
+    - Abscisse : $t$ en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $10\,\text{ms}$ (marques à $10, 20, 30, 40\,\text{ms}$).
+    - Allure : Oscillations quasi-sinusoïdales amorties (régime pseudo-périodique pour $R_1 = 0\,\Omega$).
+    - Pseudo-période $T$ : Mesure sur plusieurs périodes. 4 pseudopériodes s'étalent sur environ $40\,\text{ms} \implies T \approx 10\,\text{ms}$.
+  * **Courbe $C_2$ (droite)** :
+    - Ordonnée : $u_C$ en $\text{V}$ (Échelle : 1 grand carreau = $2\,\text{V}$).
+    - Abscisse : $t$ en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $2\,\text{ms}$ (marques à $2, 4, 6, 8\,\text{ms}$).
+    - Allure : Décroissance monotone sans oscillation (régime apériodique pour $R_2 = 390\,\Omega$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Pseudo-période $T \approx T_0 = 2\pi\sqrt{L \cdot C}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Figure 4 (Page 6)] ---
+- **Contexte de l'exercice** : Électricité (Étude énergétique des oscillations libres dans un circuit RLC, $R_1 = 0$)
+- **Description du dispositif ou montage** : Suivi temporel des énergies du circuit RLC.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * **Courbe $C_3$** : Énergie électrique $E_e(t)$ emmagasinée dans le condensateur.
+  * **Courbe $C_4$** : Énergie magnétique $E_m(t)$ emmagasinée dans la bobine.
+  * Grandeur en ordonnée (Axe vertical Y) : Énergie en millijoules ($\text{mJ}$). Échelle : 1 grand carreau = $0,2\,\text{mJ}$ (valeur maximale initiale = $0,6\,\text{mJ}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $5\,\text{ms}$ (graduations : $5, 10, 15, 20\,\text{ms}$).
+  * Valeurs remarquables & points clés :
+    - À $t = 0\,\text{ms}$ : $E_e(0) = 0,6\,\text{mJ}$ (maximum) et $E_m(0) = 0\,\text{mJ}$.
+    - À $t = 13\,\text{ms}$ : Lecture directe des valeurs de $E_e$ et $E_m$ sur les courbes $C_3$ et $C_4$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Énergie totale du circuit : $E_t(t) = E_e(t) + E_m(t) = \frac{1}{2} C u_C^2 + \frac{1}{2} L i^2$.
+  * Énergie magnétique : $E_m = \frac{1}{2} L i^2 \implies i = \pm \sqrt{\frac{2 E_m}{L}}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Figure 5 (Page 6)] ---
+- **Contexte de l'exercice** : Ondes (Réception d'une onde électromagnétique modulée d'amplitude)
+- **Description du dispositif ou montage** : Schéma synoptique du récepteur radio AM divisé en trois parties.
+  * **Partie 1** : Circuit d'accord (antenne, bobine d'inductance $L_0 = 100\,\text{mH}$ et condensateur variable de capacité $C_0$). Rôle : Sélectionner (ou s'accorder sur) l'onde de fréquence spécifique $f$.
+  * **Partie 2** : Détecteur d'enveloppe (diode D, résistor $R$ et condensateur $C$). Rôle : Démoduler le signal en éliminant la haute fréquence pour restituer le signal modulant basse fréquence.
+  * **Partie 3** : Filtre anti-redondance / éliminateur de composante continue ($C_1, R_1$). Rôle : Bloquer la composante continue et ne laisser passer que le signal audio utile vers l'amplification et le haut-parleur (HP).
+- **Formules et équations exploitables déduites de la figure** :
+  * Condition de résonance (circuit LC de la partie 1) : $f = \frac{1}{2\pi\sqrt{L_0 \cdot C_0}} \implies C_0 = \frac{1}{4\pi^2 f^2 L_0}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 5 - Figure 1 (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique (Étude du mouvement d'un solide sur un plan horizontal)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Solide $S$ de masse $m$ et de centre d'inertie $G$, se déplaçant sur un plan horizontal $(\pi)$ muni d'un repère $(O, \vec{i})$.
+  * Trajet : 
+    - Partie $OA$ : soumise à une force motrice horizontale constante $\vec{F}$ (longueur $OA = 2,25\,\text{m}$).
+    - Partie $AB$ : mouvement après suppression de la force $\vec{F}$ (glissement sans frottement).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 5 - Figure 2 (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique (Cinématique et dynamique du solide sur plan horizontal)
+- **Description du dispositif ou montage** : Graphe de l'évolution de la vitesse $v$ du centre d'inertie $G$ en fonction du temps $t$ sur la partie $OA$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Vitesse $v$ en $\text{m}\cdot\text{s}^{-1}$. Échelle : 1 grand carreau = $0,2\,\text{m}\cdot\text{s}^{-1}$ (graduations : $0,2 ; 0,4 ; 0,6$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$). Échelle : 1 grand carreau = $0,1\,\text{s}$ (graduations : $0,1 ; 0,2 ; 0,3$).
+  * Allure de la courbe : Droite linéaire passant par l'origine (mouvement rectiligne uniformément accéléré).
+  * Valeurs remarquables & points clés :
+    - À $t = 0\,\text{s}$ : $v(0) = 0\,\text{m}\cdot\text{s}^{-1}$.
+    - À $t = 0,3\,\text{s}$ : $v = 0,6\,\text{m}\cdot\text{s}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Accélération $a_G$ égale à la pente de la droite $v(t)$ : 
+    $a_G = \frac{\Delta v}{\Delta t} = \frac{0,6 - 0}{0,3 - 0} = 2\,\text{m}\cdot\text{s}^{-2}$.

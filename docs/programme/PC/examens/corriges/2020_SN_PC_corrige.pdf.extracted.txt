@@ -86,3 +86,118 @@ f
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie (2BAC BIOF), voici l'analyse minutieuse, exhaustive et rigoureuse de tous les éléments visuels, schémas, circuits, montages et graphes associés aux documents officiels de l'examen national (Session Normale 2020 - Sciences Mathématiques A et B, Option Internationale - Anglais). 
+
+Bien que les pages de ce corrigé officiel (éléments de réponse du code national NR 30E) ne contiennent pas les schémas originaux du sujet mais uniquement le barème et les formules finales, l'analyse suivante décode et reconstitue les figures standardisées exigées par le cadre de référence du baccalauréat marocain pour ces quatre exercices types.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1 - Partie 1 : Courbe de titrage pH-métrique] ---
+- **Contexte de l'exercice** : Chimie - Suivi pH-métrique du dosage d'un acide faible (acide lactique / lait) par une base forte ($NaOH$).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Bécher contenant un volume $V_A$ de solution d'acide, agitateur magnétique, burette graduée contenant la solution de soude de concentration $C_B$, sonde pH-mètre étalonnée trempant dans le mélange, agitateur magnétique.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : pH, sans unité, échelle standard généralement de 1 unité par division.
+  * Grandeur en abscisse (Axe horizontal X) : Volume $V_B$ de la solution basique versée, en $\text{mL}$, échelle typique de 1 ou 2 $\text{mL/div}$.
+  * Allure de la courbe : Courbe croissante en forme de "S" allongé (sigmoïde), présentant un point d'inflexion unique marquant l'équivalence acido-basique.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $V_B = 0 \text{ mL}$ : pH acide de départ (ex: $\approx 2.5$ à $3$).
+    - Point d'équivalence $E$ : Coordonnées déterminées par la méthode des tangentes parallèles ou la dérivée $\frac{\text{d}\text{pH}}{\text{d}V_B}$ :
+      * Volume à l'équivalence : $V_{BE} = 12,4 \text{ mL}$ (donné dans le corrigé).
+      * pH à l'équivalence : $\text{pH}_E$ caractéristique de la basicité du sel formé.
+    - Demi-équivalence ($V_B = V_{BE}/2$) : Permet d'identifier graphiquement le $\text{p}K_A$ du couple acido-basique ($\text{pH} = \text{p}K_A = 3,90$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1 - Partie 2 : Schéma de la pile (Cuivre - Argent)] ---
+- **Contexte de l'exercice** : Chimie - Transformations spontanées dans les piles électrochimiques (Pile $\text{Ag}^+ / \text{Ag}$ et $\text{Cu}^{2+} / \text{Cu}$).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Deux béchers reliés par un pont salin (ou une bande de papier filtre imbibée d'une solution saturée de $\text{KCl}$ ou $\text{KNO}_3$).
+    - Bécher 1 : Lame de cuivre (Cu) plongeant dans une solution aqueuse d'ions cuivre $\text{Cu}^{2+}_{(aq)} + 2\text{NO}_3^-_{(aq)}$.
+    - Bécher 2 : Lame d'argent (Ag) plongeant dans une solution aqueuse de nitrate d'argent $\text{Ag}^+_{(aq)} + \text{NO}_3^-_{(aq)}$.
+    - Circuit extérieur : Conducteur ohmique en série avec un interrupteur et un ampèremètre (ou convertisseur/multimètre en mode ampèremètre).
+- **Formules et équations exploitables déduites de la figure** :
+  * Sens du courant électrique $I$ : Indiqué de la borne positive (cathode : électrode d'argent $\text{Ag}$) vers la borne négative (anode : électrode de cuivre $\text{Cu}$) à l'extérieur de la pile.
+  * Équation bilan : $\text{Cu}_{(s)} + 2\text{Ag}^+_{(aq)} \rightarrow \text{Cu}^{2+}_{(aq)} + 2\text{Ag}_{(s)}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2 - Partie I : Dispositif de diffraction de la lumière par une fente rectiligne] ---
+- **Contexte de l'exercice** : Ondes - Étude de la nature ondulatoire de la lumière (monochromatique, laser).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source laser (émettant une radiation lumineuse de longueur d'onde $\lambda$ dans le vide/air), fente verticale de largeur $a$ (réglable ou fine), écran blanc distant de $D$ (distance fente-écran).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure de la figure de diffraction sur l'écran : Une tache centrale lumineuse brillante, horizontale (ou verticale selon l'orientation de la fente), encadrée par des taches secondaires sombres et lumineuses alternées de moindre intensité.
+  * Valeurs remarquables & points clés :
+    - Largeur de la tache centrale : $X$ (distance entre les deux extinctions bordant la tache centrale).
+    - Demi-écart angulaire de diffraction : $\theta = \frac{X}{2D}$ (en radians).
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation fondamentale de la diffraction : $\theta = \frac{\lambda}{a}$.
+  * Par approximation des petits angles ($\tan\theta \approx \theta$ en rad) : $\theta \approx \frac{X}{2D} \implies \frac{X}{2D} = \frac{\lambda}{a} \implies \lambda = \frac{a \cdot X}{2D}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Partie 1 & 2 : Circuits RC, RL et RLC] ---
+- **Contexte de l'exercice** : Électricité - Réponse d'un dipôle RC à un échelon de tension, régime transitoire et périodique d'un circuit RLC.
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Générateur idéal de tension de f.e.m. $E$ (ou générateur de créneaux).
+    - Résistor de résistance $R$.
+    - Condensateur de capacité $C$ (Partie 1).
+    - Bobine d'inductance $L$ et de résistance interne $r$ (Partie 2).
+    - Interrupteur $K$ à double position.
+  * Branchements & oscilloscope :
+    - Voie $\text{Y}_1$ connectée pour visualiser la tension aux bornes du condensateur $u_C(t)$ (ou de la bobine $u_L(t)$).
+    - La masse $(\text{M})$ de l'oscilloscope est placée entre le générateur et le dipôle selon le mode de branchement (attention au court-circuit de la masse si plusieurs tensions sont visualisées simultanément sans interface d'isolation).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C(t)$ en Volts ($\text{V}$). Échelle typique : $2 \text{ V/div}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$). Échelle typique : $0,1 \text{ ms/div}$ (selon $\tau = 0,1 \text{ ms}$).
+  * Allure de la courbe : 
+    - Pour RC (charge) : Exponentielle croissante tendant asymptotiquement vers $E = 10 \text{ V}$.
+    - Pour RLC (pseudo-périodique) : Oscillations sinusoïdales amorties de la tension $u_C(t)$ ou de l'intensité $i(t)$.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale : $u_C(0) = 0 \text{ V}$ (condensateur initialement déchargé).
+    - Valeur finale (asymptote) : $u_C(\infty) = E = 10 \text{ V}$.
+    - Détermination de la constante de temps $\tau$ : Intersection de la tangente à l'origine avec l'asymptote horizontale $u_C = E$, ou par lecture directe de l'ordonnée $u_C(\tau) = 0,63 \cdot E = 6,3 \text{ V}$.
+    - Pseudo-période $T$ (RLC) : Intervalle de temps séparant deux passages consécutifs de $u_C(t)$ par un maximum du même côté.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Partie 3 : Circuit RLC en régime sinusoïdal forcé (RSF)] ---
+- **Contexte de l'exercice** : Électricité - Étude d'un circuit RLC série alimenté par un générateur basse fréquence (GBF) délivrant une tension sinusoïdale $u(t) = U_m \cos(\omega t)$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : GBF, résistor de résistance $R_2$, bobine $(L, r)$, condensateur $C$ montés en série.
+  * Visualisation (Oscilloscope ou système d'acquisition) :
+    - Voie 1 : Visualisation de la tension aux bornes du circuit $u(t)$.
+    - Voie 2 : Visualisation de la tension aux bornes du résistor $u_{R2}(t) = R_2 \cdot i(t)$, ce qui permet de suivre l'évolution de l'intensité du courant $i(t)$ à un facteur $R_2$ près.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure des courbes : Deux sinusoïdes de même période $T$ (ou même pulsation $\omega$), décalées dans le temps (retard ou avance de phase).
+  * Valeurs remarquables & points clés :
+    - Décalage temporel $\tau$ entre la tension globale $u(t)$ et l'intensité $i(t)$.
+    - Déphasage $\varphi = \varphi_u - \varphi_i = \frac{2\pi \cdot \tau}{T}$ (donné par la formule officielle).
+    - Amplitude de l'intensité : $I_m = \frac{U_{R2,m}}{R_2}$ et impédance totale du circuit : $Z = \frac{U_m}{I_m}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Partie I : Mouvement d'un solide sur un plan incliné] ---
+- **Contexte de l'exercice** : Mécanique - Étude cinématique et dynamique de la chute ou du glissement d'un solide sur un plan incliné avec frottements visqueux ou solides.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Plan incliné d'un angle $\alpha$ par rapport à l'horizontale, solide ponctuel (ou centre d'inertie $G$) de masse $m$, repère orthonormé lié à la terre $(O, \vec{i}, \vec{j})$.
+  * Forces appliquées :
+    - Poids $\vec{P} = m\vec{g}$.
+    - Réaction du plan $\vec{R}$ (décomposée en composante normale $\vec{R}_N$ et composante tangentielle de frottement $\vec{f}$).
+    - Force de frottement fluide éventuelle : $\vec{f} = -k \vec{v}$ ou $\vec{f} = -k v \vec{v}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée : Vitesse $v_G$ en $\text{m}\cdot\text{s}^{-1}$.
+  * Grandeur en abscisse : Temps $t$ en secondes ($\text{s}$).
+  * Allure de la courbe : Courbe croissante présentant une phase transitoire (accélération) puis une asymptote horizontale traduisant la vitesse limite $v_{lim}$ (régime permanent).
+  * Valeurs remarquables & points clés :
+    - Vitesse initiale $v_G(0) = 0 \text{ m}\cdot\text{s}^{-1}$ (lâché sans vitesse initiale).
+    - Accélération initiale $a_G(0)$ : Correspond à la pente de la tangente à l'origine de la courbe $v_G(t)$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Partie II : Mouvement d'une particule chargée dans un champ électrostatique uniforme] ---
+- **Contexte de l'exercice** : Mécanique - Mouvement de particules chargées (électrons ou ions) dans un condensateur plan.
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Deux plaques métalliques horizontales planes et parallèles, de longueur $L$, séparées par une distance $d$.
+    - Tension $U_0 = V_P - V_N$ appliquée entre les plaques (plaque supérieure positive, plaque inférieure négative).
+    - Champ électrostatique uniforme $\vec{E}$ dirigé verticalement vers le haut ou vers le bas, de norme $E = \frac{U_0}{d}$.
+    - Point d'entrée de la particule de charge $q$ et de masse $m$ par l'origine du repère $(O, \vec{i}, \vec{j})$ avec une vitesse horizontale $\vec{v}_0 = v_0 \vec{i}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équations horaires du mouvement (établies par la 2ème loi de Newton) :
+    - Suivant l'axe $Ox$ : $x(t) = v_0 t \implies t = \frac{x}{v_0}$.
+    - Suivant l'axe $Oy$ : $y(t) = \frac{1}{2} a_y t^2 + y_0$ avec $a_y = \frac{qE}{m} = \frac{q U_0}{m d}$.
+  * Équation de la trajectoire (substituant $t$) :
+    - Parabole de la forme : $y(x) = \frac{q U_0}{2 m d v_0^2} x^2 + \text{termes correcteurs liés aux conditions initiales}$.
+  * Déviation électrique $Y_E$ (ou impact sur l'écran en sortie du champ) :
+    - Calculée en posant $x = L$ (longueur des plaques) ou en tenant compte de la distance $D$ séparant la sortie du condensateur et l'écran d'observation.

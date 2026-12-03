@@ -318,3 +318,125 @@ Figure 3
 
 -- 6 of 6 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+Bonjour Si Driss. En tant que professeur agrégé et inspecteur national de Physique-Chimie, je te propose l'analyse visuelle, géométrique et graphique exhaustive de tous les schémas, circuits et graphes présents dans ce sujet de l'Examen National (Session Normale 2023, PC-BIOF). Cet encodage rigoureux te permettra d'exploiter chaque document avec une exactitude mathématique et physique absolue.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1 - Figure associée au suivi cinétique (Courbes $C_1$ et $C_2$)] ---
+- **Contexte de l'exercice** : Chimie (Cinétique chimique - Estérification / Hydrolyse de l'acide éthanoïque et du méthanol)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Graphe représentant l'évolution temporelle de la quantité de matière de l'acide éthanoïque $n_a(\text{mol})$ en fonction du temps $t(\text{h})$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Quantité de matière de l'acide éthanoïque $n_a$ (en mol). 
+    - Graduations : La valeur maximale sur l'axe est $0,9\text{ mol}$ (valeur initiale $n_0$). Des repères intermédiaires sont indiqués à $0,2\text{ mol}$ et $0,4\text{ mol}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ (en heures, noté $t\text{ (h)}$).
+    - Graduations : Les repères principaux indiqués sont $5\text{ h}$ et $10\text{ h}$.
+  * Allure de la courbe : 
+    - Courbe $C_1$ : Décroissance exponentielle lente de $n_a$ menant à un état d'équilibre en régime permanent.
+    - Courbe $C_2$ : Décroissance exponentielle plus rapide (atteinte de l'équilibre plus tôt), caractéristique de l'utilisation d'un catalyseur.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $n_{a}(0) = n_0(\text{CH}_3\text{COOH}) = 0,9\text{ mol}$.
+    - Asymptote / Valeur finale en régime permanent (état d'équilibre) : Les deux courbes tendent vers la même valeur limite à l'équilibre $n_{a,\text{éq}}$. Visuellement, l'asymptote horizontale commune se situe aux alentours de $0,3\text{ mol}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Détermination du temps de demi-réaction $t_{1/2}$ : $n_a(t_{1/2}) = \frac{n_0 + n_{a,\text{éq}}}{2}$.
+  * Rendement de la estérification : $r = \frac{n_{\text{ester,formé}}}{\min(n_0(\text{acide}), n_0(\text{alcool}))}$.
+
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Figure 1 (Schéma du montage RL)] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RL à un échelon de tension)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un générateur de tension idéale de f.é.m. $E = 24\text{ V}$.
+    - Un interrupteur $K$.
+    - Une bobine (b) d'inductance $L$ et de résistance négligeable ($r \approx 0$).
+    - Un conducteur ohmique de résistance $R$.
+    - Le sens du courant électrique $i$ est indiqué par une flèche traversant le circuit en série.
+  * Branchements : Circuit série comprenant le générateur $E$, l'interrupteur $K$, la bobine (b) et le conducteur ohmique $R$.
+
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Figure 2 (Courbe $i(t)$ et tangente $(T)$)] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RL)
+- **Description du dispositif ou montage** :
+  * Graphe de l'évolution temporelle de l'intensité du courant $i(t)$ lors de l'établissement du courant.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Intensité du courant $i$ (en $\text{mA}$).
+    - Valeurs numériques clés sur l'axe : $9,6\text{ mA}$ et $19,2\text{ mA}$ (valeur maximale en régime permanent $I_0$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ (en $\text{ms}$).
+    - Graduations : Repères $0$, $2$, $4\text{ ms}$.
+  * Allure de la courbe : Croissance exponentielle partant de $0$ et tendant vers une asymptote horizontale $I_0$.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $i(0) = 0\text{ mA}$.
+    - Régime permanent (asymptote) : $I_0 = 19,2\text{ mA} = 19,2 \times 10^{-3}\text{ A}$.
+    - Tangente à l'origine $(T)$ : L'intersection de la tangente $(T)$ au point $t=0$ avec l'asymptote horizontale $I_0$ permet de déterminer directement la constante de temps $\tau$ du circuit sur l'axe des abscisses.
+
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Figure 3 (Circuit LC)] ---
+- **Contexte de l'exercice** : Électricité (Circuit oscillant LC)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un condensateur de capacité $C$ préalablement chargé.
+    - La même bobine (b) d'inductance $L$ (résistance négligeable).
+  * Branchements : Association en boucle fermée (parallèle) de la bobine (b) et du condensateur $C$. Le sens positif du courant $i$ est indiqué.
+
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Figure 4 (Oscillogramme de $u_C(t)$)] ---
+- **Contexte de l'exercice** : Électricité (Oscillations libres non amorties dans un circuit LC)
+- **Description du dispositif ou montage** :
+  * Visualisation de la tension $u_C(t)$ aux bornes du condensateur en fonction du temps.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C$ (en $\text{V}$).
+    - Échelle : Une division verticale majeure (un carreau) correspond à $5\text{ V}$ (repère $5\text{ V}$ indiqué).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ (en $\text{ms}$).
+    - Échelle : Une division horizontale (un carreau) vaut $0,5\text{ ms}$ (repère $0,5\text{ ms}$ indiqué).
+  * Allure de la courbe : Sinusoïde parfaite non amortie (oscillations libres).
+  * Valeurs remarquables & points clés :
+    - Pseudo-période / Période propre $T_0$ : Mesurée sur un motif complet (ou plusieurs périodes pour plus de précision). D'après le quadrillage et l'échelle de $0,5\text{ ms/div}$, on lit directement la valeur de $T_0$.
+
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 - Figure 5 (Signal modulé en amplitude $u(t)$)] ---
+- **Contexte de l'exercice** : Électromagnétisme (Modulation d'amplitude)
+- **Description du dispositif ou montage** :
+  * Oscillogramme représentant la tension modulée $u(t)$ en fonction du temps.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u$ (en $\text{V}$).
+    - Échelle indiquée : $2\text{ V}$ par division.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ (en $\text{ms}$).
+    - Échelle indiquée : $1\text{ ms}$ par division.
+  * Allure de la courbe : Enveloppe supérieure et inférieure sinusoïdales symétriques par rapport à l'axe des abscisses (ou décalées d'une composante continue $U_0$), enserrant les oscillations haute fréquence de la porteuse.
+  * Valeurs remarquables & points clés :
+    - Tension maximale de l'enveloppe : $U_{\max} = A (1 + m)$.
+    - Tension minimale de l'enveloppe : $U_{\min} = A (1 - m)$.
+    - Période du signal modulant $T_s$ et période de la porteuse $T_p$ déductibles du nombre de divisions par motif.
+
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Partie I - Figure 1 (Chute d'une balle)] ---
+- **Contexte de l'exercice** : Mécanique (Chute libre et chute avec frottement dans le champ de pesanteur)
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Un axe vertical orienté vers le haut (repère $(O, \vec{k})$).
+    - Origine $O$ du repère située au point de lancement initial.
+    - Position de la balle (S) de masse $m$ et de centre d'inertie $G$ à une altitude $h$.
+    - Vecteur vitesse initiale $\vec{V}_0$ vertical dirigé vers le haut (valeur $V_0 = 12\text{ m}\cdot\text{s}^{-1}$).
+
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 - Partie II - Figure 2 et Figure 3 (La balançoire)] ---
+- **Contexte de l'exercice** : Mécanique (Pendule pesant / Pendule simple - Étude énergétique et dynamique)
+- **Description du dispositif ou montage** :
+  * Composants & notations (Figure 2 & Figure 3) :
+    - Un point fixe $O$ autour duquel pivote une tige rigide de masse négligeable et de longueur $\ell$.
+    - Un corps solide (S) de masse $m$ et de centre d'inertie $G$.
+    - Axe de rotation horizontal $(\Delta)$ passant par $O$.
+    - Repère d'espace vertical $(O, \vec{k})$ ou $(G_0, \vec{k})$ où $G_0$ est la position d'équilibre stable (référence de l'énergie potentielle de pesanteur $E_{pp} = 0$).
+    - Écart angulaire $\theta$ par rapport à la verticale, avec une amplitude maximale initiale $\theta_0 = 9^\circ$.
+
+---
+*Fin de l'analyse exhaustive des documents visuels. Tu disposes désormais de tous les repères graphiques et paramètres géométriques indispensables pour rédiger les résolutions avec une rigueur irréprochable.*

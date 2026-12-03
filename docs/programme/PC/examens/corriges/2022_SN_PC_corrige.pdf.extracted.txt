@@ -312,3 +312,29 @@ motion.
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie (2BAC BIOF), voici l'analyse technique minutieuse et exhaustive des supports visuels, schémas et graphes implicites associés à ce document d'examen national (Session Normale 2022, Physique-Chimie, Option Sciences Physiques - Option Internationale Anglais).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Données globales et graphiques implicites des exercices] ---
+- **Contexte de l'exercice** : Électrochimie (Exercice 1), Suivi d'ondes / Nucléaire (Exercice 2), Électricité (RC, RLC - Exercice 3), Mécanique (Chute verticale, Satellites - Exercice 4).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Electrolyseur à plaque d'acier pour le chrome (Ex 1), Dipôle RC et circuit RLC série (Ex 3), Solide en chute verticale dans un fluide (Ex 4).
+  * Branchements & oscilloscope : Visualisation de la tension $u_C(t)$ aux bornes du condensateur (Ex 3).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tensions $u_C(t)$ en volts (V), Vitesse $v(t)$ en $\text{m}\cdot\text{s}^{-1}$ (Ex 4).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$), secondes ($\text{s}$) ou jours.
+  * Allure de la courbe : 
+    - Courbe de décharge/charge d'un condensateur (Ex 3).
+    - Oscillations électriques libres non amorties ou amorties (Ex 4).
+    - Évolution de la vitesse en fonction du temps lors d'une chute verticale (Ex 4 : Régime initial avec Zone 1 et régime permanent avec Zone 2, vitesse limite $v_lim = 0,88\,\text{m}\cdot\text{s}^{-1}$).
+  * Valeurs remarquables & points clés :
+    - Constante de temps $\tau = 0,1\,\text{s}$ (Ex 4).
+    - Vitesse limite $v_\ell = 0,88\,\text{m}\cdot\text{s}^{-1}$ (Ex 4).
+    - Pseudo-période / période propre $T_0 = 2\pi\sqrt{LC}$ (Ex 3).
+    - Période radioactive $t_{1/2} = 8\,\text{jours}$ (Ex 2).
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation d'intensité et de charge : $i = \frac{dq}{dt}$, $q = C \cdot u_C$.
+  * Équation différentielle de la charge du condensateur ou de la tension $u_C(t)$.
+  * Expression de la vitesse limite et de la accélération initiale dans la chute verticale : $\tau = \frac{m}{k}$.
+  * Loi de décroissance radioactive : $N(t) = N_0 \cdot e^{-\lambda t}$ avec $\lambda = \frac{\ln(2)}{t_{1/2}}$.

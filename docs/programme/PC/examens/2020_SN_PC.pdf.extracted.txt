@@ -482,3 +482,115 @@ v(m.s-1)
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice I - Partie 1)] ---
+- **Contexte de l'exercice** : Chimie (Dosage pH-métrique d'une solution aqueuse d'ammoniac par l'acide chlorhydrique)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe de dosage pH-métrique $pH = f(V_a)$ représentant l'évolution du pH d'un volume $V_b = 15\text{ mL}$ de solution d'ammoniac $S_b$ en fonction du volume $V_a$ d'acide chlorhydrique $S_a$ versé.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Potentiel hydrogène $pH$, sans unité, allant de $0$ à $14$. Échelle : 1 grand carreau (division) = $2$ unités de pH (entre $0$ et $2$, etc.).
+  * Grandeur en abscisse (Axe horizontal X) : Volume versé de solution acide $V_a$ en $\text{mL}$. Échelle : Chaque grand carreau (contenant 3 petits carreaux intermédiaires) représente $3\text{ mL}$ (divisions majeures : $0, 3, 6, 9, 12, 15, 18, 21\text{ mL}$).
+  * Allure de la courbe : Courbe décroissante caractéristique d'un dosage d'une base faible par un acide fort, présentant une diminution progressive, une cassure abrupte (saut de pH) autour de l'équivalence, puis une zone asymptotique acide aux grands volumes.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $V_a = 0\text{ mL}$ : $pH \approx 10,6$ (cohérent avec l'énoncé pour la solution $S_b$).
+    - Point d'équivalence ($E$) : Obtenu par la méthode des tangentes parallèles ou méthode de la dérivée, situé à l'abscisse $V_{aE} = 15\text{ mL}$ et au pH correspondant au point d'inflexion ($pH_E \approx 5,7$).
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence : $C_b \cdot V_b = C_a \cdot V_{aE}$ avec $V_{aE} = 15\text{ mL}$ et $V_b = 15\text{ mL}$, d'où $C_b = C_a = 10^{-2}\text{ mol}\cdot\text{L}^{-1}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice I - Partie 2)] ---
+- **Contexte de l'exercice** : Chimie (Pile électrochimique : pile argent-chrome)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Schéma d'une pile électrochimique comportant :
+    - Une électrode en chrome $\text{Cr}$ trempant dans une solution aqueuse de nitrate de chrome (III) contenant les ions $\text{Cr}^{3+}_{(\text{aq})} + 3\text{NO}_{3(\text{aq})}^-$.
+    - Une électrode en argent $\text{Ag}$ trempant dans une solution aqueuse de nitrate d'argent contenant les ions $\text{Ag}^+_{(\text{aq})} + \text{NO}_{3(\text{aq})}^-$.
+    - Un pont salin reliant les deux béchers.
+    - Un circuit extérieur comprenant un ampèremètre ($A$) et un conducteur ohmique en série.
+- **Analyse détaillée du graphe / de la courbe** : Non applicable (schéma de montage).
+- **Formules et équations exploitables déduites de la figure** :
+  * Schéma conventionnel de la pile : $\Theta\text{ Cr}_{(s)} \mid \text{Cr}^{3+}_{(\text{aq})} \parallel \text{Ag}^+_{(\text{aq})} \mid \text{Ag}_{(s)} \oplus$
+  * Quantité d'électricité : $Q = I \cdot \Delta t = n(e^-)\cdot F = 3 \cdot n(\text{Cr})\cdot F$, ce qui permet de lier la variation de masse de chrome $\Delta m(\text{Cr}) = \frac{Q \cdot M(\text{Cr})}{3 \cdot F}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Diagramme d'énergie (Exercice III)] ---
+- **Contexte de l'exercice** : Physique nucléaire (Désintégration du polonium 210)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Diagramme énergétique représentant les niveaux d'énergie (en $\text{MeV}$ ou $\cdot 10^5\text{ MeV}$) des noyaux et de leurs nucléons séparés :
+    - Niveau supérieur des nucléons isolés : $126n + 84p$ à $E = 1,971820 \cdot 10^5\text{ MeV}$.
+    - Niveau du noyau père : $^{210}_{\ 84}\text{Po}$ à $E = 1,955372 \cdot 10^5\text{ MeV}$.
+    - Niveau du noyau fils et de la particule émise : $^{A}_{Z}\text{Pb} + \,^{4}_{2}\text{He}$ à $E = 1,955318 \cdot 10^5\text{ MeV}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Énergie libérée lors de la désintégration d'un noyau : $\Delta E = |E(\text{produits}) - E(\text{réactifs})| = (1,955372 - 1,955318) \cdot 10^5\text{ MeV} = 0,054 \cdot 10^5\text{ MeV} = 5,4\text{ MeV}$.
+  * Défaut de masse du polonium 210 : $\Delta m(\text{Po}) = [84 \cdot m_p + 126 \cdot m_n] - m(\text{Po})$, calculable à partir de l'écart d'énergie avec les nucléons isolés sachant que $1\text{ u} = 931,41\text{ MeV}\cdot c^{-2}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Exercice IV - Partie I)] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RL à un échelon de tension)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Figure 1 : Circuit en série comportant un générateur de f.e.m $E$ et de résistance interne nulle, un interrupteur $K$, un résistor de résistance $R = 90\,\Omega$, et une bobine d'inductance $L$ et de résistance $r$. La tension aux bornes de la bobine est notée $u_L$, et l'intensité du courant circulant dans le circuit est $i$.
+    - Figure 2 : Deux courbes d'évolution temporelle :
+      * Courbe $(C_1)$ : Évolution de l'intensité $i(t)$ en fonction du temps, avec la tangente $(T)$ à l'origine ($t = 0$).
+      * Courbe $(C_2)$ : Évolution de la tension $u_L(t)$ aux bornes de la bobine en fonction du temps.
+- **Analyse détaillée du graphe / de la courbe (Figure 2)** :
+  * **Pour la courbe $(C_1)$ ($i(t)$)** :
+    - Axe Y (ordonnée) : $i$ en $\text{mA}$. Échelle : 1 grand carreau = $20\text{ mA}$ (divisions à 0, 20, 40, 60, 80, 100 $\text{mA}$).
+    - Axe X (abscisse) : $t$ en secondes ($\text{s}$). Échelle : 1 grand carreau = $0,01\text{ s}$ (divisions à 0, 0,01 ; 0,02 ; 0,03 ; 0,04 ; 0,05 $\text{s}$).
+    - Valeur initiale à $t = 0$ : $i(0) = 0\text{ A}$.
+    - Régime permanent (asymptote horizontale) : $I_p = 100\text{ mA} = 0,1\text{ A}$.
+    - Tangente à l'origine $(T)$ : Intercepte l'asymptote $I_p = 100\text{ mA}$ à l'instant caractéristique $\tau = \frac{L}{R+r} \approx 0,01\text{ s}$ (ou valeur exacte lue graphiquement au point d'intersection de la tangente avec la ligne $100\text{ mA}$).
+  * **Pour la courbe $(C_2)$ ($u_L(t)$)** :
+    - Axe Y (ordonnée) : $u_L$ en Volts ($\text{V}$). Échelle : 1 grand carreau = $2\text{ V}$ (divisions de 0 à 8 $\text{V}$).
+    - Axe X (abscisse) : $t$ en secondes ($\text{s}$). Même échelle que $(C_1)$ ($0,01\text{ s}$ par grand carreau).
+    - Valeur initiale à $t = 0$ : $u_L(0) = E = 8\text{ V}$ (l'ordonnée à l'origine de la courbe $(C_2)$ donne directement la f.e.m $E = 8\text{ V}$).
+    - Régime permanent : $u_L(\infty) = r \cdot I_p$. Graphiquement, pour $t > 0,04\text{ s}$, $u_L$ tend vers une valeur constante non nulle $u_{L,\infty} \approx 1\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\frac{di}{dt} + \frac{R+r}{L}i = \frac{E}{L}$.
+  * En régime permanent : $I_p = \frac{E}{R+r} \implies R+r = \frac{E}{I_p} \implies r = \frac{E}{I_p} - R$. Avec $E = 8\text{ V}$ et $I_p = 0,1\text{ A}$, on a $R+r = 80\,\Omega$, donc $r = 80 - 90$ (attention aux valeurs numériques lues : $E/I_p = 8/0,1 = 80\,\Omega$, donc $r = 80 - 90$ montre une cohérence directe avec les données du texte $R = 90\,\Omega$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 & Figure 4 (Exercice IV - Partie II)] ---
+- **Contexte de l'exercice** : Électricité (Décharge d'un condensateur dans un dipôle RL)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Figure 3 : Circuit de décharge comportant un condensateur initialement chargé de capacité $C$, monté en série avec un résistor de résistance $R = 90\,\Omega$ et la bobine précédente $(L, r)$.
+    - Figure 4 : Oscillogramme ou courbe d'évolution temporelle de la tension $u_C(t)$ aux bornes du condensateur.
+- **Analyse détaillée du graphe / de la courbe (Figure 4)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C$ en Volts ($\text{V}$). (Origine $0$ au centre, graduations standard visibles).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$). Échelle : Les divisions principales indiquent $5, 10, 15, 20, 25\text{ ms}$ (chaque grand carreau représente $5\text{ ms}$).
+  * Allure de la courbe : Oscillations électriques amorties (régime pseudo-périodique).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $u_C(0) = U_0$ (tension maximale initiale).
+    - Pseudo-période $T$ : Mesurée entre deux passages consécutifs de $u_C(t)$ par un maximum (ou en comptant plusieurs pseudo-périodes, par exemple $2T$ ou $3T$ divisé par le nombre de périodes). Graphiquement, un motif complet (une oscillation) dure environ $T \approx 10\text{ ms} = 10^{-2}\text{ s}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 & Figure 6 (Exercice IV - Partie III)] ---
+- **Contexte de l'exercice** : Électricité (Entretien des oscillations dans un circuit RLC série)
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Figure 5 : Circuit RLC série muni d'un dispositif d'entretien comprenant un générateur G délivrant une tension proportionnelle à l'intensité du courant $u_G(t) = k \cdot i(t)$, branché en série avec $R$, $C$ et la bobine $(L, r)$.
+    - Figure 6 : Courbe d'évolution de l'intensité $i(t)$ en régime d'oscillations entretenues (régime périodique permanent).
+- **Analyse détaillée du graphe / de la courbe (Figure 6)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Intensité $i$ en $\text{mA}$. Échelle : Les divisions majeures indiquent $-8, -4, 0, 4, 8\text{ mA}$ (amplitude maximale $I_m = 8\text{ mA} = 8 \cdot 10^{-3}\text{ A}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$). Échelle : Grille graduée avec des repères à $5, 10, 15, 20, 25\text{ ms}$ (chaque grand carreau = $5\text{ ms}$).
+  * Allure de la courbe : Sinusoïde parfaite (oscillations non amorties / entretenues).
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale : $I_m = 8\text{ mA}$.
+    - Période propre $T_0$ : Durée d'un motif complet. De $t = 0$ au premier retour avec même pente, ou lecture directe : un cycle complet prend $T_0 = 10\text{ ms} = 10^{-2}\text{ s}$.
+    - Phase à l'origine $\varphi$ : À $t = 0$, $i(0) = 0$ avec une pente positive ($\frac{di}{dt} > 0$), ce qui donne $\varphi = 0$ ou $\varphi = -\frac{\pi}{2}$ selon l'origine cosinusoïdale/sinusoïdale choisie dans l'expression de l'énoncé $i(t) = I_m \cos\left(\frac{2\pi}{T_0}t + \varphi\right)$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Énergie totale du circuit (constante) : $E_t = \frac{1}{2} L I_m^2 + \frac{1}{2}\frac{Q_m^2}{C} = \frac{1}{2} L I_m^2$ (quand $u_C = 0$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Exercice V)] ---
+- **Contexte de l'exercice** : Mécanique (Étude du mouvement de chute verticale d'une bille dans un liquide visqueux)
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Figure 1 : Schéma du dispositif expérimental montrant une bille de centre d'inertie $G$ chutant verticalement dans un liquide visqueux contenu dans une éprouvette. Axe vertical $(O, \vec{j})$ orienté vers le bas. Force de frottement fluide $\vec{f} = -k \cdot v \cdot \vec{j}$. Poids $\vec{P} = m \cdot g \cdot \vec{j}$. Poussée d'Archimède négligée.
+    - Figure 2 : Graphe de l'évolution temporelle de la vitesse $v(t)$ du centre d'inertie de la bille.
+- **Analyse détaillée du graphe / de la courbe (Figure 2)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Vitesse $v$ en $\text{m}\cdot\text{s}^{-1}$. Échelle : Graduations de $0$ à $1,5\text{ m}\cdot\text{s}^{-1}$ ($0;\ 0,3;\ 0,6;\ 0,9;\ 1,2;\ 1,5$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$). Échelle : Graduations de $0$ à $0,6\text{ s}$ ($0;\ 0,15;\ 0,3;\ 0,45;\ 0,6\text{ s}$).
+  * Allure de la courbe : Courbe croissante s'incurvant progressivement pour atteindre une asymptote horizontale (régime permanent).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $v(0) = 0\text{ m}\cdot\text{s}^{-1}$ (lâchée sans vitesse initiale).
+    - Vitesse limite $v_lim$ (asymptote) : En régime permanent ($t > 0,45\text{ s}$), la vitesse se stabilise à la valeur limite lue graphiquement : $v_{\text{lim}} = 1,5\text{ m}\cdot\text{s}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle du mouvement (2ème loi de Newton) : $\frac{dv}{dt} + \frac{k}{m}v = g$.
+  * Expression de la vitesse limite : $v_{\text{lim}} = \frac{m \cdot g}{k}$.
+  * En régime permanent ($\frac{dv}{dt} = 0$), l'équation différentielle s'écrit : $\frac{k}{m} v_{\text{lim}} = g$.

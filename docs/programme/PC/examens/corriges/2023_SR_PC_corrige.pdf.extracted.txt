@@ -277,3 +277,67 @@ potentielle élastique.
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie du baccalauréat marocain (2BAC BIOF), j'ai procédé à l'analyse rigoureuse des documents officiels fournis (Éléments de réponse de l'examen national de Physique-Chimie, Session Rattrapage 2023, Branche Sciences Expérimentales, Option Sciences Physiques - BIOF).
+
+Bien que le document fourni corresponde au **barème officiel de correction (éléments de réponse)** et ne contienne pas l'intégralité des graphiques ou schémas originaux de l'énoncé du sujet (ceux-ci étant des corrigés textuels et numériques), voici l'analyse exhaustive des données visuelles, schématiques et graphiques structurées implicitement ou explicitement par les réponses fournies :
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Données Globales - Exercice 1 (Chimie)] ---
+- **Contexte de l'exercice** : Chimie (Électrolyse et Réaction acido-basique)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Électrolyse d'une solution de bromure de zinc ($\text{Zn}^{2+}_{(aq)} + 2\,\text{Br}^-_{(aq)}$) ; Dosage acido-basique d'une solution aqueuse de triméthylamine $(\text{CH}_3)_3\text{N}_{(aq)}$ par une solution d'acide chlorhydrique $(\text{H}_3\text{O}^+_{(aq)} + \text{Cl}^-_{(aq)})$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : pH de la solution ou potentiel / volume de réactif versé.
+  * Grandeur en abscisse (Axe horizontal X) : Volume de solution titrante versé $V_A$ (en $\text{mL}$).
+  * Allure de la courbe : Courbe de dosage pH-métrique présentant un saut de pH caractéristique d'un dosage de base faible par un acide fort.
+  * Valeurs remarquables & points clés :
+    - Point d'équivalence $E$ : Déduit par la méthode des tangentes ou par exploitation directe de la courbe, permettant de trouver la concentration molaire $C_B = 4\cdot 10^{-2}\,\text{mol}\cdot\text{L}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence : $n_A(\text{versé}) = n_B(\text{initial}) \implies C_A \cdot V_{AE} = C_B \cdot V_B$
+  * Relation d'acidité : $\frac{[(\text{CH}_3)_3\text{NH}^+]}{[(\text{CH}_3)_3\text{N}]} = 1$ à la demi-équivalence, d'où $\text{pH} = \text{p}K_A$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Données Globales - Exercice 2 (Ondes - Diffraction et Milieux Dispersifs)] ---
+- **Contexte de l'exercice** : Ondes lumineuses (Phénomène de diffraction et réfraction)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Laser (longueur d'onde $\lambda$), fente indéchirable de largeur $a$, écran situé à une distance $D$ de la fente, tache centrale de largeur $L$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Figure de diffraction : Alternance de taches lumineuses et sombres. La tache centrale est la plus large, de largeur $L = \frac{2\lambda D}{a}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Écart angulaire : $\theta = \frac{\lambda}{a} = \frac{L}{2D}$
+  * Indice de réfraction : $n = \frac{c}{v}$
+  * Relation entre longueur d'onde et vitesse : $\lambda = \frac{c}{\nu}$ (avec $\nu$ invariant lors du changement de milieu).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Données Globales - Exercice 3 (Électricité - RC, RLC et Modulation d'amplitude)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC, Circuit RLC amorti/entretenu, Circuit bouchon LC)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Condensateur de capacité $C$, résistor $R$, bobine d'inductance $L$ et de résistance $r$, générateur d'entretien des oscillations (délivrant $u_G(t) = k \cdot i(t)$), circuit bouchon (circuit parallèle LC).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Oscillogrammes : 
+    - Courbe de charge $u_C(t)$ d'un condensateur (exponentielle croissante).
+    - Oscillations électriques amorties (pseudopériodiques) puis entretenues.
+  * Valeurs remarquables & points clés :
+    - Constante de temps $\tau = R \cdot C$.
+    - Énergie électrique emmagasinée : $E_e = \frac{1}{2} C u_C^2 = 0{,}72\,\text{mJ}$.
+    - Variation d'énergie totale : $|\Delta E| = 0{,}64\,\text{mJ}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle du dipôle RC : $\tau \frac{du_C}{dt} + u_C = E$
+  * Période propre : $T_0 = 2\pi \sqrt{L \cdot C}$
+  * Condition d'entretien des oscillations : $R + r = k$ (avec $k = 35\,\Omega$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Données Globales - Exercice 4 (Mécanique - Chute de projectile et Oscillateur élastique)] ---
+- **Contexte de l'exercice** : Mécanique (Cinématique du point, Lois de Newton, Système solide-ressort)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Balle lancée avec une vitesse initiale $\vec{V}_0$ faisant un angle $\alpha$ avec l'horizontale ; Système solide-ressort (masse $m$, constante de raideur $k$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Graphes du mouvement de l'oscillateur : Élongation $X(t)$, vitesse $v_x(t)$, accélération $a_x(t)$.
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale : $X_m = 2\,\text{cm}$.
+    - Période propre : $T_0 = 0{,}4\,\text{s}$.
+    - Phase à l'origine : $\varphi = \frac{\pi}{3}\,\text{rad}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équations horaires du projectile : 
+    - $x(t) = (V_0 \cos\alpha)\cdot t$
+    - $y(t) = -\frac{1}{2}gt^2 + (V_0 \sin\alpha)\cdot t + h$
+  * Équation différentielle du système solide-ressort (horizontal ou vertical) : $\ddot{X} + \frac{k}{m}X = 0$
+  * Variation d'énergie potentielle élastique : $\Delta E_{pe} = 7{,}5\,\text{mJ}$.

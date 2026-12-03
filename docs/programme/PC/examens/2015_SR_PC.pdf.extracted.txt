@@ -311,3 +311,223 @@ par l’abscisse angulaire θ1.
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Courbes de dosage pH = f(v_b) et dpH/dv_b = f(v_b) (Exercice 1 - Première partie)] ---
+- **Contexte de l'exercice** : Chimie — Dosage acido-basique de l'acide éthanoïque ($\text{CH}_3\text{COOH}$) par une solution d'hydroxyde de sodium ($\text{Na}^+ + \text{HO}^-$).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe pH-métrique $\text{pH} = f(v_b)$ et courbe dérivée $\frac{\mathrm{dpH}}{\mathrm{d}v_b} = f(v_b)$ tracées sur un même repère quadrillé.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $\text{pH}$ (sans unité) et $\frac{\mathrm{dpH}}{\mathrm{d}v_b}$ (en $\text{mL}^{-1}$) ; graduation indiquée à $2$ (2 grands carreaux au-dessus de l'axe des abscisses), soit une échelle de $1$ unité par grande division (5 petits carreaux par grande division, soit $0{,}2$ unité par petit carreau).
+  * Grandeur en abscisse (axe X) : $v_b$ en $\text{mL}$ ; gradué $0, 1\text{ mL}$, soit une échelle de $1\text{ mL}$ par grande division (5 petits carreaux par grande division, soit $0{,}2\text{ mL}$ par petit carreau), s'étendant de $0$ à $16\text{ mL}$.
+  * Allure :
+    - $\text{pH} = f(v_b)$ : courbe sigmoïde croissante (courbe en S) présentant un saut de $\text{pH}$ net autour de l'équivalence.
+    - $\frac{\mathrm{dpH}}{\mathrm{d}v_b} = f(v_b)$ : courbe quasiment nulle partout sauf un pic fin et symétrique au volume équivalent.
+  * Valeurs remarquables :
+    - Valeur initiale ($v_b = 0\text{ mL}$) : $\text{pH}_0 \approx 3{,}3$ ; $\frac{\mathrm{dpH}}{\mathrm{d}v_b} \approx 0{,}6$.
+    - Asymptote / régime permanent : En fin de courbe ($v_b = 15\text{ mL}$ à $16\text{ mL}$), $\text{pH} \approx 11{,}5$.
+    - Tangente à l'origine : Non tracée.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Le pic de $\frac{\mathrm{dpH}}{\mathrm{d}v_b}$ culmine à environ $10{,}6$ pour un volume équivalent $v_{bE} = 10\text{ mL}$ (10 grands carreaux). À $v_{bE} = 10\text{ mL}$, $\text{pH}_E \approx 8{,}3$. À la demi-équivalence ($v_b = 5\text{ mL}$), $\text{pH} = \text{p}K_A = 4{,}8$.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence : $C_a \cdot v_a = C_b \cdot v_{bE}$ avec $v_{bE} = 10\text{ mL}$.
+  * À la demi-équivalence ($v_b = 5\text{ mL}$) : $\text{pH} = \text{p}K_A = 4{,}8$ (soit $[\text{CH}_3\text{COOH}] = [\text{CH}_3\text{COO}^-]$).
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure : Photo N°8 et Photo N°12 (Exercice 2 - Ondes)] ---
+- **Contexte de l'exercice** : Ondes — Propagation d'un ébranlement mécanique transversal le long d'une corde horizontale.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Deux photographies superposées (Photo N°8 en haut, Photo N°12 en bas) issues d'une caméra filmant à $25\text{ images/s}$, montrant la corde déformée sur un fond quadrillé et une règle blanche $(R)$ de longueur $1\text{ m}$ servant d'échelle.
+  * Branchements & appareils : Règle blanche $(R)$ horizontale placée sous la corde, s'étendant de la 7e à la 11e grande ligne verticale du quadrillage (soit une longueur exacte de $4$ grands carreaux pour $1\text{ m}$).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Élongation verticale de la corde (non graduée).
+  * Grandeur en abscisse (axe X) : Position horizontale le long de la corde ; échelle donnée par la règle $(R)$ : $4$ grands carreaux $= 1{,}00\text{ m}$, soit $0{,}25\text{ m}$ par grand carreau (5 petits carreaux par grand carreau, soit $0{,}05\text{ m}$ par petit carreau).
+  * Allure : Impulsion (bosse unique vers le haut) se propageant de gauche à droite sans déformation.
+  * Valeurs remarquables :
+    - Photo N°8 : le sommet de l'ébranlement se situe sur la 5e grande ligne verticale (le front avant est sur la 6e grande ligne, le front arrière sur la 4e).
+    - Photo N°12 : le sommet de l'ébranlement se situe sur la 9e grande ligne verticale (le front avant est sur la 10e grande ligne, le front arrière sur la 8e).
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Le déplacement entre la Photo N°8 et la Photo N°12 est de $9 - 5 = 4$ grands carreaux, soit exactement la longueur de la règle $(R)$ : $d = 1{,}00\text{ m}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\Delta t = \frac{12 - 8}{25} = 0{,}16\text{ s}$
+  * $d = 1{,}00\text{ m}$
+  * $v = \frac{d}{\Delta t} = \frac{1{,}00}{0{,}16} = 6{,}25\text{ m}\cdot\text{s}^{-1}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 3 - 1. Dipôle RL)] ---
+- **Contexte de l'exercice** : Électricité — Réponse d'un dipôle $RL$ à un échelon de tension ascendant.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de tension de f.é.m. $E$ entre les bornes $P$ (en haut) et $N$ (en bas), avec la flèche $E$ orientée vers le haut.
+    - Interrupteur $K$ placé sur la branche supérieure.
+    - Bobine d'inductance $L$ et de résistance interne $r$ sur la branche verticale de droite.
+    - Résistor de résistance $R$ en série sous la bobine sur la branche verticale de droite.
+  * Branchements & appareils :
+    - Circuit série à une seule maille : $P \to K \to (L, r) \to R \to N$.
+    - Sens positif du courant $i$ fléché vers le haut à la sortie du pôle positif $P$ du générateur (courant circulant dans le sens horaire).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi d'additivité des tensions : $u_b + u_R = U_{PN} = E$, soit $L\frac{\mathrm{d}i}{\mathrm{d}t} + (R + r)i = E$.
+  * En convention récepteur, $u_R$ est fléchée vers le haut (opposée au sens de $i$ qui descend dans la branche de droite).
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 3 - 1.)] ---
+- **Contexte de l'exercice** : Électricité — Réponse d'un dipôle $RL$ à un échelon de tension ascendant.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbes d'évolution temporelle de la tension $U_{PN}(t)$ aux bornes du générateur et de la tension $u_R(t)$ aux bornes du résistor, avec la tangente à l'origine de $u_R(t)$ tracée.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $U_{PN}, u_R$ en $\text{V}$ ; gradué $1, 5$, échelle de $1\text{ V}$ par grande division (5 petits carreaux par grande division, soit $0{,}2\text{ V}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 2, 10$, échelle de $2\text{ ms}$ par grande division (5 petits carreaux par grande division, soit $0{,}4\text{ ms}$ par petit carreau).
+  * Allure :
+    - $U_{PN}(t)$ : droite horizontale constante.
+    - $u_R(t)$ : exponentielle croissante tendant asymptotiquement vers une valeur constante.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $U_{PN}(0) = 10\text{ V}$ ; $u_R(0) = 0\text{ V}$.
+    - Asymptote / régime permanent : $U_{PN} = E = 10\text{ V}$ (10 grands carreaux) ; $u_{R,\infty} = 9\text{ V}$ (9 grands carreaux).
+    - Tangente à l'origine : La tangente à la courbe $u_R(t)$ en $t = 0$ passe par $(0 ; 0)$ et coupe l'asymptote horizontale $u_R = 9\text{ V}$ à l'abscisse $t = \tau = 2\text{ ms}$ (1 grand carreau horizontal).
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : À $t = \tau = 2\text{ ms}$, $u_R(\tau) \approx 5{,}7\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $E = 10\text{ V}$
+  * $u_{R,\infty} = R \cdot I_p = \frac{R \cdot E}{R + r} = 9\text{ V}$
+  * $\tau = \frac{L}{R + r} = 2\text{ ms} = 2 \cdot 10^{-3}\text{ s}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice 3 - 2.)] ---
+- **Contexte de l'exercice** : Électricité — Oscillations libres amorties dans un circuit $RLC$ série.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe d'évolution temporelle de la tension $u_C(t)$ aux bornes du condensateur.
+  * Branchements & appareils : Circuit série constitué du condensateur $C$ initialement chargé, du résistor $R$ et de la bobine $(L, r)$, suivi par acquisition informatique.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_C$ en $\text{V}$ ; gradué $-6, -3, 0, 3, 6, 9$, échelle de $3\text{ V}$ par division (carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 9, 18, 36$, échelle de $9\text{ ms}$ par division (carreau).
+  * Allure : Sinusoïde amortie (régime pseudopériodique) dont l'amplitude décroît exponentiellement au cours du temps.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $u_C(0) = 9\text{ V}$ (3 carreaux au-dessus de 0).
+    - Asymptote / régime permanent : $u_C \to 0$ quand $t \to +\infty$.
+    - Tangente à l'origine : Horizontale à $t = 0$.
+    - Période / pseudo-période : $T = 18\text{ ms}$ (2 carreaux horizontaux entre deux maxima consécutifs : $0\text{ ms}$, $18\text{ ms}$, $36\text{ ms}$, $54\text{ ms}$, $72\text{ ms}$).
+    - Point d'équivalence ou extremum :
+      * Maximum à $t = 0\text{ ms}$ : $u_C = 9\text{ V}$.
+      * Minimum à $t = 9\text{ ms}$ : $u_C \approx -7{,}5\text{ V}$.
+      * Maximum à $t = 18\text{ ms}$ : $u_C = 6\text{ V}$.
+      * Minimum à $t = 27\text{ ms}$ : $u_C \approx -5{,}2\text{ V}$.
+      * Maximum à $t = 36\text{ ms}$ : $u_C = 4{,}5\text{ V}$ (1,5 carreau au-dessus de 0).
+      * Maximum à $t = 54\text{ ms}$ : $u_C = 3\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $T \approx T_0 = 2\pi\sqrt{LC} = 18\text{ ms} = 18 \cdot 10^{-3}\text{ s}$
+  * À $t = 36\text{ ms}$ (extremum de $u_C$), $i = 0$ donc $\mathcal{E}_1 = \frac{1}{2} C u_C^2(36\text{ ms})$ avec $u_C(36\text{ ms}) = 4{,}5\text{ V}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Circuit de ski (Exercice 4 - Première partie)] ---
+- **Contexte de l'exercice** : Mécanique — Mouvement d'un skieur sur un plan incliné (sans frottements) puis sur un plan horizontal (avec frottements).
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Piste constituée d'une partie rectiligne $A'B'$ inclinée d'un angle $\alpha$ par rapport à l'horizontale, suivie d'une partie rectiligne horizontale $B'C'$.
+    - Skieur (centre d'inertie $G$) en mouvement de descente sur $A'B'$.
+    - Trajectoire de $G$ notée $AB$ (parallèle à $A'B'$) puis $BC$ (parallèle à $B'C'$).
+  * Branchements & appareils :
+    - Repère $(A, \vec{i}', \vec{j}')$ sur la partie inclinée : origine $A$, axe $(Ax')$ de vecteur unitaire $\vec{i}'$ dirigé vers le bas suivant la ligne de plus grande pente, axe $(Ay')$ de vecteur unitaire $\vec{j}'$ perpendiculaire au plan incliné et dirigé vers le haut.
+    - Repère $(B, \vec{i})$ sur la partie horizontale : origine $B$, axe $(Bx)$ de vecteur unitaire $\vec{i}$ horizontal dirigé vers la droite passant par $C$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma mécanique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Angle d'inclinaison $\alpha$ indiqué entre $A'B'$ et l'horizontale.
+- **Formules et équations exploitables déduites de la figure** :
+  * Sur $AB$ (projection sur $\vec{i}'$ et $\vec{j}'$) : $a_G = g\sin\alpha$ et $R = mg\cos\alpha$.
+  * Sur $BC$ (projection sur $\vec{i}$) : $m\frac{\mathrm{d}v}{\mathrm{d}t} = -f_1 - f_2$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau de la méthode d'Euler (Exercice 4 - Première partie)] ---
+- **Contexte de l'exercice** : Mécanique — Résolution numérique de l'équation différentielle du mouvement sur piste horizontale par la méthode d'Euler.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau à 4 lignes et 3 colonnes donnant les valeurs de $t(\text{s})$, $v(\text{m}\cdot\text{s}^{-1})$ et $a(\text{m}\cdot\text{s}^{-2})$ à trois instants successifs $t_i$, $t_{i+1}$ et $t_{i+2}$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau de valeurs :
+    - $t_i = 0{,}4\text{ s}$ ; $v_i = 21{,}77\text{ m}\cdot\text{s}^{-1}$ ; $a_i = -0{,}57\text{ m}\cdot\text{s}^{-2}$
+    - $t_{i+1} = 0{,}8\text{ s}$ ; $v_{i+1} = 21{,}54\text{ m}\cdot\text{s}^{-1}$ ; $a_{i+1}$ (à calculer)
+    - $t_{i+2} = 1{,}2\text{ s}$ ; $v_{i+2}$ (à calculer) ; $a_{i+2} = -0{,}55\text{ m}\cdot\text{s}^{-2}$
+  * Valeurs remarquables :
+    - Pas de calcul : $\Delta t = t_{i+1} - t_i = 0{,}4\text{ s}$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $a_{i+1} = -10^{-3} v_{i+1}^2 - 0{,}1$
+  * $v_{i+2} = v_{i+1} + a_{i+1} \cdot \Delta t$ avec $\Delta t = 0{,}4\text{ s}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 4 - Deuxième partie)] ---
+- **Contexte de l'exercice** : Mécanique — Étude énergétique d'un pendule de torsion.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Support fixe en haut auquel est accroché un fil de torsion vertical selon l'axe vertical $(\Delta)$.
+    - Barre horizontale homogène $AB$ de centre d'inertie $G$, fixée en son milieu au fil de torsion.
+    - Position d'équilibre représentée en pointillés ; position instantanée écartée d'un angle $\theta$ dans le sens positif (flèche $+$ autour de l'extrémité $B$).
+  * Branchements & appareils : L'axe $(\Delta)$ est vertical, colinéaire au fil et passe par $G$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma mécanique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Couple de rappel du fil de torsion : $\mathcal{M}_C = -C\theta$.
+  * Énergie potentielle de torsion : $E_p = \frac{1}{2}C\theta^2$.
+  * Énergie cinétique : $E_c = \frac{1}{2}J_\Delta \dot{\theta}^2$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 4 - Deuxième partie)] ---
+- **Contexte de l'exercice** : Mécanique — Diagramme d'énergie ($E_p$ et $E_c$) d'un pendule de torsion.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Deux courbes paraboliques $(a)$ et $(b)$ tracées en fonction de l'abscisse angulaire $\theta$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $E_p\ ;\ E_c$ en $\text{mJ}$ ; graduation indiquée à $1\text{ mJ}$ (à 5 carreaux au-dessus de l'axe des abscisses), soit une échelle de $0{,}2\text{ mJ}$ par division (carreau).
+  * Grandeur en abscisse (axe X) : $\theta$ en $\text{rad}$ ; gradué $-0{,}4 ; 0 ; 0{,}4$ (4 carreaux entre $0$ et $0{,}4\text{ rad}$), soit une échelle de $0{,}1\text{ rad}$ par division (carreau).
+  * Allure :
+    - Courbe $(a)$ : parabole inversée (concavité tournée vers le bas), symétrique par rapport à $\theta = 0$, représentant $E_c(\theta)$.
+    - Courbe $(b)$ : parabole tournée vers le haut, symétrique par rapport à $\theta = 0$, représentant $E_p(\theta)$.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet (courbes en fonction de $\theta$).
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Horizontale en $\theta = 0$ pour les deux courbes.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum :
+      * Maximum de la courbe $(a)$ en $\theta = 0\text{ rad}$ : $E_{c,\max} = E_m = 2{,}4\text{ mJ}$ (12 carreaux au-dessus de 0).
+      * Minimum de la courbe $(a)$ en $\theta = \pm 0{,}4\text{ rad}$ : $E_c = 0\text{ mJ}$.
+      * Minimum de la courbe $(b)$ en $\theta = 0\text{ rad}$ : $E_p = 0\text{ mJ}$.
+      * Maximum de la courbe $(b)$ en $\theta = \pm 0{,}4\text{ rad}$ : $E_{p,\max} = E_m = 2{,}4\text{ mJ}$ (12 carreaux au-dessus de 0).
+      * Intersection des deux courbes : $E_p = E_c = 1{,}2\text{ mJ}$ (6 carreaux) pour $\theta \approx \pm 0{,}28\text{ rad}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_m = \frac{1}{2}C\theta_m^2 = 2{,}4\text{ mJ} = 2{,}4 \cdot 10^{-3}\text{ J}$ avec $\theta_m = 0{,}4\text{ rad}$
+  * $C = \frac{2 E_m}{\theta_m^2}$
+  * $E_c(\theta_1) = E_m - \frac{1}{2}C\theta_1^2 = \frac{1}{2}J_\Delta \dot{\theta}_1^2$
+--------------------------------------------------------------------------------

@@ -281,3 +281,132 @@ Figure 2
 
 -- 6 of 6 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure - Exercice 1, Partie I] ---
+- **Contexte de l'exercice** : Chimie (Électrolyse d'une solution aqueuse de bromure de zinc)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un tube en U contenant une solution aqueuse de bromure de zinc ($\text{Zn}^{2+}_{(\text{aq})} + 2\text{Br}^-_{(\text{aq})}$) de volume $V$, deux électrodes en graphite (l'électrode (A) à droite et l'électrode (B) à gauche), et un générateur de courant continu (symbole $G$) muni de ses bornes positive ($+$) et négative ($-$).
+  * Branchements & oscilloscope : Le pôle positif ($+$) du générateur est relié à l'électrode (A) (à droite), et le pôle négatif ($-$) est relié à l'électrode (B) (à gauche).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma de montage).
+- **Formules et équations exploitables déduites de la figure** :
+  * Sens du courant : Sort de la borne $+$ du générateur vers l'électrode (A) et entre par l'électrode (B).
+  * Polarité des électrodes : 
+    - L'électrode (A) reliée au pôle $+$ est l'**anode** (siège d'une oxydation : $2\text{Br}^-_{(\text{aq})} \rightarrow \text{Br}_{2(\text{aq})} + 2e^-$).
+    - L'électrode (B) reliée au pôle $-$ est la **cathode** (siège d'une réduction : $\text{Zn}^{2+}_{(\text{aq})} + 2e^- \rightarrow \text{Zn}_{(\text{s})}$).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma de l'Exercice 2 - Ondes lumineuses] ---
+- **Contexte de l'exercice** : Ondes (Phénomène de diffraction de la lumière)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Une source lumineuse émettant une radiation monochromatique jaune ($\lambda_{0j} = 580\,\text{nm}$), une fente horizontale de largeur $a$, un écran vertical situé à une distance $D = 1,4\,\text{m}$ de la fente. 
+  * Écart angulaire et taches : Observation sur l'écran d'une figure de diffraction constituée d'une tache centrale brillante de largeur $L_j = 2,7\,\text{cm}$ délimitée par des franges sombres, avec un écart angulaire $\theta$ entre le milieu de la tache centrale et la première extinction.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma géométrique).
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tan(\theta) \approx \theta = \frac{L_j}{2D}$
+  * Relation de diffraction : $\theta = \frac{\lambda_{0j}}{a}$
+  * Expression de la largeur de la fente : $a = \frac{2\lambda_{0j} D}{L_j}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice 3 (Circuit RC et RL)] ---
+- **Contexte de l'exercice** : Électricité (Charge d'un condensateur et décharge oscillante dans un dipôle RL)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un générateur de tension de force électromotrice $E$, un interrupteur $K$ à double position (position 1 pour la charge, position 2 pour la décharge), un conducteur ohmique de résistance $R = 35\,\Omega$, un condensateur de capacité $C$ ajustable (initialement déchargé, tension $u_C$ à ses bornes, charge $q$, intensité $i$), et une bobine d'inductance $L$ et de résistance négligeable.
+  * Branchements : En position 1, le circuit relie le générateur, le résistor $R$ et le condensateur $C$. En position 2, le condensateur se décharge dans la bobine d'inductance $L$ et le résistor $R$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma électrique).
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi des tensions pour le circuit RC : $u_R + u_C = E \implies R\,i + u_C = E$
+  * Relation charge-courant : $i = \frac{dq}{dt}$ et $q = C \cdot u_C$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice 3 (Courbe de charge $q(t)$)] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RC à un échelon de tension)
+- **Description du dispositif ou montage** : Graphe représentant l'évolution temporelle de la charge $q(t)$ du condensateur lors de sa charge.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Charge $q$ en $\mu\text{C}$.
+    - Échelle verticale : $0$ à $40\,\mu\text{C}$. La valeur maximale (régime permanent) est atteinte à l'asymptote horizontale. Par lecture graphique, $q_{\max} = Q_m = 40\,\mu\text{C}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en $\text{ms}$.
+    - Graduations : $0$, $0,5\,\text{ms}$, $1\,\text{ms}$.
+  * Allure de la courbe : Exponentielle croissante tendant vers une valeur limite constante.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $q(0) = 0\,\mu\text{C}$.
+    - Valeur en régime permanent : $q(\infty) = C \cdot E = 40\,\mu\text{C}$.
+    - Tangente à l'origine $(T)$ : La droite $(T)$ passe par l'origine $(0,0)$ et coupe l'asymptote horizontale $q = 40\,\mu\text{C}$ en un point dont l'abscisse correspond à la constante de temps $\tau = R \cdot C$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $q(t) = Q_m \left(1 - e^{-\frac{t}{\tau}}\right)$ avec $\tau = R \cdot C$.
+  * À $t = \tau$, $q(\tau) = 0,63 \cdot Q_m = 0,63 \times 40\,\mu\text{C} = 25,2\,\mu\text{C}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Exercice 3 (Oscillations amorties $q(t)$)] ---
+- **Contexte de l'exercice** : Électricité (Oscillations libres amorties dans un circuit RLC série)
+- **Description du dispositif ou montage** : Oscillogramme ou courbe d'évolution temporelle de la charge $q(t)$ lors de la décharge du condensateur dans le circuit RLC.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Charge $q$ en $\mu\text{C}$.
+    - Échelle verticale : Gradué de $+40\,\mu\text{C}$ à $-40\,\mu\text{C}$ avec un zéro central. 
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - L'axe horizontal représente le temps $t$, avec un instant particulier $t_1$ indiqué par une flèche verticale (correspondant au passage par un maximum ou un zéro particulier).
+  * Allure de la courbe : Oscillations quasi-sinusoïdales amorties (l'amplitude diminue au cours du temps).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t_0 = 0$ : Le condensateur est initialement chargé au maximum, $q(0) = Q_m = 40\,\mu\text{C}$.
+    - Pseudo-période $T$ : Intervalle de temps entre deux passages consécutifs de la courbe par la même valeur avec la même pente (mesurable sur plusieurs périodes pour plus de précision).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\frac{d^2q}{dt^2} + \frac{R}{L}\frac{dq}{dt} + \frac{1}{LC}q = 0$
+  * Perte d'énergie entre $t = 0$ et $t_1$ : $\Delta E = E(t_1) - E(0) = \frac{1}{2}\frac{q(t_1)^2}{C} - \frac{1}{2}\frac{q(0)^2}{C}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 - Exercice 3 (Circuit d'accord / Détection de modulation)] ---
+- **Contexte de l'exercice** : Électricité (Réception d'ondes électromagnétiques et circuit bouchon)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Une antenne réceptrice reliée à un circuit parallèle LC (circuit bouchon) comportant une bobine d'inductance $L = 0,1\,\text{H}$ et un condensateur de capacité $C$ ajustable.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma de circuit).
+- **Formules et équations exploitables déduites de la figure** :
+  * Fréquence propre du circuit LC : $f_0 = \frac{1}{2\pi \sqrt{L \cdot C}}$
+  * Expression de la capacité $C$ en fonction de la fréquence $f$ : $C = \frac{1}{4\pi^2 L f^2}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice 4, Partie I (Mouvement d'un ballon)] ---
+- **Contexte de l'exercice** : Mécanique (Mouvement d'un projectile dans le champ de pesanteur uniforme)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un repère cartésien $(O, \vec{i}, \vec{j})$ lié au sol, un point de lancement $A$ de coordonnées $(x_A = 0, y_A = h = 3\,\text{m})$, un vecteur vitesse initiale $\vec{V}_0$ faisant un angle $\alpha = 18^\circ$ avec l'horizontale, un filet de hauteur $H_f = 2,4\,\text{m}$ situé à une distance horizontale $D = 11\,\text{m}$ de l'origine $O$, et une ligne de fond située à une distance $d = 9\,\text{m}$ après le filet (donc à une distance totale $D + d = 20\,\text{m}$ de $O$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma géométrique du mouvement).
+- **Formules et équations exploitables déduites de la figure** :
+  * Conditions initiales à $t = 0$ :
+    - Position : $x_0 = 0$, $y_0 = h = 3\,\text{m}$
+    - Vecteur vitesse : $\vec{V}_0 \begin{cases} V_{0x} = V_0 \cos(\alpha) \\ V_{0y} = V_0 \sin(\alpha) \end{cases}$
+  * Équation de la trajectoire : $y(x) = -\frac{1}{2} \frac{g}{(V_0 \cos(\alpha))^2} x^2 + \tan(\alpha) \cdot x + h$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice 4, Partie II (Pendule élastique)] ---
+- **Contexte de l'exercice** : Mécanique (Oscillations libres d'un système solide-ressort horizontal)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un solide $(S)$ de masse $m = 200\,\text{g}$, de centre d'inertie $G$, relié à un ressort à spires non jointives de raideur $k$ et de masse négligeable, mobile sans frottement sur un plan horizontal. Repère $(O, \vec{i})$ où $O$ correspond à la position du centre d'inertie $G$ à l'équilibre ($x = 0$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma mécanique).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle du mouvement (par application de la 2ème loi de Newton) : $\frac{d^2x}{dt^2} + \frac{k}{m}x = 0$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Exercice 4, Partie II (Courbe d'évolution $x(t)$)] ---
+- **Contexte de l'exercice** : Mécanique (Oscillations mécaniques non amorties d'un pendule élastique)
+- **Description du dispositif ou montage** : Courbe représentant l'évolution temporelle de l'abscisse $x(t)$ du centre d'inertie $G$ du solide.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Élongation $x$ en $\text{cm}$.
+    * Échelle verticale : Amplitude maximale $X_m = 1\,\text{cm}$ (la courbe oscille entre $+1\,\text{cm}$ et $-1\,\text{cm}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$).
+    * Échelle horizontale : Graduations indiquées $0,1\,\text{s}$, $0,2\,\text{s}$, jusqu'à l'instant $t_1$.
+  * Allure de la courbe : Sinusoïde parfaite (oscillations harmoniques non amorties).
+  * Valeurs remarquables & points clés :
+    * Amplitude maximale : $X_m = 1\,\text{cm} = 10^{-2}\,\text{m}$.
+    * Valeur initiale à $t_0 = 0$ : $x(0) = 0$ (ou position d'équilibre selon la condition initiale de vitesse). D'après le texte, le solide est écarté puis envoyé avec une vitesse initiale, ce qui se traduit par $x(0) = 0$ et une pente initiale négative.
+    * Période propre $T_0$ : Durée d'un motif élémentaire complet (mesurable en relevant la distance temporelle entre deux maxima consécutifs ou deux passages par zéro dans le même sens). Par lecture graphique, $T_0 = 0,2\,\text{s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Solution générale : $x(t) = X_m \cos\left(\frac{2\pi}{T_0} t + \varphi\right)$
+  * Période propre : $T_0 = 2\pi \sqrt{\frac{m}{k}}$
+  * Constante de raideur : $k = \frac{4\pi^2 m}{T_0^2}$

@@ -355,3 +355,276 @@ xA = X0 à la position O.
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Formule de l'acide salicylique (Chimie - Données)] ---
+- **Contexte de l'exercice** : Chimie — Réaction de l'acide salicylique avec l'eau, dosage acido-basique et estérification.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Représentation topologique de la molécule d'acide salicylique : un cycle benzénique (hexagone aromatique avec cercle intérieur) portant un groupe carboxyle $-\text{COOH}$ en position 1 et un groupe hydroxyle $-\text{OH}$ en position 2 (ortho).
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Formule chimique développée/topologique ($\text{C}_7\text{H}_6\text{O}_3$).
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * L'acide salicylique possède une fonction acide carboxylique ($-\text{COOH}$) et une fonction phénol/alcool ($-\text{OH}$) pouvant réagir lors de l'estérification avec l'acide éthanoïque.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau : Zones de virage de quelques indicateurs colorés (Chimie - Données)] ---
+- **Contexte de l'exercice** : Chimie — Dosage pH-métrique de l'acide salicylique par une solution d'hydroxyde de sodium.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau à 2 lignes et 4 colonnes indiquant la zone de virage de trois indicateurs colorés.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau de valeurs :
+    - Hélianthine : $3 - 4{,}4$
+    - Rouge de bromophénol : $5{,}2 - 6{,}8$
+    - Rouge de crésol : $7{,}2 - 8{,}8$
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * L'indicateur coloré convenable est celui dont la zone de virage encadre $\text{pH}_E$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau descriptif (Chimie - 1-1-)] ---
+- **Contexte de l'exercice** : Chimie — Réaction de l'acide salicylique $AH$ avec l'eau.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau d'avancement à compléter pour l'équation $\text{AH}_{(aq)} + \text{H}_2\text{O}_{(\ell)} \rightleftharpoons \text{H}_3\text{O}^+_{(aq)} + \text{A}^-_{(aq)}$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau à 3 états : Initial ($x = 0$), Intermédiaire ($x$) et Final ($x_{\text{éq}}$), avec cases vides à compléter pour les quantités de matière (en $\text{mol}$).
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $n_i(\text{AH}) = C \cdot V$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équilibre : $[\text{H}_3\text{O}^+]_{\text{éq}} = [\text{A}^-]_{\text{éq}} = \frac{x_{\text{éq}}}{V}$ et $[\text{AH}]_{\text{éq}} = C - \frac{x_{\text{éq}}}{V}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Courbe pH = f(V_B) (Chimie - 2-3-)] ---
+- **Contexte de l'exercice** : Chimie — Dosage pH-métrique de l'acide salicylique $AH$ par une solution d'hydroxyde de sodium ($S_B$).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe de titrage $\text{pH} = f(V_B)$ sur quadrillage, accompagnée de deux tangentes parallèles en pointillés de part et d'autre du point d'équivalence.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $\text{pH}$ (sans unité) ; gradué $2, 4, 6, 8, 10, 12$, échelle de $2$ unités de $\text{pH}$ par grande division (5 petits carreaux par grande division, soit $0{,}4$ unité de $\text{pH}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $V_B$ en $\text{mL}$ ; gradué $0, 2, 4, \dots, 22\text{ mL}$, échelle de $2\text{ mL}$ par grande division (5 petits carreaux par grande division, soit $0{,}4\text{ mL}$ par petit carreau).
+  * Allure : Courbe sigmoïde croissante (courbe en S) caractéristique du titrage d'un acide faible par une base forte.
+  * Valeurs remarquables :
+    - Valeur initiale ($V_B = 0\text{ mL}$) : $\text{pH}_0 \approx 2{,}1$.
+    - Asymptote / régime permanent : En fin de courbe ($V_B = 22\text{ mL}$), $\text{pH} \approx 12{,}8$.
+    - Tangente à l'origine : Non tracée (deux tangentes parallèles en pointillés sont tracées autour du saut de $\text{pH}$ : à $V_B = 15\text{ mL}$, la tangente inférieure passe à $\text{pH} \approx 5{,}0$ et la tangente supérieure à $\text{pH} \approx 11{,}0$).
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Point d'équivalence $E$ de coordonnées $V_{BE} = 15\text{ mL}$ et $\text{pH}_E = 8{,}0$. À la demi-équivalence ($V_B = 7{,}5\text{ mL}$), $\text{pH} = \text{p}K_A = 3{,}0$. À $V_B = 6\text{ mL}$, $\text{pH} \approx 2{,}8$.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence : $C'_A \cdot V_A = C_B \cdot V_{BE}$ avec $V_{BE} = 15\text{ mL}$ et $\text{pH}_E = 8{,}0$.
+  * Pour $V_B = 6\text{ mL}$ ($\text{pH} \approx 2{,}8$) : $\frac{[\text{A}^-]_{\text{éq}}}{[\text{AH}]_{\text{éq}}} = 10^{\text{pH} - \text{p}K_A}$ (ou par bilan de matière : $\frac{C_B V_B}{C'_A V_A - C_B V_B}$).
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Diffraction d'un tsunami entre deux îles (Physique - Ondes, 5-)] ---
+- **Contexte de l'exercice** : Ondes mécaniques — Diffraction d'une onde progressive périodique (tsunami) à la surface de l'océan.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Deux îles `Ile A` (à gauche) et `Ile B` (à droite) séparées par un détroit de largeur $d$.
+    - Onde incidente rectiligne représentée par des lignes de crêtes horizontales parallèles, espacées de la longueur d'onde $\lambda$.
+    - Flèche verticale dirigée vers le haut indiquant `Sens de propagation de l'onde`.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma géométrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Fronts d'onde plans (rectilignes) se dirigeant perpendiculairement vers l'ouverture de largeur $d$ entre les deux îles.
+  * Valeurs remarquables :
+    - Largeur de l'ouverture : $d = 100\text{ km}$.
+    - Longueur d'onde incidente : $\lambda = 120\text{ km}$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Condition de diffraction : $d \le \lambda$ (ou $d$ du même ordre de grandeur que $\lambda$).
+  * Écart angulaire de diffraction : $\theta = \frac{\lambda}{d}$ (pour une fente/ouverture).
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Électricité - 1.)] ---
+- **Contexte de l'exercice** : Électricité — Réponse d'un dipôle $RL$ à un échelon de tension ascendant.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe d'évolution temporelle de l'intensité du courant $i(t)$ traversant le circuit $RL$, avec sa tangente à l'origine tracée en pointillés.
+  * Branchements & appareils : Acquisition via une interface informatique branchée aux bornes du conducteur ohmique $R$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $i$ en $\text{mA}$ ; gradué $0, 10, 20, 30$, échelle de $10\text{ mA}$ par grande division (5 petits carreaux par grande division, soit $2\text{ mA}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 2, 4, 6, 8, 10$, échelle de $2\text{ ms}$ par grande division (5 petits carreaux par grande division, soit $0{,}4\text{ ms}$ par petit carreau).
+  * Allure : Exponentielle croissante partant de $(0 ; 0)$ et tendant asymptotiquement vers un palier horizontal.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $i(0) = 0\text{ mA}$.
+    - Asymptote / régime permanent : $I_p = \frac{E}{R} = 30\text{ mA}$.
+    - Tangente à l'origine : Droite en pointillés passant par $(0 ; 0)$ et coupant l'asymptote horizontale $i = 30\text{ mA}$ exactement à $t = \tau = 2\text{ ms}$ (1 grande division horizontale).
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : À $t = \tau = 2\text{ ms}$, $i(\tau) \approx 0{,}63 \times 30 \approx 19\text{ mA}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = \frac{L}{R} = 2\text{ ms} = 2 \cdot 10^{-3}\text{ s}$
+  * $L = R \cdot \tau = 200 \times 2 \cdot 10^{-3} = 0{,}4\text{ H}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Électricité - 2.)] ---
+- **Contexte de l'exercice** : Électricité — Entretien des oscillations dans un circuit $RLC$ série à l'aide d'un générateur auxiliaire $G$.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de tension de f.é.m. $E$ (flèche vers le haut) en série avec un conducteur ohmique de résistance $R'$ dans la branche de gauche.
+    - Interrupteur $K$ à double position (`1` et `2`) en haut de la branche centrale.
+    - Condensateur de capacité $C$ dans la branche centrale, tension $u_C$ fléchée vers le haut.
+    - Bobine $(b)$ d'inductance $L$ et de résistance $r$ en série avec un générateur $G$ délivrant $u_G = k \cdot i(t)$ dans la branche de droite (courant $i$ fléché vers le bas, tension $u_G$ fléchée vers le haut).
+  * Branchements & appareils :
+    - Position `1` : charge du condensateur $C$ par $(E, R')$.
+    - Position `2` : décharge oscillante du condensateur $C$ dans la bobine $(b)$ en série avec le générateur $G$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * En position `2` : $u_C + u_b - u_G = 0 \implies LC\frac{\mathrm{d}^2 u_C}{\mathrm{d}t^2} + (r - k)C\frac{\mathrm{d}u_C}{\mathrm{d}t} + u_C = 0$.
+  * Pour $k = r$ : $\frac{\mathrm{d}^2 u_C}{\mathrm{d}t^2} + \frac{1}{LC}u_C = 0$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Électricité - 2.)] ---
+- **Contexte de l'exercice** : Électricité — Oscillations sinusoïdales entretenues dans un circuit $RLC$ série ($k = r$).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $u_C(t)$ aux bornes du condensateur lorsque $k = r$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_C$ en $\text{V}$ ; gradué $0$ et $2$, échelle de $2\text{ V}$ par division (carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0$ et $2$, échelle de $2\text{ ms}$ par division (carreau).
+  * Allure : Sinusoïde pure non amortie (régime périodique).
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $u_C(0) = U_0 = 6\text{ V}$ (3 carreaux au-dessus de 0).
+    - Asymptote / régime permanent : Régime périodique entretenu d'amplitude constante $U_0 = 6\text{ V}$.
+    - Tangente à l'origine : Horizontale à $t = 0$.
+    - Période / pseudo-période : $T_0 = 8\text{ ms}$ (4 carreaux horizontaux : minimum à $t = 4\text{ ms}$, maximum suivant à $t = 8\text{ ms}$).
+    - Point d'équivalence ou extremum : Maxima à $+6\text{ V}$ ($t = 0\text{ ms}, 8\text{ ms}, 16\text{ ms}$) ; minima à $-6\text{ V}$ ($t = 4\text{ ms}, 12\text{ ms}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $T_0 = 2\pi\sqrt{LC} = 8\text{ ms} = 8 \cdot 10^{-3}\text{ s}$
+  * $C = \frac{T_0^2}{4\pi^2 L}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Mécanique - Première partie, 1.)] ---
+- **Contexte de l'exercice** : Mécanique — Mouvement de levage vertical d'une charge $(C)$ par une grue.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Grue à tour munie d'un `Câble en acier` vertical soutenant la charge `(C)` de centre d'inertie `G`.
+  * Branchements & appareils : Repère terrestre $(O, \vec{k})$ : axe vertical $(Oz)$ orienté vers le haut, origine $O$ au sol.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Altitude $z$ (non graduée).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Schéma mécanique.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Projection sur $(O, \vec{k})$ : $T - mg = m a_G \implies T = m(g + a_G)$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Mécanique - Première partie, 1.)] ---
+- **Contexte de l'exercice** : Mécanique — Évolution temporelle de la vitesse $v_G(t)$ lors du levage d'une charge.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Graphe $v_G = f(t)$ obtenu par traitement vidéo.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $v_G$ en $\text{m}\cdot\text{s}^{-1}$ ; gradué $0$ et $4$, échelle de $4\text{ m}\cdot\text{s}^{-1}$ par division (carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{s}$ ; gradué $0$ et $1$, échelle de $1\text{ s}$ par division (carreau).
+  * Allure : Courbe constituée de deux segments rectilignes :
+    - Sur $[0 ; 3\text{ s}]$ : droite linéaire croissante passant par l'origine.
+    - Sur $[3\text{ s} ; 4\text{ s}]$ : segment horizontal constant.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ s}$) : $v_G(0) = 0\text{ m}\cdot\text{s}^{-1}$.
+    - Asymptote / régime permanent : Palier horizontal à $v_G = 12\text{ m}\cdot\text{s}^{-1}$ sur $[3\text{ s} ; 4\text{ s}]$ (3 carreaux verticaux).
+    - Tangente à l'origine : Pente constante sur $[0 ; 3\text{ s}]$.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : À $t = 3\text{ s}$, $v_G = 12\text{ m}\cdot\text{s}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Sur $[0 ; 3\text{ s}]$ : mouvement rectiligne uniformément accéléré avec $a_G = \frac{\Delta v_G}{\Delta t} = \frac{12 - 0}{3 - 0} = 4\text{ m}\cdot\text{s}^{-2}$.
+  * Sur $[3\text{ s} ; 4\text{ s}]$ : mouvement rectiligne uniforme avec $a_G = 0\text{ m}\cdot\text{s}^{-2}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Mécanique - Première partie, 2.)] ---
+- **Contexte de l'exercice** : Mécanique — Chute verticale dans l'air d'une partie $(S)$ de la charge.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Solide $(S)$ de centre d'inertie $G_S$ tombant verticalement le long d'un axe vertical descendant.
+  * Branchements & appareils : Repère $(O, \vec{j})$ : origine $O$ en haut, axe $(Oy)$ vertical dirigé vers le bas, vecteur unitaire $\vec{j}$ vers le bas.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Axe vertical descendant $y$ (non gradué).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Schéma de repérage vertical.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $y(0) = 0$ et $v(0) = 0$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Projection sur $(O, \vec{j})$ : $m_S g - k v^2 = m_S \frac{\mathrm{d}v}{\mathrm{d}t} \implies \frac{\mathrm{d}v}{\mathrm{d}t} + \frac{k}{m_S}v^2 = g$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Mécanique - Deuxième partie)] ---
+- **Contexte de l'exercice** : Mécanique — Oscillateur mécanique horizontal (solide-ressort) sans frottements.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Support fixe vertical à gauche.
+    - Ressort horizontal à spires non jointives de raideur $k$, relié à droite à un solide $(S)$ de centre d'inertie $G$ glissant sur un plan horizontal.
+  * Branchements & appareils : Repère $(O, \vec{i})$ horizontal dirigé vers la droite, origine $O$ coïncidant avec la position de $G$ à l'équilibre.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma mécanique).
+  * Grandeur en abscisse (axe X) : Abscisse $x$ de $G$ (non graduée).
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $x(0) = X_0 > 0$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Énergie potentielle élastique : $E_{pe} = \frac{1}{2}kx^2$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Mécanique - Deuxième partie)] ---
+- **Contexte de l'exercice** : Mécanique — Évolution temporelle de l'énergie cinétique $E_c(t)$ et de l'énergie potentielle élastique $E_{pe}(t)$ d'un oscillateur horizontal.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Deux courbes périodiques : courbe $(a)$ en trait plein et courbe $(b)$ en tirets, tracées sur le même repère.
+  * Branchements & appareils : Acquisition informatique.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $E_c\ ;\ E_{pe}$ en $\text{mJ}$ ; gradué $0$ et $0{,}5$, échelle de $0{,}5\text{ mJ}$ par division (carreau).
+  * Grandeur en abscisse (axe X) : $t$ (graduations non chiffrées).
+  * Allure : Deux courbes périodiques en opposition de phase oscillant entre $0$ et un même maximum.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Courbe $(a)$ vaut $0\text{ mJ}$ (donc $E_c(t)$, car vitesse initiale nulle) ; courbe $(b)$ vaut $2{,}0\text{ mJ}$ (4 carreaux, donc $E_{pe}(t)$).
+    - Asymptote / régime permanent : Oscillations non amorties (conservation de l'énergie mécanique).
+    - Tangente à l'origine : Horizontale en $t = 0$ pour les deux courbes.
+    - Période / pseudo-période : Période énergétique égale à 4 carreaux horizontaux ($T_0 / 2$).
+    - Point d'équivalence ou extremum : Valeur maximale commune : $E_m = 2{,}0\text{ mJ} = 2{,}0 \cdot 10^{-3}\text{ J}$ (4 carreaux à $0{,}5\text{ mJ}$/carreau) ; croisement des deux courbes à $E_c = E_{pe} = 1{,}0\text{ mJ}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_m = \frac{1}{2}k X_0^2 = 2{,}0 \cdot 10^{-3}\text{ J} \implies X_0 = \sqrt{\frac{2 E_m}{k}}$
+  * $W_{A \to O}(\vec{T}) = -\Delta E_{pe} = E_{pe}(A) - E_{pe}(O) = +2{,}0 \cdot 10^{-3}\text{ J}$
+--------------------------------------------------------------------------------

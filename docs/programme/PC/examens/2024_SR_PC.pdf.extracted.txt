@@ -289,3 +289,105 @@ Le solide (S) quitte le point B avec la vitesse V̅_B faisant l'angle α avec l'
 
 -- 6 of 6 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie du baccalauréat marocain (2BAC BIOF), voici l'analyse minutieuse, exhaustive et rigoureuse de tous les schémas, circuits, graphes et oscillogrammes présents dans ce sujet d'examen national (Session Rattrapage 2024 - PC/SVT option française).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 1 - Partie 2, p. 3)] ---
+- **Contexte de l'exercice** : Chimie (Diagramme de distribution d'un couple acido-basique R-NH₃⁺ / R-NH₂)
+- **Description du dispositif ou montage** :
+  * Diagramme de distribution en pourcentage (%) en fonction du pH.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Pourcentage des espèces (%) de 0 à 100% (gradué tous les 20%).
+  * Grandeur en abscisse (Axe horizontal X) : pH de 0 à 14 (gradué de 2 en 2).
+  * Allure de la courbe : Courbe décroissante en sigmoïde pour la forme acide ($R-NH_3^+$) et croissante pour la forme basique ($R-NH_2$).
+  * Valeurs remarquables & points clés :
+    - Intersection des deux courbes à 50% : Le pH correspond au $pK_A$ du couple. Graphiquement, pour 50%, la valeur du pH lue est $pK_A = 10,8$.
+    - Forme acide prédomine pour $pH < 10,8$ ; Forme basique prédomine pour $pH > 10,8$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Pourcentage de la forme acide : $\% \text{acide} = \frac{[R-NH_3^+]}{[R-NH_3^+] + [R-NH_2]} \times 100$
+  * À $pH = pK_A$, $[R-NH_3^+] = [R-NH_2] = 50\%$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 2 - Propagation d'une onde mécanique, p. 3)] ---
+- **Contexte de l'exercice** : Ondes mécaniques (Propagation d'une onde sonore dans l'air)
+- **Description du dispositif ou montage** :
+  * Émetteur sonore placé entre deux microphones $M_1$ et $M_2$ alignés.
+  * Distance entre $M_1$ et $M_2$ : $d = 2,85\,\text{m}$.
+  * Distance entre l'émetteur et le microphone $M_1$ : $\ell$.
+  * Microphones reliés respectivement aux voies A et B d'un oscilloscope à mémoire.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 2 - Propagation d'une onde mécanique, p. 3)] ---
+- **Contexte de l'exercice** : Ondes mécaniques (Exploitation des oscillogrammes)
+- **Description du dispositif ou montage** :
+  * Oscillogrammes (A) et (B) affichés sur l'écran de l'oscilloscope.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Sensibilité horizontale : $S_h = 0,5\,\text{ms/div}$.
+  * Allure des courbes : Salves d'ondes sinusoïdales amorties décalées temporellement.
+  * Valeurs remarquables & points clés :
+    - Le signal (B) est retardé par rapport au signal (A) d'un retard temporel $\tau$ correspondant au décalage horizontal entre les débuts des deux salves.
+    - Mesure du décalage en divisions sur l'axe des abscisses pour trouver $\tau$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Diagramme de désintégration (Exercice 3, p. 4)] ---
+- **Contexte de l'exercice** : Physique nucléaire (Famille radioactive, diagramme de Segré $(Z, N)$ ou $(Z, A)$)
+- **Description du dispositif ou montage** :
+  * Diagramme représentant le nombre de nucléons $A$ en ordonnée (de 208 à 212) et le numéro atomique $Z$ en abscisse (de 81 à 84).
+- **Analyse détaillée du graphe / de la courbe** :
+  * Désintégration (1) : Passage de ${}_{82}^{212}\text{Pb}$ à ${}_{83}^{212}\text{Bi}$ ($Z$ augmente de 1, $A$ reste constant $\rightarrow$ émission $\beta^-$).
+  * Désintégration (2) : Passage de ${}_{83}^{212}\text{Bi}$ à ${}_{81}^{208}\text{Tl}$ ($Z$ diminue de 2, $A$ diminue de 4 $\rightarrow$ émission $\alpha$).
+  * Désintégration (3) : Passage direct ou intermédiaire sur le diagramme.
+  * Nucléide ${}_Z^A X$ recherché : Repérage direct des coordonnées $(Z, A)$ sur le diagramme.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 4 - Électricité, p. 4 & 5)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC et circuit RLC série)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur idéal de tension de f.e.m $E$, condensateur de capacité $C$ (initialement déchargé), résistor de résistance $R = 50\,\Omega$, bobine d'inductance $L = 20\,\text{mH}$ et de résistance $r$, interrupteur $K$ à double position ((1) pour la charge du RC, (2) pour les oscillations RLC).
+  * Branchements : Le sens du courant $i$ est indiqué de la plaque positive du condensateur vers le circuit. Les tensions aux bornes du condensateur ($u_C$), du résistor ($u_R$) et de la bobine ($u_L, r$) sont fléchées en convention récepteur.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 4 - Réponse du dipôle RC, p. 5)] ---
+- **Contexte de l'exercice** : Électricité (Évolution temporelle de $u_R(t)$ pour un dipôle RC)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_R(t)$ en volts ($\text{V}$). Graduations : $1\,\text{V}$, $2\,\text{V}$, etc.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en microsecondes ($\mu\text{s}$). Graduations principales à $10$, $20$, etc. (attention à l'unité sur l'axe : $t(\mu\text{s})$).
+  * Allure de la courbe : Décroissance exponentielle.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $u_R(0) = E$ (lecture de l'ordonnée à l'origine, soit $E = 4\,\text{V}$ ou valeur lue sur le graphe).
+    - Tangente à l'origine $(T)$ : Son intersection avec l'asymptote horizontale (axe des abscisses) donne directement la constante de temps $\tau = R \cdot C$.
+    - Valeur finale : Tend vers $0\,\text{V}$ en régime permanent.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice 4 - Oscillations RLC, p. 5)] ---
+- **Contexte de l'exercice** : Électricité (Oscillations libres amorties dans un circuit RLC)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C(t)$ aux bornes du condensateur en volts ($\text{V}$). Échelle : Graduations principales à $-2$, $0$, $2\,\text{V}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+  * Allure de la courbe : Oscillations quasi-sinusoïdales amorties.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $u_C(0) = E$.
+    - Pseudo-période $T$ : Mesurée entre deux maxima consécutifs.
+    - Repérage de l'instant $t_1$ indiqué sur le graphe pour le calcul de l'énergie dissipée par effet Joule.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Exercice 4 - Oscillations RLC, p. 5)] ---
+- **Contexte de l'exercice** : Électricité (Évolution temporelle de la tension $u_R(t)$ dans le circuit RLC)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_R(t)$ en millivolts ($\text{mV}$). Graduations : $-5$, $0$, $5\,\text{mV}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$). Graduations : $10$, $20\,\text{ms}$.
+  * Allure de la courbe : Oscillations sinusoïdales amorties proportionnelles au courant $i(t)$ ($u_R = R \cdot i$).
+  * Valeurs remarquables & points clés :
+    - Repérage de l'instant $t_1$ pour l'exploitation énergétique ($\Delta E = E(t_1) - E(0)$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 5 - Mécanique, p. 6)] ---
+- **Contexte de l'exercice** : Mécanique (Mouvement sur plan incliné puis chute libre)
+- **Description du dispositif ou montage** :
+  * Solide $(S)$ sur un parcours rectiligne $AB$ incliné d'un angle $\alpha = 20^\circ$ par rapport à l'horizontale.
+  * Repère du plan incliné : $\mathcal{R}_1(A, \vec{i}_1, \vec{j}_1)$.
+  * Repère de la chute libre après le point $B$ : $\mathcal{R}(B, \vec{i}, \vec{j})$ (origine au point $B$, axe $X$ horizontal orienté vers la droite, axe $Y$ vertical orienté vers le bas ou le haut selon le choix standard du texte).
+  * Point $N$ situé sur la trajectoire parabolique de la chute libre de coordonnées $(x_N, y_N)$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 5 - Mécanique, p. 6)] ---
+- **Contexte de l'exercice** : Mécanique (Évolution de la vitesse $v_{x1}(u)$ sur le plan incliné)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Vitesse $v_x$ en $\text{m}\cdot\text{s}^{-1}$. Graduations : $0$, $0,1$, $0,2\,\text{m}\cdot\text{s}^{-1}$ (et au-delà).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$). Graduations : $0$, $0,1$, $0,2\,\text{s}$.
+  * Allure de la courbe : Fonction affine croissante (mouvement rectiligne uniformément accéléré).
+  * Valeurs remarquables & points clés :
+    - Ordonnée à l'origine ($t = 0$) : Vitesse initiale $v_{x}(0) = 0$ ou valeur lue à l'origine.
+    - Pente de la droite : Représente exactement l'accélération $a_{x1}$ du mouvement sur le plan incliné ($a_{x1} = \frac{\Delta v_x}{\Delta t}$).

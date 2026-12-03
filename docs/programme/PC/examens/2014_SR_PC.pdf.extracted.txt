@@ -328,3 +328,238 @@ d’équilibre.
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau : Valeurs des pKA de quelques couples (acide / base) (Chimie - Première partie)] ---
+- **Contexte de l'exercice** : Chimie — Identification d'un acide carboxylique $AH$ par sa constante d'acidité.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau à 2 lignes et 5 colonnes donnant les valeurs de $\text{p}K_A$ de quatre couples acide/base.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau de valeurs :
+    - $\text{NH}_4^+ / \text{NH}_3$ : $\text{p}K_A = 9{,}2$
+    - $\text{HF} / \text{F}^-$ : $\text{p}K_A = 3{,}2$
+    - $\text{HClO} / \text{ClO}^-$ : $\text{p}K_A = 7{,}3$
+    - $\text{C}_6\text{H}_5\text{COOH} / \text{C}_6\text{H}_5\text{COO}^-$ : $\text{p}K_A = 4{,}2$
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Comparaison du $\text{p}K_A$ calculé expérimentalement avec les valeurs du tableau pour identifier le couple $(AH/A^-)$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau descriptif (Chimie - Première partie, question 1)] ---
+- **Contexte de l'exercice** : Chimie — Réaction d'un acide $AH$ avec l'eau.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau d'avancement à compléter associé à l'équation $\text{AH}_{(aq)} + \text{H}_2\text{O}_{(\ell)} \rightleftharpoons \text{H}_3\text{O}^+_{(aq)} + \text{A}^-_{(aq)}$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau à 3 lignes d'état :
+    - État initial ($x = 0$) : $n_i(\text{AH})$ ; $\text{H}_2\text{O}$ en excès ; cases vides (hachurées) pour $\text{H}_3\text{O}^+$ et $\text{A}^-$.
+    - État intermédiaire ($x$) : cases vides pour $\text{AH}$, $\text{H}_3\text{O}^+$ et $\text{A}^-$ ; $\text{H}_2\text{O}$ en excès.
+    - État final ($x = x_{eq}$) : cases vides pour $\text{AH}$, $\text{H}_3\text{O}^+$ et $\text{A}^-$ ; $\text{H}_2\text{O}$ en excès.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $n_i(\text{AH}) = C \cdot V$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équilibre : $n_{eq}(\text{H}_3\text{O}^+) = n_{eq}(\text{A}^-) = x_{eq}$ et $n_{eq}(\text{AH}) = C V - x_{eq}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Électricité - 1.)] ---
+- **Contexte de l'exercice** : Électricité — Charge d'un condensateur par un générateur idéal de courant.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de courant (symbole du cercle barré verticalement) délivrant un courant d'intensité constante $I_0$ (flèche $I_0$ dirigée vers la droite au-dessus du générateur).
+    - Interrupteur $K$ placé sur la branche verticale de droite.
+    - Condensateur de capacité $C$ sur la branche inférieure.
+  * Branchements & appareils :
+    - Circuit série à une maille : générateur de courant $I_0$, interrupteur $K$, condensateur $C$.
+    - L'armature gauche du condensateur est reliée à la masse (symbole de terre en bas à gauche).
+    - Deux fils partent des bornes du condensateur vers une interface informatique (flèche vers le bas à droite).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $q(t) = I_0 \cdot t = C \cdot u_C(t) \implies u_C(t) = \frac{I_0}{C} t$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Électricité - 1.)] ---
+- **Contexte de l'exercice** : Électricité — Charge d'un condensateur à courant constant $I_0$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $u_C(t)$ visualisée à l'aide d'une interface informatique.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_C$ en $\text{V}$ ; gradué $0, 1, 2, 3, 4$, échelle de $1\text{ V}$ par division (carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 10, 20, 30, 40, 50$, échelle de $10\text{ ms}$ par division (carreau).
+  * Allure : Droite linéaire croissante passant par l'origine $(0 ; 0)$.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $u_C(0) = 0\text{ V}$.
+    - Asymptote / régime permanent : Sans objet (croissance linéaire).
+    - Tangente à l'origine : Confondue avec la droite elle-même.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : À $t = 50\text{ ms}$, $u_C = 3\text{ V}$ (point exact sur le quadrillage).
+- **Formules et équations exploitables déduites de la figure** :
+  * Coefficient directeur : $k = \frac{\Delta u_C}{\Delta t} = \frac{3 - 0}{(50 - 0)\cdot 10^{-3}} = 60\text{ V}\cdot\text{s}^{-1}$
+  * $C = \frac{I_0}{k} = \frac{72 \cdot 10^{-6}}{60} = 1{,}2 \cdot 10^{-6}\text{ F} = 1{,}2\ \mu\text{F}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Électricité - 2.)] ---
+- **Contexte de l'exercice** : Électricité — Réponse d'un dipôle $RC$ à un échelon de tension ascendant.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de tension de f.é.m. $E$ (flèche $E$ orientée vers le haut à gauche).
+    - Interrupteur $K$ sur la branche supérieure.
+    - Résistor de résistance $R$ et condensateur de capacité $C$ en série sur la branche verticale de droite.
+  * Branchements & appareils : Circuit série à une maille $(E, K, R, C)$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C(t) + R C \frac{\mathrm{d}u_C(t)}{\mathrm{d}t} = E$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Électricité - 2.)] ---
+- **Contexte de l'exercice** : Électricité — Courbe de charge d'un condensateur dans un dipôle $RC$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $u_C(t)$ accompagnée de sa tangente à l'origine.
+  * Branchements & appareils : Acquisition par interface informatique.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_C$ en $\text{V}$ ; gradué $0, 1, 2, 3, 4, 5, 6$, échelle de $1\text{ V}$ par grande division (5 petits carreaux par grande division, soit $0{,}2\text{ V}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 1, 2, 3, 4, 5, 6$, échelle de $1\text{ ms}$ par grande division (5 petits carreaux par grande division, soit $0{,}2\text{ ms}$ par petit carreau).
+  * Allure : Exponentielle croissante partant de $(0 ; 0)$ et tendant asymptotiquement vers une tension constante.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $u_C(0) = 0\text{ V}$.
+    - Asymptote / régime permanent : $u_{C,\infty} = E = 6\text{ V}$.
+    - Tangente à l'origine : Droite passant par $(0 ; 0)$ et coupant l'asymptote horizontale $u_C = 6\text{ V}$ à l'abscisse $t = \tau = 1{,}2\text{ ms}$ (1 grande division + 1 petit carreau).
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : À $t = \tau = 1{,}2\text{ ms}$, $u_C(\tau) \approx 3{,}8\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = R C = 1{,}2\text{ ms} = 1{,}2 \cdot 10^{-3}\text{ s}$
+  * $C = \frac{\tau}{R} = \frac{1{,}2 \cdot 10^{-3}}{10^3} = 1{,}2 \cdot 10^{-6}\text{ F} = 1{,}2\ \mu\text{F}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Électricité - 3.)] ---
+- **Contexte de l'exercice** : Électricité / Télécommunications — Récepteur radio AM (sélection, amplification et démodulation par détection de crêtes).
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - `Antenne` reliée à un circuit d'accord (sélection) constitué d'une bobine $L_1$ et d'un condensateur $C_1$ en parallèle entre le nœud $A$ et la masse.
+    - Bloc `Amplification` entre $A$ et l'étage suivant.
+    - Circuit détecteur de crêtes : diode $D$ (anode à gauche, cathode vers $B$), suivie d'un condensateur $C$ en parallèle avec un résistor $R$ entre le nœud $B$ et la masse $M$.
+    - Circuit éliminateur de la composante continue (filtre passe-haut) : condensateur $C_2$ en série entre $B$ et $E$, suivi d'un résistor $R_2$ entre $E$ et la masse.
+    - Sortie vers `Vers amplificateur puis haut-parleur`.
+  * Branchements & appareils : Les masses inférieures des trois étages sont reliées au potentiel de référence (masse $M$).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électronique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Condition de bonne détection de crêtes : $T_P \ll \tau = RC < T_S$ (avec $T_P = \frac{1}{F_P}$ et $T_S = \frac{1}{f_S}$).
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Mécanique - Première partie)] ---
+- **Contexte de l'exercice** : Mécanique — Mouvement d'une balle de football dans le champ de pesanteur uniforme (coup franc).
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Point de tir $O$ situé au niveau du sol.
+    - Vecteur vitesse initiale $\vec{V}_0$ au point $O$, incliné d'un angle $\alpha$ au-dessus de l'horizontale.
+    - `Obstacle` vertical de hauteur $h_m$ placé à la distance horizontale $D$ du point $O$.
+    - `Poteaux` (but) placés à la distance horizontale $L$ du point $O$.
+  * Branchements & appareils : Repère terrestre orthonormé $(O, \vec{i}, \vec{j})$ : axe $(Ox)$ horizontal dirigé vers la droite, axe $(Oy)$ vertical dirigé vers le haut.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $y$, altitude verticale (non graduée).
+  * Grandeur en abscisse (axe X) : $x$, distance horizontale (non graduée).
+  * Allure : Schéma de la situation initiale du tir.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $x_0 = 0$, $y_0 = 0$, $V_{0x} = V_0\cos\alpha$, $V_{0y} = V_0\sin\alpha$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Direction de $\vec{V}_0$.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Obstacle en $x = D$ de hauteur $h_m$ ; ligne de but en $x = L$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $x(t) = (V_0\cos\alpha) t$ et $y(t) = -\frac{1}{2}gt^2 + (V_0\sin\alpha) t$
+  * Trajectoire : $y(x) = -\frac{g}{2V_0^2\cos^2\alpha}x^2 + (\tan\alpha) x$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Mécanique - Deuxième partie)] ---
+- **Contexte de l'exercice** : Mécanique — Étude énergétique du mouvement d'un pendule simple.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Axe fixe horizontal $(\Delta)$ passant par l'extrémité supérieure $O$ du fil.
+    - Fil inextensible de longueur $\ell$, incliné d'un angle $\theta$ vers la droite par rapport à la verticale.
+    - Bille ponctuelle de masse $m$ à l'extrémité du fil, décrite par une trajectoire en arc de cercle (en pointillés).
+  * Branchements & appareils :
+    - Axe vertical $z$ dirigé vers le haut, avec référence $Z = 0$ au niveau du plan horizontal passant par la position d'équilibre la plus basse de la bille.
+    - Sens positif de l'angle $\theta$ indiqué par une flèche `+` (sens trigonométrique).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Altitude $z$ (non graduée, référence $Z = 0$ à la position d'équilibre).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Schéma géométrique du pendule simple.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : $Z = 0$ à la position d'équilibre ($\theta = 0$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $z = \ell(1 - \cos\theta)$
+  * $E_{pp} = mg\ell(1 - \cos\theta)$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Mécanique - Deuxième partie)] ---
+- **Contexte de l'exercice** : Mécanique — Diagramme d'énergie $E_{pp}(t)$ et évolution temporelle de l'abscisse angulaire $\theta(t)$ d'un pendule simple.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Deux graphes juxtaposés : à gauche $E_{pp}(t)$, à droite $\theta(t)$.
+  * Branchements & appareils : Traitement informatique d'un enregistrement par caméra numérique.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) :
+    - Graphe de gauche : $E_{pp}$ en $\text{mJ}$ ; gradué $0$ et $5{,}5$ (au 1er carreau), échelle de $5{,}5\text{ mJ}$ par division (carreau).
+    - Graphe de droite : $\theta$ en $\text{rad}$ ; gradué $0$ et $\frac{\pi}{15}$ (à 2 carreaux au-dessus de 0), échelle de $\frac{\pi}{30}\text{ rad}$ par division (carreau).
+  * Grandeur en abscisse (axe X) :
+    - Graphe de gauche : $t$ (graduations non chiffrées).
+    - Graphe de droite : $t$ en $\text{s}$ ; gradué $0$ et $1$ (à 2 carreaux à droite de 0), échelle de $0{,}5\text{ s}$ par division (carreau).
+  * Allure :
+    - Graphe de gauche ($E_{pp}(t)$) : courbe périodique positive oscillant entre $0$ et son maximum, de période $T_0/2$.
+    - Graphe de droite ($\theta(t)$) : sinusoïde pure non amortie.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ s}$) : $E_{pp}(0) = 22\text{ mJ}$ (4 carreaux à $5{,}5\text{ mJ}$/carreau) ; $\theta(0) = \theta_m = \frac{\pi}{15}\text{ rad}$ (2 carreaux).
+    - Asymptote / régime permanent : Régime périodique non amorti.
+    - Tangente à l'origine : Horizontale en $t = 0$ pour les deux courbes (lâcher sans vitesse initiale).
+    - Période / pseudo-période : Sur $\theta(t)$, période propre $T_0 = 2\text{ s}$ (4 carreaux horizontaux : minimum à $t = 1\text{ s}$, retour au maximum à $t = 2\text{ s}$). Sur $E_{pp}(t)$, période égale à $T_0/2 = 1\text{ s}$.
+    - Point d'équivalence ou extremum :
+      * Amplitude angulaire maximale : $\theta_m = \frac{\pi}{15}\text{ rad}$ (et $\theta_{\min} = -\frac{\pi}{15}\text{ rad}$ à $t = 1\text{ s}$).
+      * Énergie potentielle maximale (= énergie mécanique) : $E_{pp,\max} = E_m = 4 \times 5{,}5 = 22\text{ mJ} = 2{,}2 \cdot 10^{-2}\text{ J}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\theta_m = \frac{\pi}{15}\text{ rad}$ et $T_0 = 2\text{ s}$
+  * $E_m = E_{pp,\max} = E_{c,\max} = 22\text{ mJ} = 2{,}2 \cdot 10^{-2}\text{ J}$
+  * $v_{\max} = \sqrt{\frac{2 E_m}{m}}$
+--------------------------------------------------------------------------------

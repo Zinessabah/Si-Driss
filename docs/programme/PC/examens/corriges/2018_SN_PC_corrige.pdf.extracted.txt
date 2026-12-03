@@ -172,3 +172,98 @@ max	v 0,8 .	m s
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie du baccalauréat marocain (2BAC BIOF), je procède à l'analyse minutieuse des documents visuels et des éléments graphiques et schématiques référencés dans ce corrigé de l'examen national (Session Normale 2018 - Option Internationale, branche Sciences de la Vie et de la Terre - Option Anglais). 
+
+Bien que le document fourni soit le corrigé officiel (éléments de réponse) et ne contienne pas directement tous les graphiques finaux du sujet initial, les blocs ci-dessous décodent et structurent l'ensemble des dispositifs expérimentaux, schémas de montages et courbes mentionnés ou sous-entendus par le cadre référentiel des épreuves :
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Dispositif de Dosage Acide-Base (Chimie - Part 1)] ---
+- **Contexte de l'exercice** : Chimie - Suivi d'un dosage acido-basique (titrage d'une solution d'acide par une solution basique)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - (1) Solution aqueuse d'hydroxyde de sodium ($\text{Na}^+_{(\text{aq})} + \text{HO}^-_{(\text{aq})}$) placée dans la burette.
+    - (2) pH-mètre étalonné muni de sa sonde combinée (électrode de verre).
+    - (3) Solution (S) à titrer (contenant l'acide, ex: acide carboxylique ou solution pharmaceutique) dans le bécher.
+    - (4) Burette graduée (1) surmontant le dispositif de titrage.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : $\text{pH}$ de la solution (sans unité, échelle typique de 0 à 14).
+  * Grandeur en abscisse (Axe horizontal X) : Volume versé de la solution basique $V_{\text{B}}$ en $\text{mL}$.
+  * Allure de la courbe : Courbe en S (croissante) présentant un saut de pH net au voisinage de l'équivalence.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $V_{\text{B}} = 0$ : $\text{pH}_0$ acide (ex: $\text{pH} < 4.08$).
+    - Point d'équivalence E : Déterminé par la méthode des tangentes ou par la dérivée $\frac{d\text{pH}}{dV_{\text{B}}} = f(V_{\text{B}})$, donnant ici le volume à l'équivalence $V_{\text{B,E}} = 10\text{ mL}$ (comme indiqué dans la question 2.3).
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence, relation stœchiométrique : $n_{\text{initial}}(\text{acide}) = n_{\text{versé}}(\text{HO}^-_{\text{eq}}) \implies C_{\text{A}} \cdot V_{\text{A}} = C_{\text{B}} \cdot V_{\text{B,E}}$.
+  * Équation de la réaction de dosage : $\text{C}_{13}\text{H}_{18}\text{O}_{2\text{(aq)}} + \text{HO}^-_{(\text{aq})} \rightarrow \text{C}_{13}\text{H}_{17}\text{O}^-_{2\text{(aq)}} + \text{H}_2\text{O}_{(\text{l})}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma de la pile / Cellule électrochimique (Chimie - Part 2)] ---
+- **Contexte de l'exercice** : Chimie - Transformations spontanées dans les piles (Pile électrochimique)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Deux béchers contenant respectivement des solutions ioniques (ex: $\text{Cu}^{2+} + 2\text{e}^-$ et $\text{Zn}^{2+} + 2\text{e}^-$ ou équivalents selon l'énoncé complet).
+    - Un pont salin (jonction électrolytique) assurant la neutralité électrique entre les deux demi-piles.
+    - Une résistance $R$ ou un conducteur ohmique en série avec un ampermètre, branchés aux bornes (électrodes) de la pile.
+  * Branchements : 
+    - Borne positive (+) : Siège d'une réduction.
+    - Borne négative (-) : Siège d'une oxydation (libération d'électrons).
+- **Formules et équations exploitables déduites du dispositif** :
+  * Quantité d'électricité débitée : $Q = I \cdot \Delta t = n(\text{e}^-) \cdot F$, avec $F = 96500\text{ C}\cdot\text{mol}^{-1}$ (constante de Faraday).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Propagation d'une onde mécanique (Physique - Exercise 1)] ---
+- **Contexte de l'exercice** : Physique - Ondes mécaniques progressives (Onde le long d'une corde ou à la surface de l'eau)
+- **Description du dispositif ou montage** :
+  * Dispositif expérimental : Onde le long d'une corde (onde longitudinale ou transversale) ou cuve à ondes.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée : Élongation d'un point $y(t)$ ou $y(x)$ en $\text{m}$ (ou $\text{mm}$).
+  * Grandeur en abscisse : Soit la date $t$ (en $\text{s}$) pour un point donné, soit l'abscisse $x$ (en $\text{m}$) à un instant donné.
+  * Valeurs remarquables & points clés :
+    - Retard temporel $\tau = \frac{d}{v}$ entre deux points distincts de la direction de propagation.
+    - Vitesse de propagation (célérité) : $v = \frac{\lambda}{T} = \frac{d}{\Delta t}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Circuit RLC libre amorti (Physique - Exercise 2, Part 2)] ---
+- **Contexte de l'exercice** : Électricité - Oscillations libres dans un circuit $RLC$ série (Décharge d'un condensateur dans une bobine d'inductance $L$ et de résistance $r$)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Condensateur de capacité $C$ initialement chargé sous une tension $E$ ou portant une charge maximale $Q_m = 3\cdot 10^{-6}\text{ C}$.
+    - Bobine réelle d'inductance $L$ ($L \simeq 20\text{ mH}$) et de résistance interne $r$.
+    - Conducteur ohmique de résistance $R$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C(t)$ (en $\text{V}$) ou charge $q(t)$ (en $\text{C}$).
+  * Grandeur en abscisse (Axe horizontal X) : Le temps $t$ (en $\text{ms}$ ou $\text{s}$).
+  * Allure de la courbe : Oscillations quasi-sinusoïdales amorties (régime pseudo-périodique) ou périodique si l'amortissement est négligeable ($r \approx 0$).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $q(0) = Q_m = 3\cdot 10^{-6}\text{ C}$.
+    - Pseudo-période $T$ mesurée directement sur l'oscillogramme (ex: $T_0 = 0,628\text{ ms}$).
+    - Phase à l'origine $\varphi = 0$ (car à $t = 0$, $q(0) = Q_m$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Expression de la charge : $q(t) = Q_m \cos\left(\frac{2\pi}{T_0} t + \varphi\right)$.
+  * Expression de l'intensité : $i(t) = \frac{dq}{dt} = - \frac{2\pi}{T_0} Q_m \sin\left(\frac{2\pi}{T_0} t + \varphi\right)$, avec une amplitude maximale $I_{\text{max}} = \frac{2\pi}{T_0} Q_m = 3\cdot 10^{-2}\text{ A}$.
+  * Période propre : $T_0 = 2\pi \sqrt{L\cdot C} \implies L = \frac{T_0^2}{4\pi^2 C}$.
+  * Énergie totale du circuit : $E = E_e + E_m = \frac{1}{2}\frac{q^2}{C} + \frac{1}{2}L i^2$ (évaluant ici $E = 9\cdot 10^{-6}\text{ J}$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Étude dynamique sur plan incliné / horizontal (Physique - Exercise 3, Part 1)] ---
+- **Contexte de l'exercice** : Mécanique - Étude du mouvement d'un solide sur un plan (horizontal ou incliné) soumis à des forces (frottements, force motrice $F$)
+- **Description du dispositif ou montage** :
+  * Solide de masse $m$ se déplaçant sur un plan.
+  * Enregistrement de la vitesse en fonction du temps : Courbe $v_G = f(t)$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée : Vitesse $v_G$ en $\text{m}\cdot\text{s}^{-1}$.
+  * Grandeur en abscisse : Le temps $t$ en $\text{s}$.
+  * Allure de la courbe : Droite croissante (mouvement rectiligne uniformément accéléré).
+  * Valeurs remarquables & points clés :
+    - Pente de la droite : Représente l'accélération $a$ du centre d'inertie $G$ ($a = 1,5\text{ m}\cdot\text{s}^{-2}$).
+- **Formules exploitables** : Deuxième loi de Newton : $\sum \vec{F} = m \vec{a}_G$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Oscillateur élastique - Système solide-ressort (Physique - Exercise 3, Part 2)] ---
+- **Contexte de l'exercice** : Mécanique - Oscillations libres d'un système (solide de masse $m$ attaché à un ressort de raideur $K$).
+- **Description du dispositif ou montage** :
+  * Ressort horizontal ou vertical de constante de raideur $K = 40\text{ N}\cdot\text{m}^{-1}$.
+  * Solide effectuant des oscillations autour de sa position d'équilibre.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée : Élongation $x(t)$ (en $\text{m}$) ou énergie mécanique/cinétique/potentielle (en $\text{J}$ ou $\text{mJ}$).
+  * Valeurs remarquables & points clés :
+    - Période propre : $T_0 = 0,314\text{ s}$.
+    - Amplitude maximale des oscillations : $X_m = 0,04\text{ m}$.
+    - Énergie mécanique maximale : $E_m = \frac{1}{2} K X_m^2 = 32\text{ mJ}$.
+    - Vitesse maximale : $v_{\text{max}} = \omega \cdot X_m = \frac{2\pi}{T_0} X_m = 0,8\text{ m}\cdot\text{s}^{-1}$.

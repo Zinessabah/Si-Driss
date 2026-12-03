@@ -329,3 +329,287 @@ instants t0 et t1. Donner une explication du résultat obtenu.
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Dispositif expérimental d'électrolyse (Exercice 1 - Première Partie)] ---
+- **Contexte de l'exercice** : Chimie — Électrolyse d'une solution aqueuse concentrée de chlorure de sodium ($\text{Na}^+_{(aq)} + \text{Cl}^-_{(aq)}$).
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Tube en U contenant une `Solution concentrée de chlorure de sodium`.
+    - Deux électrodes plongées dans les deux branches du tube : `Electrode (B)` dans la branche de gauche, `Electrode (A)` dans la branche de droite.
+    - Générateur de courant continu en haut du montage, portant les signes `+` (à gauche) et `-` (à droite).
+    - Deux tubulures latérales en haut des branches avec flèches indiquant `Sortie du gaz` (à gauche pour (B), à droite pour (A)).
+  * Branchements & appareils :
+    - L'électrode (B) est reliée à la borne positive (`+`) du générateur (anode).
+    - L'électrode (A) est reliée à la borne négative (`-`) du générateur (cathode).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma de montage).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Électrode (B) = anode (reliée au `+`) : oxydation $2\text{Cl}^-_{(aq)} \longrightarrow \text{Cl}_{2(g)} + 2\text{e}^-$.
+  * Électrode (A) = cathode (reliée au `-`) : réduction $2\text{H}_2\text{O}_{(\ell)} + 2\text{e}^- \longrightarrow \text{H}_{2(g)} + 2\text{HO}^-_{(aq)}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 2 - Ondes)] ---
+- **Contexte de l'exercice** : Ondes — Propagation des ondes lumineuses dans une fibre optique.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Source `Laser` émettant un faisceau lumineux monochromatique horizontal vers la droite.
+    - Récepteur photoélectrique `R_1` placé à l'entrée de la fibre optique.
+    - `Fibre optique` reliant `R_1` à `R_2`.
+    - Récepteur photoélectrique `R_2` placé à la sortie de la fibre optique.
+  * Branchements & appareils :
+    - `R_1` est relié à `Entrée 1` d'un oscilloscope.
+    - `R_2` est relié à `Entrée 2` du même oscilloscope.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma expérimental).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = \frac{L}{v} = \frac{n \cdot L}{c}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 2 - Ondes)] ---
+- **Contexte de l'exercice** : Ondes — Mesure du retard temporel d'une impulsion lumineuse dans une fibre optique à l'oscilloscope.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Écran d'oscilloscope quadrillé (10 divisions horizontales, 8 divisions verticales, subdivisées en $0{,}2\text{ div}$) affichant deux signaux en créneau (voie supérieure issue de `R_1`, voie inférieure issue de `R_2`).
+  * Branchements & appareils : Sensibilité horizontale $S_H = 0{,}2\ \mu\text{s}\cdot\text{div}^{-1}$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Tension électrique (sensibilité verticale non précisée).
+  * Grandeur en abscisse (axe X) : Temps $t$, échelle $S_H = 0{,}2\ \mu\text{s}\cdot\text{div}^{-1}$.
+  * Allure : Deux impulsions rectangulaires (créneaux) identiques, décalées temporellement l'une par rapport à l'autre.
+  * Valeurs remarquables :
+    - Signal 1 (haut) : front montant à $1\text{ div}$ à partir du bord gauche, front descendant à $2\text{ div}$ (largeur $1\text{ div} = 0{,}2\ \mu\text{s}$).
+    - Signal 2 (bas) : front montant à $6\text{ div}$ à partir du bord gauche, front descendant à $7\text{ div}$ (largeur $1\text{ div} = 0{,}2\ \mu\text{s}$).
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Décalage horizontal entre les deux fronts montants : $\Delta x = 6 - 1 = 5\text{ div}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = \Delta x \cdot S_H = 5 \times 0{,}2\ \mu\text{s} = 1{,}0\ \mu\text{s}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Courbe ln(N) = f(t) (Exercice 2 - Physique nucléaire)] ---
+- **Contexte de l'exercice** : Physique nucléaire — Décroissance radioactive de l'Astate 211 (${}^{211}_{85}\text{At}$).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Graphe représentant $\ln(N)$ en fonction du temps $t$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $\ln(N)$ (sans unité) ; valeurs indiquées : $37{,}94$ et $37{,}65$.
+  * Grandeur en abscisse (axe X) : $t$ en heures ($\text{h}$) ; graduations indiquées : $0$ et $3$.
+  * Allure : Droite affine décroissante de pente négative.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ h}$) : $\ln(N_0) = 37{,}94$.
+    - À $t = 3\text{ h}$ : $\ln(N) = 37{,}65$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Confondue avec la droite.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\ln(N) = -\lambda t + \ln(N_0)$
+  * $\lambda = -\frac{\Delta \ln(N)}{\Delta t} = \frac{37{,}94 - 37{,}65}{3 - 0} \approx 0{,}0967\text{ h}^{-1}$
+  * $t_{1/2} = \frac{\ln 2}{\lambda} \approx 7{,}17\text{ h}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 3 - Première partie)] ---
+- **Contexte de l'exercice** : Électricité — Étude d'un dipôle $RC$ soumis à un échelon de tension ascendant avec thermistance.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - `Milieu de température \theta` (enceinte schématisée) contenant une thermistance de résistance $R$ variable avec $\theta$.
+    - Condensateur de capacité $C$ en série.
+    - Générateur idéal de tension de f.é.m. $E$ (flèche orientée vers la gauche/sens du circuit).
+    - Interrupteur $K$ en série.
+  * Branchements & appareils :
+    - Circuit série à une maille : $(E, K, R, C)$.
+    - `Interface informatique` branchée en dérivation aux bornes du condensateur $C$ pour enregistrer l'évolution temporelle de $u_C(t)$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C + u_R = E$, soit $RC\frac{\mathrm{d}u_C}{\mathrm{d}t} + u_C = E$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 3 - Première partie)] ---
+- **Contexte de l'exercice** : Électricité — Courbes de charge d'un condensateur à différentes températures.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Trois courbes $u_C(t)$ tracées sur le même repère pour trois températures de la thermistance : $205\,^\circ\text{C}$, $185\,^\circ\text{C}$ et $175\,^\circ\text{C}$.
+  * Branchements & appareils : Acquisition via l'interface informatique de la Figure 1.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_C$ en $\text{V}$ ; gradué $0, 2, 4, 6$, échelle de $1\text{ V}$ par grande division (5 petits carreaux par grande division, soit $0{,}2\text{ V}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 1, 2, 3, 4, 5$, échelle de $1\text{ ms}$ par grande division (5 petits carreaux par grande division, soit $0{,}2\text{ ms}$ par petit carreau).
+  * Allure : Trois exponentielles croissantes partant de $(0 ; 0)$ et tendant asymptotiquement vers la même limite, d'autant plus rapidement que la température est élevée.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $u_C(0) = 0\text{ V}$ pour les trois courbes.
+    - Asymptote / régime permanent : $u_{C,\infty} = E = 6\text{ V}$ pour les trois courbes.
+    - Tangente à l'origine : Non tracée.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : À $u_C(\tau) = 0{,}63 \times E = 3{,}78\text{ V}$ ($\approx 3{,}8\text{ V}$) :
+      * Courbe $205\,^\circ\text{C}$ : $\tau_1 = 0{,}6\text{ ms}$ (3 petits carreaux).
+      * Courbe $185\,^\circ\text{C}$ : $\tau \approx 1{,}15\text{ ms}$.
+      * Courbe $175\,^\circ\text{C}$ : $\tau \approx 1{,}5\text{ ms}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau_1 = R_1 C = 0{,}6\text{ ms}$ à $\theta_1 = 205\,^\circ\text{C}$
+  * Plus la température $\theta$ augmente, plus $\tau$ diminue (la durée de charge diminue car $R$ diminue).
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice 3 - Première partie)] ---
+- **Contexte de l'exercice** : Électricité — Étalonnage d'une thermistance : variation de sa résistance $R$ en fonction de la température $\theta$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $R = f(\theta)$ tracée sur un quadrillage.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $R$ en $\text{k}\Omega$ ; gradué $0 ; 0{,}2 ; 0{,}4 ; 0{,}6 ; 0{,}8 ; 1$, échelle de $0{,}1\text{ k}\Omega$ par petit carreau (2 carreaux pour $0{,}2\text{ k}\Omega$).
+  * Grandeur en abscisse (axe X) : $\theta$ en $^\circ\text{C}$ ; origine $0$ suivie d'une coupure jusqu'à $170$, puis gradué $170, 180, 190, 200, 210, 220$, échelle de $5\,^\circ\text{C}$ par petit carreau (2 carreaux pour $10\,^\circ\text{C}$).
+  * Allure : Courbe décroissante concave vers le haut (thermistance CTN).
+  * Valeurs remarquables :
+    - Valeur initiale ($\theta = 170\,^\circ\text{C}$) : $R \approx 1{,}15\text{ k}\Omega$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum :
+      * $\theta = 180\,^\circ\text{C} \implies R = 0{,}8\text{ k}\Omega$
+      * $\theta = 190\,^\circ\text{C} \implies R = 0{,}6\text{ k}\Omega$
+      * $\theta = 205\,^\circ\text{C} \implies R = 0{,}4\text{ k}\Omega$
+      * $\theta = 220\,^\circ\text{C} \implies R = 0{,}3\text{ k}\Omega$
+- **Formules et équations exploitables déduites de la figure** :
+  * $R_2 = \frac{\tau_2}{C} = \frac{0{,}45 \cdot 10^{-3}}{1{,}5 \cdot 10^{-6}} = 300\,\Omega = 0{,}3\text{ k}\Omega \implies \theta_2 = 220\,^\circ\text{C}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Exercice 3 - Deuxième partie)] ---
+- **Contexte de l'exercice** : Électricité / Télécommunications — Modulation d'amplitude à l'aide d'un circuit multiplieur.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Circuit multiplieur représenté par un rectangle contenant une croix ($\times$), avec deux bornes d'entrée $E_1$, $E_2$ et une borne de sortie $S$.
+  * Branchements & appareils :
+    - Entrée $E_1$ : tension modulante avec composante continue $u_1(t) = U_0 + U_{1m}\cos(2\pi f t)$.
+    - Entrée $E_2$ : onde porteuse $u_2(t) = U_{2m}\cos(2\pi F t)$.
+    - Sortie $S$ : tension modulée en amplitude $u_S(t)$.
+    - Les tensions $u_1(t)$, $u_2(t)$ et $u_S(t)$ sont référencées par rapport à la masse commune (trait inférieur).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma fonctionnel).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_S(t) = k \cdot u_1(t) \cdot u_2(t) = k U_0 U_{2m}\left[1 + \frac{U_{1m}}{U_0}\cos(2\pi f t)\right]\cos(2\pi F t)$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Exercice 3 - Deuxième partie)] ---
+- **Contexte de l'exercice** : Électricité / Télécommunications — Oscillogramme d'une tension modulée en amplitude $u_S(t)$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Écran d'oscilloscope quadrillé ($10$ divisions horizontales, $8$ divisions verticales) avec indication `1div` entre la 4e et la 5e ligne verticale.
+  * Branchements & appareils : Sensibilité verticale $1\text{ V}\cdot\text{div}^{-1}$ ; sensibilité horizontale $0{,}5\text{ ms}\cdot\text{div}^{-1}$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_S(t)$, échelle $1\text{ V}\cdot\text{div}^{-1}$.
+  * Grandeur en abscisse (axe X) : $t$, échelle $0{,}5\text{ ms}\cdot\text{div}^{-1}$.
+  * Allure : Signal sinusoïdal haute fréquence (porteuse) dont l'enveloppe varie sinusoïdalement à basse fréquence (signal modulant), centré sur l'axe horizontal médian ($0\text{ V}$).
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : L'enveloppe supérieure est à un maximum.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période :
+      * Période du signal modulant $T_s$ : $4\text{ div}$ (maxima de l'enveloppe aux abscisses $0$, $4\text{ div}$ et $8\text{ div}$), soit $T_s = 4 \times 0{,}5\text{ ms} = 2{,}0\text{ ms}$.
+      * Période de la porteuse $T_p$ : on compte $5$ périodes de la porteuse dans $1\text{ div}$ (soit $20$ périodes dans $T_s = 4\text{ div}$), d'où $T_p = \frac{0{,}5\text{ ms}}{5} = 0{,}1\text{ ms}$.
+    - Point d'équivalence ou extremum :
+      * Amplitude maximale de l'enveloppe : $U_{S,\max} = 3\text{ div} \times 1\text{ V/div} = 3\text{ V}$.
+      * Amplitude minimale de l'enveloppe : $U_{S,\min} = 1\text{ div} \times 1\text{ V/div} = 1\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $f = \frac{1}{T_s} = \frac{1}{2{,}0 \cdot 10^{-3}} = 500\text{ Hz}$
+  * $F = \frac{1}{T_p} = \frac{1}{0{,}1 \cdot 10^{-3}} = 10^4\text{ Hz} = 10\text{ kHz}$
+  * $m = \frac{U_{S,\max} - U_{S,\min}}{U_{S,\max} + U_{S,\min}} = \frac{3 - 1}{3 + 1} = 0{,}5 < 1$ (bonne modulation)
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 4 - Première partie)] ---
+- **Contexte de l'exercice** : Mécanique — Mouvement d'un projectile (balle de golf) dans le champ de pesanteur uniforme.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Profil du terrain constitué de trois segments : $OA$ horizontal, $AB$ rectiligne ascendant incliné d'un angle $\alpha$ par rapport à l'horizontale, et $BC$ horizontal contenant le trou $T$ entre $B$ et $C$.
+    - Vecteur vitesse initiale $\vec{V}_0$ issu de $O$, incliné d'un angle $\theta$ par rapport à l'horizontale $(O, x)$.
+  * Branchements & appareils : Repère $(O, \vec{i}, \vec{j})$ : origine $O$, axe $(Ox)$ horizontal dirigé vers la droite, axe $(Oy)$ vertical dirigé vers le haut.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $y$, altitude verticale (non graduée).
+  * Grandeur en abscisse (axe X) : $x$, position horizontale (non graduée).
+  * Allure : Schéma géométrique du terrain et des conditions initiales de lancement.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $x_0 = 0$, $y_0 = 0$, $V_{0x} = V_0\cos\theta$, $V_{0y} = V_0\sin\theta$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Direction de $\vec{V}_0$.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Coordonnées du point $T$ : $x_T = OA + AB\cos\alpha + BT$ et $y_T = AB\sin\alpha$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $x(t) = (V_0\cos\theta) t$ et $y(t) = -\frac{1}{2}gt^2 + (V_0\sin\theta) t$
+  * Trajectoire : $y(x) = -\frac{g}{2V_0^2\cos^2\theta}x^2 + (\tan\theta) x$
+  * $x_T = OA + AB\cos\alpha + BT$ et $y_T = AB\sin\alpha$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 4 - Deuxième partie)] ---
+- **Contexte de l'exercice** : Mécanique — Oscillateur mécanique horizontal (solide-ressort) soumis à des frottements fluides.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Support fixe vertical $A$ à gauche.
+    - Ressort horizontal à spires non jointives de raideur $k$, fixé en $A$ et relié à un solide $(S)$ de centre d'inertie $G$.
+    - Tige verticale rigide fixée sous $(S)$ portant une `Plaque` partiellement immergée dans un `Liquide visqueux` contenu dans une cuve.
+  * Branchements & appareils : Axe horizontal $(O, \vec{i}, x)$ orienté vers la droite, dont l'origine $O$ coïncide avec la position d'équilibre $G_0$ du centre d'inertie $G$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma mécanique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Force de rappel du ressort : $\vec{F} = -kx\,\vec{i}$
+  * Énergie potentielle élastique : $E_{pe} = \frac{1}{2}kx^2$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice 4 - Deuxième partie)] ---
+- **Contexte de l'exercice** : Mécanique — Évolution temporelle de l'abscisse $x(t)$ d'un oscillateur horizontal amorti par frottement fluide.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $x(t)$ obtenue par carte d'acquisition informatique après avoir écarté $(S)$ d'une distance $d$ et lâché sans vitesse initiale à $t = 0$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $x$ en $\text{cm}$ ; gradué $0, 1$, échelle de $1\text{ cm}$ par division (carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{s}$ ; gradué $0 ; 0{,}3$, échelle de $0{,}3\text{ s}$ par division (carreau).
+  * Allure : Sinusoïde amortie (régime pseudopériodique) dont l'amplitude diminue au cours du temps.
+  * Valeurs remarquables :
+    - Valeur initiale ($t_0 = 0\text{ s}$) : $x(0) = d = 3\text{ cm}$ (3 carreaux au-dessus de 0).
+    - Asymptote / régime permanent : $x \to 0$ lorsque $t \to +\infty$.
+    - Tangente à l'origine : Horizontale à $t = 0$ (vitesse initiale nulle).
+    - Période / pseudo-période : $T = 1{,}2\text{ s}$ (4 carreaux horizontaux entre deux maxima consécutifs : $0\text{ s}$, $1{,}2\text{ s}$, $2{,}4\text{ s}$).
+    - Point d'équivalence ou extremum :
+      * Maximum à $t_0 = 0\text{ s}$ : $x_0 = 3\text{ cm} = 0{,}03\text{ m}$.
+      * Minimum à $t = 0{,}6\text{ s}$ : $x \approx -2{,}4\text{ cm}$.
+      * Maximum à $t_1 = 1{,}2\text{ s}$ : $x_1 = 2\text{ cm} = 0{,}02\text{ m}$ (2 carreaux au-dessus de 0).
+      * Minimum à $t = 1{,}8\text{ s}$ : $x \approx -1{,}6\text{ cm}$.
+      * Maximum à $t = 2{,}4\text{ s}$ : $x \approx 1{,}3\text{ cm}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\Delta E_{pe} = \frac{1}{2}k(x_1^2 - x_0^2) = -W(\vec{F})$ avec $x_0 = 3\cdot 10^{-2}\text{ m}$ et $x_1 = 2\cdot 10^{-2}\text{ m}$
+  * Aux extrema $t_0 = 0\text{ s}$ et $t_1 = 1{,}2\text{ s}$, $v = 0$ donc $E_c = 0$ et $\Delta E_m = \Delta E_{pe}$
+--------------------------------------------------------------------------------

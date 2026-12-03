@@ -275,3 +275,89 @@ $$\frac{dx_G}{dt} = V_C \cdot \cos\alpha \quad \text{et} \quad \frac{dy_G}{dt} =
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice I, Partie 1 - Schéma du dispositif d'électrolyse (Page 2)] ---
+- **Contexte de l'exercice** : Chimie - Électrolyse d'une solution aqueuse d'iodure de zinc ($\text{Zn}^{2+}_{(\text{aq})} + 2\text{I}^-_{(\text{aq})}$).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un générateur de courant (ou de tension) représenté par ses bornes $+$ et $-$, relié à deux électrodes en graphite notées **A** et **B** plongées dans un tube en U contenant une solution d'iodure de zinc ($\text{Zn}^{2+} + 2\text{I}^-$).
+  * Branchements : L'électrode B est reliée à la borne $+$ du générateur (rôle d'anode), et l'électrode A est reliée à la borne $-$ du générateur (rôle de cathode).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma de montage).
+- **Formules et équations exploitables déduites de la figure** :
+  * Quantité d'électricité : $Q = I \cdot \Delta t = n(e^-) \cdot F = \frac{2 \cdot m(\text{Zn})}{M(\text{Zn})} \cdot F$ (où $F = 9,65 \cdot 10^4 \, \text{C}\cdot\text{mol}^{-1}$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice II, Partie 1 - Coupe verticale de la surface de l'eau (Page 3)] ---
+- **Contexte de l'exercice** : Ondes - Propagation d'une onde mécanique à la surface de l'eau (Cuve à ondes).
+- **Description du dispositif ou montage** :
+  * Éléments représentés : Une coupe verticale de la surface de l'eau montrant une onde progressive sinusoïdale issue de la source $S$ et se propageant vers le front d'onde au point $M$.
+  * Grandeur géométrique / Échelle : La distance horizontale entre la source $S$ (ou un creux/crête de référence) et le front d'onde $M$ est explicitement annotée de la manière suivante : $d = SM = 1,5 \, \text{cm}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure de la courbe : Ligne sinusoïdale représentant l'élongation en fonction de l'espace à un instant $t_1$.
+  * Valeurs remarquables & points clés :
+    - On observe sur le schéma un certain nombre de motifs élémentaires (longueurs d'onde $\lambda$) entre $S$ et $M$. En comptant les crêtes successives entre $S$ et $M$, on détermine la relation entre $d$ et $\lambda$ ($d = 1,5 \, \text{cm}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $V = \lambda \cdot N$
+  * Retard temporel : $\tau = \frac{SM}{V} = \frac{d}{\lambda} \cdot T = n \cdot T$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice III, Figure 1 - Schéma du circuit électrique (Page 4)] ---
+- **Contexte de l'exercice** : Électricité - Charge d'un condensateur et décharge oscillante dans une bobine (Dipôles RC et LC).
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un générateur idéal de tension de force électromotrice $E = 10 \, \text{V}$.
+    - Un interrupteur $K$ à double position (position 1 pour la charge, position 2 pour la décharge dans la bobine).
+    - Un conducteur ohmique de résistance $R$.
+    - Un condensateur de capacité $C$, initialement déchargé, aux bornes duquel est mesurée la tension $u_C$.
+    - Une bobine d'inductance $L$ et de résistance négligeable ($r = 0$).
+  * Branchements : Le circuit de charge relie le générateur, l'interrupteur en position (1), le résistor $R$ et le condensateur $C$ en série. La position (2) connecte le condensateur $C$ directement aux bornes de la bobine $L$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice III, Figure 2 - Courbe d'évolution de la charge $q(t)$ (Page 4)] ---
+- **Contexte de l'exercice** : Électricité - Étude de la charge d'un condensateur (Dipôle RC).
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Charge du condensateur $q$, en $\mu\text{C}$. Graduations principales : 0, 25, 50, 75, 100 $\mu\text{C}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en $\text{ms}$. Graduations principales : 0, 1, 2, 3, 4 $\text{ms}$.
+  * Allure de la courbe : Fonction exponentielle croissante tendant vers une asymptote horizontale (régime permanent).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0 \, \text{ms}$ : $q(0) = 0 \, \mu\text{C}$.
+    - Valeur finale en régime permanent (asymptote) : $Q = 100 \, \mu\text{C}$.
+    - Tangente à l'origine $(T)$ : Droite passant par l'origine $(0,0)$ et croisant l'asymptote $Q = 100 \, \mu\text{C}$ à l'abscisse $t = \tau$ (constante de temps).
+- **Formules et équations exploitables déduites de la figure** :
+  * $q(t) = Q \cdot (1 - e^{-\frac{t}{\tau}})$ avec $Q = C \cdot E$ et $\tau = R \cdot C$.
+  * À $t = \tau$, $q(\tau) = 0,63 \cdot Q = 63 \, \mu\text{C}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice III, Figure 3 - Oscillogrammes de $u_C(t)$ (a), (b) et (c) (Page 5)] ---
+- **Contexte de l'exercice** : Électricité - Oscillations électriques libres non amorties dans un circuit $LC$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C(t)$, en $\text{V}$. Échelle : 5 V par carreau (valeurs repérées : $-10, -5, 0, 5, 10 \, \text{V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en $\text{ms}$. Échelle : 5 ms par carreau (les valeurs affichées sur l'axe sont 10 et 20 ms).
+  * Allure des courbes : 
+    - (a) Oscillations sinusoïdales commençant à $u_C(0) = +10 \, \text{V}$ avec une période propre $T_0$.
+    - (b) Oscillations sinusoïdales commençant à $u_C(0) = +10 \, \text{V}$ avec une période différente.
+    - (c) Oscillations sinusoïdales.
+  * Valeurs remarquables & points clés pour la courbe correcte :
+    - À $t = 0 \, \text{ms}$, $u_C(0) = E = 10 \, \text{V}$ (car le condensateur était totalement chargé en régime permanent).
+    - Mesure de la période propre $T_0$ : Durée d'une oscillation complète (par exemple, 1 période correspond à la distance entre deux crêtes consécutives ou un motif élémentaire complet). Sur les graphes, une période complète s'étale sur une durée précise (à lire graphiquement, par ex. $T_0 = 20 \, \text{ms}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $T_0 = 2\pi\sqrt{L \cdot C}$
+  * Énergie totale du circuit : $E_t = E_e + E_m = \frac{1}{2} C \cdot u_C^2 + \frac{1}{2} L \cdot i^2 = \text{constante} = \frac{1}{2} C \cdot U_{max}^2$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice IV, Figure 1 - Schéma de la piste de saut à moto (Page 6)] ---
+- **Contexte de l'exercice** : Mécanique - Mouvement du centre d'inertie sur plan incliné, plan horizontal et phase de saut (chute libre).
+- **Description du dispositif ou montage** :
+  * Éléments géométriques : 
+    - Une partie rectiligne $A'B'$ inclinée d'un angle $\beta = 10^\circ$ par rapport à l'horizontale.
+    - Un tremplin circulaire $B'C'$ (avec le point $C$ ou $C'$ marquant le sommet/fin du tremplin d'où s'élance la moto).
+    - Une zone d'atterrissage plane et horizontale $(\pi)$ située en contrebas, où le point $G$ se confond avec le point d'atterrissage $P$.
+    - Repère d'espace pour la phase de saut : Repère orthonormé $(C, \vec{i}_1, \vec{j}_1)$ avec le vecteur vitesse initiale $\vec{V}_C$ formant un angle $\alpha = 18^\circ$ avec l'horizontale ($\vec{i}_1$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice IV, Figure 2 - Graphe de la vitesse instantanée $V_G(t)$ (Page 6)] ---
+- **Contexte de l'exercice** : Mécanique - Mouvement rectiligne sur plan incliné $A'B'$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Vitesse instantanée $V_G$, en $\text{m}\cdot\text{s}^{-1}$. Graduations : 0, 3, 6, 9 $\text{m}\cdot\text{s}^{-1}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en $\text{s}$. Graduations : 0, 0,5, 1, 1,5, 2 $\text{s}$.
+  * Allure de la courbe : Droite affine croissante (mouvement rectiligne uniformément varié).
+  * Valeurs remarquables & points clés :
+    - À $t = 0 \, \text{s}$, $V_G(0) = 0 \, \text{m}\cdot\text{s}^{-1}$ (le système s'élance sans vitesse initiale).
+    - Calcul de l'accélération $a_G$ : Pente de la droite $(V_G = a_G \cdot t)$. Par exemple, à $t = 2 \, \text{s}$, $V_G = 9 \, \text{m}\cdot\text{s}^{-1}$, ce qui donne $a_G = \frac{\Delta V_G}{\Delta t} = \frac{9 - 0}{2 - 0} = 4,5 \, \text{m}\cdot\text{s}^{-2}$ (ou valeur exacte lue sur le graphe).
+- **Formules et équations exploitables déduites de la figure** :
+  * $a_G = \frac{\Delta V_G}{\Delta t}$
+  * $x(t) = \frac{1}{2} a_G \cdot t^2$ (équation horaire sur le plan incliné).

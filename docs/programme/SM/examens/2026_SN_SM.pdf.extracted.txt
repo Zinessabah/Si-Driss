@@ -391,3 +391,153 @@ Www.AdrarPhysic.Fr
 
 -- 10 of 10 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice 1 (Partie 1)] ---
+- **Contexte de l'exercice** : Chimie - Étude d'une solution aqueuse d'acide éthanoïque (Partie 1)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Représentation graphique de $\tau^2$ en fonction du volume d'eau distillée ajouté $V_e$ dans une solution d'acide éthanoïque.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : $\tau^2$ (en $10^{-3}$)
+  * Grandeur en abscisse (Axe horizontal X) : Volume $V_e$ en $\text{mL}$
+  * Allure de la courbe : Droite affine croissante de type $\tau^2 = \alpha \cdot V_e + \beta$.
+  * Valeurs remarquables & points clés :
+    - Ordonnée à l'origine ($V_e = 0\text{ mL}$) : $\tau^2 = 1{,}59 \cdot 10^{-3}$ (valeur de $\beta$).
+    - Point à $V_e = 10\text{ mL}$ : $\tau^2 = 3{,}18 \cdot 10^{-3}$ (et valeur correspondante à $V_e = 20\text{ mL}$).
+    - Pente $\alpha$ calculable à partir de deux points de la droite.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau^2 = \alpha \cdot V_e + \beta$
+  * $\beta = 1{,}59 \cdot 10^{-3}$
+  * Pour $V_e = 10\text{ mL}$, $\tau^2 = 3{,}18 \cdot 10^{-3}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice 1 (Partie 2)] ---
+- **Contexte de l'exercice** : Chimie - Synthèse du dihydrogène gazeux (Électrolyse d'une saumure)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Dispositif d'électrolyse comportant un générateur de tension continue (bornes $+$ et $-$), deux électrodes inattaquables $E_1$ et $E_2$ plongées dans une solution de saumure ($\text{Na}^+_{(\text{aq})} + \text{Cl}^-_{(\text{aq})}$) de volume $V = 0{,}5\text{ L}$ et de $\text{pH}_0 = 7$.
+  * Branchements : L'électrode $E_1$ est reliée à la borne positive ($+$) (anode) et l'électrode $E_2$ est reliée à la borne négative ($-$) (cathode).
+  * Observations : Dégagement gazeux au niveau de chaque électrode.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'anode ($E_1$) :oxydation des ions chlorure $\text{Cl}^-$ ou de l'eau.
+  * À la cathode ($E_2$) : réduction des ions oxonium ou de l'eau donnant un dégagement de dihydrogène $\text{H}_2$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice 2 (Transformations nucléaires)] ---
+- **Contexte de l'exercice** : Physique Nucléaire - Désintégration du potassium 40 ($\mathbf{^{40}_{19}K}$)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Diagramme énergétique de la désintégration du noyau père $^{40}_{19}\text{K}$ vers le noyau de calcium $^{40}_{20}\text{Ca}$ avec émission d'une particule $^{A}_{Z}\text{X}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Niveaux d'énergie (en $\text{MeV}$) :
+    - État initial : $^{40}_{19}\text{K}$ + (19 protons + 21 neutrons libres).
+    - Transitions énergétiques indiquées : 
+      * $E_1 = 331{,}614\text{ MeV}$
+      * $E_2 = 332{,}441\text{ MeV}$
+      * $E_3 = -0{,}782\text{ MeV}$ (variation d'énergie liée à la transformation).
+- **Formules et équations exploitables déduites de la figure** :
+  * Bilan énergétique : $\Delta E = E_2 - E_1 - E_3$ (ou relations liant les énergies de liaison).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 et Figure 2 - Exercice 3 (Ondes)] ---
+- **Contexte de l'exercice** : Ondes - Utilisation des ultrasons pour vérifier la pureté d'une huile d'olive
+- **Description du dispositif ou montage** :
+  * Composants & notations : Une sonde (émetteur $E$ et récepteur $R$) placée à une distance $d = 20\text{ cm}$ au-dessus d'une couche d'huile d'olive de profondeur $h = 10\text{ cm}$ contenue dans un bécher. Système d'acquisition informatisé.
+  * Signal (Figure 2) : Représentation de l'amplitude en fonction du temps $t$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Impulsions observées :
+    - $P_0$ à l'instant $t = 0$ : signal émis par l'émetteur $E$.
+    - $P_1$ à l'instant $t_1 = 1168{,}79\ \mu\text{s}$ : écho réfléchi par la surface libre de l'huile.
+    - $P_2$ à l'instant $t_2 = 1293{,}90\ \mu\text{s}$ : écho réfléchi par le fond du bécher (après traversée de l'huile).
+- **Formules et équations exploitables déduites de la figure** :
+  * Retard temporel dans l'air : $\Delta t_1 = t_1 = \frac{2d}{v_a}$ $\implies v_a = \frac{2d}{t_1}$.
+  * Parcours dans l'huile : l'onde parcourt l'épaisseur $h$ aller-retour dans l'huile, d'où le retard $\tau = t_2 - t_1 = \frac{2h}{v_h}$ permettant de déterminer la célérité $v_h$ dans l'huile.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 et Figure 2 - Exercice 4 (Électricité - Partie 1)] ---
+- **Contexte de l'exercice** : Électricité - Détermination des caractéristiques d'une bobine et d'un condensateur
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Générateur idéal de tension de f.e.m $E = 6\text{ V}$.
+    - Conducteur ohmique de résistance $R = 50\ \Omega$.
+    - Bobine d'inductance $L$ et de résistance $r$.
+    - Condensateur de capacité $C$ initialement déchargé.
+    - Trois interrupteurs $K_1$, $K_2$, $K_3$.
+  * Montage de la Figure 1 : Circuit comportant $E$, $K_1$, $K_3$, le résistor $R$ en série avec la bobine $(L, r)$, et le condensateur $C$ commandé par $K_2$.
+- **Analyse détaillée du graphe / de la courbe (Figure 2)** :
+  * Grandeur en ordonnée : Dérivée $\frac{du_R}{dt}$ en $10^3\text{ V}\cdot\text{s}^{-1}$.
+  * Grandeur en abscisse : Tension $u_R$ en $\text{V}$.
+  * Allure : Droite décroissante de type $\frac{du_R}{dt} = -\frac{R+r}{L}u_R + \frac{R\cdot E}{L}$.
+  * Points remarquables sur les axes :
+    - À $u_R = 0\text{ V}$, l'ordonnée à l'origine vaut $\frac{du_R}{dt} = 2{,}5 \cdot 10^3\text{ V}\cdot\text{s}^{-1}$ (ce qui correspond à $\frac{R\cdot E}{L}$).
+    - À $\frac{du_R}{dt} = 0$, la valeur de $u_R$ correspond à l'intersection avec l'axe horizontal (échelles graduées avec repères $0$, $1{,}25$, $2{,}5$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\frac{du_R}{dt} = -\frac{R+r}{L} \cdot u_R + \frac{R\cdot E}{L}$
+  * Pente de la droite : $p = -\frac{R+r}{L}$
+  * Ordonnée à l'origine : $ ordenada = \frac{R\cdot E}{L}$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (oscillogramme $u_C(t)$) - Exercice 4 (Électricité)] ---
+- **Contexte de l'exercice** : Électricité - Oscillations électriques libres dans un circuit RLC série
+- **Description du dispositif ou montage** :
+  * Visualisation de l'évolution de la tension $u_C(t)$ aux bornes du condensateur en fonction du temps $t$ après fermeture de $K_3$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée : Tension $u_C$ en $\text{V}$ (échelle : valeurs de $-4\text{ V}$ à $+4\text{ V}$, avec graduations intermédiaires).
+  * Grandeur en abscisse : Temps $t$ en $\text{ms}$ (graduations : $0$, $2$, $4$, $6\text{ ms}$).
+  * Allure : Pseudo-périodique (oscillations amorties).
+  * Points remarquables :
+    - Valeur initiale à $t = 0\text{ ms}$ : $u_C(0) = E = 4\text{ V}$ (ou tension initiale de charge).
+    - Présence d'une tangente $(T)$ tracée au point d'abscisse $t_1 = 4{,}8\text{ ms}$.
+    - Mesure de la pseudo-période $T$ en comptant les maxima successifs (les pics se situent approximativement à $t = 0$, $2\text{ ms}$, $4\text{ ms}$, etc., ou lecture directe de la période propre $T_0 \approx T$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle en $u_C$ : $\frac{d^2u_C}{dt^2} + \frac{R+r}{L}\frac{du_C}{dt} + \frac{1}{LC}u_C = 0$.
+  * Expression de l'énergie totale : $E_T(t) = \frac{1}{2}C u_C^2 + \frac{1}{2}L i^2 = \frac{1}{2}C \left[u_C^2 + L\cdot C \left(\frac{du_C}{dt}\right)^2\right]$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 - Exercice 4 (Partie 2)] ---
+- **Contexte de l'exercice** : Électricité - Oscillateur RLC en régime sinusoïdal forcé (Résonance d'intensité)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Circuit série comprenant un générateur GBF (délivrant $u_g(t)$ d'amplitude $U_m = 100\text{ V}$ et de fréquence $N$ variable), un conducteur ohmique de résistance $R$, une bobine d'inductance $L = 2{,}5\text{ mH}$ et de résistance négligeable, un condensateur de capacité $C = 120\text{ nF}$, et un ampèremètre $A$.
+- **Analyse des données textuelles associées** :
+  * Fréquence de résonance $N_0$ pour laquelle $I = I_0 \approx 1{,}41\text{ A}$.
+  * Fréquences $N_1 = 6{,}54\text{ kHz}$ et $N_2$ délimitant la bande passante à $-3\text{ dB}$ (où l'intensité efficace vaut $I_{\text{eff}} \approx 1\text{ A} = \frac{I_0}{\sqrt{2}}$).
+  * Facteur de qualité $Q = 1{,}44$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice 5 (Mécanique - Partie 1)] ---
+- **Contexte de l'exercice** : Mécanique - Mouvement d'un ballon de basket-ball dans un champ de pesanteur uniforme
+- **Description du dispositif ou montage** :
+  * Composants & notations : Repère cartésien $(O; \vec{i}, \vec{k})$ vertical.
+  * Points clés :
+    - Point de lancement $A$ situé à la hauteur $H = 2\text{ m}$ sur l'axe $(O, \vec{k})$.
+    - Vecteur vitesse initiale $\vec{v}_0$ faisant un angle $\alpha = 45^\circ$ avec l'horizontale.
+    - Panier situé au point $C$ (centre de l'arceau) à une hauteur $h = 3{,}05\text{ m}$ du sol.
+    - Distance horizontale entre les verticales passant par $A$ et $C$ : $D = 6{,}75\text{ m}$.
+    - Rayon du ballon : $R = 12{,}4\text{ cm}$.
+    - Présence d'un adversaire à une distance de $d = 0{,}90\text{ m}$ du tireur, levant les bras à une hauteur maximale $H' = 2{,}70\text{ m}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équations horaires par application de la 2ème loi de Newton (chute libre, $\vec{a} = -g\vec{k}$) :
+    - $x(t) = (v_0 \cos\alpha) \cdot t$
+    - $z(t) = -\frac{1}{2}g t^2 + (v_0 \sin\alpha) t + H$
+  * Équation de la trajectoire $z(x) = -\frac{g}{2 v_0^2 \cos^2\alpha} x^2 + (\tan\alpha) x + H$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 et Figure 3 - Exercice 5 (Mécanique - Partie 2)] ---
+- **Contexte de l'exercice** : Mécanique - Oscillateur horizontal (solide-ressort) et collisions avec frottements
+- **Description du dispositif ou montage** :
+  * Figure 2 : Système horizontal composé d'un solide $(S)$ de masse $m = 100\text{ g}$, relié à un ressort à spires non jointives de raideur $K = 400\text{ N}\cdot\text{m}^{-1}$, se déplaçant sans frottement sur le plan $(P)$. Repère $(O, \vec{i})$.
+  * Figure 3 : Ajout d'un second solide $(S')$ de masse $m' = 200\text{ g}$ placé contre $(S)$. Le mouvement s'effectue sur une portion $CD$ avec frottements (caractérisés par le coefficient $\mu = 0{,}5$).
+- **Analyse détaillée des conditions initiales et transitions** :
+  * Compression initiale du ressort : $a = 5\text{ cm}$.
+  * Séparation des solides $(S)$ et $(S')$ au passage par la position d'équilibre ($x = 0$).
+  * Zone $CD$ (de longueur $d = 45\text{ cm}$) avec frottements : composante tangentielle de la force de frottement $R_T = \mu \cdot R_N$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle (2ème loi de Newton) : $\frac{d^2x}{dt^2} + \frac{K}{m}x = 0$.
+  * Pulsation propre $\omega_0 = \sqrt{\frac{K}{m}}$, fréquence propre $N_0 = \frac{1}{2\pi}\sqrt{\frac{K}{m}}$.
+  * Conservation de la quantité de mouvement lors du choc / séparation pour déterminer la vitesse initiale $v'_0$ de $S'$.

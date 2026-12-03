@@ -46,9 +46,16 @@ function extractHttpStatus(err: any): number {
 
 function extractRetryAfterMs(err: any): number {
   const msg = String(err?.message || '');
-  const secMatch = msg.match(/retry(?:\s+in|\s*after|\s*Delay["':=\s]+)\s*(\d+(?:\.\d+)?)\s*s/i);
+  // Formats rencontrés : "Please retry in 16h3m13.2s", "retry in 45s", "retry after 30 seconds".
+  const inMatch = msg.match(/retry\s+in\s+(?:(\d+(?:\.\d+)?)\s*h)?\s*(?:(\d+(?:\.\d+)?)\s*m)?\s*(?:(\d+(?:\.\d+)?)\s*s)?/i);
+  if (inMatch && (inMatch[1] || inMatch[2] || inMatch[3])) {
+    const ms =
+      (Number(inMatch[1] || 0) * 3600 + Number(inMatch[2] || 0) * 60 + Number(inMatch[3] || 0)) * 1000;
+    if (ms > 0) return Math.round(ms);
+  }
+  const secMatch = msg.match(/retry(?:\s+in|\s*after|\s*Delay["':=\s]+)\s*(\d+(?:\.\d+)?)\s*(?:s|seconds?)/i);
   if (secMatch) {
-    return Math.min(45_000, Math.max(5_000, Math.ceil(Number(secMatch[1]) * 1000)));
+    return Math.max(1_000, Math.ceil(Number(secMatch[1]) * 1000));
   }
   return 15_000;
 }
@@ -179,6 +186,7 @@ async function runGeminiPdfVision(
   const candidateModels = Array.from(new Set(GEMINI_FAST_MODELS));
   let retried429 = false;
   let lastTransientMsg = '';
+  let lastRateLimitMs = 0;
 
   for (let i = 0; i < candidateModels.length; i++) {
     const model = candidateModels[i];
@@ -229,6 +237,12 @@ async function runGeminiPdfVision(
 
       if (isRateLimitError(err, httpStatus)) {
         const retryAfterMs = extractRetryAfterMs(err);
+        // Le quota est propre à chaque modèle : un 429 sur un modèle ne doit pas
+        // empêcher d'essayer les modèles suivants, qui ont leur propre compteur.
+        lastRateLimitMs = lastRateLimitMs
+          ? Math.min(lastRateLimitMs, retryAfterMs)
+          : retryAfterMs;
+
         if (!retried429 && retryAfterMs <= 20_000) {
           retried429 = true;
           console.log(`[VisionExtractor] Pause quota 429 de ${Math.round(retryAfterMs / 1000)}s avant réessai...`);
@@ -236,10 +250,18 @@ async function runGeminiPdfVision(
           i--;
           continue;
         }
+
+        if (i < candidateModels.length - 1) {
+          console.log(
+            `[VisionExtractor] Quota épuisé sur ${model} (${Math.round(retryAfterMs / 1000)}s) — passage au modèle suivant.`
+          );
+          continue;
+        }
+
         return {
           text: '',
           status: 'rate_limited',
-          retryAfterMs,
+          retryAfterMs: lastRateLimitMs || retryAfterMs,
           errorMessage: 'Quota API Gemini temporairement atteint (429).',
         };
       }

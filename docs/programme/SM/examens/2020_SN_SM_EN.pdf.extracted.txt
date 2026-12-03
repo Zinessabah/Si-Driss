@@ -379,3 +379,98 @@ Figure 3
 
 -- 8 of 8 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 1 - Chimie)] ---
+- **Contexte de l'exercice** : Chimie (Dosage pH-métrique de l'acide lactique par la soude)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Graphe représentant la fonction $10^{-\text{pH}} \cdot V_B = f(V_B)$ en fonction du volume versé $V_B$ de solution de soude $(S_B)$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : $10^{-\text{pH}} \cdot V_B$ (exprimé en mL, avec des subdivisions allant jusqu'à $10^{-3}$ mL).
+  * Grandeur en abscisse (Axe horizontal X) : Volume $V_B$ de la solution basique versée en mL (échelle : graduations de 2 en 2 mL : 0, 2, 4 mL...).
+  * Allure de la courbe : Courbe décroissante (partie quasi-linéaire avant ou après une zone spécifique, permettant l'exploitation graphique de la méthode des tangentes ou de l'exploitation de la relation linéaire établie à la question 2-3).
+  * Valeurs remarquables & points clés :
+    - Échelle ordonnée : Les grands graduations affichent $5 \cdot 10^{-4}$ et $10^{-3}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 2 - Ondes / Diffraction)] ---
+- **Contexte de l'exercice** : Ondes (Étude de la diffraction de la lumière par une fente mince)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Montage optique de diffraction : Source laser (Light), fente horizontale/verticale de largeur $a$, écran (Screen) situé à une distance $D$ de la fente, tache centrale de diffraction lumineuse de largeur $X$, et écart angulaire $\theta$ (demi-ouverture angulaire).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Schéma géométrique pur : Représentation de la distance $D$ entre la fente et l'écran, la largeur de la tache centrale $X$ (allant de $-\frac{X}{2}$ à $+\frac{X}{2}$ par rapport au centre, ou $X$ au total), et l'angle $\theta$ formé entre le centre de la fente, le bord de la tache centrale et l'axe optique.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 3 - Électricité)] ---
+- **Contexte de l'exercice** : Électricité (Réponse du dipôle RC à un échelon de tension, et oscillations libres/forcées dans le circuit RLC)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un générateur idéal de tension de f.e.m $E$.
+    - Un interrupteur K à deux positions : position (1) pour charger le condensateur, position (2) pour décharger le condensateur à travers la bobine.
+    - Un condensateur de capacité $C$ (initialement déchargé), tension à ses bornes $u_C$, charge $q$.
+    - Un résistor réglable de résistance $R$.
+    - Une bobine (b) d'inductance $L$ et de résistance interne $r = 12\,\Omega$.
+    - Intensité du courant principal $i$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 3 - Électricité)] ---
+- **Contexte de l'exercice** : Électricité (Charge du condensateur - Caractéristique $i(q)$)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Intensité du courant $i(t)$ en Ampères (A). Graduations : 0,05 A ; 0,1 A.
+  * Grandeur en abscisse (Axe horizontal X) : Charge $q(t)$ du condensateur en microcoulombs ($\mu\text{C}$). Graduations principales : 0, 5, 10 $\mu\text{C}$.
+  * Allure de la courbe : Droite affine décroissante reliant les valeurs maximales sur les axes (car $i = \frac{dq}{dt} = -\frac{1}{\tau}q + \frac{E}{R}$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice 3 - Électricité)] ---
+- **Contexte de l'exercice** : Électricité (Décharge d'un condensateur à travers une bobine - Oscillations pseudo-périodiques)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Charge $q(t)$ en $\mu\text{C}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$). Échelle indiquée par un carreau ou repères temporels (axe gradué avec indication de $4\,\text{ms}$).
+  * Allure de la courbe : Oscillations pseudo-périodiques amorties sinusoïdales symétriques par rapport à l'axe des abscisses.
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale initiale à $t=0$.
+    - Mesure de la pseudo-période $T$ sur plusieurs périodes complètes.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Exercice 3 - Électricité)] ---
+- **Contexte de l'exercice** : Électricité (Oscillations électriques forcées dans un circuit RLC en série)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un générateur basse fréquence (GBF) délivrant une tension sinusoïdale $u(t) = U_m \cos(2\pi Nt + \varphi)$.
+    - Un résistor de résistance réglable $R_2$.
+    - Une bobine $(L, r)$.
+    - Un condensateur de capacité $C$.
+    - Un ambremètre (A) mesurant l'intensité efficace $I$.
+    - Branchements pour oscilloscope : Voie $Y_A$ mesurant la tension aux bornes du résistor $u_R(t)$ (proportionnelle à l'intensité $i(t)$), et Voie $Y_B$ mesurant la tension $u(t)$ aux bornes du GBF.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Exercice 3 - Électricité)] ---
+- **Contexte de l'exercice** : Électricité (Oscillations forcées - Oscillogramme)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Sensibilité verticale représentée par l'indication $1\text{V/div}$ (1V par division).
+  * Grandeur en abscisse (Axe horizontal X) : Sensibilité horizontale représentée par l'indication $2\text{ms/div}$ (2 ms par division).
+  * Allure de la courbe : Deux courbes sinusoïdales déphasées l'une par rapport à l'autre, représentant la tension totale du générateur et la tension aux bornes du résistor (donc l'intensité du courant).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 4 - Mécanique - Partie I)] ---
+- **Contexte de l'exercice** : Mécanique (Étude du mouvement d'un skieur sur un plan incliné)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un plan incliné d'un angle $\alpha = 45^\circ$ par rapport au plan horizontal.
+    - Un solide (S) (le skieur et ses accessoires) de centre d'inertie G.
+    - Repère orthonormé $(O, \vec{i}, \vec{j})$ ou axes $(O, x, y)$ lié à la Terre supposée galiléenne.
+    - Action de la piste sur le skieur : force de contact $\vec{R}$ décomposable en une composante tangentielle $\vec{T}$ et une composante normale $\vec{N}$.
+    - Champ de pesanteur $\vec{g}$ vertical vers le bas.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 4 - Mécanique - Partie I)] ---
+- **Contexte de l'exercice** : Mécanique (Évolution de la vitesse du skieur au cours du temps)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Vitesse $v$ en $\text{m}\cdot\text{s}^{-1}$. Graduations : 0, 0,7, 1,4 $\text{m}\cdot\text{s}^{-1}$.
+  * Grandeur en abscisse (X) : Temps $t$ en secondes (s). Graduations : 0, 1, 2 s.
+  * Allure de la courbe : Droite passant par l'origine (mouvement rectiligne accéléré sans vitesse initiale).
+  * Valeurs remarquables & points clés :
+    - Coefficient directeur de la droite représentant l'accélération constante $a_G$ du centre d'inertie G. À $t = 1\,\text{s}$, $v = 0,7\,\text{m}\cdot\text{s}^{-1}$ (ou autre point de lecture directe).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice 4 - Mécanique - Partie II)] ---
+- **Contexte de l'exercice** : Mécanique (Mouvement d'une sphère chargée dans le champ de pesanteur et un champ électrostatique uniforme)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Deux plaques métalliques verticales (A) et (C) planes et parallèles, séparées par une distance $d = 4\,\text{cm}$.
+    - Tension appliquée entre les plaques : $U_0 = V_A - V_C > 0$.
+    - Longueur des plaques : $\ell = 1\,\text{m}$.
+    - Présence d'un champ électrostatique uniforme $\vec{E}$ dirigé de la plaque positive vers la plaque négative.
+    - Petite sphère (S) de masse $m$, portant une charge positive $q$, lâchée sans vitesse initiale à l'instant $t=0$ en un point $M_0$ de coordonnées cartésiennes $(x_0 = \frac{d}{2}, y_0 = \ell)$ dans le repère $(O, \vec{i}, \vec{j})$.
+    - Point de sortie ou d'impact $P$ de coordonnées $(d, 0)$ sur l'axe des abscisses.

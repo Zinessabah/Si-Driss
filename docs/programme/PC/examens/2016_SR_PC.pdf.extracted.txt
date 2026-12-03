@@ -406,3 +406,86 @@ positionθ = 0	 .
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie (2BAC BIOF), voici l'analyse minutieuse, exhaustive et rigoureuse de tous les éléments visuels, schémas, circuits et graphes présents dans le sujet de l'examen national de rattrapage 2016 (Sciences Physiques - BIOF).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure (Exercice I, Partie II - Courbe σ(t))] ---
+- **Contexte de l'exercice** : Chimie - Suivi cinétique d'une réaction chimique par conductimétrie (Saponification de l'éthanoate d'éthyle par la soude).
+- **Description du dispositif ou montage** : Graphe représentant l'évolution temporelle de la conductivité $\sigma(t)$ du mélange réactionnel et sa tangente $(T)$ à l'origine.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Conductivité $\sigma$, exprimée en $\text{mS}\cdot\text{m}^{-1}$.
+    - Graduation principale : L'origine est à 0. 
+    - Grands carreaux / subdivisions : La valeur maximale représentée est de $250\,\text{mS}\cdot\text{m}^{-1}$. Entre 0 et 50, il y a 5 divisions (donc $10\,\text{mS}\cdot\text{m}^{-1}$ par division).
+  * Grandeur en abscisse (Axe horizontal X) : Le temps $t$, exprimé en minutes ($\text{min}$).
+    - Valeurs repères indiquées : 0, 15, 30.
+    - Entre 0 et 15, il y a 5 grands carreaux (donc $3\,\text{min}$ par division).
+  * Allure de la courbe : Courbe décroissante (car les ions $\text{HO}^-$ sont consommés au cours du temps, diminuant la conductivité du milieu). La tangente à l'origine $(T)$ a une pente négative marquée.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t=0$ : $\sigma(0) = 250\,\text{mS}\cdot\text{m}^{-1}$ (intersection de la courbe et de la tangente $(T)$ avec l'axe des ordonnées).
+    - Asymptote / Valeur finale en régime permanent : La conductivité diminue progressivement pour tendre vers une valeur limite (fin de réaction).
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation d'avancement donnée : $x(t) = -6{,}3\cdot 10^{-3}\cdot\sigma(t) + 1{,}57\cdot 10^{-3}$ (avec $\sigma(t)$ en $\text{S}\cdot\text{m}^{-1}$ et $x(t)$ en $\text{mol}$).
+  * Vitesse volumique à $t=0$ : $v(0) = \frac{1}{V_0} \cdot \left(\frac{dx}{dt}\right)_{t=0}$, déterminée graphiquement par la pente de la tangente à l'origine $(T)$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Diagramme d'énergie (Exercice II - Désintégration du Sodium 24)] ---
+- **Contexte de l'exercice** : Physique Nucléaire - Niveaux d'énergie et émission d'un rayonnement électromagnétique.
+- **Description du dispositif ou montage** : Diagramme énergétique vertical du noyau fils ${}^{24}_{12}\text{Mg}^*$ (état excité) et ${}^{24}_{12}\text{Mg}$ (état fondamental).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Énergie $E$ en $\text{MeV}$.
+    - Niveau de l'état fondamental (${}^{24}_{12}\text{Mg}$) : $0\,\text{MeV}$.
+    - Niveau de l'état excité (${}^{24}_{12}\text{Mg}^*$) : $1{,}37\,\text{MeV}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Variation d'énergie lors de la désexcitation : $\Delta E = E(\text{excité}) - E(\text{fondamental}) = 1{,}37\,\text{MeV}$.
+  * Relation de Planck-Einstein : $\Delta E = h \cdot \nu$, ce qui permet de calculer directement la fréquence $\nu$ du photon émis : $\nu = \frac{\Delta E}{h}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 et Figure 2 (Exercice III, Partie I - Étude du dipôle RL)] ---
+- **Contexte de l'exercice** : Électricité - Établissement du courant dans un dipôle RL et étude des tensions.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de f.e.m. $E = 12\,\text{V}$, résistor de résistance interne $r$, bobine d'inductance $L$ et de résistance négligeable, conducteur ohmique de résistance $R = 40\,\Omega$, interrupteur $K$.
+  * Branchements & oscilloscope : Entrée A mesure $u_{PN}(t)$ (ou la tension totale aux bornes du dipôle/générateur selon les voies), Entrée B mesure $u_R(t)$ aux bornes du résistor de résistance $R$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u$ en volts ($\text{V}$).
+    - Échelle : 0, 2, 4, 6, 8, 10, 12 V. Chaque grand carreau vertical vaut $2\,\text{V}$.
+  * Grandeur en abscisse (Axe horizontal X) : Le temps $t$, exprimé en millisecondes ($\text{ms}$).
+    - Valeurs repères : 0, 3, 6, 9. Entre 0 et 3, il y a 3 grands carreaux (donc $1\,\text{ms}$ par division).
+  * Allure de la courbe :
+    - Courbe $C_1$ : Croissante (part de 12 V pour tendre vers 10 V, correspondant à $u_{PN}(t) = E - r\cdot i$).
+    - Courbe $C_2$ : Croissante exponentielle (part de 0 V pour tendre vers une asymptote horizontale, correspondant à la tension aux bornes du résistor $u_R(t) = R\cdot i(t)$).
+  * Valeurs remarquables & points clés :
+    - Régime permanent (pour $t \to +\infty$) : 
+      * Pour $C_2$ ($u_R$) : la tension se stabilise à $10\,\text{V}$. Donc $I_p = \frac{u_{R,\text{max}}}{R} = \frac{10}{40} = 0{,}25\,\text{A}$.
+    - Constante de temps $\tau$ : Déterminée graphiquement soit par la méthode de l'intersection de la tangente à l'origine avec l'asymptote horizontale, soit par l'ordonnée $0{,}63 \times 10\,\text{V} = 6{,}3\,\text{V}$ sur la courbe $C_2$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice III, Partie II - Réception d'une onde modulée en amplitude)] ---
+- **Contexte de l'exercice** : Ondes - Modulation et démodulation d'amplitude (Chaîne de réception radio).
+- **Description du dispositif ou montage** : Schéma bloc simplifié d'un récepteur radio divisé en trois parties :
+  * Partie 1 : Circuit accordé (antenne, bobine $L_1$ et condensateur variable $C$ en parallèle) -> Sélection de l'onde.
+  * Partie 2 : Détecteur d'enveloppe (diode $D$, condensateur $C_2$, résistor $R_2$) -> Démodulation (élimination de la haute fréquence).
+  * Partie 3 : Filtre passe-haut ou éliminateur de composante continue ($C_3, R_3$) -> Restitution du signal modulant (basse fréquence).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 et Figure 2 (Exercice IV - Étude dynamique d'un système mécanique oscillant)] ---
+- **Contexte de l'exercice** : Mécanique - Pendule de torsion / Système oscillant vertical (Gravimètre).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tige $AB$ de masse négligeable et de longueur $L$, corps solide $(S)$ de masse $m$ fixé en $B$, axe de rotation fixe horizontal $\Delta$ passant par $A$, ressort spiral de constante de torsion $C$. Repère orthonormé $(A, \vec{i}, \vec{j})$. Angle $\theta$ repérant la position de la tige par rapport à la verticale ascendante $Ay$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Abscisse angulaire $\theta(t)$ en radians ($\text{rad}$).
+    - Valeurs extrêmes : $+0{,}15\,\text{rad}$ et $-0{,}15\,\text{rad}$. Chaque division verticale représente $0{,}05\,\text{rad}$.
+  * Grandeur en abscisse (Axe horizontal X) : Le temps $t$ en secondes ($\text{s}$).
+    - Valeurs repères : 0, 0,5, 1. Entre 0 et 0,5, il y a 5 petits carreaux (ou 2 grands carreaux selon la grille fine).
+  * Allure de la courbe : Oscillations sinusoïdales non amorties (puisqu'on néglige tous les frottements).
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale : $\theta_{\text{max}} = 0{,}15\,\text{rad}$.
+    - Période propre $T$ : Mesurée en comptant la durée d'un cycle complet (par exemple entre deux passages successifs par le maximum positif, ou en lisant directement la durée d'une période complète sur l'axe des abscisses).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice IV - Étude énergétique)] ---
+- **Contexte de l'exercice** : Mécanique - Énergétique des oscillations (Énergie cinétique $E_C$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Énergie cinétique $E_C$ en millijoules ($\text{mJ}$).
+    - Valeurs repères : 0, 2, 4, ... Le sommet de la parabole atteint une valeur maximale située un peu au-dessus de $4\,\text{mJ}$ (exactement lisible sur la graduation).
+  * Grandeur en abscisse (Axe horizontal X) : Abscisse angulaire $\theta$ en radians ($\text{rad}$).
+    - Valeurs de part et d'autre de l'origine : de $-0{,}15\,\text{rad}$ à $+0{,}15\,\text{rad}$.
+  * Allure de la courbe : Parabole inversée (fonction symétrique par rapport à l'axe $\theta = 0$).
+  * Valeurs remarquables & points clés :
+    * À $\theta = 0$ (passage par la position d'équilibre), l'énergie cinétique est maximale : $E_{C,\text{max}} = E_m$ (Énergie mécanique totale, car l'énergie potentielle est choisie nulle en ce point).
+    * Aux positions extrêmes ($\theta = \pm 0{,}15\,\text{rad}$), l'énergie cinétique s'annule ($E_C = 0$), ce qui signifie que toute l'énergie mécanique est sous forme d'énergie potentielle ($E_m = E_p(\theta_{\text{max}})$).

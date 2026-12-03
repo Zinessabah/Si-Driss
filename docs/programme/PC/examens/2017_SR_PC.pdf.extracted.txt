@@ -422,3 +422,92 @@ x .
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie (2BAC BIOF), voici l'analyse exhaustive et détaillée de l'ensemble des figures, schémas et graphes présents dans le sujet de l'examen national de Physique-Chimie (Session de rattratage 2017 - المسلك: علوم فيزيائية - خيار فرنسية).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma du dispositif d'électrolyse - Exercice I, page 2] ---
+- **Contexte de l'exercice** : Chimie (Électrolyse - Argenture d'une plaque de cuivre)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur de courant continu (G), interrupteur (K), plaque de Cuivre (cathode/anode selon le sens), électrode de graphite (anode/cathode), bécher contenant une solution aqueuse de nitrate d'argent $(\text{Ag}^+_{(aq)} + \text{NO}_{3\,(aq)}^-)$.
+  * Branchements & oscilloscope : Circuit série simple alimenté par le générateur délivrant un courant d'intensité constante $I = 0,4\text{ A}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Montage expérimental de dosage acido-basique - Exercice I, page 3] ---
+- **Contexte de l'exercice** : Chimie (Réaction d'estérification et dosage de l'acide restant)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - (1) Burette graduée contenant la solution titrante d'hydroxyde de sodium ($\text{Na}^+_{(aq)} + \text{HO}^-_{(aq)}$).
+    - (2) Bécher contenant le mélange réactionnel (acide restant dosé).
+    - (3) Agitateur magnétique et barreau aimanté.
+  * Branchements & mesures : Dispositif de suivi pH-métrique avec une électrode de pH-mètre immergée dans le bécher et un affichage numérique du pH (ex: valeur affichée $4,74$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe de suivi cinétique $n(t)$ - Exercice I, page 3] ---
+- **Contexte de l'exercice** : Chimie (Suivi de la quantité de matière de l'acide éthanoïque restant au cours du temps)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Quantité de matière $n$ de l'acide éthanoïque en $\text{mol}$.
+    - Échelle : Le grand carré vertical (de 0 à 0,2) comporte 4 divisions (ou subdivisions selon la grille) ; l'axe gradué montre explicitement $0,2\text{ mol}$ et $0,4\text{ mol}$. À $t=0$, $n(\text{acide}) = 0,6\text{ mol}$ (donnée texte : $0,6\text{ mol}$ d'acide initial).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en heures ($\text{h}$).
+    - Échelle : Graduations principales à $0$, $40$, $80$, $120$, $160\text{ h}$.
+  * Allure de la courbe : Décroissance exponentielle vers une valeur limite constante (palier d'équilibre).
+  * Valeurs remarquables & points clés :
+    - À $t = 0\text{ h}$, $n_{\text{initial}}(\text{acide}) = 0,6\text{ mol}$.
+    - À l'état d'équilibre (régime permanent, $t > 120\text{ h}$), la courbe atteint un palier horizontale permettant de lire la quantité d'acide à l'équilibre $n_{\text{eq}}(\text{acide})$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma du circuit RC et RLC - Figure 1, Exercice III, page 4 & 5] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RC à un échelon de tension et oscillations libres dans un circuit RLC)
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de tension de f.e.m $E$.
+    - Résistors de résistance réglable $R_1$ et $R_2$.
+    - Interrupteur K à double position : position (1) pour la charge du condensateur (reliant le générateur au dipôle RC), position (2) pour la décharge oscillante dans le circuit RLC.
+    - Condensateur de capacité $C$.
+    - Bobine d'inductance $L$ et de résistance négligeable ($r \approx 0$).
+  * Branchements : Le schéma indique clairement les nœuds et les branches pour basculer de la charge (position 1) aux oscillations libres non amorties (position 2).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Courbes $u_C(t)$ du dipôle RC - Exercice III, page 5] ---
+- **Contexte de l'exercice** : Électricité (Étude de la réponse d'un dipôle RC à un échelon de tension)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_C(t)$ en Volts ($\text{V}$).
+    - Échelle : Graduations de $0$ à $6\text{ V}$ (principales tous les $2\text{ V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle : Graduations à $0$, $4$, $8$, $12\text{ ms}$ (divisions principales de $4\text{ ms}$ par grand carreau).
+  * Allure de la courbe : Deux courbes croissantes (1) et (2) tendant asymptotiquement vers la même tension maximale $E = 6\text{ V}$.
+  * Valeurs remarquables & points clés :
+    - À $t = 0$, $u_C(0) = 0\text{ V}$.
+    - Asymptote horizontale : $u_C(+\infty) = E = 6\text{ V}$.
+    - Tangentes à l'origine $T_1$ (pour la courbe 1 avec $R_1 = 20\,\Omega$) et $T_2$ (pour la courbe 2 avec $R_2$).
+    - L'intersection de la tangente $T_1$ à $t=0$ avec l'asymptote $u_C = E = 6\text{ V}$ permet de déterminer graphiquement la constante de temps $\tau_1 = R_1 \cdot C$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Oscillogramme $q(t)$ du circuit RLC - Exercice III, page 5] ---
+- **Contexte de l'exercice** : Électricité (Oscillations libres non amorties dans un circuit RLC idéal)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Charge $q(t)$ du condensateur en microcoulombs ($\mu\text{C}$).
+    - Échelle : Valeurs extrémales à $+600\,\mu\text{C}$ et $-600\,\mu\text{C}$. Graduations intermédiaires à $+300\,\mu\text{C}$ et $-300\,\mu\text{C}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle : Graduations principales à $0$, $30$, $60$, $90\text{ ms}$.
+  * Allure de la courbe : Oscillations sinusoïdales non amorties (pseudo-période égale à la période propre $T_0$ car amortissement négligeable).
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale : $Q_m = 600\,\mu\text{C}$.
+    - Détermination de la période propre $T_0$ : La durée de plusieurs périodes complètes est mesurée sur l'axe des abscisses (par exemple, 3 périodes $3T_0$ couvrent l'intervalle de $0$ à $90\text{ ms}$, donc $T_0 = 30\text{ ms}$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Système mécanique solide-ressort - Exercice IV, page 6] ---
+- **Contexte de l'exercice** : Mécanique (Étude énergétique d'un oscillateur mécanique horizontal)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Solide (S) de centre d'inertie G et de masse $m$.
+    - Ressort horizontal à spires non jointives, de masse négligeable et de raideur $K = 20\text{ N}\cdot\text{m}^{-1}$.
+    - Plan horizontal sans frottements.
+    - Repère cartésien $(O, \vec{i})$ où l'origine $O$ coïncide avec la position du centre d'inertie G à l'équilibre ($x = 0$). L'axe horizontal est orienté vers la droite par le vecteur unitaire $\vec{i}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Diagramme des espaces $x(t)$ - Exercice IV, page 7] ---
+- **Contexte de l'exercice** : Mécanique (Oscillations libres non amorties d'un système solide-ressort)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Élongation $x(t)$ en centimètres ($\text{cm}$).
+    - Échelle : Amplitude maximale de $+6\text{ cm}$ et $-6\text{ cm}$ (valeurs intermédiaires $\pm 3\text{ cm}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$).
+    - Échelle : Graduations principales à $0$, $0,2$, $0,4$, $0,6$, $0,8\text{ s}$.
+  * Allure de la courbe : Fonction cosinusoïdale pure (oscillations harmoniques sinusoïdales sans amortissement).
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale (abscisse maximale) : $X_m = 6\text{ cm} = 0,06\text{ m}$.
+    - Valeur initiale à $t = 0$ : $x(0) = X_m = 6\text{ cm}$ (ce qui indique une phase initiale $\varphi = 0$ rad puisque $x(0) = X_m\cos(\varphi) = X_m$).
+    - Période propre $T_0$ : Durée d'un cycle complet (par exemple, un motif complet ou la distance entre deux crêtes successives donne $T_0 = 0,4\text{ s}$).

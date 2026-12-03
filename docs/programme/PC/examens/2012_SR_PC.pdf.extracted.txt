@@ -257,3 +257,162 @@ Jupiter et supposé galiléen, déterminer la masse MJ de Jupiter.
 
 -- 6 of 6 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Formule semi-développée du composé E (Chimie - Deuxième partie, Données)] ---
+- **Contexte de l'exercice** : Chimie — Étude cinétique de l'hydrolyse de l'éthanoate de 3-méthylbutyle (ester $E$).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Formule semi-développée de l'éthanoate de 3-méthylbutyle :
+    $$\text{CH}_3 - \overset{\text{O}}{\overset{\parallel}{\text{C}}} - \text{O} - \text{CH}_2 - \text{CH}_2 - \underset{\underset{\text{CH}_3}{|}}{\text{CH}} - \text{CH}_3$$
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Formule semi-développée d'un ester comportant le groupe ester $-\text{COO}-$.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * L'hydrolyse de $E$ donne l'acide éthanoïque ($\text{CH}_3\text{COOH}$) et le 3-méthylbutan-1-ol ($\text{HO}-\text{CH}_2-\text{CH}_2-\text{CH}(\text{CH}_3)-\text{CH}_3$).
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Courbe x(t) (Chimie - Deuxième partie, 3-)] ---
+- **Contexte de l'exercice** : Chimie — Suivi cinétique de l'hydrolyse de l'éthanoate de 3-méthylbutyle.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe d'évolution temporelle de l'avancement $x(t)$, accompagnée de la droite $(T)$ tangente à la courbe à l'instant $t = 20\text{ min}$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $x$ en $\text{mol}$ ; gradué $0 ; 0{,}02 ; 0{,}04 ; 0{,}06 ; 0{,}08$, échelle de $0{,}01\text{ mol}$ par grande division (5 petits carreaux par grande division, soit $0{,}002\text{ mol}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{min}$ ; gradué $0, 40, 80, 120, 160, 200$, échelle de $20\text{ min}$ par grande division (5 petits carreaux par grande division, soit $4\text{ min}$ par petit carreau).
+  * Allure : Courbe croissante partant de $(0 ; 0)$ et tendant asymptotiquement vers un palier horizontal d'équilibre.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ min}$) : $x(0) = 0\text{ mol}$.
+    - Asymptote / régime permanent : Palier horizontal d'équilibre à $x_f \approx 0{,}084 - 0{,}085\text{ mol}$ (2 à 2,5 petits carreaux au-dessus de $0{,}08\text{ mol}$).
+    - Tangente à $t = 20\text{ min}$ : La droite $(T)$ passe par les points $(0\text{ min} ; 0{,}018\text{ mol})$ et $(40\text{ min} ; 0{,}066\text{ mol})$.
+    - Période / pseudo-période : Temps de demi-réaction $t_{1/2} = 20\text{ min}$ (abscisse correspondant à $x = \frac{x_f}{2} \approx 0{,}042\text{ mol}$).
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Vitesse volumique à $t = 20\text{ min}$ : $v(20\text{ min}) = \frac{1}{V}\left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)_{t=20} = \frac{1}{0{,}050} \times \frac{0{,}066 - 0{,}018}{40 - 0} = 2{,}4 \cdot 10^{-2}\text{ mol}\cdot\text{L}^{-1}\cdot\text{min}^{-1}$.
+  * $K = \frac{x_f^2}{(n_0(\text{E}) - x_f)(n_0(\text{H}_2\text{O}) - x_f)}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Diffraction par une fente (Physique - Les ondes)] ---
+- **Contexte de l'exercice** : Ondes lumineuses — Diffraction de la lumière monochromatique par une fente verticale.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Source `Laser` à gauche émettant un faisceau lumineux horizontal.
+    - `Plaque` contenant une fente verticale de largeur $a$.
+    - `Ecran` vertical placé à une distance $D$ de la plaque, présentant une figure de diffraction horizontale (tache centrale brillante de largeur $L_1$ encadrée de taches secondaires).
+    - Écart angulaire $\theta$ indiqué entre la direction centrale et le bord de la tache centrale.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma expérimental).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Figure de diffraction étalée perpendiculairement à la fente verticale.
+  * Valeurs remarquables :
+    - Largeur de la fente : $a = 0{,}06\text{ mm}$.
+    - Distance plaque–écran : $D = 1{,}5\text{ m}$.
+    - Largeur de la tache centrale : $L_1 = 3{,}5\text{ cm}$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\theta = \frac{\lambda}{a}$ et $\tan\theta \approx \theta = \frac{L_1}{2D} \implies \lambda = \frac{a \cdot L_1}{2D}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Électricité - Première partie)] ---
+- **Contexte de l'exercice** : Électricité — Oscillations libres non amorties dans un circuit idéal $LC$.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de tension de f.é.m. $E$ en série avec un résistor de résistance $R$ (branche supérieure).
+    - Interrupteur $K$ à double position `1` et `2` à droite.
+    - Condensateur de capacité $C$ dans la branche centrale.
+    - Bobine idéale d'inductance $L$ (résistance négligeable) dans la branche inférieure.
+  * Branchements & appareils :
+    - Position `1` : charge du condensateur $C$ par le générateur $E$ à travers $R$.
+    - Position `2` : décharge oscillante du condensateur $C$ dans la bobine $L$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * En position `2` : $\frac{\mathrm{d}^2 q}{\mathrm{d}t^2} + \frac{1}{LC}q = 0$ avec $T_0 = 2\pi\sqrt{LC}$ et $Q_m = C \cdot E$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Électricité - Première partie, 5-)] ---
+- **Contexte de l'exercice** : Électricité — Évolution temporelle de l'énergie électrique $E_e(t)$ emmagasinée dans le condensateur d'un circuit idéal $LC$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $E_e(t)$ tracée sur un quadrillage.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $E_e$ (non chiffrée sauf la valeur maximale $E_0$ à 6 grands carreaux au-dessus de 0).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{s}$ ; gradué $0 ; 0{,}1 ; 0{,}2 ; 0{,}3 ; 0{,}4$, échelle de $0{,}1\text{ s}$ par grande division (5 petits carreaux par grande division, soit $0{,}02\text{ s}$ par petit carreau).
+  * Allure : Courbe périodique positive non amortie (de forme $\cos^2$) oscillant entre $0$ et $E_0$.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ s}$) : Maximum $E_e(0) = E_0$.
+    - Asymptote / régime permanent : Régime périodique non amorti.
+    - Tangente à l'origine : Horizontale en $t = 0$.
+    - Période / pseudo-période : Période énergétique $T = 0{,}12\text{ s}$ (6 petits carreaux entre deux maxima consécutifs : $0\text{ s}$, $0{,}12\text{ s}$, $0{,}24\text{ s}$, $0{,}36\text{ s}$, $0{,}48\text{ s}$), soit $T_0 = 2T = 0{,}24\text{ s}$.
+    - Point d'équivalence ou extremum : Maxima à $E_0$ et minima à $0$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $T_0 = 2T = 0{,}24\text{ s}$
+  * $L = \frac{T_0^2}{4\pi^2 C}$
+  * $E_T = E_0 = \frac{1}{2} C E^2$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Électricité - Deuxième partie)] ---
+- **Contexte de l'exercice** : Électricité / Télécommunications — Dispositif simplifié de réception et de démodulation d'une onde modulée en amplitude (AM).
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - `Partie 1` : Antenne reliée à un circuit d'accord parallèle constitué d'une bobine d'inductance ajustable $L$ et d'un condensateur $C_1$, entre le point $E$ et la masse $M$.
+    - `Partie 2` : Diode $D$ en série, suivie d'un condensateur $C_2$ en parallèle avec un résistor $R_2$, entre les points $F$, $G$ et la masse $M$.
+    - `Partie 3` : Condensateur $C_3$ en série entre $G$ et $H$, suivi d'un résistor $R_3$ entre $H$ et la masse.
+  * Branchements & appareils : Les trois parties sont montées en cascade par rapport à la masse commune $M$. Les tensions visualisées à l'oscilloscope sont $u_{EM}$ (sortie de la Partie 1), $u_{GM}$ (sortie de la Partie 2) et $u_{HM}$ (sortie de la Partie 3).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électronique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Fréquence propre de la Partie 1 : $f = \frac{1}{2\pi\sqrt{L_1 C_1}} \implies L_1 = \frac{1}{4\pi^2 f^2 C_1}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Oscillogrammes (a), (b) et (c) (Électricité - Deuxième partie, 3-)] ---
+- **Contexte de l'exercice** : Électricité / Télécommunications — Visualisation des tensions aux différents étages d'un récepteur AM ($u_{EM}$, $u_{GM}$, $u_{HM}$).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Trois écrans d'oscilloscope quadrillés ($10$ divisions horizontales, $8$ divisions verticales) représentant respectivement les courbes `(a)`, `(b)` et `(c)`.
+  * Branchements & appareils : Sensibilités non précisées.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Tension électrique (sensibilité non précisée).
+  * Grandeur en abscisse (axe X) : Temps $t$ (sensibilité non précisée).
+  * Allure :
+    - Courbe `(a)` : signal sinusoïdal basse fréquence centré autour de l'axe horizontal médian ($0\text{ V}$).
+    - Courbe `(b)` : onde haute fréquence modulée en amplitude (enveloppe supérieure et inférieure symétriques par rapport à l'axe $0\text{ V}$).
+    - Courbe `(c)` : signal positif oscillant à basse fréquence au-dessus de l'axe $0\text{ V}$ (composante continue non nulle, légères ondulations résiduelles de détection d'enveloppe).
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Période basse fréquence identique sur les trois courbes ($5\text{ div}$ par période du signal modulant).
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Association aux tensions de la Figure 3 :
+    - Courbe `(b)` $\leftrightarrow u_{EM}$ (signal modulé en amplitude sélectionné par la Partie 1).
+    - Courbe `(c)` $\leftrightarrow u_{GM}$ (enveloppe positive avec composante continue issue du détecteur de crêtes de la Partie 2).
+    - Courbe `(a)` $\leftrightarrow u_{HM}$ (signal modulant centré, débarrassé de sa composante continue par le filtre passe-haut de la Partie 3).
+--------------------------------------------------------------------------------

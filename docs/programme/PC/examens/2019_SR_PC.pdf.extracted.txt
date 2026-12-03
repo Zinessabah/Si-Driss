@@ -478,3 +478,114 @@ Ept(J)
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure (Page 3) - Courbe d'évolution de l'avancement x(t)] ---
+- **Contexte de l'exercice** : Chimie (Cinétique chimique - Suivi temporel de la réaction entre l'acide acétylsalicylique et les ions hydrogénocarbonate)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Suivi temporel par mesure de l'avancement $x(t)$ (en mmol) en fonction du temps $t$ (en s). Présence d'une tangente $(T)$ à la courbe à l'instant $t = 100\text{ s}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Avancement $x$, exprimé en $\text{mmol}$. Échelle : 1 grand carreau vertical = $1\text{ mmol}$. Entre chaque graduation secondaire, $5$ petits carreaux représentent $0,2\text{ mmol}$ (donc $1$ petit carreau = $0,2\text{ mmol}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, exprimé en secondes ($\text{s}$). Échelle : 1 grand carreau horizontal = $50\text{ s}$ (puisque $100$ est à 2 grands carreaux de l'origine). Donc $1$ petit carreau = $10\text{ s}$.
+  * Allure de la courbe : Courbe croissante, concave vers le bas, s'aplanissant progressivement pour atteindre un palier horizontal (régime permanent / fin de réaction).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t=0$ : $x(0) = 0\text{ mmol}$.
+    - Asymptote / Valeur finale en régime permanent : $x_{\max}$ est atteint lorsque la courbe devient horizontale (vers $t \approx 300\text{ s} - 400\text{ s}$, valeur lue $x_{\max} \approx 2,8\text{ mmol}$).
+    - Tangente à l'origine $(T)$ : Passant par l'origine $(0,0)$ ou au point $t = 100\text{ s}$ selon l'énoncé. À $t = 100\text{ s}$, la tangente $(T)$ permet de calculer la vitesse volumique de la réaction.
+- **Formules et équations exploitables déduites de la figure** :
+  * Vitesse volumique à l'instant $t$ : $v(t) = \frac{1}{V} \cdot \frac{dx}{dt}$, où $\frac{dx}{dt}$ est la pente de la tangente $(T)$ à l'instant $t = 100\text{ s}$.
+  * Temps de demi-réaction $t_{1/2}$ : défini par $x(t_{1/2}) = \frac{x_{\max}}{2}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma de principe de la diffraction (Page 4)] ---
+- **Contexte de l'exercice** : Ondes (Phénomène de diffraction de la lumière par une fente horizontale)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source laser émettant un faisceau lumineux de longueur d'onde $\lambda$, une fente horizontale de largeur $a$, un écran distant de $D$, une tache centrale lumineuse de largeur $L$, et l'écart angulaire $\theta$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Schéma géométrique explicatif : La distance entre la fente et l'écran est $D$. La largeur de la tache centrale est $L$. L'écart angulaire entre le milieu de la tache centrale et la première extinction est $\theta$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation d'approximation des petits angles : $\theta \approx \frac{L}{2D}$ (en radians).
+  * Loi de diffraction : $\theta = \frac{\lambda}{a}$.
+  * Par égalité : $\frac{\lambda}{a} = \frac{L}{2D} \implies \lambda = \frac{a \cdot L}{2D}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 et Figure 2 (Page 5) - Étude du dipôle RL] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RL à un échelon de tension)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Générateur idéal de tension de force électromotrice $E = 10\text{ V}$.
+    - Conducteur ohmique de résistance $R = 40\,\Omega$.
+    - Bobine d'inductance $L$ et de résistance interne $r$.
+    - Interrupteur $K$.
+  * Branchements : $u_R$ aux bornes du conducteur ohmique, $u_B$ aux bornes de la bobine.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tensions $u_R(t)$ et $u_B(t)$ en volts ($\text{V}$). Échelle : 1 grand carreau vertical = $2\text{ V}$ (graduations de $0$ à $10\text{ V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$). Échelle : 1 grand carreau horizontal = $0,01\text{ s}$ ($10\text{ ms}$).
+  * Allure des courbes :
+    - Courbe (1) : Décroissante, tend vers une valeur non nulle en régime permanent (tension aux bornes de la bobine $u_B$).
+    - Courbe (2) : Croissante (exponentielle), tend vers une valeur maximale en régime permanent (tension aux bornes du résistor $u_R$).
+  * Valeurs remarquables & points clés :
+    - Pour la courbe (2) ($u_R$) : $u_R(0) = 0\text{ V}$. En régime permanent ($t \to +\infty$), $U_{R,\text{perm}} = 8\text{ V}$ (lu sur le graphe).
+    - Tangente $(T)$ à la courbe (2) à l'instant $t = 0$ : Son intersection avec l'asymptote horizontale de régime permanent ($U_{R,\text{perm}} = 8\text{ V}$) donne directement la constante de temps $\tau = \frac{L}{R+r}$ (lue sur l'axe des abscisses à $\approx 0,01\text{ s}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\frac{du_R}{dt} + \frac{R+r}{L} u_R = \frac{R \cdot E}{L}$.
+  * Régime permanent : $U_{R,\text{perm}} = \frac{R \cdot E}{R + r}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 et Figure 4 (Page 5) - Étude du circuit RLC série] ---
+- **Contexte de l'exercice** : Électricité (Oscillations libres amorties dans un circuit RLC série)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Condensateur de capacité $C$ préalablement chargé, monté en série avec la bobine $(L, r)$ et le conducteur ohmique $R$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : 
+    - Pour $i(t)$ : Intensité en $\text{mA}$. Échelle : 1 grand carreau = $7,5\text{ mA}$ (pics à $\pm 22,5\text{ mA}$).
+    - Pour $u_C(t)$ : Tension en $\text{V}$. Échelle : 1 grand carreau = $4\text{ V}$ (pics à $\pm 8\text{ V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $2,5\text{ ms}$ (pour $i(t)$) et $5\text{ ms}$ (pour $u_C(t)$).
+  * Allure de la courbe : Oscillations quasi-périodiques (pseudo-périodiques) amorties.
+  * Valeurs remarquables & points clés :
+    - Pseudo-période $T$ : Mesurée entre deux passages consécutifs par la même position de même sens (ex: entre $t = 2,5\text{ ms}$ et $t = 12,5\text{ ms}$, on a une durée de $10\text{ ms}$, soit $T = 5\text{ ms}$ pour une période complète, ou lecture directe de l'écart entre deux crêtes successives). Sur la figure 4, une période complète correspond à $T \approx 5\text{ ms}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Énergie totale du circuit : $E_{t1} = E_c + E_e + E_j = \frac{1}{2} L i(t_1)^2 + \frac{1}{2} C u_C(t_1)^2$.
+  * Période propre : $T_0 \approx T = 2\pi \sqrt{L \cdot C} \implies C = \frac{T^2}{4\pi^2 L}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Page 6) - Modulation d'amplitude] ---
+- **Contexte de l'exercice** : Électricité / Électronique (Dispositif de modulation d'amplitude par circuit intégré multiplieur)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Circuit multiplieur $X$ avec deux entrées $E_1$ (tension modulante avec composante continue $u_1(t) = U_0 + U_1 \cos(2\pi f_m t)$) et $E_2$ (tension porteuse $u_2(t) = U_2 \cos(2\pi F_p t)$), et une sortie $S$ délivrant $u_3(t)$.
+- **Formules et équations exploitables déduites de la figure / texte** :
+  * Expression de la tension modulée : $u_3(t) = 0,1 \left[ 0,6 \cos(2\pi \cdot 10^4 t) + 0,8 \cos(6\pi \cdot 10^5 t) \right]$.
+  * Identification des fréquences : 
+    - Fréquence de la porteuse $F_p$ issue du terme en $6\pi \cdot 10^5 t = 2\pi F_p t \implies F_p = 3 \cdot 10^5\text{ Hz} = 300\text{ kHz}$.
+    - Fréquence du signal modulant $f_m$ issu du terme en $2\pi \cdot 10^4 t = 2\pi f_m t \implies f_m = 10^4\text{ Hz} = 10\text{ kHz}$.
+  * Taux de modulation : $m = \frac{U_1}{U_0}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 6) - Mouvement d'une balle dans le champ de pesanteur] ---
+- **Contexte de l'exercice** : Mécanique (Cinématique et dynamique du point matériel - Chute libre verticale)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Repère vertical $(O, \vec{k})$ orienté vers le haut, origine $z = 0$ au sol. Point de lancement $A$ situé à une hauteur $h = 1,2\text{ m}$ du sol, vitesse initiale $\vec{V}_0$ verticale vers le haut. Point $B$ à l'altitude $z_B = D$, sommet de la trajectoire $D$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation horaire : $z(t) = -\frac{1}{2}gt^2 + V_0 t + h$.
+  * Vitesse : $v_z(t) = \frac{dz}{dt} = -gt + V_0$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 7) - Graphe de la vitesse $v_z(t)$] ---
+- **Contexte de l'exercice** : Mécanique (Étude cinématique de la balle)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Vitesse $v_z$ en $\text{m}\cdot\text{s}^{-1}$. Échelle : 1 grand carreau = $2\text{ m}\cdot\text{s}^{-1}$ (de $-2$ à $8\text{ m}\cdot\text{s}^{-1}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$). Échelle : 1 grand carreau = $0,2\text{ s}$.
+  * Allure de la courbe : Droite affine décroissante (car l'accélération est constante : $a_z = -g$).
+  * Valeurs remarquables & points clés :
+    - Ordonnée à l'origine ($t = 0$) : $v_z(0) = V_0 = 8\text{ m}\cdot\text{s}^{-1}$.
+    - Intersection avec l'axe des abscisses ($v_z = 0$) : Correspond à l'instant $t_s$ où la balle atteint son sommet ($z = D$), soit $t_s \approx 0,8\text{ s}$ (lu précisément sur le graphe).
+    - Pente de la droite : Représente l'accélération $-g \approx \frac{0 - 8}{0,8 - 0} = -10\text{ m}\cdot\text{s}^{-2}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 et Figure 4 (Page 7) - Pendule de torsion] ---
+- **Contexte de l'exercice** : Mécanique (Oscillations mécaniques - Étude énergétique du pendule de torsion)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Disque homogène $S$ suspendu par un fil métallique vertical de constante de torsion $C$, axe de rotation $(\Delta)$, angle de torsion $\theta$, amplitude maximale $\theta_m = 0,5\text{ rad}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Énergie potentielle de torsion $E_{pt}$ en Joules ($\text{J}$). Échelle : 1 grand carreau = $0,01\text{ J}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$). Échelle : 1 grand carreau = $0,1\text{ s}$.
+  * Allure de la courbe : Courbe sinusoïdale (variations périodiques de l'énergie potentielle de torsion au cours du temps).
+  * Valeurs remarquables & points clés :
+    - Valeur maximale de l'énergie potentielle de torsion $E_{pt,\max}$ : Lue sur les crêtes de la courbe de la Figure 4, $E_{pt,\max} = 0,04\text{ J}$ (correspondant à l'amplitude maximale $\theta_m$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Expression de l'énergie potentielle de torsion maximale : $E_{pt,\max} = \frac{1}{2} C \theta_m^2$.
+  * Permet de calculer directement la constante de torsion $C$ : $C = \frac{2 E_{pt,\max}}{\theta_m^2}$.
+  * Conservation de l'énergie mécanique : $E_m = E_{c} + E_{pt} = \text{cte} = E_{pt,\max} = 0,05\text{ J}$ (ou valeur lue). À tout instant $t_1$, $E_{c1} = E_m - E_{pt}(t_1)$, où $E_{pt}(t_1)$ se lit directement sur le graphe de la Figure 4 à l'instant $t_1 = 0,3\text{ s}$.

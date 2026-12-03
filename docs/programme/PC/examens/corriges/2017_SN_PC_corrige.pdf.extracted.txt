@@ -68,3 +68,73 @@ EXERCISE III (5 points)
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie (2BAC BIOF), voici l'analyse exhaustive et technique des aspects visuels, schématiques et graphiques des documents fournis (Éléments de correction de l'Examen National Normalisé du Baccalauréat – Session Normale 2017 – Option Sciences Physiques, filière internationale BIOF).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma de la pile électrochimique (EXERCISE I, Part I, Question 3)] ---
+- **Contexte de l'exercice** : Chimie (Piles et transformation spontanée/forcée, Oxydoréduction)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Représentation symbolique conventionnelle d’une pile électrochimique (pile Daniell modifiée ou système Al/Cu).
+  * Branchements & notations : Notation conventionnelle de la pile : $\ominus \text{Al}_{(s)} / \text{Al}^{3+}_{(aq)} // \text{Cu}^{2+}_{(aq)} / \text{Cu}_{(s)} \oplus$. 
+  * Électrodes : 
+    - Anode (pôle négatif $\ominus$) constituée d'une lame d'aluminium $\text{Al}_{(s)}$ où se produit l'oxydation : $\text{Al}_{(s)} \rightarrow \text{Al}^{3+}_{(aq)} + 3e^-$.
+    - Cathode (pôle positif $\oplus$) constituée d'une lame de cuivre $\text{Cu}_{(s)}$ où se produit la réduction : $\text{Cu}^{2+}_{(aq)} + 2e^- \rightarrow \text{Cu}_{(s)}$.
+- **Analyse détaillée du schéma** :
+  * Pont salin (pont ionique) : Permet le passage des ions pour assurer la neutralité électrique des deux solutions tout en fermant le circuit.
+  * Circulation des électrons : Les électrons circulent dans le circuit extérieur de l'électrode d'aluminium (anode) vers l'électrode de cuivre (cathode).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbes cinétiques / Suivi temporel (EXERCISE I, Part II, Question 2.2)] ---
+- **Contexte de l'exercice** : Chimie (Cinétique chimique, estérification/hydrolyse, temps de demi-réaction $t_{1/2}$)
+- **Description du dispositif ou montage** : Exploitation comparative de graphes représentant l'évolution temporelle de l'avancement $x(t)$ (ou de la quantité de matière d'ester formé $n(\text{ester})$) pour deux expériences différentes (Expérience 1 et Expérience 2).
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Avancement $x$ en moles ($\text{mol}$) ou quantité de matière $n$ en $(\text{mol})$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en minutes ($\text{min}$).
+  * Allure de la courbe : Courbes croissantes tendant vers une valeur finale (état d'équilibre ou avancement maximal $x_{max}$).
+  * Valeurs remarquables & points clés :
+    - Expérience 1 : Temps de demi-réaction $t_{1/2} \approx 8\text{ min}$ (transformation lente).
+    - Expérience 2 : Temps de demi-réaction $t_{1/2} \approx 2\text{ min}$ (transformation plus rapide, utilisation d'un catalyseur ou d'un réactif plus réactif comme l'anhydride d'acide).
+- **Formules et équations exploitables déduites de la figure** :
+  * Définition graphique du temps de demi-réaction : $x(t_{1/2}) = \frac{x_{f}}{2}$ (ou $\frac{x_{max}}{2}$).
+  * Taux d'avancement final : $\tau = \frac{x_f}{x_{max}}$. Pour l'exp 1 : $\tau \approx 67\%$ (équilibre d'estérification), pour l'exp 2 : $\tau = 100\%$ (réaction totale avec un anhydride d'acide).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Circuit RL et Modulation d'amplitude (EXERCISE III)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RL, réponse à un échelon de tension, et Modulation d'amplitude)
+- **Description du dispositif ou montage (Part I - Dipôle RL)** :
+  * Composants & notations : Générateur idéal de tension de force électoromotrice $E$, résistor de résistance $R$, bobine d'inductance $L$ et de résistance interne $r$, interrupteur $K$.
+  * Branchements : Convention récepteur pour les tensions $u_R(t)$ aux bornes du résistor et $u_L(t)$ aux bornes de la bobine.
+- **Description du dispositif ou montage (Part II - Modulation d'amplitude)** :
+  * Composants : Multiplieur, circuit de décalage de niveau (ajout de la tension continue $U_0$).
+- **Analyse détaillée du graphe / de la courbe (Modulation d'amplitude)** :
+  * Oscillogramme de la tension modulée $u_s(t)$ :
+    - Enveloppe supérieure : suit affine la tension modulante $s(t) + U_0$.
+    - Amplitude maximale $S_m$ et amplitude minimale $S_{min}$.
+  * Valeurs caractéristiques lues :
+    - Fréquence de la portueuse : $F_c = 1\text{ kHz}$ (période $T_c = 1\text{ ms}$).
+    - Fréquence du signal modulant : $f_m = 100\text{ Hz}$ (période $T_m = 10\text{ ms}$).
+    - Taux de modulation : $m = \frac{S_m - S_{min}}{S_m + S_{min}} = 0,5$ (inférieur à 1, donc modulation de bonne qualité, absence de surmodulation).
+- **Formules et équations exploitables déduites de la figure** :
+  * Expression de la tension modulée : $u_s(t) = k \cdot S_m \cdot U_0 \left(1 + \frac{S_m}{U_0}\cos(2\pi f_m t)\right)\cos(2\pi F_c t) = A\left(1 + m\cos(2\pi f_m t)\right)\cos(2\pi F_c t)$.
+  * Constante de temps du dipôle RL : $\tau = \frac{L}{R+r}$, déterminée graphiquement par la méthode de la tangente à l'origine.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Mécanique - Chute sur plan incliné et Pendule de torsion (EXERCISE IV)] ---
+- **Contexte de l'exercice** : Mécanique (Mouvement d'un solide sur plan incliné avec frottements et Oscillateur mécanique de torsion)
+- **Description du dispositif ou montage (Part I - Plan incliné)** :
+  * Dispositif : Un solide de masse $m$ se déplaçant sur un plan incliné d'un angle $\alpha$ par rapport à l'horizontale, soumis à des frottements modélisés par une force constante $\vec{f}$ opposée au vecteur vitesse.
+- **Analyse détaillée du graphe / de la courbe (Part I)** :
+  * Graphe de la vitesse $v_G(t)$ en fonction du temps :
+    - Allure : Croissance rapide puis asymptote horizontale traduisant l'atteinte de la vitesse limite $v_{lim}$.
+    - Valeurs remarquables lues : $v_{lim} = \frac{mg(\sin\alpha - \dots)}{b}$ ou exploitation par la méthode d'Euler.
+- **Description du dispositif ou montage (Part II - Pendule de torsion)** :
+  * Dispositif : Fil de torsion de constante de torsion $C$, et un corps solide mobile en rotation autour de son axe, de moment d'inertie $J_{\Delta}$.
+- **Analyse détaillée du diagramme énergétique (Part II)** :
+  * Courbes d'énergie :
+    - Énergie cinétique $E_c = \frac{1}{2}J_{\Delta}\dot{\theta}^2$.
+    - Énergie potentielle de torsion $E_{p,t} = \frac{1}{2}C\theta^2$.
+    - Énergie mécanique $E_m = E_c + E_{p,t}$ (constante si les frottements sont négligés).
+  * Valeurs lues sur le graphe :
+    - Amplitude maximale de l'élongation angulaire : $\theta_{max}$ (en $\text{rad}$).
+    - Énergie mécanique maximale (ou énergie cinétique maximale $E_{Kmax}$ au passage par la position d'équilibre où $\theta = 0$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Constante de torsion : $C = \frac{2 E_{p,max}}{\theta_{max}^2} = 5 \times 10^{-2}\text{ N}\cdot\text{m}\cdot\text{rad}^{-1}$.
+  * Moment d'inertie : $J_{\Delta} = \frac{2 E_{Kmax}}{\dot{\theta}_{max}^2} = \frac{T_0^2 \cdot C}{4\pi^2}$ ou via $J_{\Delta} = \frac{2 E_{Kmax}}{\theta_{max}^2} \left(\frac{T_0}{2\pi}\right)^2 = 6 \times 10^{-3}\text{ kg}\cdot\text{m}^2$.

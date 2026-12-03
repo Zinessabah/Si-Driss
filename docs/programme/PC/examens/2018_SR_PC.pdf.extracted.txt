@@ -434,3 +434,106 @@ m .
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie, voici l'analyse exhaustive et minutieuse de tous les schémas, montages, circuits et graphes présents dans le sujet de l'examen national (Session de rattratage 2018 - SPC BIOF), conçue pour permettre à Si Driss de résoudre le sujet avec une exactitude absolue.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Montage de Chauffage à reflux - Exercice I, Partie II, Question 1.3] ---
+- **Contexte de l'exercice** : Chimie organique - Étude de l'hydrolyse d'un ester (Montage expérimental)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Le document présente trois montages différents sous les étiquettes **(a)**, **(b)** et **(c)**.
+  * Montage (a) : Chauffe-ballon avec un erlenmeyer surmonté d'un réfrigérant à eau (ou à air incliné/ouvert de manière incorrecte selon le schéma, montrant un tube simple plongeant ou mal positionné).
+  * Montage (b) : Chauffe-ballon (ou bain-marie) avec un ballon surmonté d'un **réfrigérant à boules vertical** permettant la liquéfaction des vapeurs et leur retour dans le ballon sans perte de matière (Chauffage à reflux correct).
+  * Montage (c) : Montage de distillation (ballon, colonne, réfrigérant incliné et erlenmeyer collecteur de distillat).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe $G(t)$ du suivi cinétique - Exercice I, Partie II, Figure 3 (page 3)] ---
+- **Contexte de l'exercice** : Chimie - Suivi cinétique temporel par conductimétrie (Hydrolyse basique de l'éthanoate de méthyle)
+- **Description du dispositif ou montage** : Graphe de l'évolution temporelle de la conductance $G$ en fonction du temps $t$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Conductance $G$ en millisiemens ($\text{mS}$).
+    - Échelle : Entre $0$ et $5$, il y a 5 divisions $\implies$ 1 division (carreau) = $1\text{ mS}$.
+    - Valeurs repères : Les graduations affichées sont $5$, $10$, $15$, $20$, $25\text{ mS}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en minutes ($\text{min}$).
+    - Valeurs repères affichées : $0$, $15$, $30\text{ min}$ (et graduation fine supplémentaire avec des traits verticaux espacés régulièrement).
+  * Allure de la courbe : Courbe strictement décroissante (la conductance diminue au cours du temps car les ions hydroxyde $\text{HO}^-$ très conducteurs sont consommés).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0\text{ min}$ : $G(0) = 25\text{ mS}$ (intersection avec l'axe des ordonnées).
+    - Asymptote / Valeur finale en régime permanent : La courbe tend vers une valeur limite constante pour les grands temps (environ $8,7\text{ mS}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Expression de l'avancement : $x(t) = -6,3 \cdot 10^{-2} \cdot G(t) + 1,57 \cdot 10^{-3}$ (avec $G$ en S et $x$ en mol).
+  * À l'instant de demi-réaction $t_{1/2}$, l'avancement est $x(t_{1/2}) = \frac{x_{\text{max}}}{2}$, ce qui permet de calculer la conductance correspondante $G_{1/2}$ en exploitant la relation linéaire.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Circuit RL - Exercice III, Partie I (page 4)] ---
+- **Contexte de l'exercice** : Électricité - Réponse du dipôle RL à un échelon de tension ascendant
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Un générateur de tension idéal de force électromotrice $E$.
+    - Une bobine d'inductance $L$ et de résistance négligeable ($r = 0$).
+    - Un conducteur ohmique de résistance $R = 10\,\Omega$.
+    - Un interrupteur $K$.
+    - Le sens du courant électrique $i$ est indiqué par une flèche orientée vers le bas à travers la branche principale.
+  * Branchements & oscilloscope : Le système d'acquisition informatisé doit être branché pour visualiser la tension $u_L(t)$ aux bornes de la bobine (la voie de mesure est aux bornes de l'association bobine, la masse étant placée du côté approprié selon le sens de $u_L$).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Oscillogramme $u_L(t)$ - Exercice III, Partie I (page 4)] ---
+- **Contexte de l'exercice** : Électricité - Évolution temporelle de la tension aux bornes de la bobine $u_L(t)$
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_L$ en Volts ($\text{V}$).
+    - Graduation : $0$, $3$, $6$, $9\text{ V}$.
+    - Échelle : Entre $0$ et $3$, il y a 3 divisions $\implies$ 1 division (carreau vertical) = $1\text{ V}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Graduation : $0$, $1$, $2$, $3$, $4\text{ ms}$.
+    - Échelle : Entre $0$ et $1$, il y a 5 divisions $\implies$ 1 division (carreau horizontal) = $0,2\text{ ms / div}$.
+  * Allure de la courbe : Fonction exponentielle décroissante.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $u_L(0) = E = 9\text{ V}$ (la tension maximale initiale aux bornes de la bobine lors de la fermeture de l'interrupteur).
+    - Valeur finale : $u_L(t \to +\infty) = 0\text{ V}$ (régime permanent pour une bobine idéale de résistance nulle).
+    - Détermination de la constante de temps $\tau$ : Méthode de la tangente à l'origine (ou par l'ordonnée $u_L(\tau) = u_L(0) \cdot e^{-1} \approx 0,37 \times 9\text{ V} \approx 3,33\text{ V}$).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Réception d'une onde modulée en amplitude - Exercice III, Partie II (page 5)] ---
+- **Contexte de l'exercice** : Ondes - Chaîne de réception d'une onde radio AM (Démodulation)
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - **Partie 1 (Circuit bouchon)** : Antenne reliée en parallèle à un circuit LC (Bobine d'inductance $L = 10\text{ mH}$, condensateur variable de capacité $C$).
+    - **Partie 2 (Détection d'enveloppe)** : Comporte une diode $D$, un résistor $R_1$ et un condensateur $C_1$ montés en parallèle pour filtrer la haute fréquence et délivrer la tension représentant le signal modulant.
+    - **Partie 3 (Élimination de la composante continue)** : Condensateur $C_2$ en série et résistor $R_2$ pour bloquer la tension continue offset et ne garder que la partie alternative informative (le signal sonore).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Mouvement d'une particule chargée dans $\vec{B}$ - Exercice IV, Partie I (page 6)] ---
+- **Contexte de l'exercice** : Mécanique / Électromagnétisme - Spectrométrie de masse (Particules $\text{He}^{2+}$ et $\text{O}^{2-}$)
+- **Description du dispositif ou montage** :
+  * Représentation géométrique :
+    - Un champ magnétique uniforme $\vec{B}$ orthogonal au plan de la figure, dirigé vers l'arrière (symbolisé par des cercles avec une croix $\otimes \vec{B}$).
+    - Un point d'injection commun $A$ situé sur un axe horizontal de référence.
+    - Deux trajectoires semi-circulaires symétriques ou orientées :
+      * Trajectoire (1) : Demi-cercle de grand diamètre (allant de $A$ à un point $D$).
+      * Trajectoire (2) : Demi-cercle de plus petit diamètre (allant de $C$ à $A$).
+    - Vecteur vitesse initiale $\vec{V}$ vertical dirigé vers le haut au point $A$.
+  * Exploitation métrique : L'axe gradué horizontal permet de mesurer directement les diamètres $CD$ ou les rayons $R = \frac{D}{2}$ de chaque trajectoire pour identifier quelle trajectoire correspond à $\text{He}^{2+}$ et $\text{O}^{2-}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Pendule simple (Balançoire) - Exercice IV, Partie II (page 6 & 7)] ---
+- **Contexte de l'exercice** : Mécanique - Étude énergétique d'un pendule simple oscillant
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Un fil inextensible de longueur $L$, de masse négligeable, fixé en un point supérieur fixe.
+    - Un solide $(S)$ de masse $m$ assimilé à un point matériel.
+    - Un axe vertical descendant $OZ$ (origine $0$ au repos).
+    - L'abscisse angulaire $\theta$ mesurée par rapport à la verticale d'équilibre stable ($\theta = 0$).
+    - Sens positif des angles indiqué par une flèche courbe orientée vers la droite (+).
+  * Valeurs numériques clés :
+    - Longueur $L = 2\text{ m}$.
+    - Intensité de pesanteur $g = 9,8\text{ m}\cdot\text{s}^{-2}$.
+    - Énergie cinétique initiale à $t = 0$ : $E_{C0} = 13,33\text{ J}$.
+    - Élongation angulaire maximale : $\theta_{\text{max}} = 0,20\text{ rad}$.

@@ -300,3 +300,187 @@ ti+2 = 2,1.10-1 Vi+2 5,15
 
 -- 6 of 6 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau : Conductivités molaires ioniques des ions en solution (Chimie - Première partie, Données)] ---
+- **Contexte de l'exercice** : Chimie — Suivi conductimétrique de l'hydrolyse basique du méthanoate de méthyle.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau à 2 lignes et 4 colonnes donnant les conductivités molaires ioniques $\lambda$ (en $\text{S}\cdot\text{m}^2\cdot\text{mol}^{-1}$) à $25\,^\circ\text{C}$ de trois ions.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau de valeurs :
+    - $\text{Na}^+_{(aq)}$ : $\lambda = 5{,}01 \cdot 10^{-3}\text{ S}\cdot\text{m}^2\cdot\text{mol}^{-1}$
+    - $\text{OH}^-_{(aq)}$ : $\lambda = 19{,}9 \cdot 10^{-3}\text{ S}\cdot\text{m}^2\cdot\text{mol}^{-1}$
+    - $\text{HCO}_2^-_{(aq)}$ : $\lambda = 5{,}46 \cdot 10^{-3}\text{ S}\cdot\text{m}^2\cdot\text{mol}^{-1}$
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $G(t) = k \left( \lambda_{\text{Na}^+}[\text{Na}^+] + \lambda_{\text{OH}^-}[\text{OH}^-] + \lambda_{\text{HCO}_2^-}[\text{HCO}_2^-] \right)$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Chimie - Première partie)] ---
+- **Contexte de l'exercice** : Chimie — Suivi conductimétrique de l'hydrolyse basique du méthanoate de méthyle.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe d'évolution temporelle de la conductance $G(t)$ du mélange réactionnel tracée sur un quadrillage.
+  * Branchements & appareils : Cellule conductimétrique de constante $k = 0{,}01\text{ m}$ plongée dans un bécher de volume constant $V = 2 \cdot 10^{-4}\text{ m}^3$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $G$ en $\text{mS}$ ; gradué $0 ; 0{,}5 ; 1 ; 1{,}5 ; 2 ; 2{,}5$, échelle de $0{,}5\text{ mS}$ par grande division (10 petits carreaux par grande division, soit $0{,}05\text{ mS}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{min}$ ; gradué $0, 10, 20, \dots, 90$, échelle de $10\text{ min}$ par grande division (10 petits carreaux par grande division, soit $1\text{ min}$ par petit carreau).
+  * Allure : Courbe décroissante partant de $2{,}5\text{ mS}$ et tendant asymptotiquement vers un palier horizontal.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ min}$) : $G_0 = 2{,}5\text{ mS}$.
+    - Asymptote / régime permanent : À $t = 80\text{ min}$, la courbe tend vers $G_\infty \approx 1{,}06\text{ mS}$ (légèrement au-dessus de $1{,}0\text{ mS}$).
+    - Tangente à l'origine : Non tracée.
+    - Période / pseudo-période : Temps de demi-réaction $t_{1/2}$ : pour $G(t_{1/2}) = \frac{G_0 + G_\infty}{2} \approx 1{,}78\text{ mS}$, on lit graphiquement $t_{1/2} \approx 12 - 13\text{ min}$.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $G(t) = -0{,}72\,x(t) + 2{,}5 \cdot 10^{-3}$ (en $\text{S}$)
+  * À $t = t_{1/2}$, $x(t_{1/2}) = \frac{x_{\max}}{2}$ donc $G(t_{1/2}) = \frac{G_0 + G_{\min}}{2} \approx 1{,}78\text{ mS} \implies t_{1/2} \approx 12{,}5\text{ min}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Chimie - Deuxième partie)] ---
+- **Contexte de l'exercice** : Chimie — Étude d'une pile à combustible méthanol–dioxygène.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Deux compartiments séparés au centre par un `Electrolyte` acide jouant le rôle de pont ionique.
+    - Électrode `A` dans le compartiment de gauche, alimenté en haut par `Méthanol + eau` avec sortie de `CO_2` en bas.
+    - Électrode `B` dans le compartiment de droite, alimenté en haut par `O_2` avec sortie de `Eau` en bas.
+    - `Circuit électrique externe` en haut comportant un résistor `R` reliant les électrodes `A` et `B`.
+  * Branchements & appareils : Une flèche de courant `I` dirigée vers le haut est dessinée sur le fil sortant de l'électrode `B` vers `R` (sens du courant indiqué sur le schéma).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma de pile).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Compartiment `A` (anode, borne `-`) : $\text{CH}_3\text{OH}_{(\ell)} + \text{H}_2\text{O}_{(\ell)} \longrightarrow \text{CO}_{2(g)} + 6\text{H}^+_{(aq)} + 6\text{e}^-$.
+  * Compartiment `B` (cathode, borne `+`) : $\text{O}_{2(g)} + 4\text{H}^+_{(aq)} + 4\text{e}^- \longrightarrow 2\text{H}_2\text{O}_{(\ell)}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Électricité - Première partie)] ---
+- **Contexte de l'exercice** : Électricité — Charge d'un condensateur de capacité $C_0$ par un générateur idéal de tension.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de tension de f.é.m. $E = 9\text{ V}$ sur la branche inférieure (intensité $i$ fléchée vers la gauche à gauche du générateur).
+    - Interrupteur $K$ sur la branche supérieure à gauche.
+    - Condensateur de capacité $C_0$ et conducteur ohmique de résistance $R$ en série sur la branche supérieure.
+  * Branchements & appareils : Circuit série à une maille $(E, K, C_0, R)$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C + u_R = E \implies R\frac{\mathrm{d}q}{\mathrm{d}t} + \frac{q}{C_0} = E$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Électricité - Première partie)] ---
+- **Contexte de l'exercice** : Électricité — Évolution temporelle de l'intensité du courant $i(t)$ lors de la charge d'un condensateur.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $i(t)$ accompagnée de la droite $(T)$, tangente à la courbe à l'origine des temps $t = 0$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $i$ en $\text{mA}$ ; gradué $0 ; 0{,}5 ; 1 ; 1{,}5 ; 2$, échelle de $0{,}5\text{ mA}$ par grande division (10 petits carreaux par grande division, soit $0{,}05\text{ mA}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 10, 20, 30$, échelle de $10\text{ ms}$ par grande division (10 petits carreaux par grande division, soit $1\text{ ms}$ par petit carreau).
+  * Allure : Exponentielle décroissante partant de $I_0$ et tendant asymptotiquement vers $0\text{ mA}$.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $i(0) = I_0 = 2{,}0\text{ mA}$ (départ sur la graduation $2\text{ mA}$).
+    - Asymptote / régime permanent : $i_\infty = 0\text{ mA}$.
+    - Tangente à l'origine : La droite $(T)$ part de $(0 ; 2{,}0\text{ mA})$ et coupe l'axe des abscisses ($i = 0$) à l'abscisse $t = \tau = 14\text{ ms}$ (1 grande division + 4 petits carreaux).
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : À $t = \tau = 14\text{ ms}$, $i(\tau) \approx 0{,}74\text{ mA}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $I_0 = \frac{E}{R} = 2{,}0 \cdot 10^{-3}\text{ A} \implies R = \frac{9}{2{,}0 \cdot 10^{-3}} = 4500\,\Omega = 4{,}5\text{ k}\Omega$
+  * $\tau = R C_0 = 14\text{ ms} = 14 \cdot 10^{-3}\text{ s} \implies C_0 = \frac{\tau}{R} = \frac{14 \cdot 10^{-3}}{4500} = 3{,}1 \cdot 10^{-6}\text{ F} = 3{,}1\ \mu\text{F}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Électricité - Deuxième partie)] ---
+- **Contexte de l'exercice** : Électricité / Télécommunications — Récepteur radio AM simple à trois étages.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - `Etage X` : `Antenne` reliée à un circuit d'accord parallèle composé d'une bobine d'inductance $L$ et d'un condensateur de capacité variable $C$, relié à la masse.
+    - Bloc intermédiaire : `Amplification`.
+    - `Etage Y` : diode $D$ en série, suivie d'un condensateur $C_0$ en parallèle avec un résistor $R_0$, reliés à la masse.
+    - `Etage Z` : condensateur $C_3$ en série, suivi d'un résistor $R_3$ relié à la masse.
+    - Sortie : `Vers amplificateur puis haut-parleur`.
+  * Branchements & appareils : Les trois étages sont branchés en cascade et partagent la même masse inférieure.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électronique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Fréquences propres de l'étage X : $f_0 = \frac{1}{2\pi\sqrt{LC}}$ avec $C \in [C_1 ; C_2]$.
+  * Rôle de l'étage Y : démodulation d'amplitude (détection de crêtes).
+  * Rôle de l'étage Z : filtre passe-haut (élimination de la composante continue).
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Mécanique)] ---
+- **Contexte de l'exercice** : Mécanique — Mouvement d'un nageur sur un toboggan incliné, suivi d'un saut dans l'air et d'une chute verticale dans l'eau.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Piste $ABC$ constituée d'une partie rectiligne $AB$ inclinée d'un angle $\alpha$ par rapport à l'horizontale, puis d'une partie circulaire $BC$ se terminant horizontalement en $C$.
+    - Solide $(S)$ de centre d'inertie $G$ glissant sur $AB$.
+    - Vecteur vitesse $\vec{V}_C$ horizontal dirigé vers la droite au point $C$.
+    - Bassin d'eau en contrebas ; point $D$ à la surface de l'eau.
+  * Branchements & appareils :
+    - Repère $R_1(A, \vec{i}_1, \vec{j}_1)$ sur $AB$ : origine $A$, $\vec{i}_1$ parallèle à $AB$ vers le bas, $\vec{j}_1$ perpendiculaire à $AB$ vers le haut.
+    - Repère $\mathcal{R}(O, \vec{i}, \vec{j})$ : origine $O$ à la surface de l'eau à la verticale de $C$, axe $(Ox)$ horizontal vers la droite au niveau de l'eau, axe $(Oy)$ vertical vers le haut passant par $O$ et $C$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Altitude $Y$ (non graduée).
+  * Grandeur en abscisse (axe X) : Distance horizontale $X$ (non graduée).
+  * Allure : Schéma mécanique du toboggan et du bassin.
+  * Valeurs remarquables :
+    - Angle d'inclinaison : $\alpha = 20^\circ$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Point $C$ à l'altitude $y_C = h$ au-dessus de $O$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Sur $AB$ dans $R_1(A, \vec{i}_1, \vec{j}_1)$ : $a_{Gx} = g\sin\alpha$ et $a_{Gy} = 0$, avec $R = mg\cos\alpha$.
+  * Dans l'air après $C$ dans $\mathcal{R}(O, \vec{i}, \vec{j})$ : $m\frac{\mathrm{d}v_x}{\mathrm{d}t} = -f_1$ et $y(t) = -\frac{1}{2}gt^2 + h$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau de la méthode d'Euler (Mécanique - 3-3-)] ---
+- **Contexte de l'exercice** : Mécanique — Résolution numérique de l'équation différentielle $\frac{\mathrm{d}V(t)}{\mathrm{d}t} - 2V^2 + 0{,}7 = 0$ par la méthode d'Euler lors de la chute dans l'eau.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau à 4 lignes et 3 colonnes donnant $t(\text{s})$, $V(\text{m}\cdot\text{s}^{-1})$ et $a(\text{m}\cdot\text{s}^{-2})$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau de valeurs :
+    - $t_i = 1{,}8 \cdot 10^{-1}\text{ s}$ ; $V_i = -1{,}90\text{ m}\cdot\text{s}^{-1}$ ; $a_i = 6{,}52\text{ m}\cdot\text{s}^{-2}$
+    - $t_{i+1} = 1{,}95 \cdot 10^{-1}\text{ s}$ ; $V_{i+1} = -1{,}80\text{ m}\cdot\text{s}^{-1}$ ; $a_{i+1}$ (à calculer)
+    - $t_{i+2} = 2{,}1 \cdot 10^{-1}\text{ s}$ ; $V_{i+2}$ (à calculer) ; $a_{i+2} = 5{,}15\text{ m}\cdot\text{s}^{-2}$
+  * Valeurs remarquables :
+    - Pas de calcul : $\Delta t = t_{i+1} - t_i = 0{,}15 \cdot 10^{-1}\text{ s} = 0{,}015\text{ s}$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $a_{i+1} = 2 V_{i+1}^2 - 0{,}7$
+  * $V_{i+2} = V_{i+1} + a_{i+1} \cdot \Delta t$ avec $\Delta t = 0{,}015\text{ s}$.
+--------------------------------------------------------------------------------

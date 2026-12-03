@@ -304,3 +304,156 @@ m
 
 -- 6 of 6 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Courbe x(t) (Chimie - Deuxième partie, 2-)] ---
+- **Contexte de l'exercice** : Chimie — Cinétique chimique et estérification (synthèse du méthanoate d'éthyle).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe d'évolution temporelle de l'avancement $x(t)$ de la réaction d'estérification, accompagnée de la tangente $(T)$ à la courbe au point d'abscisse $t = 20\text{ min}$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $x$ en $\text{mmol}$ ; gradué $0, 20, 40, 60$, échelle de $10\text{ mmol}$ par grande division (5 petits carreaux par grande division, soit $2\text{ mmol}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{min}$ ; gradué $0, 20, 40, 60, 80$, échelle de $10\text{ min}$ par grande division (5 petits carreaux par grande division, soit $2\text{ min}$ par petit carreau).
+  * Allure : Courbe croissante partant de l'origine $(0 ; 0)$ et tendant asymptotiquement vers un palier horizontal d'équilibre.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ min}$) : $x(0) = 0\text{ mmol}$.
+    - Asymptote / régime permanent : Palier horizontal d'équilibre à $x_{\text{eq}} \approx 66{,}5\text{ mmol}$ (un peu plus de 3 petits carreaux au-dessus de $60\text{ mmol}$, soit environ $66 - 67\text{ mmol}$).
+    - Tangente en $t = 20\text{ min}$ : La droite $(T)$ passe par les points $(0\text{ min} ; 44\text{ mmol})$ et $(40\text{ min} ; 64\text{ mmol})$.
+    - Période / pseudo-période : Temps de demi-réaction $t_{1/2} = 8\text{ min}$ (abscisse correspondant à $x = \frac{x_{\text{eq}}}{2} \approx 33\text{ mmol}$).
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Vitesse volumique de réaction à $t = 20\text{ min}$ : $v(20\text{ min}) = \frac{1}{V} \left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)_{t=20} = \frac{1}{25 \cdot 10^{-3}} \times \frac{(64 - 44)\cdot 10^{-3}}{40 - 0} = 2{,}0 \cdot 10^{-2}\text{ mol}\cdot\text{L}^{-1}\cdot\text{min}^{-1}$.
+  * Constante d'équilibre : $K = \frac{x_{\text{eq}}^2}{(n_0 - x_{\text{eq}})^2}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Électricité - Première expérience)] ---
+- **Contexte de l'exercice** : Électricité — Détermination des caractéristiques $(L, r)$ d'une bobine par réponse d'un dipôle $RL$ à un échelon de tension.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de tension de f.é.m. $E$ (flèche vers le haut à gauche), intensité $i$ fléchée vers le haut.
+    - Interrupteur $K$ sur la branche supérieure.
+    - Conducteur ohmique de résistance $R$ entre les nœuds $A$ et $B$ (tension $u_R$ fléchée vers le haut, en convention récepteur).
+    - Bobine $(L, r)$ entre les nœuds $B$ et $C$.
+  * Branchements & appareils : Circuit série à une seule maille $(E, K, R, (L, r))$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi d'additivité des tensions : $u_R + u_b = E \implies \frac{L}{R + r}\frac{\mathrm{d}u_R}{\mathrm{d}t} + u_R = \frac{R \cdot E}{R + r}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Électricité - Première expérience)] ---
+- **Contexte de l'exercice** : Électricité — Évolution temporelle de la tension $u_R(t)$ aux bornes du conducteur ohmique lors de l'établissement du courant dans un dipôle $RL$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $u_R(t)$ accompagnée de sa tangente à l'origine tracée.
+  * Branchements & appareils : Acquisition via un dispositif informatique.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_R$ en $\text{V}$ ; gradué $2, 6, 10$, échelle de $2\text{ V}$ par grande division (5 petits carreaux par grande division, soit $0{,}4\text{ V}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 5, 15, 25$, échelle de $5\text{ ms}$ par grande division (5 petits carreaux par grande division, soit $1\text{ ms}$ par petit carreau).
+  * Allure : Exponentielle croissante partant de $(0 ; 0)$ et tendant asymptotiquement vers une valeur constante.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $u_R(0) = 0\text{ V}$.
+    - Asymptote / régime permanent : $u_{R,\infty} = 10\text{ V}$ (5 grandes divisions).
+    - Tangente à l'origine : Droite passant par $(0 ; 0)$ et coupant l'asymptote horizontale $u_R = 10\text{ V}$ à l'abscisse $t = \tau = 5\text{ ms}$ (1 grande division horizontale).
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : À $t = \tau = 5\text{ ms}$, $u_R(\tau) \approx 6{,}3\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_{R,\infty} = \frac{R \cdot E}{R + r} = 10\text{ V} \implies r = R\left(\frac{E}{u_{R,\infty}} - 1\right) = 8{,}4\,\Omega$
+  * $\tau = \frac{L}{R + r} = 5\text{ ms} = 5 \cdot 10^{-3}\text{ s} \implies L = (R + r)\tau \approx 0{,}25\text{ H}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Électricité - Deuxième expérience)] ---
+- **Contexte de l'exercice** : Électricité — Oscillations libres amorties dans un circuit $RLC$ série.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Condensateur de capacité $C$ initialement chargé sur la branche de gauche (tension $u_C$ fléchée vers le haut, intensité $i$ fléchée vers le bas).
+    - Interrupteur $K$ sur la branche supérieure.
+    - Conducteur ohmique de résistance $R'$ entre $A$ et $B$, en série avec la bobine $(L, r)$ entre $B$ et $C$ sur la branche de droite.
+  * Branchements & appareils : Circuit série à une maille $(C, K, R', (L, r))$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $LC \frac{\mathrm{d}^2 u_C}{\mathrm{d}t^2} + (R' + r)C \frac{\mathrm{d}u_C}{\mathrm{d}t} + u_C = 0$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Électricité - Deuxième expérience)] ---
+- **Contexte de l'exercice** : Électricité — Courbe de décharge oscillante $u_C(t)$ dans un circuit $RLC$ série.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $u_C(t)$ enregistrée par dispositif informatique.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_C$ en $\text{V}$ ; graduation indiquée à $1\text{ V}$ (1 carreau au-dessus de 0), soit une échelle de $1\text{ V}$ par division (carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; graduation indiquée à $\frac{\pi}{5}\text{ ms}$ (2 carreaux à droite de 0), soit une échelle de $\frac{\pi}{10}\text{ ms}$ par division (carreau).
+  * Allure : Sinusoïde amortie (régime pseudopériodique).
+  * Valeurs remarquables :
+    - Valeur initiale ($t_0 = 0\text{ ms}$) : $u_C(0) = 6\text{ V}$ (6 carreaux au-dessus de 0).
+    - Asymptote / régime permanent : $u_C \to 0$ lorsque $t \to +\infty$.
+    - Tangente à l'origine : Horizontale à $t = 0$.
+    - Période / pseudo-période : $T = \frac{2\pi}{5}\text{ ms} = 0{,}4\pi\text{ ms}$ (4 carreaux horizontaux).
+    - Point d'équivalence ou extremum :
+      * Maximum à $t_0 = 0$ : $+6\text{ V}$.
+      * Minimum à $t = \frac{\pi}{5}\text{ ms} = \frac{T}{2}$ : $\approx -4{,}2\text{ V}$.
+      * Maximum à $t = \frac{2\pi}{5}\text{ ms} = T$ : $\approx +3{,}0\text{ V}$.
+      * Minimum à $t_1 = \frac{3\pi}{5}\text{ ms} = \frac{3}{2}T$ (6 carreaux) : $u_C(t_1) \approx -2{,}1\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $T \approx T_0 = 2\pi\sqrt{LC} = \frac{2\pi}{5} \cdot 10^{-3}\text{ s} \implies L = \frac{T_0^2}{4\pi^2 C}$
+  * Énergie dissipée par effet Joule entre $t_0 = 0$ et $t_1 = \frac{3}{2}T$ : $E_J = |\Delta E_t| = \frac{1}{2}C\left(u_C^2(t_0) - u_C^2(t_1)\right)$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Mécanique)] ---
+- **Contexte de l'exercice** : Mécanique — Étude dynamique et énergétique d'un pendule pesant (barre homogène $AB$).
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Barre homogène $AB$ de longueur $\ell$ et de centre d'inertie $G$, mobile autour d'un axe horizontal fixe $(\Delta)$ passant par son extrémité supérieure $A$.
+    - Position d'équilibre verticale représentée en pointillés, avec $G_0$ la position d'équilibre de $G$.
+    - Abscisse angulaire $\theta$ repérant l'écart de la barre par rapport à la verticale descendante, orientée dans le sens positif (`+` indiqué à droite de $B$).
+  * Branchements & appareils : Axe vertical $Z$ orienté vers le haut, avec origine $O$ (niveau $Z = 0$) au niveau du plan horizontal passant par $G_0$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Altitude $Z$ (non graduée, référence $Z = 0$ en $G_0$).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Schéma mécanique du pendule pesant.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $\theta(0) = \theta_m$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : $Z(G_0) = 0$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle (petits angles) : $J_\Delta \ddot{\theta} + mg\frac{\ell}{2}\theta = 0$
+  * Altitude de $G$ : $Z_G = \frac{\ell}{2}(1 - \cos\theta) \implies E_{pp}(\theta) = mg\frac{\ell}{2}(1 - \cos\theta)$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Mécanique - 2-)] ---
+- **Contexte de l'exercice** : Mécanique — Diagramme d'énergie potentielle de pesanteur $E_{pp}(\theta)$ d'un pendule pesant.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $E_{pp}(\theta)$ tracée sur l'intervalle $[-\theta_m, \theta_m]$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $E_{pp}$ en $\text{mJ}$ ; gradué $0, 10, 20$, échelle de $5\text{ mJ}$ par grande division (5 petits carreaux par grande division, soit $1\text{ mJ}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $\theta$ en $\text{rad}$ ; bornes indiquées à $-\theta_m$, $0$ et $\theta_m$ (3 grandes divisions de $0$ à $\theta_m$).
+  * Allure : Parabole tournée vers le haut, symétrique par rapport à l'axe vertical $\theta = 0$.
+  * Valeurs remarquables :
+    - Valeur initiale ($\theta = 0$) : Minimum $E_{pp}(0) = 0\text{ mJ}$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Horizontale au minimum ($\theta = 0$).
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Maxima aux extrémités $\theta = \pm \theta_m$ : $E_{pp}(\pm \theta_m) = E_m = 25\text{ mJ}$ (1 grande division au-dessus de $20\text{ mJ}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_m = 25\text{ mJ} = 25 \cdot 10^{-3}\text{ J}$
+  * Pour $\theta = \frac{2}{3}\theta_m$ (petits angles) : $E_{pp}(\theta) = \left(\frac{2}{3}\right)^2 E_m = \frac{4}{9} E_m$, d'où $E_c = E_m - E_{pp} = \frac{5}{9} E_m = \frac{1}{2} J_\Delta \dot{\theta}^2$.
+--------------------------------------------------------------------------------

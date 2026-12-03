@@ -331,3 +331,301 @@ positif.
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau : Indicateurs colorés et zones de virage (Chimie - Partie I)] ---
+- **Contexte de l'exercice** : Chimie — Dosage pH-métrique de l'acide méthanoïque ($\text{HCOOH}$) par une solution d'hydroxyde de sodium.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau à 2 lignes et 4 colonnes indiquant les zones de virage de trois indicateurs colorés.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau de valeurs :
+    - Hélianthine : $3{,}1 - 4{,}4$
+    - Rouge de méthyle : $4{,}2 - 6{,}2$
+    - Phénolphtaléine : $8{,}2 - 10$
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * L'indicateur coloré le plus convenable pour ce dosage (acide faible par base forte, $\text{pH}_E > 7$) est la phénolphtaléine ($8{,}2 - 10$).
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Dispositif de titrage pH-métrique (Chimie - Partie I, 2-)] ---
+- **Contexte de l'exercice** : Chimie — Titrage pH-métrique d'une solution $(S_a)$ d'acide méthanoïque par une solution $(S_b)$ d'hydroxyde de sodium.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - `(1)` : Burette graduée (contenant la solution titrante $(S_b)$ d'hydroxyde de sodium) fixée sur un support avec potence.
+    - `(2)` : Bécher placé sous la burette.
+    - `(3)` : Agitateur magnétique (avec barreau aimanté au fond du bécher).
+    - `(4)` : Solution titrée $(S_a)$ d'acide méthanoïque contenue dans le bécher.
+  * Branchements & appareils : `pH-mètre` (affichant `3.74`) relié à une sonde/électrode combinée plongée dans la solution `(4)` à l'intérieur du bécher.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma expérimental).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur affichée sur l'écran du pH-mètre : `3.74`.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence : $C_a \cdot V_a = C_b \cdot V_{bE}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Les ondes - 1.)] ---
+- **Contexte de l'exercice** : Ondes — Détermination de la célérité des ondes ultrasonores dans l'air.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Émetteur `E` d'ondes ultrasonores placé à gauche sur un banc rectiligne.
+    - Deux récepteurs `R_1` et `R_2` alignés devant `E` et séparés d'une distance $d = 0{,}5\text{ m}$.
+  * Branchements & appareils : `R_1` et `R_2` sont reliés aux entrées $Y_1$ et $Y_2$ d'un oscilloscope.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma expérimental).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Distance entre les deux récepteurs : $d = 0{,}5\text{ m}$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $v_{\text{air}} = \frac{d}{\tau}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Les ondes - 1.)] ---
+- **Contexte de l'exercice** : Ondes — Oscillogramme des signaux ultrasonores reçus par les récepteurs `R_1` et `R_2`.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Écran d'oscilloscope quadrillé ($10$ divisions horizontales, $8$ divisions verticales, subdivisées en $0{,}2\text{ div}$) affichant deux salves ultrasonores : la voie supérieure (début noté `A`) correspond à `R_1`, la voie inférieure (début noté `B`) correspond à `R_2`.
+  * Branchements & appareils : Base de temps indiquée en haut de l'écran : $0{,}2\text{ ms}$ pour $1\text{ div}$ ($S_H = 0{,}2\text{ ms}\cdot\text{div}^{-1}$).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Tension électrique (sensibilité verticale non précisée).
+  * Grandeur en abscisse (axe X) : Temps $t$, échelle $S_H = 0{,}2\text{ ms}\cdot\text{div}^{-1}$.
+  * Allure : Deux trains d'ondes (salves) amortis de courte durée, décalés temporellement.
+  * Valeurs remarquables :
+    - Début du signal `A` (voie supérieure) : à $1{,}0\text{ div}$ depuis le bord gauche.
+    - Début du signal `B` (voie inférieure) : à $8{,}35\text{ div}$ (environ $8{,}35 - 8{,}4\text{ div}$) depuis le bord gauche.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Décalage horizontal entre `A` et `B` : $\Delta x \approx 7{,}35\text{ div}$ (soit $\approx 7{,}4\text{ div}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = \Delta x \cdot S_H \approx 7{,}35 \times 0{,}2\text{ ms} \approx 1{,}47\text{ ms}$ (soit $\approx 1{,}46 - 1{,}48\text{ ms}$)
+  * $v_{\text{air}} = \frac{d}{\tau} \approx \frac{0{,}5}{1{,}47 \cdot 10^{-3}} \approx 340\text{ m}\cdot\text{s}^{-1}$
+  * $y_B(t) = y_A(t - \tau)$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Les ondes - 2.)] ---
+- **Contexte de l'exercice** : Ondes — Détermination par échographie de l'épaisseur $L$ d'une nappe souterraine de pétrole.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - `Sonde` ultrasonore placée au-dessus de la couche de pétrole.
+    - `Surface libre` de la nappe de pétrole et `Fond` de la nappe, séparés d'une épaisseur $L$.
+    - Flèches verticales descendantes et ascendantes représentant les trajets aller-retour de l'onde ultrasonore.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Profondeur (non graduée).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Schéma de réflexion sur deux interfaces horizontales.
+  * Valeurs remarquables :
+    - Épaisseur de la couche de pétrole : $L$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Durée de l'aller-retour dans la couche de pétrole : $\Delta t = t_2 - t_1 = \frac{2L}{v} \implies L = \frac{v(t_2 - t_1)}{2}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Les ondes - 2.)] ---
+- **Contexte de l'exercice** : Ondes — Chronogramme des raies d'écho ultrasonores reçues par la sonde.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Graphe représentant `Amplitude des raies` en fonction du temps $t(\text{s})$, montrant deux pics verticaux $P_1$ et $P_2$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : `Amplitude des raies` (sans unité ni graduation chiffrée).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{s}$ ; valeurs indiquées : $0$, $1$, $2{,}2$.
+  * Allure : Deux pics impulsionnels verticaux (raies $P_1$ et $P_2$).
+  * Valeurs remarquables :
+    - Instant de détection de la raie $P_1$ (réflexion sur la surface libre) : $t_1 = 1\text{ s}$.
+    - Instant de détection de la raie $P_2$ (réflexion sur le fond) : $t_2 = 2{,}2\text{ s}$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\Delta t = t_2 - t_1 = 2{,}2 - 1 = 1{,}2\text{ s}$
+  * $L = \frac{v \cdot \Delta t}{2} = \frac{1{,}3 \cdot 10^3 \times 1{,}2}{2} = 780\text{ m}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau : Fréquences des notes musicales essentielles (Électricité)] ---
+- **Contexte de l'exercice** : Électricité — Ajustement d'une note musicale à l'aide d'un circuit $RLC$ série.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau à 2 lignes et 8 colonnes associant les sept notes de la gamme à leur fréquence (en $\text{Hz}$).
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau de valeurs :
+    - Do : $262\text{ Hz}$
+    - Ré : $294\text{ Hz}$
+    - Mi : $330\text{ Hz}$
+    - Fa : $349\text{ Hz}$
+    - Sol : $392\text{ Hz}$
+    - La : $440\text{ Hz}$
+    - Si : $494\text{ Hz}$
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Identification de la note musicale par comparaison avec $N_0 = \frac{1}{T_0}$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Électricité - 1.)] ---
+- **Contexte de l'exercice** : Électricité — Décharge d'un condensateur de capacité $C$ à travers un conducteur ohmique de résistance $R = 200\,\Omega$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $u_C(t)$ accompagnée de sa tangente à l'origine tracée en tirets.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_C$ en $\text{V}$ ; gradué $0, 4, 8, 12$, échelle de $2\text{ V}$ par grande division (5 petits carreaux par grande division, soit $0{,}4\text{ V}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 3, 6, 9, 12$, échelle de $3\text{ ms}$ par grande division (5 petits carreaux par grande division, soit $0{,}6\text{ ms}$ par petit carreau).
+  * Allure : Exponentielle décroissante partant de $12\text{ V}$ et tendant asymptotiquement vers $0\text{ V}$.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $u_C(0) = U_0 = 12\text{ V}$.
+    - Asymptote / régime permanent : $u_{C,\infty} = 0\text{ V}$.
+    - Tangente à l'origine : Droite en tirets passant par $(0 ; 12\text{ V})$ et coupant l'axe des abscisses ($u_C = 0$) exactement à $t = \tau = 3\text{ ms}$ (1 grande division horizontale).
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : À $t = \tau = 3\text{ ms}$, $u_C(\tau) \approx 4{,}4\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = R C = 3\text{ ms} = 3 \cdot 10^{-3}\text{ s}$
+  * $C = \frac{\tau}{R} = \frac{3 \cdot 10^{-3}}{200} = 1{,}5 \cdot 10^{-5}\text{ F} = 15\ \mu\text{F}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Électricité - 2.)] ---
+- **Contexte de l'exercice** : Électricité — Oscillations libres dans un circuit $RLC$ série à inductance ajustable $L$.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de tension de f.é.m. $E = 12\text{ V}$ (flèche $E$ orientée vers le haut dans la branche de gauche).
+    - Interrupteur $K$ à double position `1` et `2` (avec position neutre `0`) en haut de la branche centrale.
+    - Condensateur de capacité $C' = 0{,}5\ \mu\text{F}$ en série avec un conducteur ohmique de résistance $R = 200\,\Omega$ dans la branche centrale.
+    - Bobine d'inductance ajustable $L$ (flèche oblique sur le symbole) et de résistance négligeable dans la branche de droite.
+  * Branchements & appareils :
+    - Position `1` : charge du condensateur $C'$ par le générateur $E$ à travers $R$.
+    - Position `2` : décharge oscillante du condensateur $C'$ dans le circuit série $(R, L)$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * En position `2` : $L C' \frac{\mathrm{d}^2 u_{C'}}{\mathrm{d}t^2} + R C' \frac{\mathrm{d}u_{C'}}{\mathrm{d}t} + u_{C'} = 0$.
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Électricité - 2.)] ---
+- **Contexte de l'exercice** : Électricité — Évolution temporelle de la tension $u_{C'}(t)$ aux bornes du condensateur dans le circuit $RLC$ série.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $u_{C'}(t)$ enregistrée par interface informatique.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_{C'}$ en $\text{V}$ ; gradué $-6, -3, 0, 3, 6, 9$, échelle de $3\text{ V}$ par grande division (5 petits carreaux par grande division, soit $0{,}6\text{ V}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 2, 4, 6, 8$, échelle de $1\text{ ms}$ par grande division (5 petits carreaux par grande division, soit $0{,}2\text{ ms}$ par petit carreau ; 2 grandes divisions pour $2\text{ ms}$).
+  * Allure : Sinusoïde amortie (régime pseudopériodique).
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $u_{C'}(0) = 12\text{ V}$ (4 grandes divisions au-dessus de 0).
+    - Asymptote / régime permanent : $u_{C'} \to 0$ quand $t \to +\infty$.
+    - Tangente à l'origine : Horizontale à $t = 0$.
+    - Période / pseudo-période : $T = 3{,}4\text{ ms}$ (3 grandes divisions + 2 petits carreaux entre $t = 0$ et le deuxième maximum à $t = 3{,}4\text{ ms}$ ; troisième maximum à $t = 6{,}8\text{ ms}$).
+    - Point d'équivalence ou extremum :
+      * Maximum 1 à $t = 0\text{ ms}$ : $+12\text{ V}$.
+      * Minimum 1 à $t = 1{,}7\text{ ms}$ : $\approx -7{,}2\text{ V}$.
+      * Maximum 2 à $t = 3{,}4\text{ ms}$ : $u_{C'}(3{,}4\text{ ms}) = +4{,}2\text{ V}$ (1 grande division + 2 petits carreaux au-dessus de 0).
+      * Minimum 2 à $t = 5{,}1\text{ ms}$ : $\approx -2{,}5\text{ V}$.
+      * Maximum 3 à $t = 6{,}8\text{ ms}$ : $\approx +1{,}5\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $T \approx T_0 = 2\pi\sqrt{L C'} = 3{,}4\text{ ms} = 3{,}4 \cdot 10^{-3}\text{ s} \implies L = \frac{T_0^2}{4\pi^2 C'}$
+  * À $t = 3{,}4\text{ ms}$ (extremum de $u_{C'}$), $i = 0$ donc $E_T(3{,}4\text{ ms}) = \frac{1}{2} C' u_{C'}^2(3{,}4\text{ ms})$ avec $u_{C'}(3{,}4\text{ ms}) = 4{,}2\text{ V}$
+  * $N_0 = \frac{1}{T_0} \approx 294\text{ Hz}$ (note **Ré**)
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Mécanique - 1. Première situation)] ---
+- **Contexte de l'exercice** : Mécanique — Étude dynamique d'une grue modélisée par une poulie $(\mathcal{P})$ et un solide $(S_1)$.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Poulie homogène $(\mathcal{P})$ de rayon $r$, mobile autour d'un axe horizontal fixe $(\Delta)$ passant par son centre.
+    - Fil inextensible de masse négligeable enroulé sur la gorge de la poulie, soutenant un solide $(S_1)$ de masse $m_1$ et de centre d'inertie $G_1$.
+  * Branchements & appareils :
+    - Sens positif de rotation indiqué par `+` (sens antihoraire/trigonométrique, entraînant $(S_1)$ vers le haut).
+    - Repère $(O, \vec{k})$ : axe vertical $(Oz)$ dirigé vers le haut, origine $O$ coïncidant avec $G_1$ à $t_0 = 0$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Ordonnée verticale $z$ (non graduée).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Schéma mécanique du système $\{ \text{Poulie } (\mathcal{P}), S_1, \text{fil} \}$.
+  * Valeurs remarquables :
+    - Valeur initiale ($t_0 = 0$) : $z(0) = 0$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Roulement sans glissement : $a_{G_1} = r \cdot \ddot{\theta}$
+  * $T - m_1 g = m_1 a_{G_1}$ et $\mathcal{M} - T \cdot r = J_\Delta \ddot{\theta} \implies a_{G_1} = \frac{\mathcal{M} \cdot r - m_1 g r^2}{m_1 r^2 + J_\Delta}$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Mécanique - 2. Deuxième situation)] ---
+- **Contexte de l'exercice** : Mécanique — Oscillateur harmonique horizontal $\{ \text{solide } (S_2) - \text{ressort} \}$.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Support fixe vertical à gauche.
+    - Ressort horizontal à spires non jointives de raideur $K$, relié à un solide $(S_2)$ de centre d'inertie $G_2$ posé sur un plan horizontal sans frottement.
+  * Branchements & appareils : Repère galiléen $(O, \vec{i})$ horizontal dirigé vers la droite, origine $O$ confondue avec la position de $G_2$ à l'équilibre.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma mécanique).
+  * Grandeur en abscisse (axe X) : Abscisse $x$ de $G_2$ (non graduée).
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $x(0) = X_m$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\ddot{x} + \frac{K}{m_2}x = 0$
+  * $E_m = \frac{1}{2}K x^2 + \frac{1}{2}m_2 v^2 = \frac{1}{2}K X_m^2$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Mécanique - 2. Deuxième situation)] ---
+- **Contexte de l'exercice** : Mécanique — Évolution temporelle de l'abscisse $x(t)$ de $G_2$ dans un oscillateur horizontal non amorti.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $x(t)$ obtenue expérimentalement.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $x$ en $\text{cm}$ ; gradué $-4, -2, 0, 2, 4$, échelle de $1\text{ cm}$ par grande division (5 petits carreaux par grande division, soit $0{,}2\text{ cm}$ par petit carreau ; 2 grandes divisions pour $2\text{ cm}$).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{s}$ ; gradué $0 ; 0{,}3 ; 0{,}6 ; 0{,}9 ; 1{,}2$, échelle de $0{,}3\text{ s}$ par grande division (5 petits carreaux par grande division, soit $0{,}06\text{ s}$ par petit carreau).
+  * Allure : Sinusoïde pure non amortie (oscillations harmoniques).
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ s}$) : $x(0) = +4\text{ cm} = X_m$ (soit $\varphi = 0\text{ rad}$).
+    - Asymptote / régime permanent : Régime périodique non amorti.
+    - Tangente à l'origine : Horizontale en $t = 0$.
+    - Période / pseudo-période : $T_0 = 0{,}6\text{ s}$ (2 grandes divisions horizontales).
+    - Point d'équivalence ou extremum :
+      * Maxima à $x = +X_m = +4\text{ cm} = +0{,}04\text{ m}$ aux instants $t = 0\text{ s}, 0{,}6\text{ s}, 1{,}2\text{ s}$.
+      * Minima à $x = -X_m = -4\text{ cm} = -0{,}04\text{ m}$ aux instants $t = 0{,}3\text{ s}, 0{,}9\text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $X_m = 4\text{ cm} = 4 \cdot 10^{-2}\text{ m}$, $T_0 = 0{,}6\text{ s}$, $\varphi = 0\text{ rad}$
+  * $K = m_2 \left(\frac{2\pi}{T_0}\right)^2$
+  * $V_{G_2,\max} = X_m \sqrt{\frac{K}{m_2}} = \frac{2\pi X_m}{T_0}$
+--------------------------------------------------------------------------------

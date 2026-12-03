@@ -398,3 +398,113 @@ $$\dot{\theta}_{\max} = 2,31 \text{ rad.s}^{-1}$$
 
 -- 7 of 7 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbes 1 et 2 - Évolution de l'avancement x(t)] ---
+- **Contexte de l'exercice** : Chimie (Cinétique chimique - Comparaison de l'estérification par l'acide butanoïque vs l'anhydride butanoïque)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbes représentant l'avancement $x$ en fonction du temps $t$ pour deux expériences distinctes (Courbe 1 : Acide butanoïque + éthanol, Courbe 2 : Anhydride butanoïque + éthanol). Quantités initiales $n_0 = 0,3\text{ mol}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Avancement $x$, en moles ($\text{mol}$). Échelle : 1 grand carreau = $0,1\text{ mol}$. Les graduations vont de $0$ à $0,3\text{ mol}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en minutes ($\text{min}$). Échelle : 1 grand carreau = $10\text{ min}$ (repères indiqués : $0$, $20$, $40$).
+  * Allure de la courbe : 
+    - Courbe (1) : Croissance lente, asymptote horizontale atteinte vers $x \approx 0,20\text{ mol}$ (réaction limitée / estérification).
+    - Courbe (2) : Croissance très rapide, asymptote horizontale atteinte à $x_{\max} = 0,3\text{ mol}$ (réaction totale).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à t=0 : $x(0) = 0\text{ mol}$ pour les deux courbes.
+    - Valeurs finales (régime permanent) : 
+      - $x_{\text{fin}}^{(1)} \approx 0,20\text{ mol}$ (pour la courbe 1).
+      - $x_{\text{fin}}^{(2)} = 0,30\text{ mol}$ (pour la courbe 2, limite totale).
+    - Temps de demi-réaction ($t_{1/2}$) : 
+      - Pour la courbe (1) : $x(t_{1/2}) = x_{\text{fin}}^{(1)} / 2 = 0,10\text{ mol}$ $\rightarrow$ $t_{1/2}^{(1)} \approx 12\text{ min}$.
+      - Pour la courbe (2) : $x(t_{1/2}) = 0,30 / 2 = 0,15\text{ mol}$ $\rightarrow$ $t_{1/2}^{(2)} \approx 3\text{ min}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Taux d'avancement final : $\tau = \frac{x_{\text{fin}}}{x_{\max}}$
+  * Vitesse de réaction : $v(t) = \frac{dx}{dt}$ (pente de la tangente à la courbe à l'instant $t$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Propagation d'une onde mécanique à la surface de l'eau] ---
+- **Contexte de l'exercice** : Ondes (Propagation d'une onde progressive sinusoïdale à la surface de l'eau)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source $S$, règle graduée avec échelle $1\text{ cm}$, surface de l'eau représentant l'aspect de l'onde à un instant $t$ de profil.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Élongation verticale (aspect de la surface).
+  * Grandeur en abscisse (Axe horizontal X) : Distance $x$ mesurée à l'aide de l'échelle de $1\text{ cm}$.
+  * Valeurs remarquables & points clés :
+    - Mesure de la longueur d'onde $\lambda$ : La distance entre plusieurs crêtes consécutives sur la figure permet d'identifier $\lambda = 4\text{ cm}$ (parmi les propositions QCM : $\lambda = 4\text{ cm}$).
+    - Fréquence donnée dans le texte : $N = 50\text{ Hz}$.
+    - Célérité : $v = \lambda \cdot N = 4 \times 10^{-2}\text{ m} \times 50\text{ s}^{-1} = 2\text{ m}\cdot\text{s}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $v = \lambda \cdot N = \frac{\lambda}{T}$
+  * Retard temporel : $\tau = \frac{\text{SM}}{v} = \frac{6\text{ cm}}{200\text{ cm/s}} = 0,03\text{ s}$.
+  * Relation entre les élongations : $y_M(t) = y_S(t - \tau) = y_S(t - 0,03)$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Circuit RL et double interrupteur K] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RL à échelon de tension)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Générateur idéal de tension de force électromotrice $E = 6,5\text{ V}$ (bornes $P$ et $N$).
+    - Bobine d'inductance $L$ et de résistance interne $r$.
+    - Résistor ohmique de résistance $R = 60\ \Omega$.
+    - Double interrupteur $K$ permettant de basculer entre la position (1) (établissement du courant) et la position (2) (rupture/disparition du courant).
+  * Branchements & conventions : Représentation de la tension $u_R$ aux bornes du résistor en convention récepteur (flèche de $u_R$ de sens opposé au sens du courant $i$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Courbe de variation de $u_R(t)$ lors de la rupture du courant] ---
+- **Contexte de l'exercice** : Électricité (Disparition du courant dans un dipôle RL)
+- **Description du dispositif ou montage** :
+  * Graphe de la tension $u_R(t)$ en fonction du temps $t$ lors de la phase de décroissance (interrupteur basculé en position (2) à $t = 0$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_R$, en volts ($\text{V}$). Échelle : 1 grand carreau = $2\text{ V}$ (divisions de $0$ à $8\text{ V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $2\text{ ms}$ (repères $0, 2, 4, 6, 8\text{ ms}$).
+  * Allure de la courbe : Décroissance exponentielle de la forme $u_R(t) = A \cdot e^{-t/\tau}$.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $u_R(0) = 6\text{ V}$ (correspondant à $R \cdot I_p$).
+    - Tangente à l'origine $(T)$ : Sa construction permet de déterminer la constante de temps $\tau$ par intersection avec l'axe des abscisses (ou asymptote $u_R = 0$).
+    - À $t = \tau$ : $u_R(\tau) = u_R(0) \cdot e^{-1} \approx 0,37 \times 6 = 2,22\text{ V}$. Par lecture graphique, on trouve $\tau \approx 3\text{ ms} = 3 \cdot 10^{-3}\text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\frac{di}{dt} + \frac{R+r}{L}i = 0$ $\rightarrow$ $\frac{du_R}{dt} + \frac{1}{\tau}u_R = 0$ avec $\tau = \frac{L}{R+r}$.
+  * Régime permanent initial : $I_p = \frac{E}{R+r} \implies u_R(0) = R \cdot I_p = \frac{R \cdot E}{R+r}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 et Figure 4 - Modulation d'amplitude] ---
+- **Contexte de l'exercice** : Électricité / Électronique (Modulation d'amplitude à l'aide d'un circuit intégré (X) réalisant le produit)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Circuit intégré $(X)$ multipliateur, entrées $E_1$ (tension porteuse $u_1(t) = U_{m}\cos(2\pi F_c t)$) et $E_2$ (tension modulante superposée à une composante continue $u_2(t) = U_0 + s(t)$), sortie $S$ fournissant la tension modulée $u_s(t) = k \cdot u_1(t) \cdot u_2(t)$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_s$, en volts ($\text{V}$). Échelle : 1 grand carreau = $1\text{ V}$ (amplitude variant entre $-3\text{ V}$ et $+3\text{ V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, en millisecondes ($\text{ms}$). Échelle : Repères à $5\text{ ms}$ et $15\text{ ms}$.
+  * Allure de la courbe : Enveloppe sinusoïdale haute fréquence porteuse modulée en amplitude par la basse fréquence.
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale de la tension modulée : $S_{\max} = 3\text{ V}$.
+    - Amplitude minimale de la tension modulée : $S_{\min} = 1\text{ V}$.
+    - Période de la porteuse $T_c$ : Mesurée sur un grand nombre de motifs haute fréquence.
+    - Période du signal modulant $T_m$ : Correspond à la distance temporelle entre deux maxima de l'enveloppe (ex: intervalle entre deux pics de l'enveloppe mesuré à partir de l'oscillogramme).
+- **Formules et équations exploitables déduites de la figure** :
+  * Expression générale : $u_s(t) = A \cdot [1 + m \cos(2\pi f_m t)] \cos(2\pi F_c t)$.
+  * Taux de modulation : $m = \frac{S_{\max} - S_{\min}}{S_{\max} + S_{\min}} = \frac{3 - 1}{3 + 1} = \frac{2}{4} = 0,5$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma du plan incliné et plan horizontal - Mouvement d'un skieur] ---
+- **Contexte de l'exercice** : Mécanique (Étude du mouvement d'un système solide sur plan incliné avec frottements, puis plan horizontal)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - Rampe de saut à ski composée de deux parties : un plan incliné $A'B'$ d'angle $\alpha = 23^\circ$ par rapport à l'horizontal, et un plan horizontal $B'C'$.
+    - Repère cartésien lié à la Terre galiléen $(A, \vec{i}', \vec{j}')$ pour la descente, et $(B, \vec{i})$ pour le mouvement horizontal.
+    - Masse du skieur : $m = 65\text{ kg}$, intensité de la pesanteur $g = 9,8\text{ m}\cdot\text{s}^{-2}$, force de frottement constante $f = 15\text{ N}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Seconde loi de Newton sur le plan incliné : $\frac{dv_G}{dt} = g \sin\alpha - \frac{f}{m}$.
+  * Vitesse $v_G(t) = b \cdot t + c$ avec $b = g \sin\alpha - \frac{f}{m}$ et $c = 0$ (car départ sans vitesse initiale).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe $E_k(\theta)$ - Pendule de torsion] ---
+- **Contexte de l'exercice** : Mécanique / Énergétique (Étude énergétique d'un pendule de torsion)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Fil de torsion vertical de constante de torsion $C$, tige homogène $AB$ de moment d'inertie $J_\Delta$, angle de torsion $\theta$, énergie cinétique $E_K$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Énergie cinétique $E_K$, en millijoules ($\text{mJ}$). Échelle : 1 grand carreau = $2\text{ mJ}$ (valeur maximale du sommet $E_{K,\max} = 14\text{ mJ}$).
+  * Grandeur en abscisse (Axe horizontal X) : Élongation angulaire $\theta$, en radians ($\text{rad}$). Échelle : 1 grand carreau = $0,2\text{ rad}$ (divisions de $-0,8\text{ rad}$ à $+0,8\text{ rad}$).
+  * Allure de la courbe : Parabole inversée (arche symétrique s'annulant aux amplitudes maximales $-\theta_m$ et $+\theta_m$).
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale (abscisses où $E_K = 0$) : $\theta_m = 0,8\text{ rad}$ (ce qui correspond aussi à la valeur $\theta_m = 0,8\text{ rad}$ donnée dans le texte).
+    - Énergie cinétique maximale (sommet de la parabole pour $\theta = 0$) : $E_{K,\max} = 14\text{ mJ} = 14 \cdot 10^{-3}\text{ J}$ (atteinte à la position d'équilibre $\theta = 0$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Conservation de l'énergie mécanique (pas de frottements) : $E_m = E_K + E_{pe} = \text{constante}$.
+  * Expression de l'énergie potentielle de torsion : $E_{pe} = \frac{1}{2} C \theta^2$.
+  * Expression de l'énergie mécanique maximale (à l'amplitude $\theta_m$, $E_K = 0$) : $E_m = \frac{1}{2} C \theta_m^2$.
+  * À la position d'équilibre ($\theta = 0$), toute l'énergie est cinétique : $E_{K,\max} = \frac{1}{2} J_\Delta \dot{\theta}_{\max}^2$.

@@ -327,3 +327,40 @@ dt
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie du baccalauréat marocain (2BAC BIOF), voici l'analyse exhaustive des éléments visuels, schématiques et graphiques mentionnés dans les corrigés et barèmes de l'examen national de Physique-Chimie (Session Normale 2023 - Filière Sciences Physiques, Option Française). 
+
+Bien que les pages de ce document officiel du Ministère se composent principalement de grilles de notation textuelles et de barèmes, certains éléments graphiques et notations spécifiques y sont explicitement référencés (comme les courbes $C_1$, $C_2$, les spectres de fréquences et les notations de grandeurs).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbes d'estérification (Exercice 1, Question 3.2)] ---
+- **Contexte de l'exercice** : Chimie (Suivi cinétique d'une transformation chimique - Estérification)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Mélange équimolaire d'acide carboxylique et d'alcool, en présence ou non d'un catalyseur (acide sulfurique).
+  * Représentation graphique : Évolution temporelle de la quantité de matière d'ester formée $n(\text{ester})$ ou du réactif restant.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Quantité de matière en mol (ou volume, ou avancement $x$).
+  * Grandeur en abscisse (Axe horizontal X) : Le temps $t$ en heures ($\text{h}$).
+  * Allure de la courbe : Courbes croissantes tendant vers une asymptote horizontale (état d'équilibre). La courbe $C_1$ correspond à l'évolution avec catalyseur (pente initiale plus forte, même état d'équilibre final).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à t=0 : $n(\text{ester}) = 0\text{ mol}$.
+    - Asymptote / Valeur finale en régime permanent : $n_{\text{éq}}(\text{ester}) = 0,6\text{ mol}$ (Question 3.3).
+    - Temps de demi-réaction : $t_{1/2} = 3,5\text{ h}$ (Question 3.4).
+- **Formules et équations exploitables déduites de la figure** :
+  * Rendement de la réaction : $r = \frac{n_{\text{éq}}(\text{ester})}{n_0(\text{réactif limitant})} = \frac{0,6}{0,9} \approx 66,7\%$ (avec un mélange non équimolaire ou selon les conditions de l'exercice) ou $r = 70\%$ avec élimination d'un produit.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Spectre de fréquences en modulation d'amplitude (Exercice 3, Question 3-3)] ---
+- **Contexte de l'exercice** : Électricité / Ondes (Modulation et démodulation d'amplitude)
+- **Description du dispositif ou montage** :
+  * Représentation spectrale d'un signal modulé en amplitude.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Amplitude des différentes composantes fréquentielles.
+  * Grandeur en abscisse (Axe horizontal X) : Fréquence $f$ (en $\text{Hz}$ ou $\text{kHz}$).
+  * Allure de la courbe : Spectre de raies constitué de trois raies principales symétriques par rapport à la fréquence de la porteuse.
+  * Valeurs remarquables & points clés :
+    - Raie centrale de plus grande amplitude à la fréquence de la porteuse $f_p$.
+    - Deux raies latérales situées respectivement à $f_p - f_s$ et $f_p + f_s$, où $f_s$ est la fréquence du signal modulant.
+    - Largeur de la bande de fréquences : $\Delta f = 2f_s$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $f_p = \frac{(f_p + f_s) + (f_p - f_s)}{2}$
+  * $f_s = \frac{(f_p + f_s) - (f_p - f_s)}{2}$
