@@ -219,13 +219,15 @@ function isAdministrativeHeaderAt(text: string, index: number): boolean {
 }
 
 const TOPIC_VISION_PATTERNS: Record<ExamTopic, RegExp[]> = {
-  ondes: [/\bonde/i, /lumineus/i, /fibre/i, /diffraction/i, /laser/i],
-  nucleaire: [/nucl[eé]aire/i, /radioactiv/i, /d[eé]croissance/i, /astate/i, /noyau/i],
+  // Motifs bilingues : certains sujets officiels sont intégralement en anglais
+  // (« EXERCISE II — Propagation of a mechanical wave », 2017 SN PC).
+  ondes: [/\bonde/i, /lumineus/i, /fibre/i, /diffraction/i, /laser/i, /\bwave/i, /\blight\b/i, /optical/i, /fiber/i],
+  nucleaire: [/nucl[eé]aire/i, /radioactiv/i, /d[eé]croissance/i, /d[eé]sint[eé]gration/i, /astate/i, /noyau/i, /nuclear/i, /\bdecay\b/i, /half[- ]life/i, /nucleus/i],
+  chimie: [/chimie/i, /chimiq/i, /acide/i, /\bester\b/i, /titrage/i, /\bpile\b/i, /[eé]lectrolyse/i, /chemistr/i, /\bacid\b/i, /titration/i, /kinetic/i, /electrochem/i, /electrolysis/i],
   // Attention : /rc/i et /rl/i matchaient « Exercice » (rc) et « RL » dans
   // n'importe quel bloc ; les bornes de mot évitent ces faux positifs.
-  electricite: [/\brc\b/i, /\brl\b/i, /\brlc\b/i, /[eé]lectricit[eé]/i, /modulation/i, /condensateur/i, /bobine/i],
-  mecanique: [/m[eé]canique/i, /golf/i, /satellite/i, /oscillateur/i, /chute/i, /pendule/i],
-  chimie: [/chimie/i, /acide/i, /\bester\b/i, /titrage/i, /\bpile\b/i, /[eé]lectrolyse/i],
+  electricite: [/\brc\b/i, /\brl\b/i, /\brlc\b/i, /[eé]lectricit[eé]/i, /[eé]lectri/i, /modulation/i, /condensateur/i, /bobine/i, /electric/i, /circuit/i, /resistor/i, /capacitor/i, /inductor/i, /\bcoil\b/i],
+  mecanique: [/m[eé]canique/i, /mouvement/i, /golf/i, /satellite/i, /oscillateur/i, /chute/i, /pendule/i, /mechanic/i, /\bmotion\b/i, /skier/i, /projectile/i, /pendulum/i, /oscillat/i, /newton/i],
 };
 
 export interface OfficialSourceRef {
@@ -448,7 +450,7 @@ export function extractExamExercise(
   // d'un autre exercice (ex. l'oscillogramme de modulation de l'exercice 3
   // dans une demande « exercice 2 ondes »).
   if (visionContent && topic && exerciseNumber === null) {
-    const blocks = visionContent.split(/(?=---\s*\[FIGURE\s*\/\s*SCHÉMA\s*DÉCODÉ)/g);
+    const blocks = visionContent.split(/(?=---\s*\[(?:FIGURE\s*\/\s*SCHÉMA\s*DÉCODÉ|TABLEAU\s*\/\s*QCM))/g);
     for (const block of blocks) {
       const matchTopic = TOPIC_VISION_PATTERNS[topic].some((re) => re.test(block));
       if (matchTopic) {
@@ -472,7 +474,7 @@ export function extractExamExercise(
   // Sans cette sélection, une demande « exercice 2 » sans thème explicite
   // renvoyait l'énoncé mais aucune figure (oscillogramme, courbe ln N, etc.).
   const visionBlocks = visionContent
-    ? visionContent.split(/(?=---\s*\[FIGURE\s*\/\s*SCHÉMA\s*DÉCODÉ)/g)
+    ? visionContent.split(/(?=---\s*\[(?:FIGURE\s*\/\s*SCHÉMA\s*DÉCODÉ|TABLEAU\s*\/\s*QCM))/g)
     : [];
   const romanByNumber: Record<number, string> = { 1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V' };
   const exerciseHeaderRe =
@@ -490,20 +492,51 @@ export function extractExamExercise(
     for (const block of visionBlocks) {
       const trimmed = block.trim();
       if (!trimmed || visualText.includes(trimmed)) continue;
-      if (exerciseHeaderRe.test(trimmed.slice(0, 180))) selected.push(trimmed);
+      if (exerciseHeaderRe.test(trimmed.slice(0, 400))) selected.push(trimmed);
     }
 
-    // Repli : si les titres ne mentionnent pas le numéro, on déduit les thèmes
-    // réellement présents dans l'énoncé extrait (ex. ondes + physique nucléaire).
+    // Repli : si les titres ne mentionnent pas le numéro, on déduit UN thème
+    // principal à partir de l'en-tête de l'exercice, puis on ne garde que les
+    // blocs dont la ligne « Contexte de l'exercice » déclare ce thème. Prendre
+    // tous les thèmes détectés injectait des figures d'autres exercices
+    // (ex. « mechanical wave » ramenait ondes + mécanique).
     if (selected.length === 0) {
-      const inferredTopics = (Object.keys(TOPIC_VISION_PATTERNS) as ExamTopic[]).filter((t) =>
-        TOPIC_VISION_PATTERNS[t].some((re) => re.test(exerciseText))
-      );
-      for (const block of visionBlocks) {
-        const trimmed = block.trim();
-        if (!trimmed || visualText.includes(trimmed)) continue;
-        if (inferredTopics.some((t) => TOPIC_VISION_PATTERNS[t].some((re) => re.test(trimmed)))) {
-          selected.push(trimmed);
+      const heading = exerciseText.slice(0, 400);
+      const topics = Object.keys(TOPIC_VISION_PATTERNS) as ExamTopic[];
+      let primaryTopic: ExamTopic | null = null;
+      let bestScore = 0;
+      for (const t of topics) {
+        let score = 0;
+        for (const re of TOPIC_VISION_PATTERNS[t]) {
+          const g = new RegExp(re.source, re.flags.includes('g') ? re.flags : `${re.flags}g`);
+          score += (heading.match(g) || []).length;
+        }
+        if (score > bestScore) {
+          bestScore = score;
+          primaryTopic = t;
+        }
+      }
+      if (primaryTopic) {
+        const blockTopic = (block: string): ExamTopic | null => {
+          const m = block.match(/\*\*Contexte de l'exercice\*\*\s*:\s*([^\n]{0,200})/i);
+          const ctx = (m?.[1] || block.slice(0, 200)).toLowerCase();
+          if (/nucl[eé]aire|nuclear|radioactiv|d[eé]croissance|d[eé]sint[eé]gration/.test(ctx)) return 'nucleaire';
+          if (/\bchimie|chimiq|chemistr|acide|\bacid\b|titrage|titration|\bester\b|electrochem|electrolysis/.test(ctx)) return 'chimie';
+          if (/\bonde|\bwave|optique|optical|diffraction|laser|fibre|fiber/.test(ctx)) return 'ondes';
+          if (/[eé]lectricit|[eé]lectri|electric|circuit|\brlc\b|\brc\b|\brl\b|modulation/.test(ctx)) return 'electricite';
+          if (/m[eé]canique|mechanic|mouvement|motion|chute|pendule|skier|projectile|satellite/.test(ctx)) return 'mecanique';
+          return null;
+        };
+        for (const block of visionBlocks) {
+          const trimmed = block.trim();
+          if (!trimmed || visualText.includes(trimmed)) continue;
+          const declared = blockTopic(trimmed);
+          if (
+            declared === primaryTopic ||
+            (declared === null && TOPIC_VISION_PATTERNS[primaryTopic].some((re) => re.test(trimmed)))
+          ) {
+            selected.push(trimmed);
+          }
         }
       }
     }
