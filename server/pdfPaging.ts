@@ -63,12 +63,17 @@ export function reorderVisionTrailingPages(
     bodyPages.add(parseInt(scan[1], 10));
   }
 
-  // Repérer les marqueurs de page dans la zone vision.
+  // Repérer les marqueurs de page dans la zone vision. Les sidecars enrichis
+  // page par page peuvent répéter le même marqueur (un bloc vision par page) :
+  // sans déduplication, la page était récupérée plusieurs fois et `totalPages`
+  // devenait faux (ex. cadre de 31 pages annoncé à 59).
   const visionMarks: { index: number; end: number; page: number }[] = [];
+  const seenVisionPages = new Set<number>();
   pageMarker.lastIndex = 0;
   while ((scan = pageMarker.exec(visionContent)) !== null) {
     const page = parseInt(scan[1], 10);
-    if (!bodyPages.has(page)) {
+    if (!bodyPages.has(page) && !seenVisionPages.has(page)) {
+      seenVisionPages.add(page);
       visionMarks.push({ index: scan.index, end: scan.index + scan[0].length, page });
     }
   }
@@ -81,6 +86,9 @@ export function reorderVisionTrailingPages(
     const start = visionMarks[i].end;
     const stop = i + 1 < visionMarks.length ? visionMarks[i + 1].index : visionContent.length;
     let chunk = visionContent.slice(start, stop);
+    // Le chunk peut contenir les marqueurs dupliqués qui ont servi à dédupliquer :
+    // on les retire pour ne pas recréer de pages fantômes.
+    chunk = chunk.replace(/^--\s*\d+\s+of\s+\d+\s*--$\n?/gm, '');
 
     // Le dernier morceau peut contenir la fin des blocs figures : on s'arrête
     // au prochain séparateur de bloc pour ne pas aspirer du commentaire visuel.
@@ -193,18 +201,35 @@ export function splitPdfIntoPages(
   }
 
   const pages: PdfPageSlice[] = [];
+  const pageByNumber = new Map<number, PdfPageSlice>();
   let totalPages = 1;
   let cursor = 0;
 
   const pushPage = (pageNum: number, rawSlice: string) => {
     const text = rawSlice.trim();
+    const num = Number.isFinite(pageNum) && pageNum >= 1 ? pageNum : pages.length + 1;
+
+    // Fusionner les doublons de numéro de page (sidecars avec plusieurs blocs
+    // vision) au lieu de créer des pages fantômes qui gonflent `totalPages`.
+    const existing = pageByNumber.get(num);
+    if (existing) {
+      if (!text) return;
+      existing.text = `${existing.text}\n${text}`.trim();
+      existing.normText = normalize(existing.text);
+      const topLines = existing.text.split('\n').filter((l) => l.trim()).slice(0, 6).join(' ');
+      existing.topNormText = normalize(topLines);
+      return;
+    }
+
     const topLines = text.split('\n').filter((l) => l.trim()).slice(0, 6).join(' ');
-    pages.push({
-      page: Number.isFinite(pageNum) && pageNum >= 1 ? pageNum : pages.length + 1,
+    const page: PdfPageSlice = {
+      page: num,
       text,
       normText: normalize(text),
       topNormText: normalize(topLines),
-    });
+    };
+    pageByNumber.set(num, page);
+    pages.push(page);
   };
 
   for (let i = 0; i < marks.length; i++) {

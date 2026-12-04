@@ -96,22 +96,6 @@ The pH-metric monitoring of the transformation allowing obtaining curve (1) of f
 6/6-1- Indicate the curve that corresponds to the evolution of [NH$_4^+_{(aq)}$] with the volume V$_a$ poured.(0,25 pt)
 6-2- Find out, by using curve (1) and one of the two curves (2) or (3), the molar concentration [NH$_4^+_{(aq)}$] when the pH of the reaction mixture is pH=8,8. (0,5 pt)
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
-- **Contexte de l'exercice** : Chimie - Cinétique chimique (Partie I)
-- **Description du dispositif ou montage** : Graphique représentant le volume de dioxyde de carbone collecté en fonction du temps. Axe des abscisses : t (s). Axe des ordonnées : V(CO$_2$)(mL).
-- **Analyse détaillée du graphe / courbe / tableau** : La courbe commence à l'origine (0,0), augmente rapidement puis tend vers une asymptote horizontale autour de 60 mL. Une tangente (T) est tracée au point d'abscisse t$_1$ = 390 s.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
-- **Contexte de l'exercice** : Chimie - Titrage acido-basique (Partie II)
-- **Description du dispositif ou montage** : Graphique représentant le pH du mélange en fonction du volume d'acide versé. Axe des abscisses : V$_a$ (mL). Axe des ordonnées : pH.
-- **Analyse détaillée du graphe / courbe / tableau** : Courbe (1) montrant une chute de pH. La courbe commence à un pH élevé (autour de 12) pour V$_a$=0, descend brusquement vers l'équivalence, puis se stabilise à un pH faible (autour de 2).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3] ---
-- **Contexte de l'exercice** : Chimie - Titrage acido-basique (Partie II)
-- **Description du dispositif ou montage** : Graphique représentant les concentrations molaires des espèces en fonction du volume d'acide versé. Axe des abscisses : V$_a$ (mL). Axe des ordonnées : [NH$_3_{(aq)}$] ; [NH$_4^+_{(aq)}$] (mmol L$^{-1}$).
-- **Analyse détaillée du graphe / courbe / tableau** : Deux courbes (2) et (3). L'une décroît, l'autre croît puis décroît (ou inversement selon l'interprétation des espèces). Les courbes se coupent au point d'équivalence.
-
 -- 4 of 6 --
 
 **Exercise 4 : Mechanics (5.5 points)**
@@ -267,6 +251,21 @@ $$ \theta(t)=\theta_m cos\left(\frac{2\pi}{T_0}t+\phi\right) $$
 | | 2-4-2 | Method; $\left|\dot{\theta}\right|$=0,9 rad.s$^{-1}$ . | 2x0,25 | -Exploit the expression of the gravitational potential energy and the expression of the kinetic energy to determine the mechanical energy of the physical pendulum in the small oscillations case. - Know and exploit the expression of the mechanical energy of a torsional pendulum. |
 
 === TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
+- **Contexte de l'exercice** : Chimie - Cinétique chimique (Partie I)
+- **Description du dispositif ou montage** : Graphique représentant le volume de dioxyde de carbone collecté en fonction du temps. Axe des abscisses : t (s). Axe des ordonnées : V(CO$_2$)(mL).
+- **Analyse détaillée du graphe / courbe / tableau** : La courbe commence à l'origine (0,0), augmente rapidement puis tend vers une asymptote horizontale autour de 60 mL. Une tangente (T) est tracée au point d'abscisse t$_1$ = 390 s.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
+- **Contexte de l'exercice** : Chimie - Titrage acido-basique (Partie II)
+- **Description du dispositif ou montage** : Graphique représentant le pH du mélange en fonction du volume d'acide versé. Axe des abscisses : V$_a$ (mL). Axe des ordonnées : pH.
+- **Analyse détaillée du graphe / courbe / tableau** : Courbe (1) montrant une chute de pH. La courbe commence à un pH élevé (autour de 12) pour V$_a$=0, descend brusquement vers l'équivalence, puis se stabilise à un pH faible (autour de 2).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3] ---
+- **Contexte de l'exercice** : Chimie - Titrage acido-basique (Partie II)
+- **Description du dispositif ou montage** : Graphique représentant les concentrations molaires des espèces en fonction du volume d'acide versé. Axe des abscisses : V$_a$ (mL). Axe des ordonnées : [NH$_3_{(aq)}$] ; [NH$_4^+_{(aq)}$] (mmol L$^{-1}$).
+- **Analyse détaillée du graphe / courbe / tableau** : Deux courbes (2) et (3). L'une décroît, l'autre croît puis décroît (ou inversement selon l'interprétation des espèces). Les courbes se coupent au point d'équivalence.
 
 --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
 - **Contexte de l'exercice** : Physique - Mécanique (Étude de la chute d'une balle)

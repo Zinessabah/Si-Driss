@@ -63,7 +63,6 @@ Direction de l'Évaluation, de l'Organisation de la vie scolaire et des Formatio
 Centre National de l'Évaluation, des Examens et de l'Orientation
 Tél : 0537711532 - Fax : 0537711408 - email : cne@men.gov.ma
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 Aucune figure, schéma, graphe ou tableau n'est présent sur les pages 1, 2 et 3 de ce document.
 
 -- 4 of 32 --
@@ -169,7 +168,6 @@ Le tableau des contenus présente les domaines des contenus objets de l'évaluat
 
 Ce tableau précise aussi le poids d'importance de chaque domaine de contenu, sur la base de l'enveloppe horaire allouée à la réalisation et à l'importance du domaine dans le programme.
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 
 -- 7 of 32 --
 
@@ -303,7 +301,6 @@ Cadre de référence de Physique Chimie
 Série : Sciences Mathématiques : Filières : "A" et "B"
 Direction de l'Évaluation et de l'Organisation de la vie scolaire et des formations communes inter-académies - Centre National de l'Évaluation et des Examens et de l'Orientation Tél : 0537713552 Fax : 0537714408 email : cneebac@gmail.com Page 7 sur 30
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 Aucune figure, schéma, graphe ou tableau n'est présent sur ces pages (7, 8 et 9 du document fourni).
 
 -- 10 of 32 --
@@ -401,7 +398,6 @@ Sous domaine 4 : Mécanique
 
 - Connaître et exploiter les deux modèles de frottement fluide : $\vec{F} = -k.v.\vec{i}$ et $\vec{F} = -k.v^2.\vec{i}$.
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 
 -- 13 of 32 --
 - Exploiter la courbe $v_G = f(t)$ pour déterminer :
@@ -508,7 +504,6 @@ Cadre de référence de Physique Chimie
 Série : Sciences Mathématiques : Filières : "A" et "B"
 Direction de l'Exvaluation et de l'organisation de la vie scolaire et des formations communes inter-académie - Centre National de l'Exvaluation et des Examens et de l'Orientation Tel : 0537715352 / Fax : 0537714408 email : cneebac@gmail.com Page 13 sur 30
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 Aucune figure, schéma, graphe ou tableau n'est présent sur les pages 13, 14 et 15 de ce document. Le contenu est exclusivement constitué de listes d'objectifs et de compétences textuelles.
 
 -- 16 of 32 --
@@ -614,7 +609,6 @@ Cadre de référence de Physique Chimie
 Série : Sciences Mathématiques : Filières : "A" et "B"
 Direction de l'Evaluation et de l'organisation de la vie scolaire et des formations communes inter-académie – Centre National de l'Evaluation et des Examens et de l'Orientation Tél : 0537715852/ Fax : 0537714408 email : cneebac@gmail.com Page 16 sur 30
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 
 Aucune figure, schéma, montage, circuit, tableau de mesures ou courbe n'a été identifié sur les pages 16, 17 et 18 du document fourni. Ces pages contiennent exclusivement du texte énumérant des compétences et des objectifs d'apprentissage.
 
@@ -704,22 +698,6 @@ Cadre de référence de Physique Chimie
 Série : Sciences Mathématiques : Filières : “A” et “B”
 Direction de l’Évaluation et de l’organisation de la vie scolaire et des formations communes inter-académique – Centre National de l’Évaluation et des Examens et de l’Orientation Tel : 0537715352 Fax : 0537714408 email : cnceb@gmail.com Page 19 sur 30
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
-
---- [FIGURE / SCHÉMA DÉCODÉ : Tableau des poids des domaines de contenu] ---
-- **Contexte de l'exercice** : Chimie et Physique - Répartition des coefficients d'évaluation
-- **Description du dispositif ou montage** : Tableau à trois colonnes (Domaine principal, Sous Domaine, Poids). Réparti en deux blocs principaux : PHYSIQUE et CHIMIE.
-- **Analyse détaillée du graphe / courbe / tableau** : 
-  - PHYSIQUE : Ondes (11 %), Transformations nucléaires (8 %), Électricité (21 %), Mécanique (27 %).
-  - CHIMIE : Transformations rapides et transformations lentes d’un système chimique (6 %), Transformations non totales d’un système chimique (10 %), Sens d’évolution d’un système chimique (10 %), Méthode de contrôle de l’évolution des systèmes chimiques (7 %).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Tableau des niveaux d'habiletés, leurs composantes et leur poids] ---
-- **Contexte de l'exercice** : Pédagogie - Niveaux d'habiletés évaluées
-- **Description du dispositif ou montage** : Tableau à trois colonnes (Niveau d’habileté, Composantes, Poids). Trois niveaux listés.
-- **Analyse détaillée du graphe / courbe / tableau** : 
-  - Niveau 1 : Utilisation des ressources (connaissances et savoir-faire) - 45%. Composantes incluent connaître les symboles, décrire un phénomène, prévoir l'évolution.
-  - Niveau 2 : Application d’une solution expérimentale - 15%. Composantes incluent proposer un protocole, schéma de montage, exploiter données, sécurité.
-  - Niveau 3 : Résolution de problème - 40%. Composantes incluent mobiliser ressources, organiser étapes, déduction logique, analyser données, avis critique.
 
 -- 22 of 32 --
 
@@ -845,17 +823,6 @@ Série : Sciences Mathématiques : Filières : "A" et "B"
 Direction de l'ExEvaluation et de l'organisation de la vie scolaire et des formations communes inter-académie – Centre National de l'ExEvaluation
 et des Examens et de l'Orientation Tel : 0537715352 Fax : 0537714408 email : cncebac@gmail.com Page 22 sur 30
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
-
---- [FIGURE / SCHÉMA DÉCODÉ : Tableau de spécification] ---
-- **Contexte de l'exercice** : Discipline : Physique-Chimie. Chapitre : Cadre de référence de l'examen national (Tableau de spécification).
-- **Description du dispositif ou montage** : Tableau à double entrée croisant les "Domaines principaux / Sous domaines des contenus" (lignes) avec les "Niveaux d'habiletés" (colonnes).
-- **Analyse détaillée du graphe / courbe / tableau** :
-  - Colonnes : Utilisation des ressources (45%), Application d'une solution expérimentale (15%), Résolution de problème (40%), TOTAL.
-  - Lignes Physique : Ondes (4,95% / 4,40% / 11%), Transformations nucléaires (3,60% / 3,20% / 8%), Electricité (9,45% / 8,40% / 21%), Mécanique (12,15% / 10,80% / 27%). Total Physique colonne ressources non indiqué explicitement mais somme des lignes.
-  - Lignes Chimie : Transformations rapides/lentes (2,70% / 2,40% / 6%), Transformations non totales (4,50% / 4% / 10%), Sens d'évolution (4,50% / 4% / 10%), Méthode de contrôle (3,15% / 2,80% / 7%).
-  - Ligne TOTAL : 45% | 15% | 40% | 100%.
-  - Cellules fusionnées : La colonne "Application d'une solution expérimentale" affiche "10 %" pour le bloc Physique et "5 %" pour le bloc Chimie.
 
 -- 25 of 32 --
 
@@ -976,7 +943,6 @@ Sous domaine 2 : Transformations non totales d'un système chimique
 - Titrage pH-métrique d'un acide ou d'une base en solution aqueuse pour déterminer le volume versé à l'équivalence et choisir un indicateur coloré convenable.
 - Réaction totale : détermination du taux d'avancement finale à partir d'un exemple de dosage acido-basique.
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 Aucun schéma, graphe, montage, circuit ou tableau de mesures n'est présent sur les pages 25, 26 et 27 du document fourni. Ces pages contiennent exclusivement du texte descriptif de programme.
 
 -- 28 of 32 --
@@ -1068,7 +1034,6 @@ Cadre de référence de Physique Chimie
 Série : Sciences Mathématiques : Filières : "A" et "B"
 Direction de l’Evaluation et de l’Organisation de la vie scolaire et des formations communes inter-académique - Centre National de l’Evaluation et des Examens et de l’Orientation Tel : 0537715352/ Fax : 0537714408 email : cnecbac@gmail.com Page 28 sur 30
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 Aucune figure, schéma, montage, circuit, tableau de mesures ou courbe n'est présent sur les pages 28, 29 et 30 de ce document. Ces pages contiennent exclusivement du texte et des tableaux de liste des travaux pratiques.
 
 -- 31 of 32 --
@@ -1130,5 +1095,31 @@ Cadre de référence de Physique Chimie
 Série : Sciences Mathématiques : Filières : "A" et "B"
 Direction de l'Évaluation et de l'Organisation de la vie scolaire et des formations communes inter-académie – Centre National de l'Évaluation et des Examens et de l'Orientation Tel : 0537715352 Fax : 0537714408 email : cnecbac@gmail.com Page 30 sur 30
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 Aucun schéma, graphe, circuit ou tableau de mesures n'est présent sur ces pages (contenu textuel et tabulaire uniquement).
+
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau des poids des domaines de contenu] ---
+- **Contexte de l'exercice** : Chimie et Physique - Répartition des coefficients d'évaluation
+- **Description du dispositif ou montage** : Tableau à trois colonnes (Domaine principal, Sous Domaine, Poids). Réparti en deux blocs principaux : PHYSIQUE et CHIMIE.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - PHYSIQUE : Ondes (11 %), Transformations nucléaires (8 %), Électricité (21 %), Mécanique (27 %).
+  - CHIMIE : Transformations rapides et transformations lentes d’un système chimique (6 %), Transformations non totales d’un système chimique (10 %), Sens d’évolution d’un système chimique (10 %), Méthode de contrôle de l’évolution des systèmes chimiques (7 %).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau des niveaux d'habiletés, leurs composantes et leur poids] ---
+- **Contexte de l'exercice** : Pédagogie - Niveaux d'habiletés évaluées
+- **Description du dispositif ou montage** : Tableau à trois colonnes (Niveau d’habileté, Composantes, Poids). Trois niveaux listés.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - Niveau 1 : Utilisation des ressources (connaissances et savoir-faire) - 45%. Composantes incluent connaître les symboles, décrire un phénomène, prévoir l'évolution.
+  - Niveau 2 : Application d’une solution expérimentale - 15%. Composantes incluent proposer un protocole, schéma de montage, exploiter données, sécurité.
+  - Niveau 3 : Résolution de problème - 40%. Composantes incluent mobiliser ressources, organiser étapes, déduction logique, analyser données, avis critique.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau de spécification] ---
+- **Contexte de l'exercice** : Discipline : Physique-Chimie. Chapitre : Cadre de référence de l'examen national (Tableau de spécification).
+- **Description du dispositif ou montage** : Tableau à double entrée croisant les "Domaines principaux / Sous domaines des contenus" (lignes) avec les "Niveaux d'habiletés" (colonnes).
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - Colonnes : Utilisation des ressources (45%), Application d'une solution expérimentale (15%), Résolution de problème (40%), TOTAL.
+  - Lignes Physique : Ondes (4,95% / 4,40% / 11%), Transformations nucléaires (3,60% / 3,20% / 8%), Electricité (9,45% / 8,40% / 21%), Mécanique (12,15% / 10,80% / 27%). Total Physique colonne ressources non indiqué explicitement mais somme des lignes.
+  - Lignes Chimie : Transformations rapides/lentes (2,70% / 2,40% / 6%), Transformations non totales (4,50% / 4% / 10%), Sens d'évolution (4,50% / 4% / 10%), Méthode de contrôle (3,15% / 2,80% / 7%).
+  - Ligne TOTAL : 45% | 15% | 40% | 100%.
+  - Cellules fusionnées : La colonne "Application d'une solution expérimentale" affiche "10 %" pour le bloc Physique et "5 %" pour le bloc Chimie.

@@ -108,17 +108,6 @@ On éclaire une plaque (P) comportant une fente de largeur $a_1$ par une lumièr
 
 Traduction : A. EL AAMRANI
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
-- **Contexte de l'exercice** : Physique - Chapitre Ondes - Mesure du diamètre d'un fil fin
-- **Description du dispositif ou montage** : Schéma optique montrant une source de lumière parallèle (flèches horizontales) illuminant une plaque (P) comportant une fente de largeur $a$. Un écran E (représenté par une barre hachurée) est placé à une distance $D$ de la fente.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A (Schéma de montage expérimental)
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
-- **Contexte de l'exercice** : Physique - Chapitre Ondes - Mesure du diamètre d'un fil fin
-- **Description du dispositif ou montage** : Schéma du motif d'interférence/diffraction observé sur l'écran. Il montre une série de taches lumineuses (ovales gris), avec une tache centrale plus large que les taches latérales. Une double flèche indique la largeur $L_1$ de la tache centrale.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A (Schéma de résultat expérimental indiquant la valeur $L_1$)
 
 -- 4 of 7 --
 
@@ -225,47 +214,6 @@ Zarkae Al Yamama a été placée dans son orbite le 10 décembre 2001 à une hau
 
 Traduction : A. EL AAMRANI
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphique page 4] ---
-- **Contexte de l'exercice** : Optique (Diffraction), Exercice 1, Question 1.4.
-- **Description du dispositif ou montage** : Graphique cartésien. Axe des ordonnées : $\theta$ (rad). Axe des abscisses : $1/a$ ($10^5.m^{-1}$). Une droite passe par l'origine.
-- **Analyse détaillée du graphe / courbe / tableau** : La droite passe par l'origine (0,0). Elle passe approximativement par le point (6, 0,4). L'échelle des abscisses est marquée tous les 2 unités. L'échelle des ordonnées est marquée 0,2 et 0,4.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 page 4] ---
-- **Contexte de l'exercice** : Exercice 2, Électricité, Principe du lancement d'une étincelle.
-- **Description du dispositif ou montage** : Schéma électrique comprenant deux circuits couplés par induction.
-  - Circuit primaire : Source de tension E, interrupteur K, bobine (b).
-  - Circuit secondaire : Bobine, bougie d'allumage aux bornes de laquelle apparaît la tension U.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 page 5] ---
-- **Contexte de l'exercice** : Partie 1, Etablissement du courant électrique dans le circuit primaire.
-- **Description du dispositif ou montage** : Boucle fermée en série contenant :
-  - G : Générateur idéal (batterie), tension E = 12 V.
-  - (b) : Bobine d'inductance L et résistance r = 1,5 $\Omega$.
-  - D : Conducteur ohmique de résistance R = 4,5 $\Omega$.
-  - K : Interrupteur.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 page 5] ---
-- **Contexte de l'exercice** : Partie 1, Question 1.4.
-- **Description du dispositif ou montage** : Graphique de l'intensité du courant i en fonction du temps t.
-  - Axe des ordonnées : i (A), gradué de 0 à 4,5 par pas de 0,5.
-  - Axe des abscisses : t ($\mu$s), gradué de 0 à 50 par pas de 10.
-- **Analyse détaillée du graphe / courbe / tableau** : Courbe d'établissement typique d'un circuit RL. Commence à l'origine (0,0). Tendance asymptotique vers une valeur $I_0 \approx 4$ A. Une tangente en l'origine est tracée.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 page 6] ---
-- **Contexte de l'exercice** : Partie 2, Question 2.2, Interruption du courant.
-- **Description du dispositif ou montage** : Graphique de l'intensité du courant i en fonction du temps t lors de l'ouverture du circuit.
-  - Axe des ordonnées : i.
-  - Axe des abscisses : t.
-- **Analyse détaillée du graphe / courbe / tableau** : Deux courbes exponentielles décroissantes (A) et (B) partant de la même valeur initiale au temps t=0. La courbe (A) est au-dessus de la courbe (B) pour t > 0, indiquant une décroissance plus lente (constante de temps $\tau_A > \tau_B$). Les deux tendent vers 0.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Texte Exercice 3 page 6] ---
-- **Contexte de l'exercice** : Exercice 3, Mécanique, Satellite Zarkae Al Yamama.
-- **Description du dispositif ou montage** : Texte descriptif encadré. Pas de schéma visuel associé sur cette page, mais description d'un satellite en orbite circulaire.
-- **Analyse détaillée du graphe / courbe / tableau** : Données textuelles : hauteur h, date de placement (10/12/2001), fréquence (14 tours/jour). Hypothèses : trajectoire circulaire, référentiel géocentrique, Terre symétrique sphérique, dimensions du satellite négligeables.
 
 -- 7 of 7 --
 
@@ -312,6 +260,56 @@ Matière : Physique et Chimie - Filière Sciences Physiques - Filières scientif
 *Traduction : A. EL AAMRANI*
 
 === TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
+- **Contexte de l'exercice** : Physique - Chapitre Ondes - Mesure du diamètre d'un fil fin
+- **Description du dispositif ou montage** : Schéma optique montrant une source de lumière parallèle (flèches horizontales) illuminant une plaque (P) comportant une fente de largeur $a$. Un écran E (représenté par une barre hachurée) est placé à une distance $D$ de la fente.
+- **Analyse détaillée du graphe / courbe / tableau** : N/A (Schéma de montage expérimental)
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
+- **Contexte de l'exercice** : Physique - Chapitre Ondes - Mesure du diamètre d'un fil fin
+- **Description du dispositif ou montage** : Schéma du motif d'interférence/diffraction observé sur l'écran. Il montre une série de taches lumineuses (ovales gris), avec une tache centrale plus large que les taches latérales. Une double flèche indique la largeur $L_1$ de la tache centrale.
+- **Analyse détaillée du graphe / courbe / tableau** : N/A (Schéma de résultat expérimental indiquant la valeur $L_1$)
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphique page 4] ---
+- **Contexte de l'exercice** : Optique (Diffraction), Exercice 1, Question 1.4.
+- **Description du dispositif ou montage** : Graphique cartésien. Axe des ordonnées : $\theta$ (rad). Axe des abscisses : $1/a$ ($10^5.m^{-1}$). Une droite passe par l'origine.
+- **Analyse détaillée du graphe / courbe / tableau** : La droite passe par l'origine (0,0). Elle passe approximativement par le point (6, 0,4). L'échelle des abscisses est marquée tous les 2 unités. L'échelle des ordonnées est marquée 0,2 et 0,4.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 page 4] ---
+- **Contexte de l'exercice** : Exercice 2, Électricité, Principe du lancement d'une étincelle.
+- **Description du dispositif ou montage** : Schéma électrique comprenant deux circuits couplés par induction.
+  - Circuit primaire : Source de tension E, interrupteur K, bobine (b).
+  - Circuit secondaire : Bobine, bougie d'allumage aux bornes de laquelle apparaît la tension U.
+- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 page 5] ---
+- **Contexte de l'exercice** : Partie 1, Etablissement du courant électrique dans le circuit primaire.
+- **Description du dispositif ou montage** : Boucle fermée en série contenant :
+  - G : Générateur idéal (batterie), tension E = 12 V.
+  - (b) : Bobine d'inductance L et résistance r = 1,5 $\Omega$.
+  - D : Conducteur ohmique de résistance R = 4,5 $\Omega$.
+  - K : Interrupteur.
+- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 page 5] ---
+- **Contexte de l'exercice** : Partie 1, Question 1.4.
+- **Description du dispositif ou montage** : Graphique de l'intensité du courant i en fonction du temps t.
+  - Axe des ordonnées : i (A), gradué de 0 à 4,5 par pas de 0,5.
+  - Axe des abscisses : t ($\mu$s), gradué de 0 à 50 par pas de 10.
+- **Analyse détaillée du graphe / courbe / tableau** : Courbe d'établissement typique d'un circuit RL. Commence à l'origine (0,0). Tendance asymptotique vers une valeur $I_0 \approx 4$ A. Une tangente en l'origine est tracée.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 page 6] ---
+- **Contexte de l'exercice** : Partie 2, Question 2.2, Interruption du courant.
+- **Description du dispositif ou montage** : Graphique de l'intensité du courant i en fonction du temps t lors de l'ouverture du circuit.
+  - Axe des ordonnées : i.
+  - Axe des abscisses : t.
+- **Analyse détaillée du graphe / courbe / tableau** : Deux courbes exponentielles décroissantes (A) et (B) partant de la même valeur initiale au temps t=0. La courbe (A) est au-dessus de la courbe (B) pour t > 0, indiquant une décroissance plus lente (constante de temps $\tau_A > \tau_B$). Les deux tendent vers 0.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Texte Exercice 3 page 6] ---
+- **Contexte de l'exercice** : Exercice 3, Mécanique, Satellite Zarkae Al Yamama.
+- **Description du dispositif ou montage** : Texte descriptif encadré. Pas de schéma visuel associé sur cette page, mais description d'un satellite en orbite circulaire.
+- **Analyse détaillée du graphe / courbe / tableau** : Données textuelles : hauteur h, date de placement (10/12/2001), fréquence (14 tours/jour). Hypothèses : trajectoire circulaire, référentiel géocentrique, Terre symétrique sphérique, dimensions du satellite négligeables.
 
 --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
 - **Contexte de l'exercice** : Physique - Mécanique (Mouvement circulaire, Gravitation universelle).

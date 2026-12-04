@@ -21,6 +21,50 @@ const app = express();
 
 // Trust a single reverse-proxy hop (Nginx/Cloud Run) so rate limiting sees real client IPs
 app.set('trust proxy', 1);
+app.disable('x-powered-by');
+
+// En-têtes de sécurité de base. La CSP n'est posée qu'en production pour ne pas
+// bloquer le HMR/les scripts inline de Vite en développement.
+app.use((_req, res, next) => {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('X-Frame-Options', 'DENY');
+  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=()');
+  if (process.env.NODE_ENV === 'production') {
+    res.setHeader('Strict-Transport-Security', 'max-age=15552000; includeSubDomains');
+    res.setHeader(
+      'Content-Security-Policy',
+      [
+        "default-src 'self'",
+        "script-src 'self'",
+        "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+        "font-src 'self' data: https://fonts.gstatic.com",
+        "img-src 'self' data: blob:",
+        "connect-src 'self'",
+        "worker-src 'self' blob:",
+        "frame-src 'self' blob:",
+        "frame-ancestors 'none'",
+        "manifest-src 'self'",
+        "object-src 'none'",
+        "base-uri 'self'",
+        "form-action 'self'",
+      ].join('; ')
+    );
+  }
+  next();
+});
+
+// Limite de corps adaptée : les uploads de documents gardent 25 Mo, le reste
+// (chat, OCR, résolution) est plafonné à 12 Mo pour éviter la pression mémoire.
+app.use('/api/', (req, res, next) => {
+  const length = Number(req.headers['content-length'] || 0);
+  const isUpload = req.originalUrl.startsWith('/api/documents/upload');
+  const limit = isUpload ? 25 * 1024 * 1024 : 12 * 1024 * 1024;
+  if (Number.isFinite(length) && length > limit) {
+    return res.status(413).json({ error: 'PAYLOAD_TOO_LARGE', message: 'Requête trop volumineuse.' });
+  }
+  next();
+});
 
 app.use(express.json({ limit: '25mb' }));
 

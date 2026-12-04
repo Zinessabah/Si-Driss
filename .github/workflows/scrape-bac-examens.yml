@@ -30,6 +30,31 @@ jobs:
         continue-on-error: true
         run: node scripts/scrape-bac-physics-exams.js --start-year 2008 --end-year 2025
 
+      - name: Validate downloaded PDFs
+        if: steps.scrape.outcome == 'success'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          failed=0
+          while IFS= read -r -d '' f; do
+            size=$(stat -c%s "$f")
+            if [ "$size" -gt 20971520 ]; then
+              echo "PDF trop volumineux (> 20 Mo) : $f"
+              failed=1
+              continue
+            fi
+            info=$(pdfinfo "$f" 2>/dev/null) || {
+              echo "PDF invalide : $f"
+              failed=1
+              continue
+            }
+            if echo "$info" | grep -q '^JavaScript:.*yes'; then
+              echo "PDF contenant du JavaScript refusé : $f"
+              failed=1
+            fi
+          done < <(find docs/programme/PC -name '*.pdf' -print0)
+          exit $failed
+
       - name: Commit newly collected PDFs
         run: |
           git add docs/programme/PC

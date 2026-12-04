@@ -1,7 +1,7 @@
 {
   "version": "2.2.0",
-  "commit": "b04dc48",
-  "commitDate": "2026-12-04T11:59:31Z",
-  "commitMessage": "feat(rag): enrichir la vision des cours de soir 2 et du cours SM RLC",
-  "buildTime": "2026-12-04T12:17:29.776Z"
+  "commit": "b0255cc",
+  "commitDate": "2026-12-04T12:17:53Z",
+  "commitMessage": "feat(ui): afficher la version de l'application au clic sur le sigle",
+  "buildTime": "2026-12-04T13:58:04.579Z"
 }

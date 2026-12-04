@@ -1,4 +1,6 @@
 import type { Request } from 'express';
+import dns from 'dns/promises';
+import net from 'net';
 import '../config'; // charge dotenv avant les lectures de process.env ci-dessous
 
 export type SupportedProvider =
@@ -136,6 +138,89 @@ export function isAllowedLocalBaseUrl(rawUrl: string): boolean {
   }
 }
 
+function isPrivateOrLocalAddress(address: string): boolean {
+  const family = net.isIP(address);
+  if (family === 4) {
+    const p = address.split('.').map(Number);
+    return (
+      p[0] === 0 ||
+      p[0] === 10 ||
+      p[0] === 127 ||
+      (p[0] === 169 && p[1] === 254) ||
+      (p[0] === 172 && p[1] >= 16 && p[1] <= 31) ||
+      (p[0] === 192 && p[1] === 168) ||
+      p[0] >= 224
+    );
+  }
+  if (family === 6) {
+    const a = address.toLowerCase();
+    return (
+      a === '::' ||
+      a === '::1' ||
+      a.startsWith('fc') ||
+      a.startsWith('fd') ||
+      a.startsWith('fe80') ||
+      a.startsWith('::ffff:127.') ||
+      a.startsWith('::ffff:10.') ||
+      a.startsWith('::ffff:192.168.') ||
+      /^::ffff:172\.(1[6-9]|2\d|3[01])\./.test(a) ||
+      a.startsWith('::ffff:169.254.')
+    );
+  }
+  return true;
+}
+
+function invalidBaseUrlError(message: string): Error {
+  const error: any = new Error(message);
+  error.code = 'INVALID_BASE_URL';
+  error.statusCode = 400;
+  return error;
+}
+
+/**
+ * SSRF guard pour une URL distante fournie par le client (BYOK passerelle).
+ * Refuse tout ce qui n'est pas HTTPS public : loopback, RFC1918, link-local,
+ * métadonnées cloud, `.local`, adresses résolues vers ces plages.
+ * Le fournisseur `custom`/Ollama garde son propre guard loopback/RFC1918.
+ */
+export async function assertSafeRemoteBaseUrl(rawUrl: string): Promise<void> {
+  let parsed: URL;
+  try {
+    parsed = new URL(rawUrl);
+  } catch {
+    throw invalidBaseUrlError('URL de passerelle invalide.');
+  }
+  if (parsed.protocol !== 'https:') {
+    throw invalidBaseUrlError('Une passerelle distante doit utiliser HTTPS.');
+  }
+
+  const host = parsed.hostname.toLowerCase().replace(/^\[|\]$/g, '');
+  if (
+    !host ||
+    host === 'localhost' ||
+    host.endsWith('.localhost') ||
+    host.endsWith('.local') ||
+    host === 'metadata.google.internal'
+  ) {
+    throw invalidBaseUrlError('URL de passerelle locale ou interne refusée.');
+  }
+
+  let addresses: string[];
+  if (net.isIP(host)) {
+    addresses = [host];
+  } else {
+    try {
+      addresses = (await dns.lookup(host, { all: true, verbatim: true })).map((entry) => entry.address);
+    } catch {
+      throw invalidBaseUrlError('Impossible de résoudre le domaine de la passerelle.');
+    }
+  }
+
+  if (addresses.length === 0 || addresses.some(isPrivateOrLocalAddress)) {
+    throw invalidBaseUrlError('URL de passerelle résolue vers une adresse interne refusée.');
+  }
+}
+
 export function remapProviderModel(provider: SupportedProvider, rawModel?: string): string {
   let model = rawModel || DEFAULT_MODELS[provider] || 'gemini-3.8-flash';
   if (provider === 'gemini' && (RETIRED_GEMINI_MODELS.has(model) || !model.startsWith('gemini-'))) {
@@ -163,7 +248,7 @@ export function remapProviderModel(provider: SupportedProvider, rawModel?: strin
   return model;
 }
 
-export function resolveAIConfig(req: Request): ResolvedAIConfig {
+export async function resolveAIConfig(req: Request): Promise<ResolvedAIConfig> {
   const headerProvider = (req.headers['x-ai-provider'] as string) || '';
   const bodyProvider = (req.body?.provider as string) || '';
 
@@ -247,7 +332,8 @@ export function resolveAIConfig(req: Request): ResolvedAIConfig {
   // A client-supplied baseUrl is honored ONLY (a) for the local `custom` provider and
   // restricted to loopback/RFC1918 hosts, or (b) when the client also supplied its OWN
   // API key (BYOK against their own gateway). A server env key is never sent to a
-  // client-chosen URL.
+  // client-chosen URL. Une passerelle distante doit être HTTPS et résoudre vers une
+  // adresse publique : sinon le serveur pouvait être utilisé comme proxy interne.
   const headerBaseUrl = (req.headers['x-ai-base-url'] as string) || '';
   const bodyBaseUrl = (req.body?.baseUrl as string) || '';
   const clientBaseUrl = headerBaseUrl || bodyBaseUrl;
@@ -255,12 +341,9 @@ export function resolveAIConfig(req: Request): ResolvedAIConfig {
   if (clientBaseUrl) {
     if (provider === 'custom') {
       if (!isAllowedLocalBaseUrl(clientBaseUrl)) {
-        const error: any = new Error(
+        throw invalidBaseUrlError(
           'URL locale non autorisée : seuls localhost / réseau privé (Ollama) sont acceptés pour le fournisseur Custom.'
         );
-        error.code = 'INVALID_BASE_URL';
-        error.statusCode = 400;
-        throw error;
       }
     } else if (!clientProvidedKey) {
       const error: any = new Error(
@@ -269,6 +352,8 @@ export function resolveAIConfig(req: Request): ResolvedAIConfig {
       error.code = 'BASE_URL_REQUIRES_CLIENT_KEY';
       error.statusCode = 400;
       throw error;
+    } else {
+      await assertSafeRemoteBaseUrl(clientBaseUrl);
     }
   }
 

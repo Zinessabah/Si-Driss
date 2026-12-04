@@ -263,13 +263,29 @@ function extractPageMarkers(bodyContent: string): PageMarker[] {
   return markers;
 }
 
-function offsetToPage(offset: number, markers: PageMarker[]): number {
-  for (const marker of markers) {
-    if (offset <= marker.index) {
-      return marker.page;
+function offsetToPage(offset: number, markers: PageMarker[], bodyContent = ''): number {
+  if (markers.length === 0) return 1;
+
+  // Deux conventions coexistent dans les sidecars :
+  // - marqueur en fin de page (texte puis « -- N of M -- ») : le contenu
+  //   appartient à la page du marqueur SUIVANT ;
+  // - marqueur en début de page (« -- N of M -- » puis texte) : le contenu
+  //   appartient à la page du marqueur PRÉCÉDENT.
+  // On détecte la convention par la présence de texte avant le premier marqueur.
+  const pageStartsAtMarker = bodyContent.slice(0, markers[0].index).trim().length === 0;
+  if (pageStartsAtMarker) {
+    let page = markers[0].page;
+    for (const marker of markers) {
+      if (offset < marker.index) break;
+      page = marker.page;
     }
+    return page;
   }
-  return markers.length > 0 ? markers[markers.length - 1].page : 1;
+
+  for (const marker of markers) {
+    if (offset <= marker.index) return marker.page;
+  }
+  return markers[markers.length - 1].page;
 }
 
 function computeExamPageRange(
@@ -318,9 +334,9 @@ function computeExamPageRange(
 
   }
 
-  const startPage = Math.max(1, Math.min(totalPages, offsetToPage(rawStart, markers)));
+  const startPage = Math.max(1, Math.min(totalPages, offsetToPage(rawStart, markers, bodyContent)));
   const safeEndOffset = Math.max(rawStart, rawEnd - 1);
-  const endPage = Math.max(startPage, Math.min(totalPages, offsetToPage(safeEndOffset, markers)));
+  const endPage = Math.max(startPage, Math.min(totalPages, offsetToPage(safeEndOffset, markers, bodyContent)));
   const pages: number[] = [];
   for (let p = startPage; p <= Math.min(endPage, startPage + 3); p++) {
     pages.push(p);
@@ -343,7 +359,7 @@ function computeExamPageRange(
  */
 function computeSummaryBoundary(normBody: string): number {
   const headingRe =
-    /^\s*(?:EXERCICE|EXERCISE)\s*(1|2|3|4|5|I|II|III|IV|V)\b|^\s*التمرين\s*(الاول|الأول|الثاني|الثالث|الرابع|الخامس|1|2|3|4|5)/gim;
+    /^[\s>*#]*(?:EXERCICE|EXERCISE)\s*(1|2|3|4|5|I|II|III|IV|V)\b|^[\s>*#]*التمرين\s*(الاول|الأول|الثاني|الثالث|الرابع|الخامس|1|2|3|4|5)/gim;
   const mapNum = (token: string): number => {
     const t = token.toLowerCase();
     if (/^[1-5]$/.test(t)) return Number(t);
@@ -391,33 +407,35 @@ function findSectionByExerciseNumber(normBody: string, exerciseNumber: number): 
   const arPattern = arOrd ? `(?:${arOrd}|${exerciseNumber})` : String(exerciseNumber);
 
   const targetRe = new RegExp(
-    `(?:^\\s*(?:EXERCICE|EXERCISE)\\s*${numPattern}\\b|^\\s*(?:التمرين\\s*${arPattern}|${arPattern}\\s*التمرين)(?:\\s|\\(|$))`,
+    `(?:^[\\s>*#]*(?:EXERCICE|EXERCISE)\\s*${numPattern}\\b|^[\\s>*#]*(?:التمرين\\s*${arPattern}|${arPattern}\\s*التمرين)(?:\\s|\\(|$))`,
     'gim'
   );
 
   const summaryBoundary = computeSummaryBoundary(normBody);
-  let matchIdx = -1;
-  let fallbackIdx = -1;
-  for (const m of normBody.matchAll(targetRe)) {
-    if (m.index === undefined) continue;
-    if (fallbackIdx === -1) fallbackIdx = m.index;
-    if (m.index >= summaryBoundary) {
-      matchIdx = m.index;
-      break;
-    }
-  }
-  if (matchIdx === -1) matchIdx = fallbackIdx;
-  if (matchIdx === -1) return null;
-
-  const after = normBody.slice(matchIdx + 80);
   const arOrdAll = '(?:الاول|الثاني|الثالث|الرابع|الخامس|[1-5])';
   const nextRe = new RegExp(
-    `^\\s*(?:EXERCICE|EXERCISE)\\s*(?:[1-5]|[I]{1,3}|IV|V)\\b|^\\s*(?:التمرين\\s*${arOrdAll}|${arOrdAll}\\s*التمرين)(?:\\s|\\(|$)|===+\\s*TRANSCRIPTION\\s*VISUELLE`,
+    `^[\\s>*#]*(?:EXERCICE|EXERCISE)\\s*(?:[1-5]|[I]{1,3}|IV|V)\\b|^[\\s>*#]*(?:التمرين\\s*${arOrdAll}|${arOrdAll}\\s*التمرين)(?:\\s|\\(|$)|===+\\s*TRANSCRIPTION\\s*VISUELLE`,
     'im'
   );
-  const nextMatch = after.search(nextRe);
-  const endIdx = nextMatch !== -1 ? matchIdx + 80 + nextMatch : Math.min(normBody.length, matchIdx + 3500);
-  return { start: matchIdx, end: endIdx };
+
+  // Un sommaire (« Exercice 1 / 2 / 3 » en début de sujet) peut précéder les
+  // vrais en-têtes. On retient le candidat qui ouvre la section la plus longue,
+  // au lieu du premier match du sommaire.
+  const candidates: { start: number; end: number }[] = [];
+  for (const m of normBody.matchAll(targetRe)) {
+    if (m.index === undefined) continue;
+    const headingEnd = m.index + m[0].length;
+    const after = normBody.slice(headingEnd);
+    const nextMatch = after.search(nextRe);
+    const end = nextMatch !== -1 ? headingEnd + nextMatch : Math.min(normBody.length, headingEnd + 3500);
+    candidates.push({ start: m.index, end });
+  }
+  if (candidates.length === 0) return null;
+
+  const afterSummary = candidates.filter((c) => c.start >= summaryBoundary);
+  const pool = afterSummary.length > 0 ? afterSummary : candidates;
+  pool.sort((a, b) => (b.end - b.start) - (a.end - a.start));
+  return pool[0];
 }
 
 /**
@@ -728,7 +746,7 @@ export function extractExamExercise(
   const lookbackEnd = Math.min(normBody.length, bestStart + 200);
   const lookbackChunk = normBody.slice(lookbackStart, lookbackEnd);
   const headingHeaderRe =
-    /(^|\n)\s*((?:EXERCICE|EXERCISE)\s*(?:[1-5]|[I]{1,3}|IV|V)\b|التمرين\s*(?:الاول|الأول|الثاني|الثالث|الرابع|الخامس|[1-5]))/gim;
+    /(^|\n)[\s>*#]*((?:EXERCICE|EXERCISE)\s*(?:[1-5]|[I]{1,3}|IV|V)\b|التمرين\s*(?:الاول|الأول|الثاني|الثالث|الرابع|الخامس|[1-5]))/gim;
   let headerIdx = -1;
   for (const m of lookbackChunk.matchAll(headingHeaderRe)) {
     if (m.index === undefined) continue;

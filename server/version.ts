@@ -156,7 +156,12 @@ export async function checkCloudVersion(): Promise<VersionCheckResult> {
     }
 
     const cloudData = (await res.json()) as VersionInfo;
-    const cloudCommit = (cloudData.commit || '').trim().substring(0, 7).toLowerCase();
+    const rawCloudCommit = (cloudData.commit || '').trim().toLowerCase();
+    // Validation stricte avant toute interpolation dans execSync : seul un SHA
+    // hexadécimal peut être passé à `git merge-base` (protection injection shell).
+    const cloudCommit = /^[0-9a-f]{7,40}$/.test(rawCloudCommit)
+      ? rawCloudCommit.substring(0, 7)
+      : 'latest';
     const localCommit = (local.commit || '').trim().substring(0, 7).toLowerCase();
 
     // 1. Si les commits sont strictement identiques

@@ -38,26 +38,26 @@ if (!commit) {
   commit = commit.substring(0, 7);
 }
 
+// Sur Render, `git` n'est pas disponible : si le commit a changé, les
+// métadonnées du version.json précédent ne décrivent plus le code déployé.
+const commitChanged = Boolean(existing.commit && commit && existing.commit !== commit);
+
 let commitDate = '';
 try {
   commitDate = execSync('git log -1 --format=%cI', { cwd: ROOT_DIR, encoding: 'utf-8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
 } catch {
-  if (existing.commitDate) {
-    commitDate = existing.commitDate;
-  } else {
-    commitDate = new Date().toISOString();
-  }
+  commitDate = existing.commitDate && !commitChanged
+    ? existing.commitDate
+    : new Date().toISOString();
 }
 
 let commitMessage = '';
 try {
   commitMessage = execSync('git log -1 --format=%s', { cwd: ROOT_DIR, encoding: 'utf-8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
 } catch {
-  if (existing.commitMessage) {
-    commitMessage = existing.commitMessage;
-  } else {
-    commitMessage = 'Dernière mise à jour';
-  }
+  commitMessage = existing.commitMessage && !commitChanged
+    ? existing.commitMessage
+    : `Déploiement ${commit}`;
 }
 
 const versionData = {

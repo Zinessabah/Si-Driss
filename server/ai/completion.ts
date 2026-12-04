@@ -123,7 +123,12 @@ async function fetchWithTransientRetry(
       : AbortSignal.timeout(90_000);
 
     try {
-      const res = await fetch(url, { ...init, signal: attemptSignal });
+      // `redirect: 'manual'` empêche une passerelle publique de rediriger le
+      // serveur vers une adresse interne après validation de l'URL (SSRF).
+      const res = await fetch(url, { ...init, redirect: 'manual', signal: attemptSignal });
+      if (res.status >= 300 && res.status < 400) {
+        throw new Error(`Redirection HTTP ${res.status} refusée pour ${label}.`);
+      }
       if (attempt < maxAttempts && isTransientUpstreamError(res.status)) {
         const retryAfter = Number(res.headers.get('retry-after') || 0);
         const delayMs = retryAfter > 0

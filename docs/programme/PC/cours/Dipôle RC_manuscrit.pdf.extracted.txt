@@ -105,26 +105,6 @@ Tableau :
 
 $q = q_A = I . t .$
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
-
---- [FIGURE / SCHÉMA DÉCODÉ : Circuit de charge (Page 1)] ---
-- **Contexte de l'exercice** : Physique-Chimie, Chapitre Dipôle RC, Section Charge d'un condensateur.
-- **Description du dispositif ou montage** : Circuit en série contenant un générateur de tension continue $E$, un interrupteur commutateur $K$ (positions 1 et 2), un ampèremètre $A$, une résistance $R$ et un condensateur $C$. Un voltmètre $V$ est branché en dérivée aux bornes du condensateur $C$. Une flèche indique le sens du courant $i$ montant vers l'ampèremètre.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Armatures du condensateur (Page 2)] ---
-- **Contexte de l'exercice** : Physique-Chimie, Interprétation de la charge électrique.
-- **Description du dispositif ou montage** : Représentation schématique des deux armatures d'un condensateur. L'armature A est marquée avec le signe (+) et l'armature B avec le signe (-). Les charges sont notées $q_A$ et $q_B$ avec l'unité coulomb (C).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Circuit de mesure (Page 3)] ---
-- **Contexte de l'exercice** : Physique-Chimie, Relation charge-tension, Section Les mesures.
-- **Description du dispositif ou montage** : Montage expérimental pour charger un condensateur avec un courant continu. Composants : Générateur de courant continu, Ampèremètre $A$ en série, Condensateur (tension aux bornes notée $u_c$), Voltmètre $V$ en parallèle avec le condensateur.
-
---- [TABLEAU DE MESURES (Page 3)] ---
-- **Analyse détaillée du graphe / courbe / tableau** : Tableau de données expérimentales à 3 lignes et 7 colonnes de mesures.
-  - Ligne 1 (Temps $t$ en s) : 0, 5, 10, 15, 20, 25, 30.
-  - Ligne 2 (Tension $u_c$ en V) : 0, 1,32, 2,64, 4, 5,32, 6,7, 7,95.
-  - Ligne 3 (Charge $q$ en $\mu$C) : 0, 60, 120, 180, 240, 300, 360.
-  - Relation observée : $q$ est proportionnel à $t$ (pente constante correspondant à $I = 12 \mu A$).
 
 -- 4 of 14 --
 
@@ -234,47 +214,6 @@ Montage 2 : Charge et décharge automatique à l'aide d'un générateur de basse
 
 Dipôle RC Page 6
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphique q=f(uc) Page 4] ---
-- **Contexte de l'exercice** : Physique, Chapitre Condensateurs, Propriétés.
-- **Description du dispositif ou montage** : Graphique cartésien. Axe des ordonnées : charge $q$. Axe des abscisses : tension aux bornes du condensateur $u_C$. Origine $O$. Une droite bleue passe par l'origine.
-- **Analyse détaillée du graphe / courbe / tableau** : Relation linéaire proportionnelle. Coefficient directeur positif. Passe par $(0,0)$.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Association en parallèle Page 4] ---
-- **Contexte de l'exercice** : Physique, Association de condensateurs.
-- **Description du dispositif ou montage** : Deux bornes A et B. Entre A et B, deux branches parallèles contenant respectivement un condensateur $C_1$ et un condensateur $C_2$. Courant total $i$ entrant en A, se divisant en $i_1$ et $i_2$. Tension $U_{AB}$ aux bornes. Schéma équivalent à droite : un seul condensateur $C_{eq}$ (noté $(q, C)$) entre A et B.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Association en série Page 5] ---
-- **Contexte de l'exercice** : Physique, Association de condensateurs.
-- **Description du dispositif ou montage** : Bornes A et B. Branche unique contenant $C_1$ puis $C_2$ en série. Node intermédiaire D. Courant $i$ identique partout. Tensions $U_{AD}$ aux bornes de $C_1$, $U_{DB}$ aux bornes de $C_2$. Tension totale $U_{AB}$. Schéma équivalent : condensateur $C$ entre A et B.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Dipôle RC Page 5] ---
-- **Contexte de l'exercice** : Physique, Réponse d'un dipôle RC.
-- **Description du dispositif ou montage** : Bornes A et B. Résistance $R$ et Condensateur $C$ en série. Tension $U_R$ aux bornes de R, tension $u_C$ aux bornes de C. Relation $U_{AB} = U_R + u_C$.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphe échelon montant Page 5] ---
-- **Contexte de l'exercice** : Physique, Réponse à un échelon de tension.
-- **Description du dispositif ou montage** : Graphique $U_{AB} = f(t)$. Axe vertical $U_{AB}$, axe horizontal $t$.
-- **Analyse détaillée du graphe / courbe / tableau** : Pour $t < 0$, $U_{AB} = 0$. Pour $t > 0$, $U_{AB} = E$ (constante). Discontinuité en $t=0$.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphe échelon descendant Page 6] ---
-- **Contexte de l'exercice** : Physique, Réponse à un échelon de tension.
-- **Description du dispositif ou montage** : Graphique $U_{AB} = f(t)$.
-- **Analyse détaillée du graphe / courbe / tableau** : Pour $t < 0$, $U_{AB} = E$. Pour $t > 0$, $U_{AB} = 0$. Discontinuité en $t=0$.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Montage 1 Page 6] ---
-- **Contexte de l'exercice** : Physique, Étude expérimentale (Charge/décharge manuelle).
-- **Description du dispositif ou montage** : Circuit fermé avec générateur continu $E$, interrupteur basculant $K$ (positions 1 et 2), Condensateur $C$, Résistance $R$. Borne de sortie vers "Canal Y de l'oscilloscope" et "la masse".
-- **Analyse détaillée du graphe / courbe / tableau** : Position 1 connecte le générateur et le condensateur (charge). Position 2 connecte le condensateur et la résistance (décharge).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Montage 2 Page 6] ---
-- **Contexte de l'exercice** : Physique, Étude expérimentale (Charge/décharge automatique).
-- **Description du dispositif ou montage** : Générateur de basse fréquence (GBF) en série avec Condensateur $C$ et Résistance $R$. Tension d'entrée $v_i$. Tensions $u_C$ et $u_R$ mesurées. Sortie vers oscilloscope $Y$.
-- **Analyse détaillée du graphe / courbe / tableau** : Le GBF délivre une tension rectangulaire.
 
 -- 7 of 14 --
 
@@ -394,39 +333,6 @@ $$i(t) = C.\frac{d}{dt}[E(1 - e^{\frac{-t}{\tau}})]$$
 
 ![Graphe $u_c(t)$ en fonction de $t$. Asymptote $E$. Tangente en $t=0$ coupant l'asymptote en point I. Abscisse de I notée $\tau$. Point sur la courbe à $t=\tau$ noté $0,63 E$.]
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphes de charge du condensateur (Page 7)] ---
-- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, Section 4.2.
-- **Description du dispositif ou montage** : Deux graphiques côte à côte.
-  - Gauche : $i(t)$ vs $t$. Axe y gradué avec $I_{max}$ en haut. Courbe bleue décroissante de $I_{max}$ vers 0.
-  - Droite : $u_c(t)$ vs $t$. Axe y gradué avec $E$ en haut. Courbe bleue croissante de 0 vers $E$.
-  - Annotations : "Régime transitoire" et "Régime permanent" séparées par une ligne verticale pointillée.
-- **Analyse détaillée du graphe / courbe / tableau** : Les graphes illustrent l'évolution transitoire puis l'établissement du régime permanent lors de la charge d'un condensateur.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphes de décharge du condensateur (Page 7)] ---
-- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, Section 4.3.
-- **Description du dispositif ou montage** : Deux graphiques côte à côte.
-  - Gauche : $i(t)$ vs $t$. Axe y avec origine 0 et label $-I_{max}$.
-  - Droite : $u_c(t)$ vs $t$. Axe y avec origine $E$. Courbe décroissante vers 0.
-- **Analyse détaillée du graphe / courbe / tableau** : Illustration de la décharge, tension et courant tendant vers zéro.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Circuit RC série (Page 7)] ---
-- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, Section 5.1.1.
-- **Description du dispositif ou montage** : Montage en série contenant une source de tension continue $E$, un interrupteur $K$, un condensateur $C$ et une résistance $R$.
-- **Notations** : Courant $i$ indiqué par des flèches vertes. Tensions $u_c$ (aux bornes de C) et $u_R$ (aux bornes de R) indiquées par des flèches verticales.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Détermination graphique de $\tau$ (Page 9)] ---
-- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, Section 5.1.3.
-- **Description du dispositif ou montage** : Graphe de $u_c(t)$ en fonction de $t$.
-- **Analyse détaillée du graphe / courbe / tableau** :
-  - Axe vertical : $u_c(t)$, asymptote horizontale rouge au niveau $E$.
-  - Axe horizontal : $t$.
-  - Courbe bleue : croissance de 0 vers $E$.
-  - Ligne verte : Tangente à la courbe en $t=0$.
-  - Point I : Intersection de la tangente et de l'asymptote $u_c = E$.
-  - Marque $\tau$ : Abscisse du point I sur l'axe des $t$.
-  - Point remarquable : Sur la courbe à $t=\tau$, l'ordonnée est $0,63 E$.
 
 -- 10 of 14 --
 
@@ -527,32 +433,6 @@ $$P = \frac{d}{dt} \left( \frac{1}{2} C \cdot u_c^2(t) \right) = \frac{d E_e}{dt
 
 Dipôle RC Page 12
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphique i(t) Page 10] ---
-- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, décharge d'un condensateur.
-- **Description du dispositif ou montage** : Représentation graphique de l'intensité du courant $i(t)$ en fonction du temps $t$.
-- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées $i(t)$, axe des abscisses $t$. La courbe est une décroissance exponentielle. Elle commence à la valeur $I_{max}$ pour $t=0$. Elle passe par l'abscisse $\tau$ (tau). Elle tend vers 0 lorsque $t \to \infty$. Une tangente verte est dessinée à l'origine.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Circuit décharge Page 10] ---
-- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, équation différentielle de décharge.
-- **Description du dispositif ou montage** : Boucle fermée contenant un condensateur $C$ et une résistance $R$ en série. Les tensions $u_c$ (aux bornes de C) et $u_R$ (aux bornes de R) sont indiquées avec des flèches. Le courant $i$ circule dans la boucle.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma électrique).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphique u_c(t) Page 11] ---
-- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, graphes de décharge.
-- **Description du dispositif ou montage** : Représentation graphique de la tension $u_c(t)$ aux bornes du condensateur en fonction du temps $t$.
-- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées $u_c(t)$, axe des abscisses $t$. Valeur initiale $E$ en $t=0$. La courbe décroît exponentiellement. Un point remarquable est marqué en $t=\tau$ avec une ordonnée $0,37 E$ (déchirure rouge indiquant $0,37 E$).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphique i(t) Page 11] ---
-- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, graphes de décharge.
-- **Description du dispositif ou montage** : Représentation graphique du courant $i(t)$ en fonction du temps $t$ lors de la décharge.
-- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées $i(t)$, axe des abscisses $t$. La courbe commence à une valeur négative $-I_{max}$ (indiqué en rouge) pour $t=0$ et augmente vers 0 asymptotiquement.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Montage expérimental Page 12] ---
-- **Contexte de l'exercice** : Physique, Chapitre Énergie électrique emmagasinée dans un condensateur.
-- **Description du dispositif ou montage** : Circuit comportant un générateur $E$, un interrupteur $K$ (positions 1 et 2, borne $a$), un condensateur $C$, une résistance $R$, et un moteur $M$. Le moteur est relié à une poulie avec un fil et une masse solide suspendue.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma électrique et mécanique).
 
 -- 13 of 14 --
 
@@ -600,6 +480,123 @@ Application 2 :
 Montrer que $t_{1/2} = 0.7ms$, avec $t_{1/2}$ est la durée nécessaire pour que la tension aux bornes du condensateur soit égale à la moitié de la valeur maximale .
 
 === TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Circuit de charge (Page 1)] ---
+- **Contexte de l'exercice** : Physique-Chimie, Chapitre Dipôle RC, Section Charge d'un condensateur.
+- **Description du dispositif ou montage** : Circuit en série contenant un générateur de tension continue $E$, un interrupteur commutateur $K$ (positions 1 et 2), un ampèremètre $A$, une résistance $R$ et un condensateur $C$. Un voltmètre $V$ est branché en dérivée aux bornes du condensateur $C$. Une flèche indique le sens du courant $i$ montant vers l'ampèremètre.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Armatures du condensateur (Page 2)] ---
+- **Contexte de l'exercice** : Physique-Chimie, Interprétation de la charge électrique.
+- **Description du dispositif ou montage** : Représentation schématique des deux armatures d'un condensateur. L'armature A est marquée avec le signe (+) et l'armature B avec le signe (-). Les charges sont notées $q_A$ et $q_B$ avec l'unité coulomb (C).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Circuit de mesure (Page 3)] ---
+- **Contexte de l'exercice** : Physique-Chimie, Relation charge-tension, Section Les mesures.
+- **Description du dispositif ou montage** : Montage expérimental pour charger un condensateur avec un courant continu. Composants : Générateur de courant continu, Ampèremètre $A$ en série, Condensateur (tension aux bornes notée $u_c$), Voltmètre $V$ en parallèle avec le condensateur.
+
+--- [TABLEAU DE MESURES (Page 3)] ---
+- **Analyse détaillée du graphe / courbe / tableau** : Tableau de données expérimentales à 3 lignes et 7 colonnes de mesures.
+  - Ligne 1 (Temps $t$ en s) : 0, 5, 10, 15, 20, 25, 30.
+  - Ligne 2 (Tension $u_c$ en V) : 0, 1,32, 2,64, 4, 5,32, 6,7, 7,95.
+  - Ligne 3 (Charge $q$ en $\mu$C) : 0, 60, 120, 180, 240, 300, 360.
+  - Relation observée : $q$ est proportionnel à $t$ (pente constante correspondant à $I = 12 \mu A$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphique q=f(uc) Page 4] ---
+- **Contexte de l'exercice** : Physique, Chapitre Condensateurs, Propriétés.
+- **Description du dispositif ou montage** : Graphique cartésien. Axe des ordonnées : charge $q$. Axe des abscisses : tension aux bornes du condensateur $u_C$. Origine $O$. Une droite bleue passe par l'origine.
+- **Analyse détaillée du graphe / courbe / tableau** : Relation linéaire proportionnelle. Coefficient directeur positif. Passe par $(0,0)$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Association en parallèle Page 4] ---
+- **Contexte de l'exercice** : Physique, Association de condensateurs.
+- **Description du dispositif ou montage** : Deux bornes A et B. Entre A et B, deux branches parallèles contenant respectivement un condensateur $C_1$ et un condensateur $C_2$. Courant total $i$ entrant en A, se divisant en $i_1$ et $i_2$. Tension $U_{AB}$ aux bornes. Schéma équivalent à droite : un seul condensateur $C_{eq}$ (noté $(q, C)$) entre A et B.
+- **Analyse détaillée du graphe / courbe / tableau** : N/A.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Association en série Page 5] ---
+- **Contexte de l'exercice** : Physique, Association de condensateurs.
+- **Description du dispositif ou montage** : Bornes A et B. Branche unique contenant $C_1$ puis $C_2$ en série. Node intermédiaire D. Courant $i$ identique partout. Tensions $U_{AD}$ aux bornes de $C_1$, $U_{DB}$ aux bornes de $C_2$. Tension totale $U_{AB}$. Schéma équivalent : condensateur $C$ entre A et B.
+- **Analyse détaillée du graphe / courbe / tableau** : N/A.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Dipôle RC Page 5] ---
+- **Contexte de l'exercice** : Physique, Réponse d'un dipôle RC.
+- **Description du dispositif ou montage** : Bornes A et B. Résistance $R$ et Condensateur $C$ en série. Tension $U_R$ aux bornes de R, tension $u_C$ aux bornes de C. Relation $U_{AB} = U_R + u_C$.
+- **Analyse détaillée du graphe / courbe / tableau** : N/A.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphe échelon montant Page 5] ---
+- **Contexte de l'exercice** : Physique, Réponse à un échelon de tension.
+- **Description du dispositif ou montage** : Graphique $U_{AB} = f(t)$. Axe vertical $U_{AB}$, axe horizontal $t$.
+- **Analyse détaillée du graphe / courbe / tableau** : Pour $t < 0$, $U_{AB} = 0$. Pour $t > 0$, $U_{AB} = E$ (constante). Discontinuité en $t=0$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphe échelon descendant Page 6] ---
+- **Contexte de l'exercice** : Physique, Réponse à un échelon de tension.
+- **Description du dispositif ou montage** : Graphique $U_{AB} = f(t)$.
+- **Analyse détaillée du graphe / courbe / tableau** : Pour $t < 0$, $U_{AB} = E$. Pour $t > 0$, $U_{AB} = 0$. Discontinuité en $t=0$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Montage 1 Page 6] ---
+- **Contexte de l'exercice** : Physique, Étude expérimentale (Charge/décharge manuelle).
+- **Description du dispositif ou montage** : Circuit fermé avec générateur continu $E$, interrupteur basculant $K$ (positions 1 et 2), Condensateur $C$, Résistance $R$. Borne de sortie vers "Canal Y de l'oscilloscope" et "la masse".
+- **Analyse détaillée du graphe / courbe / tableau** : Position 1 connecte le générateur et le condensateur (charge). Position 2 connecte le condensateur et la résistance (décharge).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Montage 2 Page 6] ---
+- **Contexte de l'exercice** : Physique, Étude expérimentale (Charge/décharge automatique).
+- **Description du dispositif ou montage** : Générateur de basse fréquence (GBF) en série avec Condensateur $C$ et Résistance $R$. Tension d'entrée $v_i$. Tensions $u_C$ et $u_R$ mesurées. Sortie vers oscilloscope $Y$.
+- **Analyse détaillée du graphe / courbe / tableau** : Le GBF délivre une tension rectangulaire.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphes de charge du condensateur (Page 7)] ---
+- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, Section 4.2.
+- **Description du dispositif ou montage** : Deux graphiques côte à côte.
+  - Gauche : $i(t)$ vs $t$. Axe y gradué avec $I_{max}$ en haut. Courbe bleue décroissante de $I_{max}$ vers 0.
+  - Droite : $u_c(t)$ vs $t$. Axe y gradué avec $E$ en haut. Courbe bleue croissante de 0 vers $E$.
+  - Annotations : "Régime transitoire" et "Régime permanent" séparées par une ligne verticale pointillée.
+- **Analyse détaillée du graphe / courbe / tableau** : Les graphes illustrent l'évolution transitoire puis l'établissement du régime permanent lors de la charge d'un condensateur.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphes de décharge du condensateur (Page 7)] ---
+- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, Section 4.3.
+- **Description du dispositif ou montage** : Deux graphiques côte à côte.
+  - Gauche : $i(t)$ vs $t$. Axe y avec origine 0 et label $-I_{max}$.
+  - Droite : $u_c(t)$ vs $t$. Axe y avec origine $E$. Courbe décroissante vers 0.
+- **Analyse détaillée du graphe / courbe / tableau** : Illustration de la décharge, tension et courant tendant vers zéro.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Circuit RC série (Page 7)] ---
+- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, Section 5.1.1.
+- **Description du dispositif ou montage** : Montage en série contenant une source de tension continue $E$, un interrupteur $K$, un condensateur $C$ et une résistance $R$.
+- **Notations** : Courant $i$ indiqué par des flèches vertes. Tensions $u_c$ (aux bornes de C) et $u_R$ (aux bornes de R) indiquées par des flèches verticales.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Détermination graphique de $\tau$ (Page 9)] ---
+- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, Section 5.1.3.
+- **Description du dispositif ou montage** : Graphe de $u_c(t)$ en fonction de $t$.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - Axe vertical : $u_c(t)$, asymptote horizontale rouge au niveau $E$.
+  - Axe horizontal : $t$.
+  - Courbe bleue : croissance de 0 vers $E$.
+  - Ligne verte : Tangente à la courbe en $t=0$.
+  - Point I : Intersection de la tangente et de l'asymptote $u_c = E$.
+  - Marque $\tau$ : Abscisse du point I sur l'axe des $t$.
+  - Point remarquable : Sur la courbe à $t=\tau$, l'ordonnée est $0,63 E$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphique i(t) Page 10] ---
+- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, décharge d'un condensateur.
+- **Description du dispositif ou montage** : Représentation graphique de l'intensité du courant $i(t)$ en fonction du temps $t$.
+- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées $i(t)$, axe des abscisses $t$. La courbe est une décroissance exponentielle. Elle commence à la valeur $I_{max}$ pour $t=0$. Elle passe par l'abscisse $\tau$ (tau). Elle tend vers 0 lorsque $t \to \infty$. Une tangente verte est dessinée à l'origine.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Circuit décharge Page 10] ---
+- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, équation différentielle de décharge.
+- **Description du dispositif ou montage** : Boucle fermée contenant un condensateur $C$ et une résistance $R$ en série. Les tensions $u_c$ (aux bornes de C) et $u_R$ (aux bornes de R) sont indiquées avec des flèches. Le courant $i$ circule dans la boucle.
+- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma électrique).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphique u_c(t) Page 11] ---
+- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, graphes de décharge.
+- **Description du dispositif ou montage** : Représentation graphique de la tension $u_c(t)$ aux bornes du condensateur en fonction du temps $t$.
+- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées $u_c(t)$, axe des abscisses $t$. Valeur initiale $E$ en $t=0$. La courbe décroît exponentiellement. Un point remarquable est marqué en $t=\tau$ avec une ordonnée $0,37 E$ (déchirure rouge indiquant $0,37 E$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphique i(t) Page 11] ---
+- **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, graphes de décharge.
+- **Description du dispositif ou montage** : Représentation graphique du courant $i(t)$ en fonction du temps $t$ lors de la décharge.
+- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées $i(t)$, axe des abscisses $t$. La courbe commence à une valeur négative $-I_{max}$ (indiqué en rouge) pour $t=0$ et augmente vers 0 asymptotiquement.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Montage expérimental Page 12] ---
+- **Contexte de l'exercice** : Physique, Chapitre Énergie électrique emmagasinée dans un condensateur.
+- **Description du dispositif ou montage** : Circuit comportant un générateur $E$, un interrupteur $K$ (positions 1 et 2, borne $a$), un condensateur $C$, une résistance $R$, et un moteur $M$. Le moteur est relié à une poulie avec un fil et une masse solide suspendue.
+- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma électrique et mécanique).
+
 --- [FIGURE / SCHÉMA DÉCODÉ : Graphique Application 1] ---
 - **Contexte de l'exercice** : Physique, Chapitre Dipôle RC, Application 1 (Charge d'un condensateur par un générateur de courant constant).
 - **Description du dispositif ou montage** : Représentation graphique cartésienne. Axe des ordonnées noté $U_c (mV)$ représentant la tension aux bornes du condensateur. Axe des abscisses noté $t(s)$ représentant le temps. Une droite affine passant par l'origine $(0,0)$. Un point particulier est repéré par des traits de construction rouges pointillés aux coordonnées $t=3$ et $U_c=36$.

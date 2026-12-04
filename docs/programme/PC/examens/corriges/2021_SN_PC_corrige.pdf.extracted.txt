@@ -87,22 +87,6 @@
   </tr>
 </table>
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
-- **Contexte de l'exercice** : Physique - Mécanique (Mouvement d'un parachutiste)
-- **Description du dispositif ou montage** : Schéma montrant un hélicoptère dans les airs et un parachutiste descendant avec un parachute ouvert. Repère (O, $\vec{k}$) lié au référentiel terrestre galiléen. Axe z orienté vers le bas.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A (Image illustrative)
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
-- **Contexte de l'exercice** : Physique - Mécanique (Phase 1 : parachute fermé)
-- **Description du dispositif ou montage** : Graphe de la vitesse v en fonction du temps t.
-- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : v (m.s⁻¹), échelle de 0 à 30+. Axe des abscisses : t (s), échelle de 0 à 3. Courbe : droite passant par l'origine (0,0), indiquant une vitesse proportionnelle au temps (mouvement rectiligne uniformément accéléré).
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3] ---
-- **Contexte de l'exercice** : Physique - Mécanique (Phase 2 : parachute ouvert)
-- **Description du dispositif ou montage** : Graphe de la vitesse v en fonction du temps t.
-- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : v (m.s⁻¹), échelle de 0 à 40+. Axe des abscisses : t (s), échelle de 0 à 50. Courbe : décroissante rapide puis tendant vers une asymptote horizontale. Zones annotées : "Régime initial" et "Régime permanent". Valeur initiale élevée (environ 40 m.s⁻¹), valeur limite permanente faible (environ 5-10 m.s⁻¹).
 
 -- 1 of 4 --
 
@@ -192,8 +176,23 @@ EXERCICE V (2,75 points)
 | | $d = 400 \text{ m}$ | 0,25 | * le régime initial et le régime permanent |
 | | | | - Connaître le référentiel galiléen. |
 
-=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 Aucune figure, schéma, circuit, tableau de mesures ou courbe n'est présent sur ces pages (pages 10, 11 et 12). Ces pages contiennent exclusivement des tableaux de correction (barèmes) pour les exercices II, III, IV et V.
 
 -- 4 of 4 --
 
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
+- **Contexte de l'exercice** : Physique - Mécanique (Mouvement d'un parachutiste)
+- **Description du dispositif ou montage** : Schéma montrant un hélicoptère dans les airs et un parachutiste descendant avec un parachute ouvert. Repère (O, $\vec{k}$) lié au référentiel terrestre galiléen. Axe z orienté vers le bas.
+- **Analyse détaillée du graphe / courbe / tableau** : N/A (Image illustrative)
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
+- **Contexte de l'exercice** : Physique - Mécanique (Phase 1 : parachute fermé)
+- **Description du dispositif ou montage** : Graphe de la vitesse v en fonction du temps t.
+- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : v (m.s⁻¹), échelle de 0 à 30+. Axe des abscisses : t (s), échelle de 0 à 3. Courbe : droite passant par l'origine (0,0), indiquant une vitesse proportionnelle au temps (mouvement rectiligne uniformément accéléré).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3] ---
+- **Contexte de l'exercice** : Physique - Mécanique (Phase 2 : parachute ouvert)
+- **Description du dispositif ou montage** : Graphe de la vitesse v en fonction du temps t.
+- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : v (m.s⁻¹), échelle de 0 à 40+. Axe des abscisses : t (s), échelle de 0 à 50. Courbe : décroissante rapide puis tendant vers une asymptote horizontale. Zones annotées : "Régime initial" et "Régime permanent". Valeur initiale élevée (environ 40 m.s⁻¹), valeur limite permanente faible (environ 5-10 m.s⁻¹).

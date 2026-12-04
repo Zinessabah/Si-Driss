@@ -5,6 +5,7 @@ import { recordChatEvent } from '../metrics';
 import {
   DEFAULT_BASE_URLS,
   DEFAULT_MODELS,
+  assertSafeRemoteBaseUrl,
   isAllowedLocalBaseUrl,
   remapProviderModel,
   resolveAIConfig,
@@ -259,14 +260,28 @@ router.post('/validate-key', validateKeyLimiter, async (req, res) => {
 
     const rawModel = (req.headers['x-ai-model'] || req.body?.model || DEFAULT_MODELS[provider]) as string;
     const model = remapProviderModel(provider, rawModel);
-    const baseUrl = (req.headers['x-ai-base-url'] || req.body?.baseUrl || DEFAULT_BASE_URLS[provider] || '') as string;
+    const rawBaseUrl = (req.headers['x-ai-base-url'] || req.body?.baseUrl || '') as string;
+    const baseUrl = rawBaseUrl || (DEFAULT_BASE_URLS[provider] || '');
 
-    // SSRF guard: local/custom endpoints only, loopback/RFC1918 hosts
-    if (provider === 'custom' && baseUrl && !isAllowedLocalBaseUrl(baseUrl)) {
-      return res.status(400).json({
-        valid: false,
-        error: 'URL locale non autorisée : seuls localhost / réseau privé (Ollama) sont acceptés.',
-      });
+    // SSRF guard: custom/local endpoints restricted to loopback/RFC1918;
+    // remote gateways must be HTTPS and resolve to a public address.
+    if (rawBaseUrl) {
+      if (provider === 'custom') {
+        if (!isAllowedLocalBaseUrl(rawBaseUrl)) {
+          return res.status(400).json({
+            valid: false,
+            error: 'URL locale non autorisée : seuls localhost / réseau privé (Ollama) sont acceptés.',
+          });
+        }
+      } else if (!apiKey) {
+        return res.status(400).json({ valid: false, error: `Veuillez saisir votre clé API pour ${provider}.` });
+      } else {
+        try {
+          await assertSafeRemoteBaseUrl(rawBaseUrl);
+        } catch (urlErr: any) {
+          return res.status(400).json({ valid: false, error: urlErr?.message || 'URL de passerelle refusée.' });
+        }
+      }
     }
 
     if (provider !== 'custom' && !apiKey) {
@@ -339,11 +354,18 @@ router.post('/list-models', validateKeyLimiter, async (req, res) => {
     const clientBaseUrl = ((req.headers['x-ai-base-url'] as string) || req.body?.baseUrl || '').trim();
 
     if (clientBaseUrl) {
-      if (provider === 'custom' && !isAllowedLocalBaseUrl(clientBaseUrl)) {
-        return res.status(400).json({ error: 'URL locale non autorisée pour Ollama/Custom.' });
-      }
-      if (provider !== 'custom' && !clientKey) {
+      if (provider === 'custom') {
+        if (!isAllowedLocalBaseUrl(clientBaseUrl)) {
+          return res.status(400).json({ error: 'URL locale non autorisée pour Ollama/Custom.' });
+        }
+      } else if (!clientKey) {
         return res.status(400).json({ error: 'URL personnalisée interdite sans clé API client.' });
+      } else {
+        try {
+          await assertSafeRemoteBaseUrl(clientBaseUrl);
+        } catch (urlErr: any) {
+          return res.status(400).json({ error: urlErr?.message || 'URL de passerelle refusée.' });
+        }
       }
     }
 
@@ -355,6 +377,7 @@ router.post('/list-models', validateKeyLimiter, async (req, res) => {
       if (apiKey) headers['Authorization'] = `Bearer ${apiKey}`;
       const r = await fetch(`${baseUrl || 'https://openrouter.ai/api/v1'}/models`, {
         headers,
+        redirect: 'manual',
         signal: AbortSignal.timeout(12_000),
       });
       if (!r.ok) {
@@ -412,6 +435,7 @@ router.post('/list-models', validateKeyLimiter, async (req, res) => {
       }
       const r = await fetch(`${baseUrl || 'https://api.anthropic.com/v1'}/models`, {
         headers: { 'x-api-key': apiKey, 'anthropic-version': '2023-06-01' },
+        redirect: 'manual',
         signal: AbortSignal.timeout(12_000),
       });
       if (!r.ok) {
@@ -435,7 +459,7 @@ router.post('/list-models', validateKeyLimiter, async (req, res) => {
     const targetUrl = baseUrl.endsWith('/models') ? baseUrl : `${baseUrl}/models`;
     const headers: Record<string, string> = {};
     if (apiKey) headers['Authorization'] = `Bearer ${apiKey}`;
-    const r = await fetch(targetUrl, { headers, signal: AbortSignal.timeout(12_000) });
+    const r = await fetch(targetUrl, { headers, redirect: 'manual', signal: AbortSignal.timeout(12_000) });
     if (!r.ok) {
       return res.status(r.status).json({ error: `${provider.toUpperCase()} (${r.status})` });
     }
@@ -650,10 +674,10 @@ async function prepareChatContext(
 router.post('/chat/stream', async (req, res) => {
   let aiConfig: ResolvedAIConfig;
   try {
-    aiConfig = resolveAIConfig(req);
+    aiConfig = await resolveAIConfig(req);
   } catch (keyErr: any) {
-    return res.status(401).json({
-      error: 'API_KEY_REQUIRED',
+    return res.status(Number(keyErr?.statusCode) || 401).json({
+      error: keyErr?.code || 'API_KEY_REQUIRED',
       message: keyErr?.message || 'Veuillez configurer une clé API pour continuer.',
     });
   }
@@ -723,10 +747,10 @@ router.post('/chat/stream', async (req, res) => {
 router.post('/chat', async (req, res) => {
   let aiConfig: ResolvedAIConfig;
   try {
-    aiConfig = resolveAIConfig(req);
+    aiConfig = await resolveAIConfig(req);
   } catch (keyErr: any) {
-    return res.status(401).json({
-      error: 'API_KEY_REQUIRED',
+    return res.status(Number(keyErr?.statusCode) || 401).json({
+      error: keyErr?.code || 'API_KEY_REQUIRED',
       message: keyErr?.message || 'Clé API requise.',
     });
   }
@@ -769,10 +793,10 @@ router.post('/chat', async (req, res) => {
 router.post('/evaluate', async (req, res) => {
   let aiConfig: ResolvedAIConfig;
   try {
-    aiConfig = resolveAIConfig(req);
+    aiConfig = await resolveAIConfig(req);
   } catch (keyErr: any) {
-    return res.status(401).json({
-      error: 'API_KEY_REQUIRED',
+    return res.status(Number(keyErr?.statusCode) || 401).json({
+      error: keyErr?.code || 'API_KEY_REQUIRED',
       message: keyErr?.message || 'Clé API requise pour évaluer la réponse.',
     });
   }
@@ -842,10 +866,10 @@ Fournis une évaluation structurée au format JSON suivant :
 router.post('/generate-exercise', async (req, res) => {
   let aiConfig: ResolvedAIConfig;
   try {
-    aiConfig = resolveAIConfig(req);
+    aiConfig = await resolveAIConfig(req);
   } catch (keyErr: any) {
-    return res.status(401).json({
-      error: 'API_KEY_REQUIRED',
+    return res.status(Number(keyErr?.statusCode) || 401).json({
+      error: keyErr?.code || 'API_KEY_REQUIRED',
       message: keyErr?.message || 'Clé API requise pour générer un sujet.',
     });
   }
