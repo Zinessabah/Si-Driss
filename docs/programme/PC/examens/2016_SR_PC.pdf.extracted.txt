@@ -57,8 +57,7 @@ Données:
 - Les 2 couples mis en jeu :2+
 Mg / Mg	 et-
 2(g)	C /C	 	 ;
-- La constante de Faraday :4 -1
-F=9,65.10 C.mol	 ;
+- La constante de Faraday : $F = 9{,}65 \cdot 10^{4}\ \text{C.mol}^{-1}$ ;
 - Le volume molaire du gaz dans les conditions de l’expérience :-1
 M	V = 68,6L.mol	 ;
 - La masse molaire du magnésium :-1
@@ -84,8 +83,7 @@ contenant la même quantité de matière n0 d’hydroxyde de sodium+ -
 -3
 0	c = 10 mol.m	
 et de volume	0	V	 .
-On considère que le mélange réactionnel obtenu a un volume-4 3
-0	V V =10 m		 .
+On considère que le mélange réactionnel obtenu a un volume $V \approx V_0 = 10^{-4}\ \text{m}^{3}$ .
 L’équation associée à la réaction chimique s’écrit :
   	  	   
 – –
@@ -119,8 +117,7 @@ E(MeV)
 2.3. On suit l’évolution de la réaction en mesurant la conductivité  du mélange réactionnel à des
 instants différents.
 Le graphe ci-dessous représenteσ(t)	 ainsi que la tangente (T) à l’origine.
-A chaque instant t, l’avancementx(t)	 peut être calculé par l’expression :-3 -3
-x(t) = -6,3.10 .σ(t)+1,57.10	
+A chaque instant t, l’avancementx(t)	 peut être calculé par l’expression : $x(t) = -6{,}3 \cdot 10^{-3} \cdot \sigma(t) + 1{,}57 \cdot 10^{-3}$	
 ; avecσ(t)	 la conductivité du mélange réactionnel exprimée en-1
 S.m	
 et	x(t)	 en mol. En exploitant la courbe expérimentale :
@@ -145,8 +142,7 @@ s'accompagne de l'émission d'un rayonnement électromagnétique. (voir diagramm
 dessous)
 Calculer la fréquence	 du rayonnement émis.
 Données:
-- Constante de Planck :-34
-h = 6,62.10 J.s	 ;
+- Constante de Planck : $h = 6{,}62 \cdot 10^{-34}\ \text{J.s}$ ;
 - Masse de24
 11 Na	 :23,98493 u	 ;
 - Masse de24
@@ -155,8 +151,7 @@ h = 6,62.10 J.s	 ;
 - Masse du proton :1,00728 u	 ;
 - Masse du neutron :1,00866 u	 ;-2
 1u=931,5MeV.c	
-;-13
-1MeV=1,6.10 J	 .
+; $1MeV = 1{,}6 \cdot 10^{-13}\ \text{J}$ .
 (T)
 0
 t (min)
@@ -328,10 +323,8 @@ orthonormé( , i, )	A j
   lié à un référentiel terrestre considéré comme
 galiléen.
 Données :
-- masse du solide (S) :-2
-m =5.10 kg	 ;
-- longueur de la tige :-1
-L = 7.10 m	 ;
+- masse du solide (S) : $m = 5 \cdot 10^{-2}\ \text{kg}$ ;
+- longueur de la tige : $L = 7 \cdot 10^{-1}\ \text{m}$ ;
 - constante de torsion du ressort spiral :-1
 C=1,31N.m.rad	 ;
 - expression du moment d’inertie du système par rapport à l’axe( )		 :2

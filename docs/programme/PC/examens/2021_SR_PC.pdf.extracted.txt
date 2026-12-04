@@ -119,7 +119,7 @@ $$
 
 Chaque électrode est plongée dans une solution aqueuse de volume V=600 mL.
 
-La concentration initiale effective des ions  $ Ni^{2+} $  est:  $ \left[Ni_{(\mathrm{aq})}^{2+}\right]_{0}=C_{1}=0,2\ mol.L^{-1} $  et la concentration initiale effective des ions  $ Ag^{-} $  est:  $ \left[Ag_{(\mathrm{aq})}^{+}\right]_{0}=C_{2} $ .
+La concentration initiale effective des ions  $ Ni^{2+} $  est:  $ \left[Ni_{(\mathrm{aq})}^{2+}\right]_{0}=C_{1}=0,2\ mol.L^{-1} $  et la concentration initiale effective des ions  $ Ag^{+} $  est:  $ \left[Ag_{(\mathrm{aq})}^{+}\right]_{0}=C_{2} $ .
 
 La masse de l'électrode du nickel immergée dans la solution est m = 0,587 g.
 
@@ -248,7 +248,7 @@ comme origine des dates t = 0. La courbe de la figure 2 donne l'évolution de l'
 
 0,5 2) Montrer que l'équation différentielle vérifiée par l'intensité du courant s'écrit sous la forme : $ i + R_{1}C\frac{di}{dt} = 0 $.
 
-0,5 3) Déterminer l'expression de la constante de temps $\tau$ pour que la fonction $i = I_0.e^{-\frac{1}{\tau}}$ soit solution de cette équation différentielle.
+0,5 3) Déterminer l'expression de la constante de temps $\tau$ pour que la fonction $i = I_0.e^{-\frac{t}{\tau}}$ soit solution de cette équation différentielle.
 
 [FIGURE NON TRANSCRITE : img-6.jpeg — consulter la page PDF]
 

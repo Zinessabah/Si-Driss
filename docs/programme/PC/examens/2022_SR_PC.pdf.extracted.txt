@@ -123,6 +123,15 @@ a	C 10 mol.L 
 la figure ci-contre représente les variations du
 pH du milieu réactionnel en fonction du
 volume versé	a	V	 de la solution Sa.
+3 6 9 12 15 18 21 Va(mL)
+0
+2
+4
+6
+8
+10
+12
+pH
 2.1. Ecrire l’équation de la réaction du
 dosage.
 2.2. Déterminer graphiquement les
@@ -160,15 +169,6 @@ du point S.
 0,5
 0,5
 0,5
-3 6 9 12 15 18 21 Va(mL)
-0
-2
-4
-6
-8
-10
-12
-pH
 -6
 -3
 0

@@ -138,10 +138,6 @@ On obtient à la fin de la réaction la quantité 4
 2.3. Ecrire, en utilisant les formules semi développées, l’équation de la réaction ayant lieu entre
 l’acide lactique et le méthanol.
 2.4. Calculer le rendement r à la fin de la réaction.
-EXERCICE II (2,5 points)
-Détermination de la célérité d’une onde ultrasonore dans un liquide
-Les ondes mécaniques se propagent seulement dans un milieu matériel, et leur célérité (vitesse
-de propagation) croit avec la densité du milieu où elles se propagent.
 0 2 4 6 8 10 12 14 16 VB(mL)
 2
 pH
@@ -149,6 +145,11 @@ pH
 6
 8
 10
+
+EXERCICE II (2,5 points)
+Détermination de la célérité d’une onde ultrasonore dans un liquide
+Les ondes mécaniques se propagent seulement dans un milieu matériel, et leur célérité (vitesse
+de propagation) croit avec la densité du milieu où elles se propagent.
 
 -- 3 of 8 --
 

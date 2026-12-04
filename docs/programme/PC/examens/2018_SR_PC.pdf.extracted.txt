@@ -153,19 +153,6 @@ G (mS)
 ﻟﻠﺒﻜﺎﻟﻮرﻳﺎ اﻟﻤﻮﺣﺪ اﻟﻮﻃﻨﻲ اﻻﻣﺘﺤﺎن	-	اﻟﺪورة	اﻻﺳﺘﺪراﻛﻴﺔ	2018	–	اﻟﻤﻮﺿﻮع
 -	ﻣﺎدة	:	واﻟﻜﻴﻤﻴﺎء اﻟﻔﻴﺰﻳﺎء	–	اﻟﺘﺠﺮﻳﺒﻴﺔ اﻟﻌﻠﻮم ﺷﻌﺒﺔ	ﻣﺴﻠ	اﻟﻔﻴﺰﻳﺎﺋﻴﺔ اﻟﻌﻠﻮم ﻚ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎر
 RS28F
-1 2 3 4 t(ms)
-0
-3
-6
-9
-uL(V)
-Figure 2
-i
-Figure 1
-E
-L
-R
-K
 0,75
 0,75
 1
@@ -212,6 +199,19 @@ l’évolution de la tension L	u aux bornes de la bobine
 en fonction du temps.
 Le graphe de la figure 2 représente la courbe L	u (t)
 obtenue.
+1 2 3 4 t(ms)
+0
+3
+6
+9
+uL(V)
+Figure 2
+i
+Figure 1
+E
+L
+R
+K
 1. Reproduire le schéma de la figure 1 et indiquer
 comment brancher le système d’acquisition
 informatisé pour visualiser la tension L	u (t) .

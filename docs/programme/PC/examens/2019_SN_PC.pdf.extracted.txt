@@ -36,7 +36,7 @@ La figure ci-contre représente le schéma du dispositif expérimental utilisé 
 Données :
 
 - ✓ $1F = 9,65 \cdot 10^4 \text{ C.mol}^{-1}$ ;
-- ✓ Les deux couples mis en jeu sont : $Zn_{(aq)}^{2+} / Zn_{(s)}$ et $I_{(aq)} / I_{(aq)}^{-}$ ;
+- ✓ Les deux couples mis en jeu sont : $Zn_{(aq)}^{2+} / Zn_{(s)}$ et $I_{2(g)} / I_{(aq)}^{-}$ ;
 - ✓ La masse molaire du zinc : $M(Zn) = 65,4 \text{ g.mol}^{-1}$ .
 
 [FIGURE NON TRANSCRITE : img-0.jpeg — consulter la page PDF]
@@ -87,7 +87,7 @@ On prépare, à $25^\circ\text{C}$, une solution aqueuse S d'acide benzoïque de
 |  0,75 | 3.2. Montrer que le taux d'avancement final τ de la réaction s'écrit ainsi: $ \tau = \frac{\sigma}{C(\lambda_1 + \lambda_2)} $. Calculer sa valeur.  |   |   |
 |  0,75 | 4. Trouver l'expression de la constante d'équilibre K associée à la réaction entre l'acide benzoïque et l'eau en fonction de C et τ.  |   |   |
 |  0,25 | 5. Que représente la constante d'équilibre K associée à cette réaction chimique?  |   |   |
-|  0,75 | 6. En déduire la valeur du pK$ _A $ du couple $ C_6H_5COOH_{(aq)} / C_6H_5COO^{(aq)} $.  |   |   |
+|  0,75 | 6. En déduire la valeur du pK$ _A $ du couple $ C_6H_5COOH_{(aq)} / C_6H_5COO^{-}_{(aq)} $.  |   |   |
 |  0,5 | 7. Déterminer, parmi les deux espèces $ C_6H_5COOH $ et $ C_6H_5COO^- $, l'espèce chimique prédominante dans la solution S.  |   |   |
 |  Exercice II (3,5 points)Les parties 1 et 2 sont indépendantesPartie 1 - Propagation d'une onde mécaniquePour étudier la propagation des ondes mécaniques à la surface de l'eau, on utilise une cuve à ondes. Le but de cette partie de l'exercice est de déterminer quelques grandeurs caractéristiques d'une onde mécanique.A l'aide d'un vibreur d'une cuve à ondes, on crée en un point S de la surface libre de l'eau une onde progressive sinusoidale de fréquence N=20 Hz. Cette onde se propage à t=0 à partir du point S, sans amortissement et sans réflexion.La figure ci-contre représente une coupe, dans un plan vertical, d'une partie de la surface de l'eau à l'instant de date $ t_1 $.  |   |   |   |
 |  0,5 | 1. L'onde qui se propage à la surface de l'eau est-elle transversale ou longitudinale? Justifier.  |   |   |

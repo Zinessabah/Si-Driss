@@ -334,15 +334,9 @@ La seule force à prendre en considération est la force de gravitation universe
 et l’étoile S.
 On étudie le mouvement de b dans un référentiel supposé galiléen, lié au centre de S.
 Données :
-- La constante de gravitation universelle : ( )11
-G 6, 67.10 S.I-
-= ;
-- Le rayon de la trajectoire de b autour de S : 1
-b
-1
-2, 24.10	r m	= ;
-- la période de révolution de b autour de l’étoile S : 7
-b	T 5, 56.10 s	= .
+- La constante de gravitation universelle : $G = 6{,}67 \cdot 10^{-11}\ \text{(S.I)}$ ;
+- Le rayon de la trajectoire de b autour de S : $r_b = 2{,}24 \cdot 10^{11}\ \text{m}$ ;
+- la période de révolution de b autour de l’étoile S : $T_b = 5{,}56 \cdot 10^{7}\ \text{s}$ .
 1- Ecrire l’expression de l’intensité S/b	F de la force de gravitation universelle, exercée par l’étoile S,
 de masse S	M , sur l’exoplanète b, de masse b	m .
 2- En appliquant la deuxième loi de Newton :

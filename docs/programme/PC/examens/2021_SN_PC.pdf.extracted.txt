@@ -245,7 +245,7 @@ Données :
 
 0,5
 
-2.2) En déduire que la valeur de la constante radioactive $\lambda$ est: $\lambda \approx 7,88.10^{-5}$ ans$^{-1}$.
+2.2) En déduire que la valeur de la constante radioactive $\lambda$ est: $\lambda \approx 7,88.10^{-3}$ ans$^{-1}$.
 
 0,5
 

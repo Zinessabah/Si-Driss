@@ -340,13 +340,13 @@ mouvement qu'on exprimera en fonction de m et k.
 
 3.1. la valeur de $\tau$ puis en déduire, dans le système international d'unités, la valeur de k.
 
-3.2. la valeur de la vitesse limite $V_t$.
+3.2. la valeur de la vitesse limite $V_\ell$.
 
 -- 7 of 8 --
 
 0,75
 
-4. Trouver l'expression de la masse volumique $\rho_s$ de l'huile de ricin en fonction de $\tau, g, \rho_a$ et $V_f$. Calculer sa valeur.
+4. Trouver l'expression de la masse volumique $\rho_r$ de l'huile de ricin en fonction de $\tau, g, \rho_a$ et $V_\ell$. Calculer sa valeur.
 
 Partie 2 : Etude du mouvement d'un satellite artificiel
 Les satellites artificiels sont placés en orbite autour de la Terre, pour des utilisations variées telles la météorologie, les télécommunications, la recherche scientifique ainsi que le contrôle des frontières...

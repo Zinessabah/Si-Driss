@@ -214,7 +214,7 @@ C. la longueur d’onde d’une onde dépend de sa fréquence.
 2. L’oscillogramme de la figure 2 représente les deux signaux
 réfléchis captés par la sonde.
 On note t1 et t2 les dates auxquelles la sonde reçoit respectivement
-le premier et le second signal.
+le premier et le second signal ($t_1 = 100\,\mu\text{s}$ et $t_2 = 180\,\mu\text{s}$).
 2.1. Expliquer pourquoi la date t2 est supérieure à la date t1.
 2.2. Exprimer la distance d1 en fonction de t1 et v.
 2.3. Déterminer l’épaisseur	2	d	 du fœtus.

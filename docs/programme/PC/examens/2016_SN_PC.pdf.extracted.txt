@@ -55,9 +55,7 @@ Données :
 - Les couples mis en jeu sont :2
 ( ) ( )	/
 aq s	Pb Pb	 et	2( ) 2 ( )	/ 	g	O H O	 ;
-- La constante de Faraday :4 1
-1 9,65.10 .	F C mol
-	 ;
+- La constante de Faraday : $1F = 9{,}65 \cdot 10^{4}\ \text{C.mol}^{-1}$ ;
 - Le volume molaire du gaz dans les conditions de l’expérience :1
 V 24 .	m L mol
 	 .
@@ -99,14 +97,10 @@ NS28F
 0,5
 Données :
 - Toutes les mesures sont effectuées à25 C		 ;
-- Le produit ionique de l’eau :14
-10	e	K 
-	 ;
+- Le produit ionique de l’eau : $K_e = 10^{-14}$ ;
 - On représente l’acide propanoïque	2 5	C H COOH	 parAH	 et sa base conjuguée parA ;
 - La constante d’acidité du couple	2 5 ( ) 2 5 ( )	/ 
-aq aq	C H COOH C H COO	 :4,9
-10	A	K 
-	 ;
+aq aq	C H COOH C H COO	 : $K_A = 10^{-4{,}9}$ ;
 - Zone de virage de quelques indicateurs colorés :
 Indicateur
 coloré Hélianthine B.B.T Bleu de
@@ -116,9 +110,7 @@ virage 3 – 4,4 6 – 7,6 8 – 9,6
 1. Etude de la réaction de l’acide propanoïque avec l’hydroxyde de sodium
 On dose le volume	A	V 5mL		 d’une solution aqueuse (SA) de l’acide propanoïqueAH	 de
 concentration molaire	A	C	 par une solution aqueuse (SB) d’hydroxyde de sodium de concentration
-molaire2 1
-B	C 5.10 mol.L 
-	 , en suivant les variations dupH	 du mélange réactionnel en fonction
+molaire $C_B = 5 \cdot 10^{-2}\ \text{mol.L}^{-1}$ , en suivant les variations dupH	 du mélange réactionnel en fonction
 du volume	B	V	 versé de la solution (SB) .
 La courbe de la figure 1, représente les variations dupH	 en fonction du volume	B	V	 au cours du
 dosage.
@@ -182,22 +174,17 @@ Z	1 1 0	H+ H He + n			 .
 Données :
 Particule deutérium tritium hélium neutron
 masse (u) 2,01355 3,01550 4,00150 1,00866
-- célérité de la lumière dans le vide :8 -1
-c = 3.10 m.s	 ;
-- constante de Planck :-34
-h = 6,626.10 J.s	 ;
+- célérité de la lumière dans le vide : $c = 3 \cdot 10^{8}\ \text{m.s}^{-1}$ ;
+- constante de Planck : $h = 6{,}626 \cdot 10^{-34}\ \text{J.s}$ ;
 -- 2
 931,5 MeV.c	1u =	 ;
---13
-1MeV =1,6.10 J	 .
+$1MeV = 1{,}6 \cdot 10^{-13}\ \text{J}$ .
 1. Déterminer les nombres A et Z du noyau d’hélium.
 2. Calculer, en MeV, l’énergie libérée	lib	E	 lors de cette réaction nucléaire.
 3. On suppose que toute l’énergie libérée s’est transformée en rayonnement électromagnétique.
 Déterminer la longueur d’onde	 associée à ce rayonnement.
 4. Un échantillon de sol contient du tritium radioactif. A la date t = 0, l’activité de cet échantillon
-est6
-0 2,0.10		a Bq	 . A l’instant de date	1	t 4ans		 , cette activité devient égale à6
-1 1,6.10		a Bq	 .
+est $a_0 = 2{,}0 \cdot 10^{6}\ \text{Bq}$ . A l’instant de date	1	t 4ans		 , cette activité devient égale à $a_1 = 1{,}6 \cdot 10^{6}\ \text{Bq}$ .
 Déterminer l’activité	2	a	 de cet échantillon à l’instant de date	2	t 12, 4ans		 .
 Exercice III ( 4,5 points )
 Certains dipôles électriques, comme les condensateurs et les bobines, permettent d’emmagasiner
@@ -324,15 +311,12 @@ Li	 et2
 X	 sont soumises
 seulement à la force de Lorentz. .
 Données :
-- La vitesse initiale :5 -1
-V=10 m.s	 ;
+- La vitesse initiale : $V = 10^{5}\ \text{m.s}^{-1}$ ;
 - L’intensité du champ magnétique :B= 0,5T	 ;
-- La charge élémentaire:-19
-e =1,6.10 C	 ;
+- La charge élémentaire : $e = 1{,}6 \cdot 10^{-19}\ \text{C}$ ;
 - La masse de+
 Li	 :m = 6,015u	Li	 ;
---27
-1u=1,66.10 kg	 ;
+$1u = 1{,}66 \cdot 10^{-27}\ \text{kg}$ ;
 - La figure 1 représente les trajectoires des
 deux particules dans le champB
  .
