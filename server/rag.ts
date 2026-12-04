@@ -440,11 +440,31 @@ function findSectionByExerciseNumber(normBody: string, exerciseNumber: number): 
     const end = nextMatch !== -1 ? headingEnd + nextMatch : Math.min(normBody.length, headingEnd + MAX_EXAM_SECTION_CHARS);
     candidates.push({ start: m.index, end });
   }
+
+  // Certains sujets préfixent le vrai en-tête (« **PHYSIQUE** *Exercice 1...* »).
+  // Le motif strict ci-dessus ne le voit pas ; on ajoute ces en-têtes de ligne
+  // courte contenant un préfixe de matière, après le sommaire.
+  const looseRe = new RegExp(`\\b(?:EXERCICE|EXERCISE)\\s*${numPattern}\\b`, 'gi');
+  for (const m of normBody.matchAll(looseRe)) {
+    if (m.index === undefined) continue;
+    const lineStart = normBody.lastIndexOf('\n', m.index) + 1;
+    const lineEnd = normBody.indexOf('\n', m.index);
+    const line = normBody.slice(lineStart, lineEnd === -1 ? normBody.length : lineEnd);
+    if (line.length > 200 || !/\*\*|physique|chimie|mati[eè]re/i.test(line)) continue;
+    if (candidates.some((c) => Math.abs(c.start - m.index) < 5)) continue;
+    const headingEnd = m.index + m[0].length;
+    const after = normBody.slice(headingEnd);
+    const nextMatch = after.search(nextRe);
+    const end = nextMatch !== -1 ? headingEnd + nextMatch : Math.min(normBody.length, headingEnd + MAX_EXAM_SECTION_CHARS);
+    candidates.push({ start: m.index, end });
+  }
   if (candidates.length === 0) return null;
 
   const afterSummary = candidates.filter((c) => c.start >= summaryBoundary);
   const pool = afterSummary.length > 0 ? afterSummary : candidates;
-  pool.sort((a, b) => (b.end - b.start) - (a.end - a.start));
+  // Les vrais en-têtes viennent APRÈS le sommaire. Prendre le dernier candidat
+  // évite de confondre « Exercice 3 » du sommaire avec l'en-tête réel (2008 SN).
+  pool.sort((a, b) => b.start - a.start);
   return pool[0];
 }
 
