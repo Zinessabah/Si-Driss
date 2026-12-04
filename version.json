@@ -1,7 +1,7 @@
 {
   "version": "2.2.0",
-  "commit": "1d6b81e",
-  "commitDate": "2026-11-28T14:48:50Z",
-  "commitMessage": "docs: ajouter l'analyse technique du dépôt au 28 novembre 2026",
-  "buildTime": "2026-11-28T15:54:26.243Z"
+  "commit": "b04dc48",
+  "commitDate": "2026-12-04T11:59:31Z",
+  "commitMessage": "feat(rag): enrichir la vision des cours de soir 2 et du cours SM RLC",
+  "buildTime": "2026-12-04T12:17:29.776Z"
 }

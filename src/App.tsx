@@ -5,6 +5,7 @@ import { PWAInstallButton } from './components/PWAInstallButton';
 import { ApiKeyModal } from './components/ApiKeyModal';
 import { AndroidInstallModal } from './components/AndroidInstallModal';
 import { CloudUpdateBanner } from './components/CloudUpdateBanner';
+import { VersionModal } from './components/VersionModal';
 import { ChapterInfo } from './data/curriculum';
 import { TrapItem } from './data/pitfalls';
 import { useBranch } from './hooks/useBranch';
@@ -70,6 +71,7 @@ export default function App() {
   const [isApiKeyModalOpen, setIsApiKeyModalOpen] = useState<boolean>(false);
   const [isBranchModalOpen, setIsBranchModalOpen] = useState<boolean>(false);
   const [isInstallModalOpen, setIsInstallModalOpen] = useState<boolean>(false);
+  const [isVersionModalOpen, setIsVersionModalOpen] = useState<boolean>(false);
 
   // Gemini Sidebar Drawer state (open by default on desktop, closed on mobile)
   const [isSidebarOpen, setIsSidebarOpen] = useState<boolean>(() => {
@@ -215,12 +217,18 @@ export default function App() {
 
               {/* App Wordmark with Gemini Spark */}
               <div className="flex items-center gap-2">
-                <span className="text-base font-semibold tracking-tight text-white flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => setIsVersionModalOpen(true)}
+                  className="text-base font-semibold tracking-tight text-white flex items-center gap-1.5 rounded-lg px-1 py-0.5 hover:bg-[#202124] active:bg-[#282a2c] transition cursor-pointer"
+                  title="Afficher la version de l'application"
+                  aria-label="Afficher la version de l'application Si Driss"
+                >
                   <span className="w-6 h-6 rounded-full bg-gradient-to-tr from-[#4285f4] via-[#9b72cb] to-[#f59e0b] flex items-center justify-center shadow-xs">
                     <Sparkles className="w-3.5 h-3.5 text-white" />
                   </span>
                   Si Driss
-                </span>
+                </button>
 
                 {/* Branch Selector Dropdown Pill (Gemini model selector style) */}
                 <button
@@ -512,6 +520,9 @@ export default function App() {
           }}
         />
       </Suspense>
+
+      {/* Version Modal (clic sur le sigle Si Driss) */}
+      <VersionModal isOpen={isVersionModalOpen} onClose={() => setIsVersionModalOpen(false)} />
 
       {/* API Key Modal */}
       <ApiKeyModal isOpen={isApiKeyModalOpen} onClose={() => setIsApiKeyModalOpen(false)} />
