@@ -12,6 +12,16 @@ import {
   type VisionExtractionOutcome,
 } from './visionExtractor';
 
+/**
+ * Bornes de contexte RAG. Elles sont volontairement plus larges que les
+ * anciennes valeurs (3500/2500) pour qu'un exercice long et ses figures ne
+ * soient pas coupés, sans aspirer l'exercice suivant (les en-têtes de section
+ * restent prioritaires).
+ */
+const MAX_EXAM_SECTION_CHARS = 6000;
+const MAX_VISION_TEXT_CHARS = 4500;
+const MAX_GENERIC_BODY_CHARS = 12000;
+
 interface CachedDocSection {
   raw: string;
   lower: string;
@@ -427,7 +437,7 @@ function findSectionByExerciseNumber(normBody: string, exerciseNumber: number): 
     const headingEnd = m.index + m[0].length;
     const after = normBody.slice(headingEnd);
     const nextMatch = after.search(nextRe);
-    const end = nextMatch !== -1 ? headingEnd + nextMatch : Math.min(normBody.length, headingEnd + 3500);
+    const end = nextMatch !== -1 ? headingEnd + nextMatch : Math.min(normBody.length, headingEnd + MAX_EXAM_SECTION_CHARS);
     candidates.push({ start: m.index, end });
   }
   if (candidates.length === 0) return null;
@@ -484,7 +494,7 @@ export function extractExamExercise(
     visionContent &&
     !/---\s*\[(?:FIGURE\s*\/\s*SCHÉMA\s*DÉCODÉ|TABLEAU\s*\/\s*QCM)/i.test(visionContent)
   ) {
-    visualText = visionContent.slice(0, 2500);
+    visualText = visionContent.slice(0, MAX_VISION_TEXT_CHARS);
   }
 
   // Sélection des figures rattachées explicitement à l'exercice demandé.
@@ -585,7 +595,7 @@ export function extractExamExercise(
   }
 
   if (!topic) {
-    const fallbackEnd = Math.min(bodyContent.length, 3500);
+    const fallbackEnd = Math.min(bodyContent.length, MAX_EXAM_SECTION_CHARS);
     const exerciseText = bodyContent.slice(0, fallbackEnd);
     appendExerciseVisuals(exerciseText);
     return {
@@ -727,7 +737,7 @@ export function extractExamExercise(
   }
 
   if (bestStart === -1) {
-    const fallbackEnd = Math.min(bodyContent.length, 3500);
+    const fallbackEnd = Math.min(bodyContent.length, MAX_EXAM_SECTION_CHARS);
     const exerciseText = bodyContent.slice(0, fallbackEnd);
     appendExerciseVisuals(exerciseText);
     return {
@@ -770,7 +780,7 @@ export function extractExamExercise(
 
   const normEnd = Math.min(
     normBody.length,
-    stopOffset !== -1 ? normStart + 150 + stopOffset : normStart + 3500
+    stopOffset !== -1 ? normStart + 150 + stopOffset : normStart + MAX_EXAM_SECTION_CHARS
   );
   const rawStart = toRawIndex[Math.min(normStart, toRawIndex.length - 1)] ?? 0;
   const rawEnd = toRawIndex[Math.min(normEnd, toRawIndex.length - 1)] ?? bodyContent.length;
@@ -1557,7 +1567,7 @@ function buildCourseExcerptAndPages(
       pages: [1],
       totalPages,
       excerpt: bodyOnly.slice(0, 1500).trim(),
-      visualText: visionContent.slice(0, 2500).trim(),
+      visualText: visionContent.slice(0, MAX_VISION_TEXT_CHARS).trim(),
       isScannedPdf: true,
       bodyScore: 0,
     };
@@ -1628,7 +1638,7 @@ function buildCourseExcerptAndPages(
     pages: targetPages.length > 0 ? targetPages : [1],
     totalPages,
     excerpt,
-    visualText: visionContent.slice(0, 2500).trim(),
+    visualText: visionContent.slice(0, MAX_VISION_TEXT_CHARS).trim(),
     isScannedPdf: false,
     bodyScore: bestPageScore,
   };
@@ -1925,7 +1935,7 @@ export async function searchLocalDocumentsDetailed(
           const contextText =
             `[Cadre Officiel 2BAC ${branchUpper} - Document Officiel : ${explicitDoc.name}]\n` +
             `Page(s) PDF ciblée(s) : ${pages.join(', ')}/${totalPages}\n\n` +
-            bodyOnly.slice(0, 8000).trim();
+            bodyOnly.slice(0, MAX_GENERIC_BODY_CHARS).trim();
 
           return { contextText, officialSource, isScannedPdf };
         }
