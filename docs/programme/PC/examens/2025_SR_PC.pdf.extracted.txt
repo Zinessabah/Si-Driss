@@ -298,52 +298,254 @@ Figure 3
 
 === TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
-- **Contexte de l'exercice** : Exercice 1 : Chimie - Étude d'une solution aqueuse d'acide éthanoïque
-- **Description du dispositif ou montage** : Graphique en coordonnées cartésiennes. Axe des abscisses : pH (échelle de 1 à environ 8). Axe des ordonnées : % (échelle de 0 à 100). Deux courbes sigmoïdales se croisant.
-- **Analyse détaillée du graphe / courbe / tableau** : La courbe 1 est décroissante (de 100% vers 0%). La courbe 2 est croissante (de 0% vers 100%). Elles se coupent au point d'équimolarité où pH = pK_A.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 1 : Chimie, 1-4-)] ---
+- **Contexte de l'exercice** : Chimie — Diagramme de distribution des espèces acide ($\text{CH}_3\text{COOH}$) et base conjuguée ($\text{CH}_3\text{COO}^-$) en fonction du $\text{pH}$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Deux courbes complémentaires tracées sur un quadrillage et étiquetées `Courbe 1` (décroissante) et `Courbe 2` (croissante).
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Proportion `%` ; gradué $0, 20, 40$ (4 petits carreaux pour $20\%$), soit une échelle de $5\%$ par petit carreau (jusqu'à $100\%$ à 20 petits carreaux).
+  * Grandeur en abscisse (axe X) : $\text{pH}$ (sans unité) ; gradué $0, 1, 2$ (2 petits carreaux pour $1$ unité de $\text{pH}$), soit une échelle de $0{,}5$ unité de $\text{pH}$ par petit carreau.
+  * Allure : Deux courbes sigmoïdes symétriques par rapport à la droite horizontale $50\%$ : `Courbe 1` décroît de $100\%$ à $0\%$ ($\text{CH}_3\text{COOH}$) et `Courbe 2` croît de $0\%$ à $100\%$ ($\text{CH}_3\text{COO}^-$).
+  * Valeurs remarquables :
+    - Valeur initiale ($\text{pH} = 0$) : `Courbe 1` $\approx 100\%$ ; `Courbe 2` $\approx 0\%$.
+    - Asymptote / régime permanent : Pour $\text{pH} \ge 9$, `Courbe 1` $\to 0\%$ et `Courbe 2` $\to 100\%$.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Intersection des deux courbes à $50\%$ (10 petits carreaux) pour $\text{pH} = \text{p}K_A = 4{,}8$. À $\text{pH}_1 = 4{,}2$, la `Courbe 2` donne $\alpha(\text{CH}_3\text{COO}^-) = 20\%$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Au point d'intersection ($\alpha = 50\%$) : $[\text{CH}_3\text{COOH}]_{\text{éq}} = [\text{CH}_3\text{COO}^-]_{\text{éq}} \implies \text{pH} = \text{p}K_A = 4{,}8$.
+  * Pour $\text{pH}_1 = 4{,}2$ : $\tau_1 = \frac{\alpha(\text{CH}_3\text{COO}^-)}{100} = 0{,}20 = 20\%$.
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
-- **Contexte de l'exercice** : Exercice 1, partie 3 : Étude d'une hydrolyse basique d'un ester
-- **Description du dispositif ou montage** : Graphique en coordonnées cartésiennes. Axe des abscisses : $t (min)$. Axe des ordonnées : $x (mmol)$. Une courbe croissante concave. Une tangente notée (T) est tracée au point d'abscisse $t=3 min$.
-- **Analyse détaillée du graphe / courbe / tableau** : La courbe part de l'origine. La pente de la tangente (T) en $t=3 min$ permet de déterminer la vitesse volumique instantanée.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 1 : Chimie, 3-)] ---
+- **Contexte de l'exercice** : Chimie — Suivi cinétique de l'hydrolyse basique (saponification) de l'éthanoate d'éthyle.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $x(t)$ accompagnée de la droite `(T)` tangente à la courbe au point d'abscisse $t = 3\text{ min}$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $x$ en $\text{mmol}$ ; gradué $0 ; 0{,}10 ; 0{,}20$ (4 petits carreaux pour $0{,}10\text{ mmol}$), soit une échelle de $0{,}025\text{ mmol}$ par petit carreau.
+  * Grandeur en abscisse (axe X) : $t$ en $\text{min}$ ; gradué $0, 1, 2$ (2 petits carreaux pour $1\text{ min}$), soit une échelle de $0{,}5\text{ min}$ par petit carreau.
+  * Allure : Courbe croissante partant de $(0 ; 0)$ et tendant asymptotiquement vers un palier horizontal maximal.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ min}$) : $x(0) = 0\text{ mmol}$.
+    - Asymptote / régime permanent : Palier horizontal maximal $x_{\max} = 0{,}80\text{ mmol}$ (32 petits carreaux, correspondant à $n_{01} = 0{,}8\text{ mmol}$).
+    - Tangente à $t = 3\text{ min}$ : La droite `(T)` passe par les points $(0\text{ min} ; 0{,}20\text{ mmol})$ et $(6\text{ min} ; 0{,}80\text{ mmol})$ (point de tangence en $(3\text{ min} ; 0{,}50\text{ mmol})$).
+    - Période / pseudo-période : Temps de demi-réaction $t_{1/2} = 2\text{ min}$ (abscisse correspondant à $x = \frac{x_{\max}}{2} = 0{,}40\text{ mmol}$).
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $t_{1/2} = 2\text{ min}$
+  * Vitesse volumique à $t = 3\text{ min}$ : $v(3) = \frac{1}{V}\left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)_{t=3} = \frac{1}{0{,}050} \times \frac{0{,}80 - 0{,}20}{6 - 0} = 2{,}0\text{ mmol}\cdot\text{L}^{-1}\cdot\text{min}^{-1}$.
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Montage d'expérience (Exercice 2, Q2)] ---
-- **Contexte de l'exercice** : Exercice 2 : Ondes lumineuses - Diffraction
-- **Description du dispositif ou montage** : Schéma optique. De gauche à droite : Source laser, Fente de largeur $a$, Lentille convergente, Écran. La distance entre la lentille et l'écran est notée $D$. L'angle de diffraction est noté $\theta$. La largeur de la tache centrale sur l'écran est notée $L$.
-- **Analyse détaillée du graphe / courbe / tableau** : Le schéma montre des taches lumineuses sur l'écran, avec une tache centrale plus large. La valeur $L = 2,4 cm$ est donnée dans l'énoncé.
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau QCM (Exercice 2 - question 1)] ---
+- **Contexte de l'exercice** : Ondes lumineuses — Propriétés générales de la lumière monochromatique.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau à 4 lignes (`A`, `B`, `C`, `D`) et 2 colonnes proposant quatre affirmations sur les ondes lumineuses.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau de propositions :
+    - `A` : La lumière émise par la source laser est une onde mécanique.
+    - `B` : La vitesse de la lumière est plus grande dans les fibres optiques en verre que dans le vide.
+    - `C` : Les radiations du spectre visible ont des longueurs d'onde dans le vide comprises entre $0{,}4\text{ nm}$ et $0{,}8\text{ nm}$.
+    - `D` : La fréquence d'une lumière monochromatique ne dépend pas du milieu de propagation.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * La proposition juste est `D`.
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 4)] ---
-- **Contexte de l'exercice** : Physique - Électricité - Circuit RL
-- **Description du dispositif ou montage** : Circuit en boucle contenant un générateur de f.e.m $E=10\text{V}$, un interrupteur K, une bobine d'inductance L, une résistance $R=100\ \Omega$, une diode idéale ($u_s=0$) et une résistance $R_1=1\text{k}\Omega$. Les tensions $u_R$ (aux bornes de R) et $u_b$ (aux bornes de la bobine/diode) sont indiquées.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Diffraction d'une onde lumineuse (Exercice 2 - 2-)] ---
+- **Contexte de l'exercice** : Ondes lumineuses — Diffraction d'un faisceau laser par une fente fine de largeur $a$.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - `Source laser` à gauche émettant un faisceau lumineux horizontal perpendiculaire à la fente.
+    - Plaque comportant une `Fente de largeur a` (verticale).
+    - `Écran` parallèle à la fente placé à une distance $D$, présentant une figure de diffraction horizontale (tache centrale de largeur $L = 2{,}4\text{ cm}$ et taches latérales).
+    - Écart angulaire $\theta$ indiqué entre l'axe optique et le bord de la tache centrale.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma expérimental).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Figure de diffraction étalée horizontalement (perpendiculairement à la fente verticale).
+  * Valeurs remarquables :
+    - Largeur de la tache centrale : $L = 2{,}4\text{ cm}$ (dans l'air) et $L' = 1{,}8\text{ cm}$ (dans le liquide).
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\theta = \frac{\lambda_a}{a} \approx \tan\theta = \frac{L}{2D} \implies L = \frac{2\lambda_a D}{a}$
+  * $n_L = \frac{\lambda_a}{\lambda_L} = \frac{L}{L'} = \frac{2{,}4}{1{,}8} \approx 1{,}33$
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 4)] ---
-- **Contexte de l'exercice** : Physique - Électricité - Circuit RL
-- **Description du dispositif ou montage** : Graphe de la tension $u_R$ en Volts (V) en fonction du temps t en millisecondes (ms).
-- **Analyse détaillée du graphe / courbe / tableau** : Courbe croissante tendant vers une asymptote horizontale (régime permanent). Une tangente (T) est tracée à l'origine (t=0). L'axe des abscisses va de 0 à plus de 4 ms avec des graduations. L'axe des ordonnées va de 0 à plus de 5 V.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 3 : Électricité - Partie I)] ---
+- **Contexte de l'exercice** : Électricité — Établissement et rupture du courant dans un circuit $RL$ avec diode de protection.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de tension de f.é.m. $E = 10\text{ V}$ dans la branche de gauche (intensité $i$ fléchée vers le haut).
+    - Interrupteur $K$ sur la branche supérieure.
+    - Conducteur ohmique de résistance $R = 100\,\Omega$ sur la branche inférieure (tension $u_R$ fléchée vers la gauche, en convention récepteur).
+    - Bobine d'inductance $L$ et de résistance négligeable dans la branche verticale centrale (tension $u_b$ fléchée vers le haut).
+    - Branche de droite en dérivation aux bornes de la bobine : diode idéale (orientée vers le haut) en série avec un conducteur ohmique de résistance $R_1 = 1\text{ k}\Omega$.
+  * Branchements & appareils :
+    - Lorsque $K$ est fermé : la diode est bloquée, la maille active est $(E, K, L, R)$.
+    - À l'ouverture de $K$ ($t = 0^+$) : la diode devient passante et permet la continuité du courant dans la maille $(L, R_1, \text{diode})$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * À la fermeture de $K$ : $\frac{\mathrm{d}u_R}{\mathrm{d}t} + \frac{R}{L}u_R = \frac{RE}{L}$.
+  * À l'ouverture de $K$ ($t = 0^+$) : $i(0^+) = I_0$ et $u_{R_1} = R_1 I_0 = -u_{b0}$.
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 5)] ---
-- **Contexte de l'exercice** : Physique - Électricité - Modulation d'amplitude
-- **Description du dispositif ou montage** : Bloc multiplicateur X avec deux entrées $E_1$ et $E_2$ et une sortie S. Les signaux appliqués sont $u(t)$ sur $E_1$ et $p(t)$ sur $E_2$. La sortie délivre $u_s(t)$.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 3 : Électricité - Partie I, 1-2-)] ---
+- **Contexte de l'exercice** : Électricité — Évolution temporelle de la tension $u_R(t)$ lors de l'établissement du courant dans le dipôle $RL$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $u_R(t)$ accompagnée de la droite `(T)` tangente à la courbe à $t = 0$.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_R$ en $\text{V}$ ; gradué $0 ; 2{,}5 ; 5$, échelle de $2{,}5\text{ V}$ par carreau.
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0, 2, 4$, échelle de $2\text{ ms}$ par grande division (2 petits carreaux par grande division, soit $1\text{ ms}$ par petit carreau).
+  * Allure : Exponentielle croissante partant de $(0 ; 0)$ et tendant asymptotiquement vers une tension constante.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : $u_R(0) = 0\text{ V}$.
+    - Asymptote / régime permanent : $u_{R,\infty} = E = 10\text{ V}$ (4 carreaux verticaux).
+    - Tangente à l'origine : La droite `(T)` part de $(0 ; 0)$ et coupe l'asymptote horizontale $u_R = 10\text{ V}$ à l'abscisse $t = \tau = 1\text{ ms}$ (1 petit carreau horizontal).
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : À $t = \tau = 1\text{ ms}$, $u_R(\tau) \approx 6{,}3\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = \frac{L}{R} = 1\text{ ms} = 10^{-3}\text{ s} \implies L = R\tau = 100 \times 10^{-3} = 0{,}10\text{ H}$
+  * $I_0 = \frac{u_{R,\infty}}{R} = \frac{10}{100} = 0{,}10\text{ A}$
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Page 5)] ---
-- **Contexte de l'exercice** : Physique - Électricité - Modulation d'amplitude
-- **Description du dispositif ou montage** : Graphe de la tension de sortie $u_s$ en Volts (V) en fonction du temps t en microsecondes ($\mu$s).
-- **Analyse détaillée du graphe / courbe / tableau** : Signal oscillant rapide (porteuse) dont l'amplitude varie lentement (modulation). L'enveloppe est visible. Valeurs indiquées sur le graphe : $0,10$, $0,33$, $-0,33$. Période de la porteuse et de la modulation peuvent être lues sur l'axe des abscisses.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice 3 : Électricité - Partie II)] ---
+- **Contexte de l'exercice** : Électricité / Télécommunications — Modulation d'amplitude à l'aide d'un circuit multiplieur `X`.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Circuit multiplieur représenté par un rectangle portant la lettre `X`, avec deux entrées $E_1$, $E_2$ et une sortie $S$.
+  * Branchements & appareils :
+    - Entrée $E_1$ : tension $u(t) = U_0 + S_m\cos(2\pi f t)$ (flèche vers le haut).
+    - Entrée $E_2$ : tension porteuse $p(t) = P_m\cos(2\pi F t)$ (flèche vers le haut).
+    - Sortie $S$ : tension modulée $u_S(t)$ (flèche vers le haut).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma fonctionnel).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_S(t) = k \cdot u(t) \cdot p(t) = A\left(1 + m\cos(2\pi f t)\right)\cos(2\pi F t)$
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 5)] ---
-- **Contexte de l'exercice** : Physique - Mécanique - Mouvement d'un skieur
-- **Description du dispositif ou montage** : Schéma de la trajectoire d'un skieur dans un repère $(O, \vec{i}, \vec{j})$. Points A (départ), O (sortie de piste), E (chute), Q. Vecteur vitesse $\vec{V_0}$ en O. Angle d'inclinaison $\alpha$ du sol.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Exercice 3 : Électricité - Partie II)] ---
+- **Contexte de l'exercice** : Électricité / Télécommunications — Évolution temporelle de la tension modulée en amplitude $u_S(t)$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Signal haute fréquence modulé en amplitude tracé sur un quadrillage, avec une double flèche en haut indiquant `0,10` (ms) pour 2 petits carreaux horizontaux.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_S$ en $\text{V}$ ; gradué $-0{,}33 ; 0 ; 0{,}33$ (3 petits carreaux entre $0$ et $0{,}33\text{ V}$), soit une échelle de $0{,}11\text{ V}$ par petit carreau.
+  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; la double flèche `0,10` couvre $2$ petits carreaux, soit une échelle de $0{,}05\text{ ms}$ par petit carreau.
+  * Allure : Onde porteuse sinusoïdale haute fréquence dont l'enveloppe varie sinusoïdalement à basse fréquence, symétrique par rapport à l'axe $0\text{ V}$.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ ms}$) : L'enveloppe supérieure est à son maximum.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période :
+      * Période du signal modulant : $T_s = 10$ petits carreaux $= 10 \times 0{,}05\text{ ms} = 0{,}50\text{ ms}$.
+      * Période de la porteuse : $2$ périodes de la porteuse tiennent dans `0,10 ms` (2 petits carreaux), soit $T_p = 0{,}05\text{ ms}$.
+    - Point d'équivalence ou extremum :
+      * Amplitude maximale de l'enveloppe : $U_{S,\max} = 5$ petits carreaux $= 0{,}55\text{ V}$.
+      * Amplitude minimale de l'enveloppe : $U_{S,\min} = 3$ petits carreaux $= 0{,}33\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $F = \frac{1}{T_p} = \frac{1}{0{,}05 \cdot 10^{-3}} = 20\text{ kHz}$ et $f = \frac{1}{T_s} = \frac{1}{0{,}50 \cdot 10^{-3}} = 2\text{ kHz}$
+  * $A = \frac{U_{S,\max} + U_{S,\min}}{2} = \frac{0{,}55 + 0{,}33}{2} = 0{,}44\text{ V}$
+  * $m = \frac{U_{S,\max} - U_{S,\min}}{U_{S,\max} + U_{S,\min}} = \frac{0{,}55 - 0{,}33}{0{,}55 + 0{,}33} = 0{,}25 < 1$ (bonne modulation)
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 6)] ---
-- **Contexte de l'exercice** : Physique - Mécanique - Pendule de torsion
-- **Description du dispositif ou montage** : Barre métallique homogène AB suspendue par un fil de torsion fixé en O. Axe de rotation ($\Delta$) confondu avec le fil. Angle de déviation $\theta$ par rapport à l'équilibre. Centre d'inertie G.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 4 : Mécanique - Partie I)] ---
+- **Contexte de l'exercice** : Mécanique — Saut et chute libre parabolique d'un skieur au-dessus d'un plan incliné.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Piste $AO$ inclinée aboutissant horizontalement au point $O$.
+    - Vecteur vitesse initiale $\vec{V}_0$ horizontal dirigé vers la droite au point $O$.
+    - Plan incliné $OQ$ faisant un angle $\alpha = 20^\circ$ sous l'horizontale $(Ox)$.
+    - Point d'impact $E$ du skieur sur le plan incliné $OQ$, de coordonnées $(x_E, y_E)$.
+  * Branchements & appareils : Repère terrestre orthonormé $(O, \vec{i}, \vec{j})$ : origine $O$, axe $(Ox)$ horizontal dirigé vers la droite, axe $(Oy)$ vertical dirigé vers le haut.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $y$, altitude verticale (non graduée).
+  * Grandeur en abscisse (axe X) : $x$, distance horizontale (non graduée).
+  * Allure : Schéma géométrique du saut et du plan de réception.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $x_0 = 0$, $y_0 = 0$, $V_{0x} = V_0 = 30\text{ m}\cdot\text{s}^{-1}$, $V_{0y} = 0$.
+    - Angle du plan incliné : $\alpha = 20^\circ$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Horizontale (direction de $\vec{V}_0$).
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Au point $E$ sur $OQ$, $y_E = -x_E \tan\alpha$ et $d = OE = \frac{x_E}{\cos\alpha}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $x(t) = V_0 t$ et $y(t) = -\frac{1}{2}gt^2 \implies y(x) = -\frac{g}{2V_0^2}x^2$
+  * À l'impact $E$ : $y_E = -x_E \tan\alpha \implies x_E = \frac{2V_0^2 \tan\alpha}{g}$ et $d = OE = \frac{x_E}{\cos\alpha}$
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 6)] ---
-- **Contexte de l'exercice** : Physique - Mécanique - Pendule de torsion
-- **Description du dispositif ou montage** : Graphe de la vitesse angulaire $\dot{\theta}$ en rad.s$^{-1}$ en fonction du temps t en secondes (s).
-- **Analyse détaillée du graphe / courbe / tableau** : Courbe sinusoïdale centrée sur l'axe des abscisses. Valeurs maximales indiquées : $0,1$ et $-0,1$. Période lisible sur l'axe des abscisses.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 4 : Mécanique - Partie II)] ---
+- **Contexte de l'exercice** : Mécanique — Étude dynamique et énergétique d'un pendule de torsion.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - `Fil de torsion` vertical fixé en son extrémité supérieure au point $O$ sur un support fixe, et en son extrémité inférieure au centre d'inertie $G$ d'une barre métallique homogène $AB$ horizontale.
+    - Axe de rotation vertical $(\Delta)$ confondu avec le fil de torsion.
+    - Position d'équilibre représentée en pointillés ; position instantanée écartée d'un angle $\theta$ dans le sens positif (`+` indiqué à droite de $B$).
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma mécanique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $\theta(0) = \theta_m$ et $\dot{\theta}(0) = 0$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $J_\Delta \ddot{\theta} + C\theta = 0 \implies T_0 = 2\pi\sqrt{\frac{J_\Delta}{C}}$
+  * $E_m = \frac{1}{2}C\theta^2 + \frac{1}{2}J_\Delta\dot{\theta}^2$
+--------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice 4 : Mécanique - Partie II, 2-2-)] ---
+- **Contexte de l'exercice** : Mécanique — Évolution temporelle de la vitesse angulaire $\dot{\theta}(t)$ d'un pendule de torsion.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $\dot{\theta}(t)$ tracée sur un quadrillage.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $\dot{\theta}$ en $\text{rad}\cdot\text{s}^{-1}$ ; gradué $-0{,}1 ; 0 ; 0{,}1$ (2 petits carreaux pour $0{,}1\text{ rad}\cdot\text{s}^{-1}$), soit une échelle de $0{,}05\text{ rad}\cdot\text{s}^{-1}$ par petit carreau.
+  * Grandeur en abscisse (axe X) : $t$ en $\text{s}$ ; gradué $0$ et $1$ (2 petits carreaux pour $1\text{ s}$), soit une échelle de $0{,}5\text{ s}$ par petit carreau.
+  * Allure : Sinusoïde pure non amortie de la forme $\dot{\theta}(t) = -\dot{\theta}_{\max}\sin\left(\frac{2\pi}{T_0}t\right)$.
+  * Valeurs remarquables :
+    - Valeur initiale ($t_1 = 0\text{ s}$) : $\dot{\theta}(0) = 0\text{ rad}\cdot\text{s}^{-1}$.
+    - Asymptote / régime permanent : Régime périodique non amorti.
+    - Tangente à l'origine : Pente négative maximale en $t = 0$.
+    - Période / pseudo-période : $T_0 = 4\text{ s}$ (8 petits carreaux horizontaux).
+    - Point d'équivalence ou extremum :
+      * Amplitude maximale : $\dot{\theta}_{\max} = 0{,}2\text{ rad}\cdot\text{s}^{-1}$ (minima à $-0{,}2\text{ rad}\cdot\text{s}^{-1}$ en $t = 1\text{ s}$ et $5\text{ s}$ ; maxima à $+0{,}2\text{ rad}\cdot\text{s}^{-1}$ en $t = 3\text{ s}$).
+      * À $t_2 = 3{,}4\text{ s}$ : $\dot{\theta}(3{,}4\text{ s}) \approx +0{,}16\text{ rad}\cdot\text{s}^{-1}$ (ou par le calcul : $\dot{\theta}(3{,}4) = -0{,}2\sin\left(\frac{2\pi}{4}\times 3{,}4\right) \approx +0{,}162\text{ rad}\cdot\text{s}^{-1}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $T_0 = 4\text{ s}$ et $\theta_m = \frac{\dot{\theta}_{\max} \cdot T_0}{2\pi} = \frac{0{,}2 \times 4}{2\pi} \approx 0{,}127\text{ rad}$
+  * $E_m = \frac{1}{2} J_\Delta \dot{\theta}_{\max}^2 = \frac{1}{2} \times 6{,}67 \cdot 10^{-3} \times (0{,}2)^2 \approx 1{,}33 \cdot 10^{-4}\text{ J}$
+  * Travail du couple de torsion : $W_C = \Delta E_c = \frac{1}{2}J_\Delta\left(\dot{\theta}^2(t_2) - \dot{\theta}^2(t_1)\right)$
+--------------------------------------------------------------------------------

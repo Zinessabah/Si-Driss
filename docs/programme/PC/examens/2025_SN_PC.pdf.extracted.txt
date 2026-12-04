@@ -268,58 +268,211 @@ Figure 3
 
 === TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 
---- [FIGURE / SCHÉMA DÉCODÉ : Graphique de suivi cinétique (Exercice 1, Partie 2)] ---
-- **Contexte de l'exercice** : Chimie - Suivi cinétique d'une réaction d'estérification.
-- **Description du dispositif ou montage** : Graphique cartésien représentant l'avancement $x$ en fonction du temps $t$.
-- **Analyse détaillée du graphe / courbe / tableau** :
-    - Axe des abscisses : temps $t$ en minutes (min). Graduations visibles : 30, 60.
-    - Axe des ordonnées : avancement $x$ en millimoles (mmol). Graduations visibles : 26,6 et 53,2.
-    - Trois courbes sont tracées et étiquetées : Courbe (a), Courbe (b), Courbe (c).
-    - La Courbe (a) est la plus élevée (cinétique la plus rapide).
-    - La Courbe (b) est intermédiaire.
-    - La Courbe (c) est la plus basse (cinétique la plus lente).
-    - Toutes les courbes partent de l'origine (0,0).
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Courbes x(t) (Exercice 1 - Partie 2 : Suivi cinétique d'une réaction d'estérification)] ---
+- **Contexte de l'exercice** : Chimie — Suivi cinétique de la réaction d'estérification entre l'acide éthanoïque et le propan-1-ol selon trois conditions expérimentales (Expériences 1, 2 et 3).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Trois courbes d'avancement temporel $x(t)$ tracées sur le même repère quadrillé, étiquetées `Courbe (a)`, `Courbe (b)` et `Courbe (c)`.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $x$ en $\text{mmol}$ ; gradué $0 ; 26{,}6 ; 53{,}2$ (4 petits carreaux pour $26{,}6\text{ mmol}$), soit une échelle de $6{,}65\text{ mmol}$ par petit carreau.
+  * Grandeur en abscisse (axe X) : $t$ en $\text{min}$ ; gradué $0, 30, 60$ (3 petits carreaux pour $30\text{ min}$), soit une échelle de $10\text{ min}$ par petit carreau.
+  * Allure : Trois courbes croissantes partant de $(0 ; 0)$ et tendant asymptotiquement vers le même palier horizontal final.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ min}$) : $x(0) = 0\text{ mmol}$ pour les trois courbes.
+    - Asymptote / régime permanent : Palier horizontal commun à $x_f = 133\text{ mmol}$ (20 petits carreaux, soit $5 \times 26{,}6\text{ mmol}$).
+    - Tangente à l'origine : Non tracée (la pente initiale est maximale pour `Courbe (a)`, intermédiaire pour `Courbe (b)`, minimale pour `Courbe (c)`).
+    - Période / pseudo-période : Temps de demi-réaction ($x = \frac{x_f}{2} = 66{,}5\text{ mmol}$, soit 10 petits carreaux) :
+      * `Courbe (a)` (Expérience 3 : $\theta_2 > \theta_1$ avec catalyseur $\text{H}_2\text{SO}_4$) : $t_{1/2} \approx 15\text{ min}$.
+      * `Courbe (b)` (Expérience 2 : $\theta_2 > \theta_1$ sans catalyseur) : $t_{1/2} = 50\text{ min}$ (5 petits carreaux).
+      * `Courbe (c)` (Expérience 1 : température $\theta_1$) : $t_{1/2} \approx 120\text{ min}$.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $x_f = 133\text{ mmol} = 0{,}133\text{ mol}$ (identique pour les trois expériences car température et catalyseur modifient la cinétique sans déplacer l'état d'équilibre).
+  * Rendement : $r = \frac{x_f}{x_{\max}} = \frac{0{,}133}{0{,}200} \approx 0{,}665 = 66{,}5\%$.
+--------------------------------------------------------------------------------
 
---- [TABLEAU / QCM : Exercice 2, Question 1] ---
-- **Contexte de l'exercice** : Physique - Désintégration du cadmium 107.
-- **Description du dispositif ou montage** : Tableau à quatre lignes (A, B, C, D) proposant des affirmations à choisir.
-- **Analyse détaillée du graphe / courbe / tableau** :
-    - Option A : "Dans le noyau $^{107}_{48}\text{Cd}$ il y a 59 protons."
-    - Option B : "La désintégration d'un échantillon radioactif est d'autant plus rapide que sa constante radioactive $\lambda$ est plus petite."
-    - Option C : "Dans le diagramme (N, Z) de Ségre, les isotopes sont sur une ligne perpendiculaire à l'axe des Z."
-    - Option D : "La cohésion du noyau est d'autant plus forte que son énergie de liaison par nucléon est petite."
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau QCM (Exercice 2 - question 1)] ---
+- **Contexte de l'exercice** : Physique nucléaire — Désintégration du cadmium 107 (${}^{107}_{48}\text{Cd}$).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Tableau à 4 lignes et 2 colonnes proposant quatre affirmations étiquetées `A`, `B`, `C` et `D`.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Tableau de propositions :
+    - `A` : Dans le noyau ${}^{107}_{48}\text{Cd}$ il y a 59 protons.
+    - `B` : La désintégration d'un échantillon radioactif est d'autant plus rapide que sa constante radioactive $\lambda$ est plus petite.
+    - `C` : Dans le diagramme $(N, Z)$ de Segré, les isotopes sont sur une ligne perpendiculaire à l'axe des $Z$.
+    - `D` : La cohésion du noyau est d'autant plus forte que son énergie de liaison par nucléon est petite.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * L'affirmation juste est `C` (les isotopes ont le même numéro atomique $Z$, ils sont donc alignés verticalement, perpendiculairement à l'axe des $Z$).
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 4)] ---
-- **Contexte de l'exercice** : Exercice 3 : Électricité - Charge d'un condensateur.
-- **Description du dispositif ou montage** : Circuit contenant un générateur de courant G, un interrupteur K avec deux positions (1) et (2), une résistance R, un condensateur $C_0$, une bobine (b) de caractéristiques $(L, r)$, et un voltmètre M mesurant la tension $u_c$ aux bornes du condensateur. Le point N est une borne de sortie.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma de circuit).
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 3 : Électricité)] ---
+- **Contexte de l'exercice** : Électricité — Charge d'un condensateur par un générateur de courant et décharge oscillante dans un dipôle $RL$.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Générateur idéal de courant `G` (cercle traversé par un trait vertical) en série avec un conducteur ohmique `R` dans la branche de gauche.
+    - Interrupteur `K` à double position `(1)` et `(2)` en haut de la branche centrale.
+    - Condensateur de capacité `C_0` dans la branche centrale (entre `K` et le nœud `M`), tension `u_C` fléchée vers le haut et courant `i` fléché vers le bas.
+    - Bobine `(b)` d'inductance `L` et de résistance interne `r` dans la branche de droite (entre le nœud `N` relié à `(2)` et le nœud `M`).
+  * Branchements & appareils :
+    - Position `(1)` : charge de `C_0` à courant constant $I_0 = 1\ \mu\text{A}$.
+    - Position `(2)` : décharge oscillante de `C_0` dans la bobine `(b)`.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * En position `(1)` : $u_C(t) = \frac{I_0}{C_0} t$.
+  * En position `(2)` : $L C_0 \frac{\mathrm{d}^2 u_C}{\mathrm{d}t^2} + r C_0 \frac{\mathrm{d}u_C}{\mathrm{d}t} + u_C = 0$ avec $i(t) = C_0 \frac{\mathrm{d}u_C}{\mathrm{d}t}$ (en convention récepteur pour le sens de $i$ indiqué ? Attention : si $i$ sort de l'armature inférieure vers `M`, alors $i = C_0 \frac{\mathrm{d}u_C}{\mathrm{d}t}$).
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 4)] ---
-- **Contexte de l'exercice** : Exercice 3 : Électricité - Charge d'un condensateur.
-- **Description du dispositif ou montage** : Graphe de l'évolution temporelle de la tension $u_c(t)$ lors de la charge.
-- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : $u_c(\text{V})$, gradué de 0 à 4. Axe des abscisses : $t(\text{s})$, gradué de 0 à 4. La courbe est une droite passant par l'origine $(0,0)$, indiquant une variation linéaire de la tension en fonction du temps.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 3 - 1. Charge d'un condensateur)] ---
+- **Contexte de l'exercice** : Électricité — Évolution temporelle de la tension $u_C(t)$ lors de la charge d'un condensateur à courant constant $I_0 = 1\ \mu\text{A}$.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $u_C(t)$ obtenue par acquisition informatisée.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_C$ en $\text{V}$ ; gradué $0, 2, 4$, échelle de $2\text{ V}$ par grande division (2 petits carreaux par grande division, soit $1\text{ V}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{s}$ ; gradué $0, 2, 4$, échelle de $2\text{ s}$ par grande division (2 petits carreaux par grande division, soit $1\text{ s}$ par petit carreau).
+  * Allure : Droite linéaire croissante passant par l'origine $(0 ; 0)$.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ s}$) : $u_C(0) = 0\text{ V}$.
+    - Points exacts sur la droite : $(2\text{ s} ; 2\text{ V})$, $(4\text{ s} ; 4\text{ V})$, $(6\text{ s} ; 6\text{ V})$, $(8\text{ s} ; 8\text{ V})$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Confondue avec la droite.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Coefficient directeur : $k = \frac{\Delta u_C}{\Delta t} = 1\text{ V}\cdot\text{s}^{-1}$
+  * $C_0 = \frac{I_0}{k} = \frac{1 \cdot 10^{-6}}{1} = 10^{-6}\text{ F} = 1\ \mu\text{F}$
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 5)] ---
-- **Contexte de l'exercice** : Exercice 3 : Électricité - Décharge d'un condensateur dans un dipôle RL.
-- **Description du dispositif ou montage** : Graphe de la tension $u_c(t)$ lors de la décharge oscillante.
-- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : $u_c(\text{V})$, gradué de -4 à 7. Axe des abscisses : $t$. La courbe présente des oscillations amorties. Une annotation indique un intervalle de temps $7.10^{-3}$. Des points $t_a$ et $t_b$ sont marqués sur l'axe des temps.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice 3 - 2. Décharge dans un dipôle RL)] ---
+- **Contexte de l'exercice** : Électricité — Oscillations libres amorties dans un circuit $RLC$ série.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $u_C(t)$ avec deux instants repérés $t_A$ et $t_B$, et une double flèche horizontale en haut indiquant la durée $7 \cdot 10^{-5}\text{ s}$ entre $t_A$ et $t_B$.
+  * Branchements & appareils : Acquisition informatisée.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $u_C$ en $\text{V}$ ; gradué $-4, 0, 4, 7$, échelle de $1\text{ V}$ par petit carreau.
+  * Grandeur en abscisse (axe X) : $t$ (unité en secondes donnée par la double flèche `7.10^{-5} s` correspondant à 7 petits carreaux), soit une échelle de $10^{-5}\text{ s}$ par petit carreau.
+  * Allure : Sinusoïde amortie (régime pseudopériodique).
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ s}$) : $u_C(0) = U_0 = 10\text{ V}$ (3 petits carreaux au-dessus de $7\text{ V}$).
+    - Asymptote / régime permanent : $u_C \to 0$ quand $t \to +\infty$.
+    - Tangente à l'origine : Horizontale à $t = 0$.
+    - Période / pseudo-période : $T = 4 \times (t_B - t_A) = 4 \times 7 \cdot 10^{-5}\text{ s} = 2{,}8 \cdot 10^{-4}\text{ s}$ (28 petits carreaux).
+    - Point d'équivalence ou extremum :
+      * Instant $t_A = 14 \cdot 10^{-5}\text{ s}$ (premier minimum négatif) : $u_C(t_A) = -7\text{ V}$ (3 petits carreaux sous $-4\text{ V}$).
+      * Instant $t_B = 21 \cdot 10^{-5}\text{ s}$ (passage par $0$ en croissant) : $u_C(t_B) = 0\text{ V}$.
+      * Deuxième maximum à $t = 28 \cdot 10^{-5}\text{ s}$ : $u_C = +5\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Pseudo-période : $T = 2{,}8 \cdot 10^{-4}\text{ s}$
+  * Entre $t_A$ et $t_B$, $u_C(t)$ est croissante ($\frac{\mathrm{d}u_C}{\mathrm{d}t} > 0$), d'où le signe de $i(t) = C_0\frac{\mathrm{d}u_C}{\mathrm{d}t} > 0$.
+  * Énergie dissipée par effet Joule entre $t = 0$ et $t = t_A$ (deux extrema où $i = 0$) :
+    $$|E_{\text{th}}| = \frac{1}{2} C_0 \left(U_0^2 - u_C^2(t_A)\right) = \frac{1}{2} \times 10^{-6} \times (10^2 - (-7)^2) = 2{,}55 \cdot 10^{-5}\text{ J}$$
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Page 5)] ---
-- **Contexte de l'exercice** : Exercice 3 : Électricité - Sélection et démodulation d'une onde modulée en amplitude.
-- **Description du dispositif ou montage** : Chaîne électronique simplifiée. Comprend une antenne, une diode D, un condensateur C, un étage d'amplification (Étage 1), un circuit de démodulation avec diode D, résistance R, condensateur $C_0$, résistance $R_2$, et un mètre M (Étage 2), suivi d'un second amplificateur vers une sortie HP.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma bloc).
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Exercice 3 - 3. Réception AM)] ---
+- **Contexte de l'exercice** : Électricité / Télécommunications — Sélection et démodulation d'une onde modulée en amplitude.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - `Étage 1` : Antenne reliée au circuit d'accord parallèle composé de la bobine `(b)` d'inductance $L$ et d'un condensateur variable $C$, relié à la masse.
+    - Bloc `Amplification` intermédiaire.
+    - `Étage 2` : Diode idéale `D` en série (passante vers le nœud `B`), suivie du résistor `R` et du condensateur `C_0` en parallèle entre `B`, `N` et la masse `M`, puis du condensateur `C_2` en série et du résistor `R_2` en parallèle avec la masse `M`.
+    - Bloc `Amplification` final suivi du haut-parleur `HP`.
+  * Branchements & appareils : Chaîne complète de réception AM référencée à la masse commune `M`.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électronique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Sélection (Étage 1) : $f_p = \frac{1}{2\pi\sqrt{L C_1}} \implies C_1 = \frac{1}{4\pi^2 L f_p^2}$.
+  * Démodulation (Étage 2 : détecteur d'enveloppe + élimination de la composante continue) : bonne détection si $T_p \ll R_0 C_0 < T_s$ avec $T_p = \frac{1}{f_p}$ et $T_s = \frac{1}{f_s}$.
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 6)] ---
-- **Contexte de l'exercice** : Exercice 4 : Mécanique - Mouvement d'un satellite artificiel.
-- **Description du dispositif ou montage** : Schéma montrant la Terre (centre O, rayon $R_T$) et un satellite (S) sur une orbite circulaire. Vecteurs position $\vec{u}$, normale $\vec{n}$, et altitude $h$.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma géométrique).
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Exercice 4 : Mécanique - Partie 1)] ---
+- **Contexte de l'exercice** : Mécanique — Mouvement circulaire uniforme d'un satellite artificiel $(S)$ autour de la Terre.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Sphère intérieure représentant `La Terre` de centre `O` et de rayon $R_T$.
+    - Orbite circulaire en pointillés entourant la Terre à l'altitude $h$ de sa surface, parcourue par `Le satellite (S)` de centre d'inertie $G_S$.
+  * Branchements & appareils : Repère de Frenet $(G_S, \vec{u}, \vec{n})$ : vecteur unitaire tangentiel $\vec{u}$ dans le sens du mouvement (antihoraire), vecteur unitaire normal $\vec{n}$ dirigé vers le centre $O$ de la Terre.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma mécanique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Trajectoire circulaire de rayon $r = R_T + h$ (échelle non respectée).
+  * Valeurs remarquables :
+    - Rayon de la Terre : $R_T = 6380\text{ km}$.
+    - Altitude : $h = 1336\text{ km}$.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Période de révolution $T = 1\text{ h } 52\text{ min}$.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Force gravitationnelle dans la base de Frenet : $\vec{F} = G\frac{m_T m_S}{(R_T + h)^2}\vec{n}$
+  * $\frac{T^2}{(R_T + h)^3} = \frac{4\pi^2}{G m_T}$
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 6)] ---
-- **Contexte de l'exercice** : Exercice 4 : Mécanique - Mouvement d'un oscillateur.
-- **Description du dispositif ou montage** : Système masse-ressort horizontal. Un solide (S) de masse $m$ est attaché à un ressort de raideur $K$. L'origine O correspond à la position d'équilibre. Axe des abscisses $x$.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma de montage).
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Exercice 4 : Mécanique - Partie 2)] ---
+- **Contexte de l'exercice** : Mécanique — Mouvement d'un oscillateur horizontal (solide-ressort) sans frottement.
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - Support fixe vertical à gauche.
+    - Ressort horizontal à spires non jointives de raideur $K$, relié au solide `(S)` de masse $m$ et de centre d'inertie `G` glissant sans frottement sur un plan horizontal.
+  * Branchements & appareils : Repère galiléen $R(O, \vec{i})$ horizontal dirigé vers la droite, origine $O$ confondue avec la position de `G` à l'équilibre, abscisse repérée par $x$.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma mécanique).
+  * Grandeur en abscisse (axe X) : Abscisse $x$ de `G` (non graduée).
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : $x(0) = X_m$ (lâcher sans vitesse initiale dans le sens positif).
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\ddot{x} + \frac{K}{m}x = 0$
+  * $E_{pe} = \frac{1}{2} K x^2$
+--------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 6)] ---
-- **Contexte de l'exercice** : Exercice 4 : Mécanique - Mouvement d'un oscillateur.
-- **Description du dispositif ou montage** : Graphe de l'évolution temporelle de la vitesse $v_x(t)$ du centre d'inertie G.
-- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : $v_x (10^{-2} \text{ ms}^{-1})$, gradué de -6,25 à 12,5. Axe des abscisses : $t$. La courbe est sinusoïdale (type cosinus) avec des extrémités à +12,5 et -6,25. Un intervalle de temps est marqué par une double flèche.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Exercice 4 : Mécanique - Partie 2)] ---
+- **Contexte de l'exercice** : Mécanique — Évolution temporelle de la vitesse $v_x(t)$ du centre d'inertie `G` de l'oscillateur horizontal.
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe $v_x(t)$ obtenue par enregistrement vidéo, avec une double flèche horizontale indiquant la durée `1 s` sur une période complète.
+  * Branchements & appareils : Sans objet.
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : $v_x$ en $10^{-2}\text{ m}\cdot\text{s}^{-1}$ ; gradué $-6{,}25 ; 0 ; 6{,}25 ; 12{,}5$, échelle de $6{,}25 \cdot 10^{-2}\text{ m}\cdot\text{s}^{-1}$ par grande division (2 petits carreaux par grande division, soit $3{,}125 \cdot 10^{-2}\text{ m}\cdot\text{s}^{-1}$ par petit carreau).
+  * Grandeur en abscisse (axe X) : $t$ en $\text{s}$ ; la double flèche `1 s` couvre $4$ grandes divisions horizontales (entre la 2e et la 6e grande ligne), soit une échelle de $0{,}25\text{ s}$ par grande division ($0{,}125\text{ s}$ par petit carreau).
+  * Allure : Sinusoïde pure non amortie (fonction de la forme $-v_{\max}\sin\left(\frac{2\pi}{T_0}t\right)$).
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0\text{ s}$) : $v_x(0) = 0\text{ m}\cdot\text{s}^{-1}$, décroissant immédiatement vers les valeurs négatives (d'où $x(0) = +X_m$ et $\varphi = 0\text{ rad}$).
+    - Asymptote / régime permanent : Régime périodique non amorti.
+    - Tangente à l'origine : Pente négative maximale en $t = 0$.
+    - Période / pseudo-période : $T_0 = 1\text{ s}$ (4 grandes divisions horizontales).
+    - Point d'équivalence ou extremum : Vitesse maximale en valeur absolue $v_{\max} = 12{,}5 \cdot 10^{-2}\text{ m}\cdot\text{s}^{-1}$ (minima à $-12{,}5 \cdot 10^{-2}\text{ m}\cdot\text{s}^{-1}$ en $t = 0{,}25\text{ s}$ et $1{,}25\text{ s}$ ; maxima à $+12{,}5 \cdot 10^{-2}\text{ m}\cdot\text{s}^{-1}$ en $t = 0{,}75\text{ s}$ et $1{,}75\text{ s}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $T_0 = 1\text{ s}$ et $\varphi = 0\text{ rad}$
+  * $X_m = \frac{v_{\max} \cdot T_0}{2\pi} = \frac{12{,}5 \cdot 10^{-2} \times 1}{2\pi} \approx 2{,}0 \cdot 10^{-2}\text{ m}$
+  * $K = m \frac{4\pi^2}{T_0^2} = 0{,}25 \times 40 = 10\text{ N}\cdot\text{m}^{-1}$
+  * $\Delta E_{pe} = \frac{1}{2}K\left(x^2(2{,}5\text{ s}) - x^2(1\text{ s})\right) = \frac{1}{2}K\left((-X_m)^2 - (+X_m)^2\right) = 0\text{ J}$
+--------------------------------------------------------------------------------
