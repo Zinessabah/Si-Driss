@@ -33,7 +33,7 @@ industrièlle, pour préparer quelques métaux et quelques gaz de haute pureté.
 Le but de cette partie de l’exercice est l’étude de l’électrolyse d’une solution de
 chlorure d’étain II.
 Données :
- Constante de Faraday : F = 9,65.104 C.mol-1 ;
+ Constante de Faraday : $\mathcal{F} = 9{,}65 \cdot 10^{4}\ \text{C.mol}^{-1}$ ;
  Volume molaire des gaz dans les conditions de l’expérience : Vm = 24 L.mol-1.
 On réalise l’électrolyse d’une solution de chlorure d’étain II de formule2
 (aq) (aq)	(Sn 2 C ) 
@@ -61,7 +61,7 @@ Le but de cette partie de l’exercice est l’étude d’une solution aqueuse d
 et son dosage par pH métrie.
 Données :
  Toutes les mesures ont été faites à 25°C ;
- Le produit ionique de l’eau : Ke = 1014 ;
+ Le produit ionique de l’eau : $K_e = 10^{14}$ ;
  La constante pKA du couple	4(aq) 3(aq)	(NH / NH ) :	A 4(aq) 3(aq)	pK (NH / NH ) 9, 2 
  Les zones de virage de quelques indicateurs colorés :
 Indicateur
@@ -74,7 +74,7 @@ phtaleine
 Zone de virage 3,1 – 4,4 5,2 – 6,8 6,0 – 7,6 8,2 - 10
 1- Etude de la solution aqueuse d’ammonique :
 On considère une solution aqueuse (SB) d’ammoniaque de volume V et de
-concentration molaire CB = 2.10-2 mol.L-1. La mesure de son pH donne pH = 10,75.
+concentration molaire $C_B = 2 \cdot 10^{-2}\ \text{mol.L}^{-1}$. La mesure de son pH donne pH = 10,75.
 
 -- 2 of 7 --
 
@@ -97,7 +97,7 @@ fonction de : CB et τ. Calculer sa valeur.
 2- Etude de la solution d’ammonique par une solution d’acide chlorhydrique.
 On titre par pH métrie, un volume VB = 30 mL de la solution d’ammoniaque (S’B), de
 concentration molaire C’B, à l’aide d’une solution (SA) d’acide chlorhydrique de
-concentration molaire CA = 2.10-2 mol.L-1.
+concentration molaire $C_A = 2 \cdot 10^{-2}\ \text{mol.L}^{-1}$.
 2-1- Ecrire l’équation chimique modélisant ce dosage.
 2-2- La courbe de la figure 1 représente les variations du pH du mélange en
 fonction du volume VA de la solution (SA) d’acide chlorhydrique ajoutée.
@@ -130,8 +130,8 @@ Huygens avec sa téorie ondulatoire.
 Le but de cet exercice est l’étude de quelques propriétés de la lumière, et son
 exploitation pour déterminer le diamètre d’un cheveu.
 Données :
- Célerité de propagation de la lumière dans le vide : c = 3.108 m.s-1 ;
- Constante de Planck : h = 6,63.10-34 J.s.
+ Célerité de propagation de la lumière dans le vide : $c = 3 \cdot 10^{8}\ \text{m.s}^{-1}$ ;
+ Constante de Planck : $h = 6{,}63 \cdot 10^{-34}\ \text{J.s}$.
 On réalise l’exprérience de la diffraction de la lumière à d’une source laser
 monochromatique de longueur d’onde dans le vide λ. On fixe à quelques centimètres
 de cette source un fil fin de diamètre a une distance D = 5,54 m, un écran E (Figure1).
@@ -178,7 +178,7 @@ d’étudier un circuit expérimental simple permettant de recevoir une onde AM.
 Dans une première phase, on a réalisé le cirsuit de la figure 1,
 qui est composé de :
  Condensateur de capacité C ;
- Conducteur ohmique de résistance R = 106 Ω ;
+ Conducteur ohmique de résistance $R = 10^{6}\ \Omega$ ;
  Générateur de f.é.m. E et de résistance négligeable ;
  Interrupteur K à double position.
 On charge complétement le condensateur, puis on bascule
@@ -198,7 +198,7 @@ C max	u (t) U .e
 de l’équation différentielle.
 1-3- Montrer que la capacité du
 condensateur est : C ≈ 1 nF. Figure 2
-(1 nF = 10-9 F)
+($1\ \text{nF} = 10^{-9}\ \text{F}$)
 2- Etude des oscillations libres dans un circuit RLC série :
 Dans une deuxième phase, on remplace le conducteur ohmique précédent par une
 bobine (b) de coefficient d’inductance L et de résistance r (Figure 3).
@@ -304,7 +304,7 @@ La position d’équilibre est choisie comme état de référence de l’énergi
 torsion (EPt = 0 lorsque θ = 0), et le plan horizontal passant par G comme état de
 référence de l’énergie potentielle de pesanteur (EPP = 0).
 On donne : Le moment d’inertie de la barre par
-rapport à l’axe de rotation (Δ) : JΔ = 2,9.10-3 kg.m2.
+rapport à l’axe de rotation (Δ) : $J_\Delta = 2{,}9 \cdot 10^{-3}\ \text{kg.m}^{2}$.
 La courbe de la figure 2, représente les variations de
 l’énergie potentielle de torsion EPt en fonction du
 temps.

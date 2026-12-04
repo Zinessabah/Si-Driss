@@ -140,6 +140,7 @@ Sachant que la tension U dans le circuit secondaire est proportionnelle à Δi
 Δt , et que
 l’allumage de la bougie est plus efficace, tant que la tension U est plus grande.
 Préciser laquelle des deux bobines assure le plus efficace allumage.
+Electricité : (05 points)2009SN
 Deux groupes d’élèves, au cours d’une séance de travaux pratiques, ont réalisés
 deux études différentes pour déterminer le coefficient d’inductance L et la
 résistance interne r d’une bobine.
@@ -169,7 +170,6 @@ Où I0 est l’intensité du courant en régime permanent et τ la constante du 
 valeur de r.
 1-4- Déterminer graphiquement la valeur de τ.
 1-5- Déduire la valeur de L.
-Electricité : (05 points)2009SN
 
 -- 4 of 38 --
 
@@ -200,6 +200,11 @@ circuit une tension proportionnelle à l’intensité du courant qui le traverse
 (u = k.i).
 Les oscillations sont entretenus lorsque k prend la valeur : k =50 (SI).
 Quelle est la valeur de la résistance de la bobine r.
+Exercice 2 : Electricité (04,5 points) 2009 RATTRAPPAGE
+Les condensateurs sont utilisés pour stocker de l’énergie, afin de la récupérer pour
+l’utiliser dans les circuits électroniques.
+Le but de cet exercice est d’étudier la charge d’un condensateur et sa décharge à
+travers une bobine.
 1- Partie I : Charge d’un condensateur par un générateur idéal de courant
 On réalise le circuit représenté sur la figure 1 où G est un
 générateur qui débite dans le circuit un courant d’intensité
@@ -208,11 +213,6 @@ On ferme l’interrupteur à l’instant t = 0, le circuit est alors
 traversé par un courant d’intensité I = 0,3 A.
 l’étude des variations de la tension uC aux bornes du condensateur permet de tracer le
 graphe de la figure 2
-Exercice 2 : Electricité (04,5 points) 2009 RATTRAPPAGE
-Les condensateurs sont utilisés pour stocker de l’énergie, afin de la récupérer pour
-l’utiliser dans les circuits électroniques.
-Le but de cet exercice est d’étudier la charge d’un condensateur et sa décharge à
-travers une bobine.
 
 -- 5 of 38 --
 
@@ -271,6 +271,7 @@ permet d’obtenir l’un des graphes (c) et (d) représentés ci-dessous.
 (c) (d)
 Déterminer le graphe correspondant à cette expérience, sachant que la valeur de la
 pseudo-période est voisine de celle la période propre de l’oscillateur.
+Electricité (05 points) 2010 S . NORMALE
 Les conducteurs ohmiques, les condensateurs et les bobines sont utilisés dans le
 montage de différents appareils électroniques
 On étudie dans cet exercice quelques dipôles utilisés pour réaliser une radio simple
@@ -296,7 +297,6 @@ en convention récepteur :
 condensateur ;
  La tension uR aux bornes du
 conducteur ohmique. Figure 2
-Electricité (05 points) 2010 S . NORMALE
 
 -- 7 of 38 --
 
@@ -324,11 +324,12 @@ pour recevoir une émission radio de fréquence f = 540 kHz, en utilisant trois 
 X, Y et Z.
 L’étage X est constitué d’une bobine (b) d’inductance L = 5,3 mH et de résistance
 négligeable, et d’un condensateur de capacité C ajustable entre deux valeurs :
-C1 = 13,1 pF et C2 = 52,4 pF. (on rappelle que : 1 μF = 10-12 F).
+$C_1 = 13{,}1\ \text{pF}$ et $C_2 = 52{,}4\ \text{pF}$. (on rappelle que : $1\ \mu\text{F} = 10^{-12}\ \text{F}$).
 Etage X Etage Y Etage Z
 Figure 3
 2-1- Quel est le rôle de chacun des étages Y et Z dans la réception de l’émission?
 2-2- S’assurer que l’étage X permet la sélection de l’émission désirée.
+Electricité (04,5 points) 2010 SR
 Le condensateur et la bobine sont des réservoirs d’énergie. Montés ensembles dans
 le même circuit, ils s’échangent l’énergie entre eux.
 On se propose à travers cet exercice d’étudier un circuit idéal LC, et d’étudier la
@@ -338,7 +339,6 @@ Un groupe d’élèves ont chargés complétement un
 condensateur de capacité C sous une tension continue
 U, et l’ont déchargé dans une bobine (b) d’inductance
 L et de résistance négligeable (Figure 1). Figure 1
-Electricité (04,5 points) 2010 SR
 
 -- 8 of 38 --
 
@@ -394,12 +394,12 @@ Figure 5 Figure 6
 2-2- Affecter à chaque courbe des figures 5 et 6, la tension correspondante.
 2-3- Déterminer le taux de modulation m, sachant que la sensibilité verticale de
 l’oscilloscope est 1 V/div. Conclure.
+électricité (04,5 points)2011 SN
 La minuterie est utilisée pour contrôler la consommation d’énergie dans les
 immeubles. C’est un appareil qui permet d’éteindre automatiquement les lampes
 des escaliers et couloirs après une durée préalablement ajustable.
 On vise à étudier le principe de fonctionnement d’une minuterie.
 Figure 1
-électricité (04,5 points)2011 SN
 
 -- 10 of 38 --
 
@@ -454,6 +454,7 @@ l’habitant de l’immeuble n’arrive chez soi.
 2-3- Déterminer la valeur limite RS de la résistance du conducteur ohmique qui
 permettra à l’habitant d’arriver chez soi avant que la lampe s’éteigne.
 (On considère que les valeurs de C, E et US n’ont pas changé).
+Electricité (05 points) 2011 SRR
 Le piano génère un ensemble de notes musicales classées selon une échelle
 musicale constituée de sept notes musicales essentielles.
 Le tableau suivant donne les fréquences correspondantes aux notes musicales
@@ -478,7 +479,6 @@ tension uC(t) aux bornes du condensateur.
 1-1- Représenter le schéma du dispositif
 expérimental permettant d’obtenir cette
 courbe.
-Electricité (05 points) 2011 SRR
 Figure 1
 
 -- 12 of 38 --
@@ -530,6 +530,7 @@ oscillations, et ils ont relié le circuit à un haut-parleur qui transforme l�
 3-1- Quel est le rôle de l’appareil d’entretien de point de vue énergétique.
 3-2- En se basant sur le tableau des fréquences des notes déterminer la note
 musicale émise par le haut-parleur.
+Electricité (04,5 points) : 2012 SN
 Dans le cadre de la réalisation d’un projet scientifique, une enseignante encadrante
 dans un club scientifique, propose à un groupe d’élèves de s’assurer du coefficient
 d’inductance L et de la résistance r d’une bobine (b), et du taux d’influence de cette
@@ -550,7 +551,6 @@ Figure 2
 1- Recopier la figure 1 sur votre copie, et représenter dessus, la tension uR aux
 bornes du résistor, et la tension ub aux bornes de la bobine, en convention
 récepteur.
-Electricité (04,5 points) : 2012 SN
 
 -- 14 of 38 --
 
@@ -596,11 +596,16 @@ totale d’un circuit série RLC libre :
 
 -- 15 of 38 --
 
+Electricité (05 points) :2012 SR
+Les condensateurs et les bobines jouent un role très important dans la transmission
+et la reception d’ondes électromagnétiques.
+Le but de cet exercice est l’étude du circuit idéal LC et à la réception et démodulation
+d’une ondes modulée en amplitude.
 Première partie : Etude du circuit LC :
 On réalise le circuit de la figure 2, qui est constitué de :
  Générateur de f.é.m. E = 12 V et de résistance
 négligeable ;
- Condensateur de capacité C = 4,7.10-3 F ;
+ Condensateur de capacité $C = 4{,}7 \cdot 10^{-3}\ \text{F}$ ;
  Résistor de résistance R = 200 Ω ;
  Bobine d’inductance L et de résistance négligeable ;
  Interruptur K à double position. Figure 1
@@ -633,11 +638,6 @@ des énergies : électrique et magnétique, emmagasinées respectivement dans le
 condensateur et la bobine.
 Montrer que l’énergie ET se conserve. Calculer sa valeur.
 différentielle.
-Le but de cet exercice est l’étude du circuit idéal LC et à la réception et démodulation
-d’une ondes modulée en amplitude.
-Les condensateurs et les bobines jouent un role très important dans la transmission
-et la reception d’ondes électromagnétiques.
-Electricité (05 points) :2012 SR
 
 -- 16 of 38 --
 
@@ -648,7 +648,7 @@ Partie 1 Partie 2 Partie 3
 Figure 3
 1- La partie 1 est constituée d’une antenne reliée à un circuit parallèle, constitué
 d’une bobine d’inductance ajustable et de résistance négligeable et d’un
-condensateur de capacité C1 = 4,7.10-10 F.
+condensateur de capacité $C_1 = 4{,}7 \cdot 10^{-10}\ \text{F}$.
 1-1- Quel est le rôle de la partie 1 ?
 1-2- Pour recevoir une onde AM de fréquence f = 160 KHz, on fixe l’inductance
 de la bobine sur la valeur L1. Calculer L1.
@@ -661,6 +661,10 @@ Associer chacune des courbes (a), (b) et (c), à la tension corréspondante. Jus
 
 -- 17 of 38 --
 
+Electricité (04,5 points):2013 SN
+Le but de cet exercice est de s’assurer expérimentalement de la valeur de la capacité C
+d’un condensateur, de déterminer le coefficient d’inductance L d’une bobine, et
+d’étudier un circuit expérimental simple permettant de recevoir une onde AM.
 0,5
 0,25
 0,5
@@ -672,7 +676,7 @@ Associer chacune des courbes (a), (b) et (c), à la tension corréspondante. Jus
 Dans une première phase, on a réalisé le cirsuit de la figure 1,
 qui est composé de :
  Condensateur de capacité C ;
- Conducteur ohmique de résistance R = 106 Ω ;
+ Conducteur ohmique de résistance $R = 10^{6}\ \Omega$ ;
  Générateur de f.é.m. E et de résistance négligeable ;
  Interrupteur K à double position.
 On charge complétement le condensateur, puis on bascule
@@ -692,7 +696,7 @@ C max	u (t) U .e
 de l’équation différentielle.
 1-3- Montrer que la capacité du
 condensateur est : C ≈ 1 nF. Figure 2
-(1 nF = 10-9 F)
+$(1\ \text{nF} = 10^{-9}\ \text{F})$
 2- Etude des oscillations libres dans un circuit RLC série :
 Dans une deuxième phase, on remplace le conducteur ohmique précédent par une
 bobine (b) de coefficient d’inductance L et de résistance r (Figure 3).
@@ -705,10 +709,6 @@ Figure 4
 2-3- En considérant que la pseudo période T est identique à la période propre T0
 de l’oscillateur, déterminer la valeur du coefficient L.
 2-4- Calculer l’énergie dissipée par effet joule entre les instant t1 = 0 et t2 = 2T.
-Electricité (04,5 points):2013 SN
-Le but de cet exercice est de s’assurer expérimentalement de la valeur de la capacité C
-d’un condensateur, de déterminer le coefficient d’inductance L d’une bobine, et
-d’étudier un circuit expérimental simple permettant de recevoir une onde AM.
 
 -- 18 of 38 --
 
@@ -726,6 +726,7 @@ valeur de R2 convenable, sachant que la fréquence de l’onde sonore
 modulante est : fS = 1 kHz.
 Partie 1 Partie 2 Partie 3
 Figure 5
+Electricité : (05 points):2013 SR
 La bobine est l’une des principales constituants des hauts-parleurs qui se trouvent
 dans la pluspart des appareils audio.
 Le but de cet exercice est de déterminer les deux caractéristiques d’une bobine d’un
@@ -737,7 +738,6 @@ représenté sur la figure 1, où : E = 12 V et R = 42 Ω.
 Juste après la fermeture du circuit, on visualise à l’aide d’un dispositif informatique
 convenable, l’évolution de la tension uR en fonction du temps. (Figure 2)
 Figure 1
-Electricité : (05 points):2013 SR
 Figure 2
 
 -- 19 of 38 --
@@ -790,6 +790,7 @@ condensateur.
 
 -- 20 of 38 --
 
+Electricité (04,5 points) :2014SN
 On trouve dans les laboatoires des produits chimiques sensibles à l’humidité de
 l’air. Pour déterminer le taux d’humidité x dans un laboratoire, un technicien a
 choisit de réaliser deux expériences, à fin de :
@@ -803,7 +804,6 @@ Le technicien de la boratpire a monté en série les composants suivants :
  La bobine (b) ;
  Un générateur idéal de tension de force électromotrice E ;
  Un interuupteur K.
-Electricité (04,5 points) :2014SN
 Dans cette expérience, on néglige la résistance r de
 la bobine devant R.
 A un instant t = 0, le technicien ferme
@@ -865,6 +865,7 @@ propre T0 de l’oscillateur électrique. Figure 3
 2-4- La capacité C du condensateur, varie avec le taux d’humidité x selon la
 relation : C = 0,5.x – 20, où C est donnée en (μF), et x un poucentage (%).
 Déterminer le taux d’humidité x à l’intérieur du laboratoire.
+Electricité : (04,5 points)2014 SR
 Un professeur demande à ses élèves de déterminer la capacité d’un condensateur,
 pour l’utiliser dans le circuit de détection des crêtes, qui est l’un des constituants
 essentiels dans un poste radio AM. Pour cela il leur propose les activités suivantes :
@@ -880,7 +881,6 @@ condensateur au cours de sa charge par le générateur idéal de courant, déliv
 courant d’intensité constante I0 = 72 μA.
 Figure 1
 Figure 2
-Electricité : (04,5 points)2014 SR
 
 -- 22 of 38 --
 
@@ -924,7 +924,7 @@ Figure 4
 La figure 5 représente le dispositif simple utilisé par les élèves pour recevoir une
 onde radio AM.
 L’expression, dans le système international d’unités (SI), de la tension à la sortie du
-circuit de sélection, s’écrit : u(t) = 0,1.[0,5.cos(103.π.t) + 0,7].cos(2.104.π.t)
+circuit de sélection, s'écrit : $u(t) = 0{,}1\cdot[0{,}5\cos(10^{3}\pi t) + 0{,}7]\cdot\cos(2\cdot 10^{4}\pi t)$
 3-1- Déterminer la fréquence FP de la tension porteuse et fS du signal modulant.
 3-2- Calculer la valeur du taux de modulation m. Que conclure ?
 3-3- Le circuit de détection des crêtes du circuit réalisé, est constitué
@@ -1022,6 +1022,7 @@ modulation est bonne. Figure 5
 
 -- 26 of 38 --
 
+Exercice 3 : (04,5 points) 2015 SR
 Les résistors, les condensateurs et les bobines, sont parmi les composants essentiels
 entrant dans la composition de plusieurs appareils électroniques qu’on utilise dans
 notre vie quotidienne.
@@ -1046,10 +1047,10 @@ b- La valeur de la constante de temps τ.
 c- La résistance r de la bobine.
 1-3- Vérifier que la valeur du coefficient d’inductance de la bobine est : L = 0,2 H.
 Figure 2
-Exercice 3 : (04,5 points) 2015 SR
 
 -- 27 of 38 --
 
+2- Oscillations libres dans un circuit RLC série :
 Pour obtenir des oscillations
 électriques libres, on remplace, le
 générateur, dans le circuit précédent
@@ -1068,8 +1069,8 @@ branchement du système d’acquisition permettant de suivre uC(t).
 pseudo période est égale à celle de la péride propre de l’oscillateur.
 2-4- Déterminer la valeur E1 de l’énergie du circuit à l’instant t = 36 ms.
 2-5- Justifier, du point de vue énergétique, le régime oscillatoire représenté sur la
-2- Oscillations libres dans un circuit RLC série :
 figure 3.
+Exercice III ( 4,5 points ) 2016 SN
 Certains dipôles électriques, comme les condensateurs et les bobines, permettent d’emmagasiner
 de l’énergie, qui se dissipe progressivement au cours du temps. On peut compenser cette énergie
 dissipée en utilisant des dispositifs adéquats.
@@ -1094,7 +1095,6 @@ C
 (1)
 c	u
 r
-Exercice III ( 4,5 points ) 2016 SN
 
 -- 28 of 38 --
 
@@ -1148,6 +1148,7 @@ Figure 3
 
 -- 29 of 38 --
 
+EXERCICE III ( 5 points)2016SR
 7
 P
 N
@@ -1206,7 +1207,6 @@ t
 8. Trouver l’énergie E emmagasinée par la bobine à l’instant t 2
 
  .
-EXERCICE III ( 5 points)2016SR
 
 -- 30 of 38 --
 
@@ -1220,8 +1220,8 @@ résistance négligeable qui est montée en parallèle avec un condensateur de c
 recevoir et sélectionner l’onde éliminer la composante continue
 éliminer la porteuse moduler l’onde
 1.2. Pour capter l’onde radio de la fréquence 0	f , la capacité C doit être fixée sur la valeur :
-499 pF 49 9pF	,
-4 99pF	, 0 499pF	,
+499 pF                                49,9 pF
+4,99 pF                               0,499 pF
 2. La partie 2 joue le rôle du détecteur d'enveloppe. La capacité du condensateur utilisé dans cette
 partie est 2	C 50 nF	 .
 2.1. La dimension du produit 2 2	R C	. est :
@@ -1249,6 +1249,7 @@ partie 1 partie 2
 
 -- 31 of 38 --
 
+Exercice III ( 5 points )2017 SN17
 )	1	(
 )	2	(
 i
@@ -1275,7 +1276,6 @@ E 6,5V	= ;
 - Une bobine d’inductance L et de résistance r ;
 - Un conducteur ohmique de résistance R 60	= W ;
 - Un interrupteur K à double position.
-Exercice III ( 5 points )2017 SN17
 Figure 2
 ( T )
 2 4 6 8
@@ -1360,6 +1360,7 @@ E
 R
 C
 (1)
+Exercice III ( 4,5 points )2017 SR
 Un professeur de physique se propose dans un premier
 temps, d’étudier l’influence de la résistance d’un conducteur
 ohmique sur la constante de temps au cours de la charge d’un
@@ -1372,7 +1373,6 @@ schématisé sur la figure 1 constitué de :
 - Un condensateur de capacité C ;
 - Une bobine d’inductance L et de résistance négligeable ;
 - Un interrupteur K à double position.
-Exercice III ( 4,5 points )2017 SR
 
 -- 33 of 38 --
 
@@ -1408,7 +1408,7 @@ Un élève a mis l’interrupteur K sur la position 1 à un instant t=0 considé
 dates.
 Les deux courbes (1) et (2) de la figure 2 représentent
 respectivement les évolutions temporelles de la tension
-C	u (t) aux bornes du condensateur pour 1	R = 20 W et 2	R .
+C	u (t) aux bornes du condensateur pour $R_1 = 20\ \Omega$ et $R_2$.
 T1 et T2 sont les tangentes aux courbes (1) et (2) à t=0.
 1.1- Reproduire le schéma de la figure 1 et indiquer
 comment est branché un système d’acquisition informatisé
@@ -1468,9 +1468,9 @@ Un premier groupe d'élèves d’une classe réalise, sous les directives du pro
 
 : - un conducteur ohmique de résistance R ;
 
-: - deux condensateurs (c,) et زيء) montés en parallèle, respectivement de capacités C, =7,5uF et
+: - deux condensateurs (c₁) et (c₂) montés en parallèle, respectivement de capacités $C_1 = 7{,}5\ \mu\text{F}$ et
 
-C  inconnue ;
+$C_2$ inconnue ;
 
 : - un interrupteur K.
 
@@ -1498,7 +1498,7 @@ Un deuxième groupe d'élèves de la même classe réalise le montage représent
 
 : constitué par :
 : - Un générateur idéal de tension de force électromotrice E ;
-: - Un conducteur ohmique de résistance R - 160042 ;
+: - Un conducteur ohmique de résistance $R = 1600\ \Omega$ ;
 
 : - Le condensateur précédent de capacité C, ;
 : - Un interrupteur K à double position.
@@ -1545,14 +1545,14 @@ Figure 3                                                               Figure 4
 
 t
 
-: 2.2. La solution de cette équation différentielle est de la forme  u,,(t) = Ee * . Trouver
-: l’expression de la constante de temps + en fonction de R et C;.
-: 2.3. Déterminer de nouveau la valeur de la capacité C,..
+: 2.2. La solution de cette équation différentielle est de la forme  $u_{C2}(t) = E e^{-\frac{t}{\tau}}$ . Trouver
+: l'expression de la constante de temps $\tau$ en fonction de R et $C_2$.
+: 2.3. Déterminer de nouveau la valeur de la capacité $C_2$.
 
 : 11- Etude d’un circuit RLC série
 
 Un élève de la même classe réalise le montage représenté sur la figure 5 qui comporte :
-- un condensateur, totalement chargé, de capacité C =2,5yF ;
+- un condensateur, totalement chargé, de capacité $C = 2{,}5\ \mu\text{F}$ ;
 
 - une bobine d'inductance Let de résistance r ;
 - un interrupteur K .
@@ -1601,13 +1601,13 @@ Figure 5                                                               Figure 6
 
 0,75
 
-| برد 20I8SR | | EXERCICE NÉS points)
+2018 SR          EXERCICE III ( 4,5 points )
 
 ْ Partie I- Réponse du dipôie RL à un échelon de tension ascendant             ,
 
 ْ expérimental de la figure 1 qui comporte :                                  1
 
- A l'instant t > 0, on ferme l'interrupteur K et on suit, à l’aide d’un
+ A l'instant $t = 0$, on ferme l'interrupteur K et on suit, à l’aide d’un
 
 : système d'acquisition informatisé, l’évolution de la
 
@@ -1633,7 +1633,7 @@ Les parties I et II sont indépendantes
 Pour déterminer l’inductance d’une bobine, on réalise le montage
 
 - Une bobine d’inductance L de résistance négligeable ;
-- Un conducteur ohmique de résistance R = 10Q ;                                                       R
+- Un conducteur ohmique de résistance $R = 10\ \Omega$ ;                                                       R
 - Un interrupteur K.
 
 - Un générateur de tension idéal de force électromotrice E ;                   أء (D
@@ -1648,7 +1648,7 @@ EE
 : 3, Sachant que l'expression de l'intensité du courant électrique traversant le circuit est :
 
 Ri
-i(t) “RU -€ L ). Trouver l’expression de la tensionu, en fonction de 1, E, R et L.
+$i(t) = \frac{E}{R}\left(1 - e^{-\frac{R t}{L}}\right)$. Trouver l'expression de la tension $u_L$ en fonction de $t$, $E$, $R$ et $L$.
 
 :  4. Calculer la valeur de la tension entre les bornes de la bobine à l’instant 1 ع ) . 2 2ع étant la
 
@@ -1709,11 +1709,11 @@ Figure 3
 . Recopier le numéro de la question et la lettre correspondante à la réponse juste
 
 : 1. Le circuit bouchon (partie 1 du dispositif } comporte une antenne et une bobine d’inductance
-. L=10mhH et de résistance négligeable qui est montée en parallèle avec un condensateur de
+. $L = 10\ \text{mH}$ et de résistance négligeable qui est montée en parallèle avec un condensateur de
 
 . capacité © variable.
 
-: Pour sélectionner une onde radio AM de fréquence f, = 530kHz, la capacité C doit être fixée sur
+: Pour sélectionner une onde radio AM de fréquence $f_0 = 530\ \text{kHz}$, la capacité C doit être fixée sur
 ؛ la valeur:
 
 ENT
@@ -1722,14 +1722,14 @@ ENT
 
 T
 
- | مو JC! 9pF ID} طحو QuF  [BTإم|
+A : $9\ \mu\text{F}$          B : $9\ \text{nF}$          C : $9\ \text{pF}$          D : $9\ \text{mF}$
 
 !ٍ  2. Sachant que la moyenne des fréquences des ondes sonores est 1 kHz et que la valeur de la
-: résistance À, qui permet d’avoir une bonne démodulation de l’onde radio étudiée est R, =35 Q .
+: résistance $R_1$, qui permet d'avoir une bonne démodulation de l'onde radio étudiée est $R_1 = 35\ \Omega$ .
 
-:  la valeur عل la capacité du condensateur C, utilisé dans la partie 2 doit être :
+: la valeur de la capacité du condensateur $C_1$ utilisé dans la partie 2 doit être :
 
-[AÏ  SOuF | B|  2OuF    | CI  50mF D! 20» |
+A : $50\ \mu\text{F}$          B : $20\ \mu\text{F}$          C : $50\ \text{mF}$          D : $20\ \text{nF}$
 0,25 : 3. La partie 3 du dispositif sert à :
 . | À : Moduler              B | Sélectionner la       © ٠ Eliminer la            D | Détecter
 l'amplitude.                 fréquence de                  composante                  l'enveloppe.

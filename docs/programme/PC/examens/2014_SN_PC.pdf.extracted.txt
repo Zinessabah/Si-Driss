@@ -35,19 +35,10 @@ On désignera l’acide salicylique par AH et sa base conjuguée par A-.
 Données :
  Toutes les mesures on été efféctuées à 25°C ;
  La formule de l’acide salicylique :
- Les conductivités molaires ioniques :	-
--3 2 -1
-λ = 3, 62.10 S.m .molA	 ,	+
-3
--3 2 -1
-H O
-λ = 35.10 S.m .mol	 ;
+ Les conductivités molaires ioniques : $\lambda_{A^-} = 3{,}62 \cdot 10^{-3}\ \text{S.m}^{2}\text{.mol}^{-1}$ , $\lambda_{\text{H}_3\text{O}^+} = 35 \cdot 10^{-3}\ \text{S.m}^{2}\text{.mol}^{-1}$ ;
  On néglige l’influence des ions HO- sur la conductivité de la solution, et on écrit
 l’expression de la conductivité σ d’une solution diluée d’un acide AH comme suit :
-3 3	A H O
-σ λ A λ H O	 
- 
-   	    
+$\sigma = \lambda_{A^-}\,[\text{A}^-] + \lambda_{\text{H}_3\text{O}^+}\,[\text{H}_3\text{O}^+]$ .
  Pour le couple	(aq) (aq)	(AH / A ) : pKA = 3 ;
  Zones de virage de quelques indicateurs colorés:
 Indicateur coloré Hélianthine Rouge de bromophénol Rouge de crésol
@@ -55,18 +46,14 @@ Zone de virage 3 – 4,4 5,2 – 6,8 7,2 – 8,8
 1- Etude de la réaction de l’acide salicylique avec l’eau :
 On considère une solution aqueuse (S) d’acide salicylique de concentration molaire
 C = 5.10-3 mol.L-1 et de volume V = 100 mL. La mesure de la conductivité de la
-solution (S) donne la valeur : σ = 7,18 ?10-2 S.m-1.
+solution (S) donne la valeur : σ = $7{,}18 \cdot 10^{-2}\ \text{S.m}^{-1}$.
 1-1- Recopier le tableau descriptif suivant et le compléter.
-Equation de la réaction	(aq) 2 ( ) 3 (aq) (aq)	AH H O H O A 
- 
+Equation de la réaction	$\text{AH}_{(aq)} + \text{H}_2\text{O}_{(\ell)} \rightleftharpoons \text{H}_3\text{O}^+_{(aq)} + \text{A}^-_{(aq)}$
 Etat du système Avancement Quantités de matière (mol)
 Initial x = 0
 Intermédiaire x
 Final xéq
-1-2- Exprimer xéq, avancement de la réaction à l’équilibre, en fonction de :A
-λ 	 ,
-3	H O	λ 
-, σ et V. Calculer la valeur de xéq.
+1-2- Exprimer xéq, avancement de la réaction à l’équilibre, en fonction de : $\lambda_{A^-}$ , $\lambda_{\text{H}_3\text{O}^+}$ , σ et V. Calculer la valeur de xéq.
 1-3- Montrer que la valeur approximative du pH de la solution (S) est 2,73.
 1-4- Calculer le quotient de la réaction à l’équilibre Qr.éq.
 2- Dosage de l’acide salicylique par une solution d’hydroxyde de sodium :
@@ -96,13 +83,7 @@ a- Déterminer les coordonnées VBE et pHE du point d’équivalence.
 b- Calculer la concentration molaire C’A.
 c- A l’aide du tableau (Page 2/7), indiquer l’indicateur coloré convenable
 à ce dosage en l’abscence du pH mètre. Justifier.
-d- Déteminer le rapport 	
-éq
-éq
-A
-AH
-
-   , lorsque le volume de la solution (SB)
+d- Déteminer le rapport $\dfrac{[\text{A}^-]_{\text{éq}}}{[\text{AH}]_{\text{éq}}}$ , lorsque le volume de la solution (SB)
 ajouté au mélange réactionnel est : VB = 6 mL.
 3- Etude de la réaction de l’acide salicylique avec l’acide éthanoïque :
 Pour réaliser la réaction d’estérification entre l’acide éthanoïque CH3COOH et l’acide
@@ -133,7 +114,7 @@ appelés tsunami, se présentant sous forme de vagues qui se propagent aux surfa
 des eaux, et arrivent aux côtes avec des hautes énergies destructives.
 On modélise un tsunami par une onde mécanique progressive périodique, se
 propageant à la surface de l’eau avec une vitesse v variant avec la profondeur h de
-l’océan selon la relationv g.h		 , dans le cas des petites profondeurs comparées à la
+l’océan selon la relation $v = \sqrt{g \cdot h}$ , dans le cas des petites profondeurs comparées à la
 longueur d’onde (λ ˃˃ h) où : λ est la longueur d’onde et g l’intensité de pesanteur.
 On donne : g = 10 m.s-2.
 On étudiera la propagation d’un tsunami dans une région de l’océan de profondeur
@@ -197,13 +178,7 @@ indiquer dessus, le branchement de
 l’interface informatique. Figure 1
 (le branchement de l’interface est similaire à celui de l’oscilloscope)
 1-2- Etablir l’équation différentielle vérifiée par l’intensité du courant i(t).
-1-3- La solution de cette équation différentielle est :t
-τ	
-E
-i(t) (1 e )
-R
-
- 	 , exprimer τ
+1-3- La solution de cette équation différentielle est : $i(t) = \frac{E}{R}\left(1 - e^{-\frac{t}{\tau}}\right)$ , exprimer τ
 en fonction des paramètres du circuit.
 1-4- Vérifier que l’inductance de la bobine (b) est : L = 0,4 H.
 2- Deuxième expérience :
@@ -228,14 +203,7 @@ en évidence par la courbe ?
 vérifiée par uC(t).
 2-3- La solution de cette équation
 différentielle s’écrit sous la forme :
-C 0
-0
-2π
-u (t) U .cos .t
-T
- 
-  
- 
+$u_C(t) = U_0 \cdot \cos\left(\frac{2\pi}{T_0}\,t\right)$
 Trouver l’expression de la période
 propre T0 de l’oscillateur électrique. Figure 3
 
@@ -288,8 +256,7 @@ le repère(O, j)	 où l’axe(Oy)	 est vertical descendant (Figure 3).
 La position de GS Coïncide avec l’origine du repère(Oy)	 à l’origine
 des temps.
 On modélise l’action de l’air sur la partie (S) au cours de son
-mouvement par la force :2
-f k.v .j	 	 , oùv	 le vecteur vitesse de GS à
+mouvement par la force : $\vec{f} = -k\,v^2\,\vec{j}$ , où $\vec{v}$ le vecteur vitesse de GS à
 un instant t et k = 2,7 (SI).
 On néglige l’action de la poussée d’Archimède devant les autres
 forces appliquées à (S). Figure 3
@@ -308,11 +275,7 @@ forces appliquées à (S). Figure 3
 2-1- Déterminer, par analyse dimentionnelle, l’unité de la constante k dans le
 système international.
 2-2- Montrer que l’équation différentielle verifiée par la vitesse v s’écrit comme suit :
-2 2	dv 9.10 .v 9,8
-dt
-
- 	
-.
+$\frac{\mathrm{d}v}{\mathrm{d}t} + 9 \cdot 10^{-2}\,v^2 = 9{,}8$ .
 2-3- Déterminer la vitesse limite Vℓim du mouvement.
 2-4- Sachant que la vitesse du centre d’inertie GS à un instant t1 est v1 = 2,75 m.s-1,
 trouver, par application de la méthode d’Euler, la vitesse v2 à l’instant
@@ -349,7 +312,7 @@ cinétique EC ? Justifier.
 2- Donner la valeur de l’énergie mécanique Em du système oscillant.
 3- En déduire la valeur de la distance X0.
 4- Déterminer, à l’aide de la variation de l’énergie potentielle d’élasticité du
-système oscillant, le travail	A O	W (T)		 de la force de rappel	T	 appliquée par le
+système oscillant, le travail $W_{A \to O}(\vec{T})$ de la force de rappel $\vec{T}$ appliquée par le
 ressort sur (S), au cours du déplacement de G de la position A d’abscisse
 xA = X0 à la position O.
 

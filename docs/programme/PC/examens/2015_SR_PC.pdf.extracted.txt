@@ -41,10 +41,7 @@ molaire Cb = 1,5.10-2 mol.L-1.
 On ajoute progressivement, à un volume va = 10 mL d’une solution d’acide éthanoïque
 (Sa), de concentration molaire Ca, un volume vb de la solution (Sb) d’hydroxyde de
 sodium, puis on mesure le pH du mélange.
-La figure suivante donne les courbes pH = f(vb) et	b
-b
-dpH f (v )
-dv 	 de ce dosage.
+La figure suivante donne les courbes pH = f(vb) et $\frac{\mathrm{dpH}}{\mathrm{d}v_b} = f(v_b)$ de ce dosage.
 
 -- 2 of 7 --
 
@@ -67,12 +64,7 @@ ses deux caractéristiques.
 1-4- Préciser, en justifiant, laquelle des deux éspèces CH3COOH et CH3COO- est
 dominante dans le mélage réactionnel à pH = 7.
 1-5- Trouver, à l’aide de la courbe du dosage, le volume vb à ajouter pour que :
- 		3 eq
-3 eq
-CH COOH 1
-CH COO 
-  
-.
+$\dfrac{[\text{CH}_3\text{COOH}]_{\text{éq}}}{[\text{CH}_3\text{COO}^-]_{\text{éq}}} = 1$ .
 Deuxième partie : Synthèse de la phéromone (P)
 La synyhèse de la phéromone au laboratoire, peut être réalisée par la réaction entre
 l’acide éthanoïque (A) et un alcool (B) de formule C5H11-OH.
@@ -126,22 +118,13 @@ et les exploiter.
 3- La célerité de propagation de l’onde le long de la corde est :
  v = 5,10 m.s-1  v = 6,25 m.s-1  v = 7,30 m.s-1  v = 10,50 m.s-1
  Physique nucléaire (01,5 points) :
-Le noyau de Polonium210
-84 Po	 , se désintègre en un noyau de Plomb206
-82 Po	 .
+Le noyau de Polonium $^{210}_{84}\text{Po}$ , se désintègre en un noyau de Plomb $^{206}_{82}\text{Po}$ .
 4- Au cours de cette désintegration, il y’a émission d’une particule sous forme :
  Particule α  Neutron  Electron  Positron
 5- On considère un échantillon radioactif de Polonium 210, de demi-vie t1/2. Son
 activité initiale est a0, et son activité à un instant t est a(t):
-A l’instant t1 = 3 t1/2, le rapport	1
-0
-a(t )
-a est égal à :
-1
-3 1
-6 1
-8 1
-9
+A l’instant t1 = 3 t1/2, le rapport $\dfrac{a(t_1)}{a_0}$ est égal à :
+ $\dfrac{1}{3}$  $\dfrac{1}{6}$  $\dfrac{1}{8}$  $\dfrac{1}{9}$
 Exercice 3 : (04,5 points)
 Les résistors, les condensateurs et les bobines, sont parmi les composants essentiels
 entrant dans la composition de plusieurs appareils électroniques qu’on utilise dans
@@ -243,17 +226,12 @@ accessoires dans le repère(B,i)	 lié à la terre et supposé galiléen. On pre
 instant t = 0, considéré comme nouvelle origine des dates.
 Le système subit au cours de son mouvement deux types de frottements.
  Frottements dus au contact entre la partie B’C’ et le système (S), modélisés par une
-force constante :	1	f 6.i	 	 ;
- Frottements dus à l’action de l’air, modélisés par la force :2
-2	f 0,06.v .i	 	 ,où v
+force constante : $\vec{f}_1 = -6\,\vec{i}$ ;
+ Frottements dus à l’action de l’air, modélisés par la force : $\vec{f}_2 = -0{,}06\,v^2\,\vec{i}$ , où v
 représente la vitesse du centre d’inertie G.
 2-1- Par application de la deuxième loi de Newton, montrer que l’équation
 différentielle vérifiée par la vitesse v, s’écrit sous la forme :
-3 2	dv 10 .v 0,1 0
-dt
-
-  	
-.
+$\frac{\mathrm{d}v}{\mathrm{d}t} + 10^{-3}\,v^2 + 0{,}1 = 0$ .
 2-2- En exploitant le tableau
 ci-contre, et en utilisant la
 méthode d’Euler, calculer les

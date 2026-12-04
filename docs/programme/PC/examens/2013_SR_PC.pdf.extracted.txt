@@ -31,7 +31,7 @@ synthèse de quelques métaux et gaz.
 Le but de cet exercice est la synthèse du métal Nickel par la technique d’électrolyse.
 Données :
  La masse molaire du cuivre : M(Ni) = 58,7 g.mol-1 ;
- La constante de Faraday : F = 9,65.104 C.mol-1.
+ La constante de Faraday : $\mathcal{F} = 9{,}65 \cdot 10^{4}\ \text{C.mol}^{-1}$.
 Pour produire le métal Nickel, on réalise l’électrolyse d’une solution de chlorure de
 Nickel II de formule2
 (aq) (aq)	(Ni 2 C ) 
@@ -57,21 +57,14 @@ Le but de cette partie de l’exercice est l’étude de la réaction de l’aci
 avec l’eau et la synthèse du méthanoate d’éthyle.
 1- Etude de la réaction de l’acide méthanoïque avec l’eau :
 On considère une solution aqueuse d’acide méthanoïque, de volume V, et de
-concentration molaire C = 5,0 mol.m-3. La mesure de la conductivité de cette solution
-donne à 25°C : σ = 4,0.10-2 S.m-1.
+concentration molaire $C = 5{,}0\ \text{mol.m}^{-3}$. La mesure de la conductivité de cette solution
+donne à 25°C : $\sigma = 4{,}0 \cdot 10^{-2}\ \text{S.m}^{-1}$.
 Données :
- L’expression de la conductivité σ d’une solution aqueuse est	 	i i	σ = λ X		 , où 	i	X
+ L’expression de la conductivité σ d’une solution aqueuse est $\sigma = \sum_i \lambda_i [X_i]$, où $[X_i]$
 est la concentrations molaires effectives de l’espèce ionique Xi se trouvant dans la
 solution et λi sa conductivité molaire ioniques.
-	+
-3
--3 2 -1
-H O
-λ = 35, 0.10 S.m .mol
-	-
--3 2 -1
-HCOO
-λ = 5, 46.10 S.m .mol
+ $\lambda_{\text{H}_3\text{O}^+} = 35{,}0 \cdot 10^{-3}\ \text{S.m}^{2}\text{.mol}^{-1}$
+ $\lambda_{\text{HCOO}^-} = 5{,}46 \cdot 10^{-3}\ \text{S.m}^{2}\text{.mol}^{-1}$
 On néglige l’action des ions HO- sur la conductivité de la solution.
 
 -- 2 of 6 --
@@ -145,13 +138,11 @@ contamination radioactive. D’après le site : www.ciirad.org
 Le but de cet exercice est l’étude de la décroissance radioactive d’un échantillon
 d’épinard contaminé par l’iode 131 radioactif.
 Données :
- La demi-vie de l’iode 131 : t1/2= 8 jours ;
- 1 u = 931,5 MeV.c-2 ;
-131
-54	m( Xe) 130,8755 u		 ;
-131
-53	m( I) 130,8770 u		 ;
-	m(e ) 0,00055u 	 .
+ La demi-vie de l’iode 131 : $t_{1/2} = 8\ \text{jours}$ ;
+ $1\text{u} = 931{,}5\ \text{MeV.c}^{-2}$ ;
+ $m(^{131}_{54}\text{Xe}) = 130{,}8755\ \text{u}$ ;
+ $m(^{131}_{53}\text{I}) = 130{,}8770\ \text{u}$ ;
+ $m(\text{e}^-) = 0{,}00055\ \text{u}$.
 1- Etude du nucléide iode131
 53 I	 :
 1-1- La désintégration d’un noyau d’iode131

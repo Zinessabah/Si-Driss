@@ -33,7 +33,7 @@ Le but de cette partie de l’exercice est la synthèse du dibrome Br2 et du mé
 par électrolyse.
 Données :
  La masse molaire du cuivre : M(Cu) = 63,5 g.mol-1 ;
- La constante de Faraday : F = 9,65.104 C.mol-1.
+ La constante de Faraday : $\mathcal{F} = 9{,}65 \cdot 10^{4}\ \text{C.mol}^{-1}$.
 On réalise l’électrolyse d’une solution de bromure de cuivre II de formule2
 (aq) (aq)	(Cu 2 Br ) 
 	
@@ -137,7 +137,7 @@ Première partie : Etude du circuit LC :
 On réalise le circuit de la figure 2, qui est constitué de :
  Générateur de f.é.m. E = 12 V et de résistance
 négligeable ;
- Condensateur de capacité C = 4,7.10-3 F ;
+ Condensateur de capacité $C = 4{,}7 \cdot 10^{-3}\ \text{F}$ ;
  Résistor de résistance R = 200 Ω ;
  Bobine d’inductance L et de résistance négligeable ;
  Interruptur K à double position. Figure 1
@@ -192,7 +192,7 @@ Partie 1 Partie 2 Partie 3
 Figure 3
 1- La partie 1 est constituée d’une antenne reliée à un circuit parallèle, constitué
 d’une bobine d’inductance ajustable et de résistance négligeable et d’un
-condensateur de capacité C1 = 4,7.10-10 F.
+condensateur de capacité $C_1 = 4{,}7 \cdot 10^{-10}\ \text{F}$.
 1-1- Quel est le rôle de la partie 1 ?
 1-2- Pour recevoir une onde AM de fréquence f = 160 KHz, on fixe l’inductance
 de la bobine sur la valeur L1. Calculer L1.
@@ -219,9 +219,9 @@ dans ce système.
 Le but de cet exercice est d’étudier le mouvement de Jupiter autour du soleil, et de
 déterminer quelques grandeurs physiques caractérisant cette planète.
 Données :
- Masse du soleil : MS = 2.1030 kg ;
- Constante d’attraction universelle : G = 6,67.10-11 (SI) ;
- Période de révolution de Jupiter autour du soleil : TJ = 3,74.108 s ;
+ Masse du soleil : $M_S = 2 \cdot 10^{30}\ \text{kg}$ ;
+ Constante d’attraction universelle : $G = 6{,}67 \cdot 10^{-11}\ \text{(SI)}$ ;
+ Période de révolution de Jupiter autour du soleil : $T_J = 3{,}74 \cdot 10^{8}\ \text{s}$ ;
 On considères que le soleil et Mars sont à répartitions sphériques de masses, et on
 note la masse de Jupiter MJ.
 On néglige les dimensions de la planète Jupiter devant la distance qui la sépare du
@@ -243,12 +243,12 @@ S
 T 4.π
 =
 r G.M .
-1-3- S’assurer que r ≈ 7,8.1011m.
+1-3- S’assurer que $r \approx 7{,}8 \cdot 10^{11}\ \text{m}$.
 1-4- Déterminer la valeur de la vitesse V de révolution de Jupiter autour du
 soleil.
 2- Détermination de la masse de Jupiter :
 On considère que la lune « Io » l’un des satellites découvert par Galilée, est en
-mouvement circulaire uniforme à une distance r’ = 4,2.108 m du centre de Jupiter.
+mouvement circulaire uniforme à une distance $r' = 4{,}2 \cdot 10^{8}\ \text{m}$ du centre de Jupiter.
 La période de ce mouvement est TI = 1,77 jours.
 (On néglige les dimensions de Io devant les autres dimensions, ainsi que les forces qui
 lui sont appliquées devant la force d’attraction universelle entre lui et Jupiter).

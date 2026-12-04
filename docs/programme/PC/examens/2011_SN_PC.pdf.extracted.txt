@@ -143,16 +143,16 @@ radioactivité.
 1-2- Donner la composition du noyau fils.
 1-3- Calculer, en MeV, l’énergie ΔE libérée par la désintégration d’un noyau de
 carbone 14.
-La minuterie est utilisée pour contrôler la consommation d’énergie dans les
-immeubles. C’est un appareil qui permet d’éteindre automatiquement les lampes
-des escaliers et couloirs après une durée préalablement ajustable.
-On vise à étudier le principe de fonctionnement d’une minuterie.
-Figure 1
 2- Datation par le carbone 14 :
 Les archéologues ont trouvé une statue en bois d’activité 135 Bq. Sachant que
 l’activité d’un morceau de bois récent, de même masse et de même nature que bois de
 la statue, est 165 Bq. Déterminer, en années, l’âge approximatif de la statue en bois.
 électricité (04,5 points)
+La minuterie est utilisée pour contrôler la consommation d’énergie dans les
+immeubles. C’est un appareil qui permet d’éteindre automatiquement les lampes
+des escaliers et couloirs après une durée préalablement ajustable.
+On vise à étudier le principe de fonctionnement d’une minuterie.
+Figure 1
 
 -- 4 of 7 --
 

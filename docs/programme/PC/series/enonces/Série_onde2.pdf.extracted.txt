@@ -11,6 +11,19 @@ Les réglages de l’oscilloscope sont :
 2- Déduire la longueur d’onde sachant que la
 célérité du son est 340 𝑚.𝑠-1.
 Exercice 2 :
+Recopier le numéro de la question et écrire à côté, parmi les quatre réponses proposées, la réponse juste sans aucune justification ni explication.
+- Propagation d'une onde mécanique à la surface de l'eau :
+On crée, à l'instant $t=0$, en un point S de la surface de l'eau, une onde mécanique progressive sinusoïdale de fréquence $N = 50\,\text{Hz}$.
+La figure ci-dessous représente une coupe verticale de la surface de l'eau à un instant $t$. La règle graduée sur le schéma indique l'échelle utilisée ($1\,\text{cm}$).
+1- La longueur d'onde est :
+■ $\lambda = 0{,}2\,\text{cm}$    ■ $\lambda = 4\,\text{cm}$    ■ $\lambda = 5\,\text{cm}$    ■ $\lambda = 6\,\text{cm}$
+2- La vitesse de propagation de l'onde à la surface de l'eau est :
+■ $v = 2\,\text{m.s}^{-1}$    ■ $v = 200\,\text{m.s}^{-1}$    ■ $v = 3\,\text{m.s}^{-1}$    ■ $v = 8 \cdot 10^4\,\text{m.s}^{-1}$
+3- L'instant $t$, où la coupe de la surface de l'eau est représentée, a pour valeur :
+■ $t = 8\,\text{s}$    ■ $t = 0{,}03\,\text{s}$    ■ $t = 0{,}3\,\text{s}$    ■ $t = 3\,\text{s}$
+4- On considère un point M de la surface de l'eau, éloigné de la source S d'une distance $SM = 6\,\text{cm}$. Le point M reprend le même mouvement que celui de S avec un retard temporel $\tau$. La relation entre l'élongation du point M et celle de la source S s'écrit :
+■ $y_M(t) = y_S(t-0{,}3)$    ■ $y_M(t) = y_S(t+0{,}03)$
+■ $y_M(t) = y_S(t-0{,}03)$    ■ $y_M(t) = y_S(t+0{,}3)$
 
 -- 1 of 4 --
 
@@ -33,6 +46,7 @@ partir du point S, sans amortissement et sans réflexion.
 La figure ci-contre représente une coupe, dans un plan
 vertical, d'une partie de la surface de l'eau à l'instant de
 date t1.
+D'après la figure, la distance entre deux crêtes consécutives vaut $\lambda = 1{,}5\,\text{cm}$.
 1. L'onde qui se propage à la surface de l'eau est-elle
 transversale ou longitudinale? Justifier.
 2. Déterminer la longueur d'onde de l'onde étudiée.
@@ -106,6 +120,20 @@ Justifier.
 5.2.1 Donner en justifiant votre réponse la longueur de diffracté .
 5.2.2 Calculer l’écart angulaire θ de la diffraction.
 Exercice 7 :
+La prospection par échographie qui utilise les ondes ultra sonores est l'une des méthodes utilisées pour déterminer l'épaisseur des couches souterraines.
+L'exercice a pour but de déterminer la célérité des ondes ultra sonores dans l'air et l'épaisseur d'une couche souterraine de pétrole.
+1- Détermination de la célérité des ondes ultra sonores dans l'air :
+On met sur une même ligne droite un émetteur d'ondes sonores $E$ et deux récepteurs $R_1$ et $R_2$ séparés par la distance $d = 0{,}5\,\text{m}$.
+On visualise sur un oscilloscope à travers les entrées $Y_1$ et $Y_2$ les deux signaux reçus par $R_1$ et $R_2$ et on obtient l'oscillogramme représenté sur la figure 2 (balayage horizontal : $0{,}2\,\text{ms.div}^{-1}$). $A$ représente le début du signal reçu par $R_1$ et $B$ le début du signal reçu par $R_2$.
+1-1- En se basant sur la figure 2, déterminer le retard temporel $\tau$ entre les signaux reçus par $R_1$ et $R_2$.
+1-2- Déterminer $V_{\text{air}}$ la célérité des ondes ultra sonores dans l'air.
+1-3- Ecrire l'expression de l'élongation $y$ du point $B$ à l'instant $t$ en fonction de l'élongation du point $A$.
+2- Détermination de l'épaisseur d'une couche souterraine de pétrole :
+Pour déterminer l'épaisseur $L$ d'une couche souterraine de pétrole, un des ingénieur a utilisé une sonde de prospection par échographie.
+La sonde émet à l'instant $t_0 = 0$ un signal ultra sonore de courte durée dans la direction perpendiculaire à la surface libre de la couche de pétrole. Une partie de ce signal est réfléchie par la surface libre, tandis que la deuxième partie se propage dans la couche pour subir une deuxième réflexion sur le fond de la couche et revenir vers la sonde en se transformant en un signal de courte durée aussi (fig 3).
+La sonde détecte à l'instant $t_1$ la raie $P_1$ qui correspond à l'onde réfléchie sur la surface de la couche de pétrole, et à l'instant $t_2$ la raie $P_2$ qui correspond à l'onde réfléchie sur le fond de la couche de pétrole.
+La figure 4 représente le diagramme des deux raies correspondant aux deux ondes réfléchies ($t_1 = 1\,\text{s}$ et $t_2 = 2{,}2\,\text{s}$).
+Déterminer l'épaisseur $L$ de la couche de pétrole sachant que la célérité des ondes ultra sonore dans le pétrole brute est $v = 1{,}3\,\text{km.s}^{-1}$.
 
 -- 4 of 4 --
 

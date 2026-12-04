@@ -38,21 +38,8 @@ détermination de sa formule.
 Données :
  On néglige l’influence des ions HO- sur la conductivité de la solution, et on écrit
 l’expression de la conductivité σ d’une solution aqueuse diluée d’un acide AH
-comme suit :3 3	A H O
-σ λ A λ H O	 
- 
-   	     .
- Les conductivités molaires ionique à θ = 25°C :3 2 1
-A
-λ 3, 23.10 S.m .mol	
- 
-	
-;3
-3 2 1
-H O
-λ 35.10 S.m .mol	
- 
-
+comme suit : $\sigma = \lambda_{A^-}\,[\text{A}^-] + \lambda_{\text{H}_3\text{O}^+}\,[\text{H}_3\text{O}^+]$ .
+ Les conductivités molaires ionique à θ = 25°C : $\lambda_{A^-} = 3{,}23 \cdot 10^{-3}\ \text{S.m}^{2}\text{.mol}^{-1}$ ; $\lambda_{\text{H}_3\text{O}^+} = 35 \cdot 10^{-3}\ \text{S.m}^{2}\text{.mol}^{-1}$
  Valeurs des pKA de quelques couples (acide / base) :
 AH/A- NH4+ / NH3 HF / F- HCℓO / CℓO- C6H5COOH / C6H5COO-
 pKA 9,2 3,2 7,3 4,2
@@ -128,15 +115,11 @@ pour déterminer l’age de roches anciennes et des météorites…
 Le but de cet exercice est l’étude du nucléide Patassium 40, et la détermination
 approchée de l’âge d’une roche volcanique.
 Données :
- La masse d’un noyau de Potassium :40
-19	m( K) 39,9740u		 ;
- La masse d’un noyau d’Argon :40
-18	m( Ar) 39,9624u		 ;
- La masse d’un positron :0
-1	m( e) 0,0005u		 ;
+ La masse d’un noyau de Potassium : $m(^{40}_{19}\text{K}) = 39{,}9740\ \text{u}$ ;
+ La masse d’un noyau d’Argon : $m(^{40}_{18}\text{Ar}) = 39{,}9624\ \text{u}$ ;
+ La masse d’un positron : $m(^{0}_{1}\text{e}) = 0{,}0005\ \text{u}$ ;
  Les masses molaires : M(40K) = M(40Ar) ;
- La demi-vie du nucléide40
-19 K	 est t1/2 = 1,3.109 ans ;
+ La demi-vie du nucléide $^{40}_{19}\text{K}$ est $t_{1/2} = 1{,}3 \cdot 10^{9}\ \text{ans}$ ;
  1 u = 931,5 MeV.c-2.
 
 -- 3 of 7 --
@@ -148,8 +131,7 @@ Données :
 0,5
 0,5
 1- Etude de la désintégration du nucléide Potassium 40 :
-Le noyau de Potassium 40 est radioactif, duquel résulte un noyau d’Argon40
-18 Ar	 .
+Le noyau de Potassium 40 est radioactif, duquel résulte un noyau d’Argon $^{40}_{18}\text{Ar}$ .
 1-1- Ecrire l’équation de désintégration du noyau de Potassium 40, en indiquant
 le type de radioactivité résultante.
 1-2- Calculer, en MeV, l’énergie libérée au cours de cette transformation
@@ -159,14 +141,7 @@ L’analyse d’un échantillon d’une roche en basalte, a révélé qu’il co
 instant t, une masse mK = 1,57 mg de Potassium 40 et mAr = 0,025 mg d’Argon 40.
 On considère que la roche de basalte est formée à l’instant t0 = 0, et que l’Argon 40
 qu’elle contient résulte seulement de la désintégration du Potassium 40.
-Montrer que l’expression de l’âge de cette roche est :1/ 2 Ar
-K
-t m
-t .Ln 1
-Ln(2) m
- 
- 	 
-  , puis
+Montrer que l’expression de l’âge de cette roche est : $t = \frac{t_{1/2}}{\ln 2}\,\ln\left(1 + \frac{m_{\text{Ar}}}{m_{\text{K}}}\right)$ , puis
 calculer sa valeur en ans.
 Electricité : (04,5 points)
 Un professeur demande à ses élèves de déterminer la capacité d’un condensateur,
@@ -211,19 +186,11 @@ initialement déchargé.
 La visualisation des variations de la tension uC(t), a été réalisée à l’aide d’une
 interface informatique.
 2-1- Montrer que l’équation différentielle vérifiée par la tension uC(t), s’écrit
-sous la forme :	C
-C
-du (t)
-u (t) τ 0
-dt
- 	 , en précisant l’expression de τ en
+sous la forme :	$u_C(t) + \tau\,\frac{\mathrm{d}u_C(t)}{\mathrm{d}t} = 0$ , en précisant l’expression de τ en
 fonction de R et C.
 2-2- Montrer par analyse dimensionnelle que τ est homogène à un temps.
 2-3- Déterminer l’expression de chcune des constante A et B, pour que la
-solution de l’équation différentielle s’écrive sous la forme :t
-τ
-C	u A Be 
- 	 .
+solution de l’équation différentielle s’écrive sous la forme : $u_C = A + B\,e^{-\frac{t}{\tau}}$ .
 2-4- La courbe de la figure 4, représente la tension uC(t) ainsi visualisée.
 Déterminer la valeur de τ, et s’assurer de la valeur de la capacité C du
 condensateur.
@@ -232,7 +199,7 @@ Figure 4
 La figure 5 représente le dispositif simple utilisé par les élèves pour recevoir une
 onde radio AM.
 L’expression, dans le système international d’unités (SI), de la tension à la sortie du
-circuit de sélection, s’écrit : u(t) = 0,1.[0,5.cos(103.π.t) + 0,7].cos(2.104.π.t)
+circuit de sélection, s’écrit : $u(t) = 0{,}1 \cdot [0{,}5\cos(10^{3}\pi t) + 0{,}7]\cos(2 \cdot 10^{4}\pi t)$
 
 -- 5 of 7 --
 
@@ -271,7 +238,7 @@ Données :
  On prendra : l’intensité de pesanteur g = 10 m.s-2 ;
  L = 20 m , hm = 2,2 m , D = 9,2 m.
 A l’instant t = 0, un joueur tire la balle, à partir du point O, avec une vitesse initiale
-0	V	
+$\vec{V}_0$
 inclinée d’un angle α = 32° par rapport à l’horizontale, et de module V0 = 16 m.s-1.
 On étudie le mouvement de la balle dans un repère terrestre orthonormé	(O,i, j)
 supposé galiléen.
@@ -316,10 +283,7 @@ Figure 3
 1- Déterminer graphiquement, la valeur de l’angle maximal θm et celle la période
 T0 de l’oscillateur.
 2- Choisir, par analyse dimensionnelle, l’expression juste, parmi les deux
-expressions suivantes :	0
-g
-T 2π		 et	0	T 2π g
-	 .
+expressions suivantes : $T_0 = 2\pi\sqrt{\frac{\ell}{g}}$ et $T_0 = 2\pi\sqrt{\frac{g}{\ell}}$ .
 3- Calculer la longueur ℓ du pendule simple étudié.
 4- En exploitant le diagramme d’énergie, déterminer :
 4-1- L’éneregie mécanique Em du pendule simple.
