@@ -241,7 +241,7 @@ export const CURRICULUM: ChapterInfo[] = [
     subject: 'Physique',
     domain: 'Électricité',
     weightInExam: '2.5 à 3.0 pts',
-    summary: 'Comportement d\'un condensateur soumis à un échelon de tension. Équation différentielle vérifiée par $u_C(t)$ ou $q(t)$, constante de temps $\\tau = RC$, aspect énergétique.',
+    summary: 'Comportement d\'un condensateur soumis à un échelon de tension. Équations différentielles vérifiées par $u_C(t)$, $q(t)$, $i(t)$ et $u_R(t)$, constante de temps $\\tau = RC$, aspect énergétique.',
     keyFormulas: [
       {
         name: 'Relations fondamentales',
@@ -249,9 +249,26 @@ export const CURRICULUM: ChapterInfo[] = [
         units: '$q$ en $C$, $C$ en $F$, $u_C$ en $V$, $i$ en $A$',
       },
       {
-        name: 'Équation différentielle (Charge)',
-        latex: 'u_C + R C \\frac{du_C}{dt} = E \\iff u_C + \\tau \\frac{du_C}{dt} = E',
-        units: 'Loi d\'additivité : $u_R + u_C = E$',
+        name: 'Équation différentielle en $u_C$ (Charge / Décharge)',
+        latex: '\\text{Charge : } u_C + RC\\frac{du_C}{dt} = E \\quad | \\quad \\text{Décharge : } u_C + RC\\frac{du_C}{dt} = 0',
+        units: 'Loi d\'additivité : $u_R + u_C = E$ (ou $0$) avec $\\tau = RC$',
+      },
+      {
+        name: 'Équation différentielle en $q$ (Charge / Décharge)',
+        latex: '\\text{Charge : } R\\frac{dq}{dt} + \\frac{q}{C} = E \\quad | \\quad \\text{Décharge : } R\\frac{dq}{dt} + \\frac{q}{C} = 0',
+        units: 'Soit $\\frac{dq}{dt} + \\frac{1}{RC}q = \\frac{E}{R}$ (charge) ou $0$ (décharge)',
+      },
+      {
+        name: 'Équation différentielle en $i$ (Charge et Décharge)',
+        latex: 'R\\frac{di}{dt} + \\frac{1}{C}i = 0 \\iff \\frac{di}{dt} + \\frac{1}{RC}i = 0',
+        units: 'Obtenue par dérivation de $Ri + \\frac{q}{C} = E$',
+        condition: 'Identique en charge ($i(0^+) = E/R$) et en décharge ($i(0^+) = -E/R$)',
+      },
+      {
+        name: 'Équation différentielle en $u_R$ (Charge et Décharge)',
+        latex: 'u_R + RC\\frac{du_R}{dt} = 0 \\iff \\frac{du_R}{dt} + \\frac{1}{RC}u_R = 0',
+        units: 'Car $u_R = R \\cdot i$ ; loi d\'additivité dérivée',
+        condition: 'Solution : $u_R(t) = E e^{-t/\\tau}$ (charge) ou $-E e^{-t/\\tau}$ (décharge)',
       },
       {
         name: 'Solution analytique (Charge)',
@@ -272,7 +289,7 @@ export const CURRICULUM: ChapterInfo[] = [
     nationalChecklist: [
       'Schématiser le circuit avec le fléchage des tensions en convention récepteur ($u_R$ et $u_C$ opposés à $i$).',
       'Établir l\'équation différentielle en appliquant la loi d\'additivité.',
-      'Vérifier par analyse dimensionnelle que $[\tau] = T$ (durée).',
+      'Vérifier par analyse dimensionnelle que $[\\tau] = T$ (durée).',
       'Déterminer $\\tau$ par 2 méthodes : méthode de la tangente à l\'origine ($t = \\tau$) et méthode des 63% ($u_C = 0.63 E$).',
     ],
     classicPitfalls: [
@@ -288,7 +305,7 @@ export const CURRICULUM: ChapterInfo[] = [
     subject: 'Physique',
     domain: 'Électricité',
     weightInExam: '2.5 à 3.0 pts',
-    summary: 'Rôle d\'une bobine d\'inductance $L$ et de résistance interne $r$. Retard à l\'établissement du courant. Équation différentielle en $i(t)$, constante de temps $\\tau = \\frac{L}{R_T}$, énergie magnétique.',
+    summary: 'Rôle d\'une bobine d\'inductance $L$ et de résistance interne $r$. Retard à l\'établissement du courant. Équations différentielles en $i(t)$, $u_L(t)$, $q(t)$ et $u_R(t)$, constante de temps $\\tau = \\frac{L}{R_T}$, énergie magnétique.',
     keyFormulas: [
       {
         name: 'Tension aux bornes de la bobine',
@@ -296,9 +313,27 @@ export const CURRICULUM: ChapterInfo[] = [
         units: '$L$ en Henry ($H$), $r$ en $\\Omega$',
       },
       {
-        name: 'Équation diff (Établissement)',
-        latex: 'L \\frac{di}{dt} + (R + r) i = E \\iff i + \\tau \\frac{di}{dt} = I_0 = \\frac{E}{R + r}',
-        units: '$\\tau = \\frac{L}{R_T} = \\frac{L}{R + r}$',
+        name: 'Équation différentielle en $i$ (Établissement / Rupture)',
+        latex: '\\text{Établ. : } L \\frac{di}{dt} + (R + r) i = E \\quad | \\quad \\text{Rupture : } L \\frac{di}{dt} + (R + r) i = 0',
+        units: '$\\tau = \\frac{L}{R_T} = \\frac{L}{R + r}$, $I_0 = \\frac{E}{R+r}$',
+      },
+      {
+        name: 'Équation différentielle en $u_L$ (Tension bobine)',
+        latex: 'L\\frac{du_L}{dt} + (R + r)u_L = rE \\iff u_L + \\tau\\frac{du_L}{dt} = \\frac{r}{R+r}E',
+        units: 'Avec $R_T = R + r$ et $\\tau = \\frac{L}{R_T}$',
+        condition: 'Bobine idéale ($r = 0$) ou rupture ($E = 0$) : $u_L + \\tau\\frac{du_L}{dt} = 0$',
+      },
+      {
+        name: 'Équation différentielle en $q$ (Charge écoulée)',
+        latex: 'L\\frac{d^2 q}{dt^2} + (R + r)\\frac{dq}{dt} = E \\iff \\frac{d^2 q}{dt^2} + \\frac{R_T}{L}\\frac{dq}{dt} = \\frac{E}{L}',
+        units: 'En injectant $i = \\frac{dq}{dt}$ et $\\frac{di}{dt} = \\frac{d^2 q}{dt^2}$',
+        condition: 'En rupture ($E = 0$) : $\\frac{d^2 q}{dt^2} + \\frac{R_T}{L}\\frac{dq}{dt} = 0$',
+      },
+      {
+        name: 'Équation différentielle en $u_R$ (Tension aux bornes de $R$)',
+        latex: 'L\\frac{du_R}{dt} + (R + r)u_R = R \\cdot E \\iff u_R + \\tau\\frac{du_R}{dt} = \\frac{R}{R+r}E',
+        units: 'Car $u_R = R \\cdot i$ ; si $r = 0$ : $u_R + \\tau\\frac{du_R}{dt} = E$',
+        condition: 'En rupture ($E = 0$) : $u_R + \\tau\\frac{du_R}{dt} = 0$',
       },
       {
         name: 'Solution du courant i(t)',
@@ -324,16 +359,46 @@ export const CURRICULUM: ChapterInfo[] = [
   },
   {
     id: 'oscillations-rlc',
-    title: 'Oscillations libres RLC série & Aspect Énergétique',
+    title: 'Oscillations libres (LC idéal & RLC série) & Aspect Énergétique',
     subject: 'Physique',
     domain: 'Électricité',
     weightInExam: '3.0 à 3.5 pts',
-    summary: 'Décharge d\'un condensateur dans une bobine. Régimes pseudo-périodique, apériodique et critique. Période propre $T_0 = 2\\pi\\sqrt{LC}$. Transfert d\'énergie et effet Joule. Dispositif d\'entretien.',
+    summary: 'Décharge d\'un condensateur dans une bobine. Régimes périodique (LC idéal, $R_T = 0$), pseudo-périodique, apériodique et critique (RLC). Équations différentielles en $u_C$, $q$, $i$ et $u_R$. Transfert d\'énergie et dispositif d\'entretien.',
     keyFormulas: [
       {
-        name: 'Équation diff RLC série',
+        name: 'Circuit LC idéal — Équation diff en $u_C$ (et $u_L$)',
+        latex: '\\frac{d^2 u_C}{dt^2} + \\frac{1}{LC} u_C = 0 \\iff \\frac{d^2 u_C}{dt^2} + \\omega_0^2 u_C = 0',
+        units: 'Circuit sans résistance ($R_T = 0$) ; même équation pour $u_L = -u_C$',
+      },
+      {
+        name: 'Circuit LC idéal — Équation diff en $q$',
+        latex: '\\frac{d^2 q}{dt^2} + \\frac{1}{LC} q = 0 \\iff \\frac{d^2 q}{dt^2} + \\omega_0^2 q = 0',
+        units: 'Avec $q = C \\cdot u_C$ ; solution $q(t) = Q_m \\cos(\\omega_0 t + \\varphi)$',
+      },
+      {
+        name: 'Circuit LC idéal — Équation diff en $i$',
+        latex: '\\frac{d^2 i}{dt^2} + \\frac{1}{LC} i = 0 \\iff \\frac{d^2 i}{dt^2} + \\omega_0^2 i = 0',
+        units: 'Par dérivation de $L\\frac{di}{dt} + \\frac{q}{C} = 0$ avec $i = \\frac{dq}{dt}$',
+      },
+      {
+        name: 'Circuit RLC série — Équation diff en $u_C$',
         latex: '\\frac{d^2 u_C}{dt^2} + \\frac{R_T}{L} \\frac{du_C}{dt} + \\frac{1}{LC} u_C = 0',
         units: 'avec $R_T = R + r$',
+      },
+      {
+        name: 'Circuit RLC série — Équation diff en $q$',
+        latex: '\\frac{d^2 q}{dt^2} + \\frac{R_T}{L} \\frac{dq}{dt} + \\frac{1}{LC} q = 0',
+        units: 'Avec $u_C = \\frac{q}{C}$ et $i = \\frac{dq}{dt}$',
+      },
+      {
+        name: 'Circuit RLC série — Équation diff en $i$',
+        latex: '\\frac{d^2 i}{dt^2} + \\frac{R_T}{L} \\frac{di}{dt} + \\frac{1}{LC} i = 0',
+        units: 'Par dérivation de $L\\frac{di}{dt} + R_T i + \\frac{q}{C} = 0$',
+      },
+      {
+        name: 'Circuit RLC série — Équation diff en $u_R$',
+        latex: '\\frac{d^2 u_R}{dt^2} + \\frac{R_T}{L} \\frac{du_R}{dt} + \\frac{1}{LC} u_R = 0',
+        units: 'Car $u_R = R \\cdot i$ (avec $R_T = R + r$)',
       },
       {
         name: 'Période propre (Circuit LC idéal)',

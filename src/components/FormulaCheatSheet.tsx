@@ -10,6 +10,8 @@ import {
   Calculator,
   History,
   BookOpen,
+  ChevronDown,
+  ChevronUp,
 } from 'lucide-react';
 import { useBranch } from '../hooks/useBranch';
 import { useMementoHistory } from '../hooks/useMementoHistory';
@@ -41,6 +43,119 @@ export const FormulaCheatSheet: React.FC<FormulaCheatSheetProps> = ({
   const [isCalculatorOpen, setIsCalculatorOpen] = useState<boolean>(false);
   const [calculatorFormulaId, setCalculatorFormulaId] = useState<string | null>(null);
   const [calculatorInitialValues, setCalculatorInitialValues] = useState<Record<string, number> | null>(null);
+
+  // Tableau comparatif des équations différentielles (RC, RL, LC, RLC)
+  const [showDiffEqTable, setShowDiffEqTable] = useState<boolean>(true);
+  const [diffEqRegime, setDiffEqRegime] = useState<'echelon' | 'libre'>('echelon');
+
+  const diffEqMatrix: {
+    variableLabel: string;
+    variableSub: string;
+    cells: {
+      circuit: 'RC' | 'RL' | 'LC' | 'RLC';
+      latex: string | null;
+      note?: string;
+    }[];
+  }[] = [
+    {
+      variableLabel: 'Tension $u$',
+      variableSub: '$u_C$ (RC, LC, RLC) · $u_L$ (RL)',
+      cells: [
+        {
+          circuit: 'RC',
+          latex: diffEqRegime === 'echelon' ? 'u_C + RC\\frac{du_C}{dt} = E' : 'u_C + RC\\frac{du_C}{dt} = 0',
+        },
+        {
+          circuit: 'RL',
+          latex: diffEqRegime === 'echelon' ? 'L\\frac{du_L}{dt} + R_T u_L = rE' : 'L\\frac{du_L}{dt} + R_T u_L = 0',
+          note: diffEqRegime === 'echelon' ? '$= 0$ si bobine idéale ($r = 0$)' : undefined,
+        },
+        {
+          circuit: 'LC',
+          latex: '\\frac{d^2 u_C}{dt^2} + \\frac{1}{LC}u_C = 0',
+          note: 'Idem pour $u_L = -u_C$',
+        },
+        {
+          circuit: 'RLC',
+          latex: '\\frac{d^2 u_C}{dt^2} + \\frac{R_T}{L}\\frac{du_C}{dt} + \\frac{1}{LC}u_C = 0',
+        },
+      ],
+    },
+    {
+      variableLabel: 'Charge $q$',
+      variableSub: '$q = C u_C$ · $i = \\frac{dq}{dt}$',
+      cells: [
+        {
+          circuit: 'RC',
+          latex: diffEqRegime === 'echelon' ? 'R\\frac{dq}{dt} + \\frac{q}{C} = E' : 'R\\frac{dq}{dt} + \\frac{q}{C} = 0',
+        },
+        {
+          circuit: 'RL',
+          latex: diffEqRegime === 'echelon' ? 'L\\frac{d^2 q}{dt^2} + R_T\\frac{dq}{dt} = E' : 'L\\frac{d^2 q}{dt^2} + R_T\\frac{dq}{dt} = 0',
+        },
+        {
+          circuit: 'LC',
+          latex: '\\frac{d^2 q}{dt^2} + \\frac{1}{LC}q = 0',
+        },
+        {
+          circuit: 'RLC',
+          latex: '\\frac{d^2 q}{dt^2} + \\frac{R_T}{L}\\frac{dq}{dt} + \\frac{1}{LC}q = 0',
+        },
+      ],
+    },
+    {
+      variableLabel: 'Intensité $i$',
+      variableSub: '$i(t)$ dans la maille',
+      cells: [
+        {
+          circuit: 'RC',
+          latex: '\\frac{di}{dt} + \\frac{1}{RC}i = 0',
+          note: 'Charge & décharge',
+        },
+        {
+          circuit: 'RL',
+          latex: diffEqRegime === 'echelon' ? 'L\\frac{di}{dt} + R_T i = E' : 'L\\frac{di}{dt} + R_T i = 0',
+        },
+        {
+          circuit: 'LC',
+          latex: '\\frac{d^2 i}{dt^2} + \\frac{1}{LC}i = 0',
+        },
+        {
+          circuit: 'RLC',
+          latex: '\\frac{d^2 i}{dt^2} + \\frac{R_T}{L}\\frac{di}{dt} + \\frac{1}{LC}i = 0',
+        },
+      ],
+    },
+    {
+      variableLabel: 'Tension $u_R$',
+      variableSub: '$u_R = R \\cdot i$',
+      cells: [
+        {
+          circuit: 'RC',
+          latex: 'u_R + RC\\frac{du_R}{dt} = 0',
+          note: 'Charge & décharge',
+        },
+        {
+          circuit: 'RL',
+          latex: diffEqRegime === 'echelon' ? 'L\\frac{du_R}{dt} + R_T u_R = R E' : 'L\\frac{du_R}{dt} + R_T u_R = 0',
+        },
+        {
+          circuit: 'LC',
+          latex: null,
+          note: 'Sans résistor ($R = 0$)',
+        },
+        {
+          circuit: 'RLC',
+          latex: '\\frac{d^2 u_R}{dt^2} + \\frac{R_T}{L}\\frac{du_R}{dt} + \\frac{1}{LC}u_R = 0',
+        },
+      ],
+    },
+  ];
+
+  const shouldDisplayDiffEqTable =
+    (selectedDomain === 'Tous' || selectedDomain === 'Électricité') &&
+    (!searchTerm.trim() ||
+      /(equa|diff|rc|rl|lc|rlc|u_r|u_c|u_l|\bq\b|\bi\b|electr)/i.test(searchTerm));
 
   const domains = [
     'Tous',
@@ -228,6 +343,162 @@ export const FormulaCheatSheet: React.FC<FormulaCheatSheetProps> = ({
               ))}
             </div>
           </div>
+
+          {/* Tableau synoptique des équations différentielles (RC, RL, LC, RLC) */}
+          {shouldDisplayDiffEqTable && (
+            <div className="bg-[#18191b] border border-sky-500/30 rounded-2xl p-4 sm:p-5 shadow-xl space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-sky-400 font-mono">
+                    Physique • Électricité (2BAC PC & SM)
+                  </span>
+                  <h3 className="text-sm sm:text-base font-bold text-white mt-0.5">
+                    <MathView
+                      content="Équations différentielles : circuits RC, RL, LC et RLC selon $u$, $q$, $i$ et $U_R$"
+                      className="inline"
+                    />
+                  </h3>
+                </div>
+
+                <div className="flex items-center gap-2 flex-wrap">
+                  {showDiffEqTable && (
+                    <div className="flex items-center gap-1 bg-[#131314] border border-[#282a2c] rounded-xl p-1 text-[11px]">
+                      <button
+                        type="button"
+                        onClick={() => setDiffEqRegime('echelon')}
+                        className={`px-2.5 py-1 rounded-lg font-semibold transition ${
+                          diffEqRegime === 'echelon'
+                            ? 'bg-sky-500 text-slate-950'
+                            : 'text-[#8e918f] hover:text-white'
+                        }`}
+                      >
+                        Échelon (E)
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setDiffEqRegime('libre')}
+                        className={`px-2.5 py-1 rounded-lg font-semibold transition ${
+                          diffEqRegime === 'libre'
+                            ? 'bg-amber-500 text-slate-950'
+                            : 'text-[#8e918f] hover:text-white'
+                        }`}
+                      >
+                        Décharge / Rupture (E = 0)
+                      </button>
+                    </div>
+                  )}
+
+                  <button
+                    type="button"
+                    onClick={() => setShowDiffEqTable((v) => !v)}
+                    className="px-2.5 py-1.5 rounded-xl bg-[#131314] hover:bg-[#202124] border border-[#282a2c] text-xs text-[#c4c7c5] flex items-center gap-1 transition"
+                  >
+                    {showDiffEqTable ? (
+                      <>
+                        <ChevronUp className="w-3.5 h-3.5" />
+                        <span>Réduire</span>
+                      </>
+                    ) : (
+                      <>
+                        <ChevronDown className="w-3.5 h-3.5" />
+                        <span>Afficher le tableau</span>
+                      </>
+                    )}
+                  </button>
+                </div>
+              </div>
+
+              {showDiffEqTable && (
+                <>
+                  <div className="overflow-x-auto rounded-xl border border-[#282a2c]">
+                    <table className="w-full text-left border-collapse min-w-[720px]">
+                      <thead>
+                        <tr className="bg-[#131314] border-b border-[#282a2c] text-[11px] font-bold uppercase tracking-wider text-slate-300">
+                          <th className="py-2.5 px-3 w-[150px]">Variable</th>
+                          <th className="py-2.5 px-3 text-amber-300">Dipôle RC</th>
+                          <th className="py-2.5 px-3 text-emerald-300">Dipôle RL</th>
+                          <th className="py-2.5 px-3 text-purple-300">Circuit LC (idéal)</th>
+                          <th className="py-2.5 px-3 text-sky-300">Circuit RLC (libre)</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-[#282a2c]/70 text-xs">
+                        {diffEqMatrix.map((row, rIdx) => (
+                          <tr key={rIdx} className="bg-[#151618] hover:bg-[#1a1c1f] transition-colors">
+                            <td className="py-3 px-3 align-top border-r border-[#282a2c]/60">
+                              <div className="font-bold text-white">
+                                <MathView content={row.variableLabel} className="inline" />
+                              </div>
+                              <div className="text-[10px] text-[#8e918f] mt-0.5">
+                                <MathView content={row.variableSub} className="inline" />
+                              </div>
+                            </td>
+                            {row.cells.map((cell) => (
+                              <td key={cell.circuit} className="py-3 px-3 align-middle">
+                                {cell.latex ? (
+                                  <div className="group flex items-start justify-between gap-2">
+                                    <div className="space-y-1 min-w-0">
+                                      <MathView
+                                        content={`$${cell.latex}$`}
+                                        className="text-sky-200 font-semibold text-xs sm:text-[13px]"
+                                      />
+                                      {cell.note && (
+                                        <div className="text-[10px] text-amber-400/90">
+                                          <MathView content={cell.note} className="inline" />
+                                        </div>
+                                      )}
+                                    </div>
+                                    <button
+                                      type="button"
+                                      onClick={() => handleCopy(cell.latex!)}
+                                      className="p-1 rounded-md bg-[#1e1f20] hover:bg-[#282a2c] text-[#8e918f] hover:text-white opacity-70 group-hover:opacity-100 transition shrink-0"
+                                      title="Copier le code LaTeX"
+                                    >
+                                      {copiedFormula === cell.latex ? (
+                                        <Check className="w-3 h-3 text-emerald-400" />
+                                      ) : (
+                                        <Copy className="w-3 h-3" />
+                                      )}
+                                    </button>
+                                  </div>
+                                ) : (
+                                  <span className="text-[11px] italic text-[#5f6368]">
+                                    <MathView content={`— ${cell.note || 'Non défini'}`} className="inline" />
+                                  </span>
+                                )}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#8e918f] pt-0.5">
+                    <MathView
+                      content={
+                        'Conventions BIOF : $R_T = R + r$ (avec $r$ résistance interne de la bobine), $\\tau_{RC} = RC$, $\\tau_{RL} = \\frac{L}{R_T}$, $\\omega_0 = \\frac{1}{\\sqrt{LC}}$.'
+                      }
+                      className="inline"
+                    />
+                    {onAskProfCustom && (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onAskProfCustom(
+                            'Si Driss, démontre étape par étape comment on établit les équations différentielles en $u$, $q$, $i$ et $U_R$ pour les circuits RC, RL, LC et RLC.'
+                          )
+                        }
+                        className="px-3 py-1 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/30 text-sky-300 font-semibold flex items-center gap-1 transition shrink-0"
+                      >
+                        <Sparkles className="w-3 h-3" />
+                        <span>Démonstrations avec Si Driss</span>
+                      </button>
+                    )}
+                  </div>
+                </>
+              )}
+            </div>
+          )}
 
           {/* Chapters & Formulas Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
