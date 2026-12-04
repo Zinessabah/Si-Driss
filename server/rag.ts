@@ -128,7 +128,14 @@ export interface ParsedExamQuery {
  * Analyse la requête utilisateur pour identifier les demandes d'examens nationaux (année, session, thème, numéro d'exercice).
  */
 export function parseExamQuery(query: string): ParsedExamQuery {
-  const q = query.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  // Les noms de fichiers officiels utilisent des underscores et des points
+  // (\u00ab 2017_SN_PC.pdf \u00bb). Dans une regex JS, `_` est un caract\u00e8re de mot :
+  // sans cette normalisation, `\b(20\d\d)\b` et `\bsn\b` ne matchent pas.
+  const q = query
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[_.\\/]+/g, ' ');
 
   // 1. Détection de l'année (2000 - 2029, incluant 2008-2009)
   const yearMatch = q.match(/\b(20[012]\d)\b/);
