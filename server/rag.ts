@@ -443,7 +443,11 @@ export function extractExamExercise(
 
   // 1. Découpage et extraction de la transcription visuelle spécifique au thème
   let visualText = '';
-  if (visionContent && topic) {
+  // Quand un numéro d'exercice est demandé, la sélection par numéro (plus bas)
+  // est prioritaire : le filtrage par thème seul pouvait injecter une figure
+  // d'un autre exercice (ex. l'oscillogramme de modulation de l'exercice 3
+  // dans une demande « exercice 2 ondes »).
+  if (visionContent && topic && exerciseNumber === null) {
     const blocks = visionContent.split(/(?=---\s*\[FIGURE\s*\/\s*SCHÉMA\s*DÉCODÉ)/g);
     for (const block of blocks) {
       const matchTopic = TOPIC_VISION_PATTERNS[topic].some((re) => re.test(block));
@@ -463,6 +467,52 @@ export function extractExamExercise(
     visualText = visionContent.slice(0, 2500);
   }
 
+  // Sélection des figures rattachées explicitement à l'exercice demandé.
+  // Les blocs de vision portent un titre du type « Figure 1 (Exercice 2 - Ondes) ».
+  // Sans cette sélection, une demande « exercice 2 » sans thème explicite
+  // renvoyait l'énoncé mais aucune figure (oscillogramme, courbe ln N, etc.).
+  const visionBlocks = visionContent
+    ? visionContent.split(/(?=---\s*\[FIGURE\s*\/\s*SCHÉMA\s*DÉCODÉ)/g)
+    : [];
+  const romanByNumber: Record<number, string> = { 1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V' };
+  const exerciseHeaderRe =
+    exerciseNumber !== null && romanByNumber[exerciseNumber]
+      ? new RegExp(
+          `\\bexercice\\s*(?:n[°o]\\s*)?(?:0?${exerciseNumber}|${romanByNumber[exerciseNumber]})\\b`,
+          'i'
+        )
+      : null;
+
+  const appendExerciseVisuals = (exerciseText: string) => {
+    if (!exerciseHeaderRe || visionBlocks.length === 0) return;
+
+    const selected: string[] = [];
+    for (const block of visionBlocks) {
+      const trimmed = block.trim();
+      if (!trimmed || visualText.includes(trimmed)) continue;
+      if (exerciseHeaderRe.test(trimmed.slice(0, 180))) selected.push(trimmed);
+    }
+
+    // Repli : si les titres ne mentionnent pas le numéro, on déduit les thèmes
+    // réellement présents dans l'énoncé extrait (ex. ondes + physique nucléaire).
+    if (selected.length === 0) {
+      const inferredTopics = (Object.keys(TOPIC_VISION_PATTERNS) as ExamTopic[]).filter((t) =>
+        TOPIC_VISION_PATTERNS[t].some((re) => re.test(exerciseText))
+      );
+      for (const block of visionBlocks) {
+        const trimmed = block.trim();
+        if (!trimmed || visualText.includes(trimmed)) continue;
+        if (inferredTopics.some((t) => TOPIC_VISION_PATTERNS[t].some((re) => re.test(trimmed)))) {
+          selected.push(trimmed);
+        }
+      }
+    }
+
+    if (selected.length > 0) {
+      visualText = [visualText.trim(), ...selected].filter(Boolean).join('\n\n');
+    }
+  };
+
   const { normalized: normBody, toRawIndex } = normalizeArabicWithIndexMap(bodyContent);
   const summaryBoundary = computeSummaryBoundary(normBody);
 
@@ -471,8 +521,10 @@ export function extractExamExercise(
     if (byNum) {
       const rawStart = toRawIndex[Math.min(byNum.start, toRawIndex.length - 1)] ?? 0;
       const rawEnd = toRawIndex[Math.min(byNum.end, toRawIndex.length - 1)] ?? bodyContent.length;
+      const exerciseText = bodyContent.slice(rawStart, rawEnd).trim();
+      appendExerciseVisuals(exerciseText);
       return {
-        exerciseText: bodyContent.slice(rawStart, rawEnd).trim(),
+        exerciseText,
         visualText: visualText.trim(),
         rawStart,
         rawEnd,
@@ -483,8 +535,10 @@ export function extractExamExercise(
 
   if (!topic) {
     const fallbackEnd = Math.min(bodyContent.length, 3500);
+    const exerciseText = bodyContent.slice(0, fallbackEnd);
+    appendExerciseVisuals(exerciseText);
     return {
-      exerciseText: bodyContent.slice(0, fallbackEnd),
+      exerciseText,
       visualText: visualText.trim(),
       rawStart: 0,
       rawEnd: fallbackEnd,
@@ -623,8 +677,10 @@ export function extractExamExercise(
 
   if (bestStart === -1) {
     const fallbackEnd = Math.min(bodyContent.length, 3500);
+    const exerciseText = bodyContent.slice(0, fallbackEnd);
+    appendExerciseVisuals(exerciseText);
     return {
-      exerciseText: bodyContent.slice(0, fallbackEnd),
+      exerciseText,
       visualText: visualText.trim(),
       rawStart: 0,
       rawEnd: fallbackEnd,
@@ -668,6 +724,7 @@ export function extractExamExercise(
   const rawStart = toRawIndex[Math.min(normStart, toRawIndex.length - 1)] ?? 0;
   const rawEnd = toRawIndex[Math.min(normEnd, toRawIndex.length - 1)] ?? bodyContent.length;
   const exerciseText = bodyContent.slice(rawStart, rawEnd).trim();
+  appendExerciseVisuals(exerciseText);
 
   return {
     exerciseText,
