@@ -1,36 +1,388 @@
-
+Voici la transcription intégrale et rigoureuse du document, suivie de la transcription visuelle complète des schémas et figures.
 
 -- 1 of 9 --
 
+# AlloSchool
+### Physique et Chimie : 2ème Année Bac
+#### Séance 13 (Circuit RLC série en régime sinusoïdal forcé)
+**Professeur : Mr El GOUFIFA Jihad**
 
+### Sommaire
+
+#### I- Généralités sur le courant alternatif sinusoïdale
+1-1/ L'intensité du courant électrique alternatif sinusoïdal  
+1-2/ La tension du courant électrique alternatif sinusoïdal  
+1-3/ Le déphasage  
+
+#### II- Étude d'un dipôle (RLC) série en régime sinusoïdal forcé
+2-1/ Étude expérimentale  
+2-2/ Impédance d'un circuit RLC  
+
+#### III- Phénomène de résonance
+3-1/ Étude expérimentale  
+3-2/ Grandeurs caractérisant la résonance  
+3-3/ Largeur de la bande passante à -3dB  
+3-4/ Facteur de qualité  
+
+#### IV- La puissance dans le régime sinusoïdal
+4-1/ Puissance instantanée  
+4-2/ Puissance moyenne  
+
+#### V- Exercices
+5-1/ Exercice 1  
+5-2/ Exercice 2  
+5-3/ Exercice 3  
+5-4/ Exercice 4  
+
+---
+
+#### I- Généralités sur le courant alternatif sinusoïdale
+1-1/ L'intensité du courant électrique alternatif sinusoïdal  
 
 -- 2 of 9 --
 
+L'intensité sinusoïdale s'écrit mathématiquement :
+$$i(t) = I_m \cos(\omega t + \varphi)$$
 
+Où :
+- $I_m$ : intensité maximale du courant électrique.
+- $\omega = 2\pi f$ : pulsation du courant électrique en ($\text{rad/s}$).
+- $\varphi$ : phase à l'origine (en $\text{rad}$)
+
+L'intensité efficace $I$ est reliée à l'intensité maximale par la relation :
+$$I = \frac{I_m}{\sqrt{2}}$$
+
+#### 1-2/ La tension du courant électrique alternatif sinusoïdal
+La tension sinusoïdale s'écrit mathématiquement :
+$$u(t) = U_m \cos(\omega t + \varphi)$$
+
+Où :
+- $U_m$ : tension maximale du courant électrique.
+- $\omega = 2\pi f$ : pulsation du courant électrique en ($\text{rad/s}$).
+- $\varphi$ : phase à l'origine (en $\text{rad}$)
+
+La tension efficace $U$ est reliée à la tension maximale par la relation :
+$$U = \frac{U_m}{\sqrt{2}}$$
+
+#### Remarque
+Les valeurs efficaces sont les valeurs indiquées par les instruments de mesure lorsqu'on les utilise en courant alternatif.
+
+#### 1-3/ Le déphasage
+On considère les fonctions suivantes :
+$$i(t) = I_m \cos(\omega t + \varphi_i)$$
+et
+$$u(t) = U_m \cos(\omega t + \varphi_u)$$
+
+On appelle le déphasage de $u$ par rapport à $i$, la différence $\Delta \varphi$ des deux signaux :
+$$\Delta \varphi = \varphi_u - \varphi_i$$
+
+On distingue les cas suivants :
+- Si $\Delta \varphi > 0$, alors on dit que $u$ est en avance par rapport à $i$.
+- Si $\Delta \varphi < 0$, alors on dit que $u$ est en retard par rapport à $u$.
+- Si $\Delta \varphi = 0$, alors on dit que $u$ et $i$ sont en phase.
+- Si $\Delta \varphi = \pi$, alors on dit que $u$ et $i$ sont en opposition de phase.
+- Si $\Delta \varphi = \frac{\pi}{2}$, alors on dit que $u$ et $i$ en quadrature de phase.
 
 -- 3 of 9 --
 
+$$|\varphi| = 2\pi \frac{\tau}{T}$$
 
+#### II- Étude d'un dipôle (RLC) série en régime sinusoïdal forcé
+
+#### 2-1/ Étude expérimentale
+On réalise le montage suivant :
+
+On visualise sur l'écran de l'oscilloscope dans l'entrée Y2 la tension $u(t)$ entre les bornes de RLC et dans l'entrée Y1 la tension $u_R(t)$ aux bornes du conducteur ohmique.
+
+On obtient l'oscillogramme de la figure suivante :
+
+On obtient des oscillations forcées car le générateur GBF impose sur circuit RLC sa fréquence et il l'oblige d'osciller avec cette fréquence, c'est le régime d'oscillations forcées.
+
+Le générateur GBF s'appelle excitateur alors que le circuit RLC s'appelle résonateur.
+
+#### 2-2/ Impédance d'un circuit RLC
+Généralement l'impédance est la résistance d'un circuit au passage d'un courant électrique alternatif sinusoïdale :
+$$Z = \frac{U}{I} = \frac{U_m}{I_m}$$
+
+Son unité est l'Ohm ($\Omega$).
+
+Les impédances de quelques composantes électriques :
+- Un conducteur ohmique : $Z = R$
+- Un condensateur : $Z = \frac{1}{C\omega}$
+- Une bobine : $Z = L\omega$
+
+#### III- Phénomène de résonance
+
+#### 3-1/ Étude expérimentale
 
 -- 4 of 9 --
 
+On réalise le montage suivant dans lequel la fréquence du générateur GBF est variable ainsi que la résistance $r'$.
 
+L'inductance de la bobine est $L = 1,1\text{ H}$, et la capacité du condensateur est $C = 0,9\,\mu\text{F}$.
+
+On garde la tension efficace constante: $U = 2\text{ V}$
+
+On mesure la variation de l'intensité efficace dans le circuit avec la variation de la fréquence puis on change la valeur de la résistance totale du circuit :
+
+- À la résonance l'intensité efficace est maximale dans le circuit.
+- Si la résistance du circuit est faible, la résonance est aiguë.
+- Si la résistance du circuit est grande, la résonance est floue.
+
+#### 3-2/ Grandeurs caractérisant la résonance
+
+##### Fréquence à la résonance
+A la résonance la fréquence du générateur (excitateur) est égale à la fréquence propre du circuit :
+$$N_0 = \frac{1}{2\pi \sqrt{LC}}$$
+
+##### Impédance du circuit à la résonance
+A la résonance $I$ est maximale donc l'impédance $Z$ est minimale, elle égale à la résistance totale du circuit RLC  
+Donc à la résonance : $Z = Z_0 = R + r$.
+
+On donne l'allure de la courbe qui représente la variation de $Z$ en fonction de $N$ :
+
+##### Intensité efficace du courant à la résonance
 
 -- 5 of 9 --
 
+$$I_0 = \frac{U}{R+r}$$
 
+##### Déphasage à la résonance
+$u(t)$ et $i(t)$ sont en phase, donc $\varphi = 0$
+
+#### 3-3/ Largeur de la bande passante à -3dB
+On appelle bande passante à -3 décibels d'un circuit RLC l'intervalle de fréquence $[N_1, N_2]$ du générateur pour lequel l'intensité efficace du courant est :
+$$I \ge \frac{I_0}{\sqrt{2}}$$
+
+($I_0$: est l'intensité maximale efficace à la résonance)
+
+La largeur de la bande passante est : $\Delta N = N_2 - N_1$
+
+#### 3-4/ Facteur de qualité
+Le facteur de qualité d'un circuit (RLC) est donné par la relation :
+$$Q = \frac{N_0}{\Delta N} = \frac{1}{R_T} \sqrt{\frac{L}{C}}$$
+
+C'est un facteur sans dimension caractérisant l'acuité de la résonance.
+
+#### IV- La puissance dans le régime sinusoïdal
+
+#### 4-1/ Puissance instantanée
+On considère un dipôle AB dans lequel passe un courant électrique $i(t) = I \cdot \sqrt{2} \cos(\omega t)$ et aux bornes duquel est appliquée une tension $u(t) = U \cdot \sqrt{2} \cos(\omega t + \varphi)$.
+
+La puissance électrique instantanée est :
+$$p(t) = u(t) \cdot i(t)$$
+$$p(t) = 2 U \cdot I \cdot \cos(\omega t + \varphi) \cdot \cos(\omega t)$$
+$$p(t) = U \cdot I [\cos \varphi + \cos(2\omega t + \varphi)]$$
+
+#### 4-2/ Puissance moyenne
+On considère un dipôle AB dans lequel passe un courant électrique $i(t) = I \cdot \sqrt{2} \cos(\omega t)$ et aux bornes duquel est appliquée une tension $u(t) = U \cdot \sqrt{2} \cos(\omega t + \varphi)$.
+
+La puissance électrique moyenne est :
+$$P = U \cdot I \cdot \cos \varphi$$
+
+Avec $\cos \varphi$ est le facteur de puissance.
+
+##### Remarque
+La puissance moyenne se dissipe au niveau du circuit par effet Joule : $P = R_T I^2$
 
 -- 6 of 9 --
 
+### V- Exercices
 
+#### 5-1/ Exercice 1
+Le circuit représenté sur la figure suivante contient :
+- Un générateur GBF délivrant au circuit une tension sinusoïdale $u_{AB}(t) = 3\sqrt{2} \cdot \cos(2\pi \cdot N \cdot t)$ exprimée en $V$ et de fréquence $N$ réglable.
+- Un conducteur ohmique de résistance $R_1$.
+- Une bobine (b) d'inductance $L = 0,18\text{ H}$ et de résistance $r = 5\,\Omega$.
+- Un condensateur de capacité $C_1$.
+- Un ampèremètre.
+
+Le coefficient de qualité de ce circuit est $Q = 7$, la largeur de la bande passante à $-3\text{dB}$ est $14,3\text{ Hz}$.
+
+À la résonance, l'ampèremètre indique la valeur $I_0 = 1,85 \cdot 10^2\text{ mA}$.
+
+1. Déterminer la fréquence des oscillations électriques à la résonance.
+2. Trouver la valeur de $R_1$ et celle de $C_1$.
+3. Calculer la puissance électrique moyenne, consommée par effet joule, dans le circuit quand la fréquence prend l'une des valeurs limitant la bande passante.
+
+#### 5-2/ Exercice 2
+Un dipôle (R,L,C) série soumis à une tension excitatrice de fréquence variable, d'amplitude $10\sqrt{2}\text{ V}$ présente une résonance d'intensité de valeur $I_0 = 0,1\text{ A}$ à la fréquence $N_0 = 1000\text{ Hz}$.
+
+1. Quelle relation existe-t-il entre $L$, $C$ et $N_0$ ?
+2. Calculer la valeur de la capacité $C$ connaissant l'inductance $L = 47\text{ mH}$.
+3. Que vaut l'impédance du dipôle à la résonance ?
+4. Quelle caractéristique du circuit peut-on déduire ?
+5. Calculer le facteur de qualité $Q$ du circuit. Ce dernier est -il sélectif ?
+
+#### 5-3/ Exercice 3
+On considère le montage électrique suivant, où le générateur applique aux bornes du dipôle $(AB)$ une tension alternative sinusoïdale de la forme $u(t) = U_m \cos(2\pi \cdot N \cdot t + \varphi_u)$ de tension maximale constante et de fréquence $N$ réglable :
 
 -- 7 of 9 --
 
+L'intensité instantanée $i(t)$ dans le dipôle est noté $i(t) = I_m \cos(2\pi \cdot N \cdot t)$.
 
+On visualise au deux entrées de l'oscilloscope $Y_1$ et $Y_2$ les tensions $u(t)$ et $u_R(t)$ en utilisant la même sensibilité verticale des deux entrée $Y_1$ et $Y_2$ : $1\text{V/div}$ et la sensibilité horizontale $2\text{ms/div}$ avec $Y_1$ correspond à la tension $u(t)$ et $Y_2$ correspond la tension $u_R(t)$.
+
+On fixe la fréquence $N$ à la valeur $N_1$ et la capacité $C$ du condensateur à la valeur $C_1$.
+
+La résistance du conducteur ohmique est $R = 100\,\Omega$.
+
+On obtient l'oscillogramme suivant :
+
+1. Représenter sur le schéma les liaisons oscilloscope-circuit pour visualiser $u(t)$ et $u_R(t)$.
+2. En utilisant l'oscillogramme, déterminer :
+   - (a) La période $T$ et la pulsation des oscillations.
+   - (b) La tension maximale $U_m$ et l'intensité maximale du courant $I_m$.
+   - (c) $\varphi_{u/i}$ le déphasage de la tension $u(t)$ par rapport à l'intensité $i(t)$ et écrire l'expression de $u(t)$.
+
+À l'aide d'un voltmètre, on mesure la tension aux bornes de la bobine et après aux bornes du condensateur. On obtient successivement $U_L = 3,3\sqrt{2}\text{V}$ et $U_C = 1,568\sqrt{2}\text{V}$.
+
+3. Calculer l'impédance $Z$ du circuit $(R,L,C)$.
+4. Calculer l'impédance $Z_L$ aux bornes de la bobine, $Z_C$ aux bornes du condensateur et $Z_R$
 
 -- 8 of 9 --
 
+aux bornes du conducteur ohmique. Quelle est votre conclusion ?
 
+5. Calculer les valeurs de l'inductance $L$ de la bobine et de la capacité $C$ du condensateur.
+6. Calculer les deux grandeurs : $(U_L - U_C)^2$ et $U^2 - U_R^2$ et les comparer et déduire la relation suivante : $Z = \sqrt{Z_R^2 + (Z_L - Z_C)^2}$
+
+#### 5-4/ Exercice 4
+Un dipôle $RLC$ est constitué d'un condensateur de capacité $C$, une bobine de résistance $r_0$ et d'induction $L = 0,25\text{ H}$ et un conducteur ohmique de résistance $r = 180\,\Omega$.
+
+Pour étudier le comportement de ce dipôle, on applique à l'aide d'un générateur de basse fréquence (GBF) entre ses bornes $A$ et $B$ une tension alternative sinusoïdale de valeur instantanée : $u(t) = U\sqrt{2}\cos 2\pi Nt$
+
+La valeur efficace de cette tension est maintenue constante $U = 24\text{ V}$ et sa fréquence est réglable :
+
+L'intensité instantanée du courant dans ce circuit est : $i(t) = I\sqrt{2} \cos (2\pi Nt + \varphi)$
+
+Une étude expérimentale a permis de suivre l'impédance $Z$ du circuit en fonction de la fréquence $N$. Les résultats obtenus ont abouti au diagramme suivant :
+
+1. Choisir les propositions correctes dans ce qui suit :
+   **A-** La grandeur qui, à la résonance, prend une valeur maximale est :
+   - l'intensité de courant.
+   - la tension $u_{AB}$.
+   - la puissance moyenne consommée par le dipôle $AB$.
+
+   **B-** La grandeur qui s'annule à la résonance est :
+   - l'impédance du circuit.
 
 -- 9 of 9 --
 
+   - le déphasage entre la tension $u_{AB}(t)$ et l'intensité $i(t)$.
+
+   **C-** Dans la zone passante de la résonance, l'intensité efficace du courant électrique vérifie la condition :
+   - $I \ge I_0 \sqrt{2}$
+   - $I \le I_0 \sqrt{2}$
+   - $I \ge \frac{I_0}{\sqrt{2}}$
+
+   ($I_0$ : intensité efficace du courant à la résonance).
+
+2. Déterminer la résistance $r_0$.
+3. Déterminer la capacité $C$.
+4. Exprimer l'intensité $i(t)$ lorsque la fréquence $N$ fixée sur $50\text{Hz}$.
+
+Lorsqu me fixe la fréquence $N$ sur la valeur $140\text{Hz}$, l'impédance du circuit prend le double de la valeur qu'elle prenait à la fréquence $50\text{Hz}$, et la puissance moyenne qu'il consomme représente $25\%$ de la puissance moyenne maximale.
+
+5. Déterminer numériquement l'intensité $i(t)$ sachant qu'elle est en retard de phase sur la tension $u(t)$.
+
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Page 3 : Graphe du déphasage temporel] ---
+- **Contexte de l'exercice** : Électricité - Régime sinusoïdal forcé (Généralités, Déphasage).
+- **Description du dispositif ou montage** : Représentation graphique de deux signaux sinusoïdaux en fonction du temps $t$ : la tension $u(t)$ et l'intensité $i(t)$.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe des ordonnées** : Tensions / Intensités (sans unité explicite sur l'axe).
+  - **Axe des abscisses** : Temps $t$.
+  - **Caractéristiques de la courbe** : Les deux signaux sont périodiques de même période $T$.
+  - **Points remarquables** : Un décalage temporel $\tau$ est mesuré entre deux passages par zéro dans le même sens de variation. La formule associée encadrée est $|\varphi| = 2\pi \frac{\tau}{T}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Page 3 : Montage expérimental du circuit RLC série] ---
+- **Contexte de l'exercice** : Circuit RLC série en régime sinusoïdal forcé.
+- **Description du dispositif ou montage** : Circuit série contenant :
+  - Un générateur basse fréquence (GBF) fournissant une tension sinusoïdale.
+  - Un ampèremètre (A) branché en série.
+  - Un voltmètre (V) branché en parallèle aux bornes du dipôle RLC.
+  - Une bobine réelles d'inductance $L$ et résistance $r$.
+  - Un condensateur de capacité $C$.
+  - Un conducteur ohmique de résistance $R$.
+  - **Voies d'oscilloscope** : La voie $Y_2$ mesure la tension totale $u(t)$ aux bornes du dipôle RLC ; la voie $Y_1$ mesure la tension $u_R(t)$ aux bornes du conducteur ohmique $R$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Page 3 : Oscillogramme des tensions u(t) et uR(t)] ---
+- **Contexte de l mexercice** : Analyse des oscillogrammes d'un circuit RLC en régime forcé.
+- **Description du dispositif ou montage** : Écran d'oscilloscope affichant deux voies $Y_1$ et $Y_2$.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Sensibilité verticale $Y_1$** : $2\text{ V/div}$ (tension aux bornes de $R$).
+  - **Sensibilité verticale $Y_2$** : $1\text{ V/div}$ (tension aux bornes du dipôle).
+  - **Balayage horizontal** : $1\text{ ms/div}$.
+  - **Paramètres indiqués** : $R = 100\,\Omega$. Deux sinusoïdes d'amplitudes et de phases différentes sont visibles sur la grille quadrillée.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 - Page 4 : Circuit d'étude de la résonance avec résistance variable] ---
+- **Contexte de l'exercice** : Phénomène de résonance d'intensité.
+- **Description du dispositif ou montage** : Circuit série comprenant un GBF à fréquence réglable, un ampèremètre A, un voltmètre V aux bornes du dipôle, une bobine $(L,r)$, un condensateur $C$, et un rhéostat / résistance variable $r'$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 - Page 4 : Courbes de résonance d'intensité I = f(N)] ---
+- **Contexte de l'exercice** : Résonance d'intensité pour différentes résistances totales.
+- **Description du dispositif ou montage** : Représentation graphique de l'intensité efficace $I$ (en $\text{mA}$) en fonction de la fréquence $N$ (en $\text{Hz}$).
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe vertical** : $I(\text{mA})$ gradué de $0$ à $25\text{ mA}$.
+  - **Axe horizontal** : $N(\text{Hz})$ gradué de $110$ à $200\text{ Hz}$.
+  - **Courbe 1 (verte, $R = 40\,\Omega$)** : Présente un pic très étroit et élevé (résonance aiguë) atteignant $I_0 = 25\text{ mA}$ à la fréquence de résonance $N_0 = 160\text{ Hz}$.
+  - **Courbe 2 (bleue, $R = 100\,\Omega$)** : Présente un pic plus large et moins élevé (résonance floue) atteignant environ $I_0 = 13,5\text{ mA}$ à la même fréquence $N_0 = 160\text{ Hz}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 6 - Page 4 : Impédance Z en fonction de la fréquence N] ---
+- **Contexte de l'exercice** : Variation de l'impédance $Z$ au voisinage de la résonance.
+- **Description du dispositif ou montage** : Graphe théorique montrant $Z = f(N)$.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe vertical** : Impédance $Z$.
+  - **Axe horizontal** : Fréquence $N$.
+  - **Allure de la courbe** : Forme en "U" asymétrique présentant un minimum absolu égal à $Z_0 = R+r$ pour la fréquence de résonance $N = N_0$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 7 - Page 5 : Définition graphique de la bande passante à -3dB] ---
+- **Contexte de l'exercice** : Bande passante et fréquences de coupure.
+- **Description du dispositif ou montage** : Courbe de résonance d'intensité $I = f(N)$.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Points remarquables** :
+    - Valeur maximale de l'intensité efficace à la résonance : $I_0$ pour $N = N_0$.
+    - Niveau de coupure à $-3\text{dB}$ fixé par la ligne horizontale $I = \frac{I_0}{\sqrt{2}}$.
+    - Intersections avec la courbe définissant la bande passante $[N_1, N_2]$ avec $\Delta N = N_2 - N_1$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 8 - Page 6 : Circuit de l'Exercice 1] ---
+- **Contexte de l'exercice** : Exercice 1 (Dipôle RLC série).
+- **Description du dispositif ou montage** : Circuit série fermé comprenant entre les bornes B et A :
+  - Un GBF.
+  - Un conducteur ohmique de résistance $R_1$.
+  - Une bobine réelles notée $(b)$ de paramètres $(r_0, L_0)$ dans le schéma (texte indique $r, L$).
+  - Un condensateur $C_1$.
+  - Un ampèremètre (A).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 9 - Page 7 (Haut) : Circuit de l'Exercice 3] ---
+- **Contexte de l'exercice** : Exercice 3 (Étude oscillographique).
+- **Description du dispositif ou montage** : Dipôle branché entre les points A et B comprenant en série :
+  - Un générateur GBF.
+  - Une bobine idéale d'inductance $(L)$.
+  - Un condensateur de capacité $C$.
+  - Un conducteur ohmique de résistance $R$.
+  - Courant $i(t)$ orienté vers le bas.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 10 - Page 7 (Bas) : Oscillogramme de l'Exercice 3 (Figure 2)] ---
+- **Contexte de l'exercice** : Exercice 3 (Visualisation des tensions $u(t)$ et $u_R(t)$).
+- **Description du dispositif ou montage** : Grille d'oscilloscope montrant deux signaux sinusoïdaux d'amplitudes différentes.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Grille** : 8 divisions verticales, 10 divisions horizontales.
+  - **Signal $Y_1$ ( tension $u(t)$ )** : Amplitude crête à crête de 6 divisions ($U_m = 3\text{ V}$).
+  - **Signal $Y_2$ ( tension $u_R(t)$ )** : Amplitude crête à crête de 4 divisions ($U_{Rm} = 2\text{ V}$).
+  - **Période $T$** : Une période complète s'étend sur 5 divisions horizontales ($T = 5\,\text{div} \times 2\,\text{ms/div} = 10\text{ ms}$).
+  - **Déphasage** : Le signal $Y_1$ est en avance de phase par rapport à $Y_2$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 11 - Page 8 (Milieu) : Circuit de l'Exercice 4] ---
+- **Contexte de l'exercice** : Exercice 4 (RLC série sous tension efficace constante).
+- **Description du dispositif ou montage** : Circuit branché entre les bornes A et B contenant un GBF, une bobine $(L, r_0)$, un condensateur $C$, et une résistance $R$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 12 - Page 8 (Bas) : Diagramme Z(N) de l'Exercice 4] ---
+- **Contexte de l'exercice** : Exercice 4 (Analyse du diagramme d'impédance).
+- **Description du dispositif ou montage** : Graphe montrant la variation de l'impédance $Z$ (en $\Omega$) en fonction de la fréquence $N$ (en $\text{Hz}$).
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe vertical** : $Z(\Omega)$.
+  - **Axe horizontal** : $N(\text{Hz})$.
+  - **Point remarquable** : Minimum de la courbe d'impédance atteint pour $N = 50\text{ Hz}$ où $Z = 200\,\Omega$ (valeur lue sur les pointillés).

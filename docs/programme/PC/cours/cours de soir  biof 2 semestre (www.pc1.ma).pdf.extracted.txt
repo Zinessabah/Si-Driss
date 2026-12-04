@@ -6306,3 +6306,592 @@ EXERCICE 5  min	|	| 35
 
 -- 88 of 88 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 3 - Repérage d'un point M] ---
+- **Contexte de l'exercice** : Mécanique - Cinématique du point matériel (Vecteur position dans l'espace)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Repère cartésien tridimensionnel $(O, \vec{i}, \vec{j}, \vec{k})$, point $M$, projection $M_y$ sur l'axe des ordonnées et $M_x$ sur l'axe des abscisses, vecteur position $\vec{OM}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Schéma géométrique représentant les composantes cartésiennes $(x_M, y_M, z_M)$ du vecteur position $\vec{OM}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\vec{OM} = x\vec{i} + y\vec{j} + z\vec{k}$
+  * $\|\vec{OM}\| = \sqrt{x^2 + y^2 + z^2}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure Trajectoire, Page 3 - Vecteur vitesse en un point M] ---
+- **Contexte de l'exercice** : Mécanique - Cinématique (Vecteur vitesse instantanée)
+- **Description du dispositif ou montage** :
+  * Trajectoire curviligne dans le plan $(Ox, Oy)$, point $M$, composantes du vecteur vitesse $\vec{V} (V_x, V_y)$ et vecteur vitesse tangentiel $\vec{V}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Représentation géométrique de la tangence du vecteur vitesse $\vec{V}$ à la trajectoire au point $M$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\vec{V} = \frac{d\vec{OM}}{dt} = v_x\vec{i} + v_y\vec{j} + v_z\vec{k}$
+  * $V = \|\vec{V}\| = \sqrt{v_x^2 + v_y^2 + v_z^2}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Enregistrement temporel par chronophotographie, Page 3] ---
+- **Contexte de l'exercice** : Mécanique - Cinématique (Méthode d'encadrement pour le calcul de vitesse)
+- **Description du dispositif ou montage** :
+  * Chronophotographie d'un mobile pointé aux instants successifs $M_0, M_1, M_2, M_3, M_4, M_5$ avec un intervalle de temps constant $\tau$ entre deux images consécutives. Sens du mouvement indiqué par une flèche vers la droite.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Durée entre deux points : $\tau = 50\,\text{ms} = 50 \times 10^{-3}\,\text{s}$
+  * Distance $M_0M_2 = 2,5 \times 10^{-2}\,\text{m}$
+  * Distance $M_2M_4 = 4,5 \times 10^{-2}\,\text{m}$
+- **Formules et équations exploitables déduites de la figure** :
+  * Vitesse au point $M_i$ : $V_{Mi} = \frac{M_{i-1}M_{i+1}}{2\tau}$
+  * $V_{M1} = \frac{M_0M_2}{2\tau} = \frac{2,5 \times 10^{-2}}{2 \times 50 \times 10^{-3}} = 0,25\,\text{m/s}$
+  * $V_{M3} = \frac{M_2M_4}{2\tau} = \frac{4,5 \times 10^{-2}}{2 \times 50 \times 10^{-3}} = 0,45\,\text{m/s}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 6 - Mouvement sur plan incliné (Skieur)] ---
+- **Contexte de l'exercice** : Mécanique - Dynamique (Deuxième loi de Newton, plan incliné avec frottements)
+- **Description du dispositif ou montage** :
+  * Système (S) (skieur et accessoires) sur une piste constituée de deux parties : un plan incliné $A'B'$ (ou $AB$) et un plan horizontal $B'C'$ (ou $BC$).
+  * Repère du plan incliné $(A, \vec{i}', \vec{j}')$ avec l'axe $(Ax')$ orienté selon la ligne de plus grande pente vers le bas, et l'axe $(Ay')$ normal au plan.
+  * Angle d'inclinaison : $\alpha = 23^\circ$.
+  * Masse totale : $m = 65\,\text{kg}$.
+  * Intensité de la pesanteur : $g = 9,8\,\text{m}\cdot\text{s}^{-2}$.
+  * Force de frottement constante sur le plan incliné : $f = 15\,\text{N}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Représentation des vecteurs unitaires $\vec{i}'$ et $\vec{j}'$, du centre d'inertie $G$, et de l'angle $\alpha$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Application de la 2ème loi de Newton sur le plan incliné : $\sum \vec{F} = \vec{P} + \vec{R} + \vec{f} = m\vec{a}_G$
+  * Équation différentielle : $\frac{dv_G}{dt} = g\sin\alpha - \frac{f}{m}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2, Page 7 - Courbes de vitesse $v(t)$ (Exercice 3)] ---
+- **Contexte de l'exercice** : Mécanique - Dynamique (Mouvement rectiligne sur plan horizontal sous l'action d'une force motrice)
+- **Description du dispositif ou montage** :
+  * Quatre courbes représentant l'évolution de la vitesse instantanée $v_G(t)$ en fonction du temps $t$ (en secondes).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée : $v$ en $\text{m}\cdot\text{s}^{-1}$ (graduation principale à $8\,\text{m}\cdot\text{s}^{-1}$ pour $t=1\,\text{s}$ selon la pente).
+  * Grandeur en abscisse : $t$ en secondes ($0, 1,\dots$).
+  * Courbe 1 : Fonction linéaire passant par l'origine ($v_0 = 0$) avec une pente positive.
+  * Courbe 2 : Fonction affine avec une ordonnée à l'origine non nulle ($v_0 > 0$) et une pente positive.
+  * Courbe 3 et 4 : Autres variations affines ou constantes.
+- **Formules et équations exploitables déduites de la figure** :
+  * $v_G(t) = a_G \cdot t + v_0$
+  * $a_G = \frac{dv_G}{dt} = \frac{F}{m}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 8 - Mouvement sur plan horizontal (Exercice 4)] ---
+- **Contexte de l'exercice** : Mécanique - Dynamique (Solide en mouvement sur plan horizontal avec force motrice et frottements)
+- **Description du dispositif ou montage** :
+  * Solide $(S)$ de masse $m = 0,4\,\text{kg}$ sur un plan horizontal $OAB$.
+  * Force motrice horizontale $\vec{F}$ entre $O$ et $A$. Force de frottement constante $\vec{f}$ de sens contraire au mouvement.
+  * Repère $(O, \vec{i})$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Position $O$ ($x=0, t=0$), position $A$ à $t_A = 2\,\text{s}$ avec $v_A = 5\,\text{m}\cdot\text{s}^{-1}$, position $B$ où le solide s'arrête à $t_B = 2,5\,\text{s}$ (après que $\vec{F}$ s'annule en $A$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle entre $O$ et $A$ : $\frac{d^2x}{dt^2} = \frac{F - f}{m}$
+  * Accélération entre $A$ et $B$ (phase de ralentissement) : $a_2 = -\frac{f}{m} = -2\,\text{m}\cdot\text{s}^{-2}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 10 - Chute verticale avec frottement fluide] ---
+- **Contexte de l'exercice** : Mécanique - Chute d'un corps solide dans un fluide visqueux
+- **Description du dispositif ou montage** :
+  * Tube vertical contenant un liquide visqueux de masse volumique $\rho_0$.
+  * Bille sphérique de centre d'inertie $G$, de volume $V$ et de masse $m$ (masse volumique $\rho$).
+  * Axe vertical $Oz$ orienté vers le bas, vecteur unitaire $\vec{k}$.
+  * Bilan des forces appliquées à la bille :
+    - Le poids : $\vec{P} = m\vec{g} = m.g.\vec{k}$
+    - La poussée d'Archimède : $\vec{F}_A = -m_f.g.\vec{k}$ (avec $m_f = \rho_0 V$)
+    - La force de frottement fluide : $\vec{f} = -k.v_G^n.\vec{k}$
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Graphe représentant $v_G(t)$ en fonction du temps $t$ :
+    - Régime initial (ou transitoire) (1) : la vitesse $v_G$ augmente de 0 jusqu'à la vitesse limite $v_{\text{lim}}$. L'accélération $a_G$ diminue.
+    - Régime permanent (ou asymptotique) (2) : la vitesse est constante $v_G = v_{\text{lim}}$, l'accélération $a_G = 0$.
+    - Constante de temps $\tau$ : intersection de la tangente à l'origine avec l'asymptote horizontale $v = v_{\text{lim}}$ (ici $\tau = 1\,\text{s}$).
+    - À $t = \tau$, $v(\tau) = 0,63 v_{\text{lim}}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\frac{dv}{dt} = B - A.v^n$
+  * Avec $A = g\left(1 - \frac{\rho_0}{\rho}\right)$ et $B = \frac{k}{m}$
+  * En régime permanent : $v_{\text{lim}}^n = \frac{A}{B}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2, Page 12 - Courbe $v_G(t)$ pour la chute dans un liquide visqueux] ---
+- **Contexte de l'exercice** : Mécanique - Chute verticale avec frottement (Détermination graphique et méthode d'Euler)
+- **Description du dispositif ou montage** :
+  * Graphe de la vitesse $v_G$ (en $\text{m}\cdot\text{s}^{-1}$) en fonction du temps $t$ (en secondes).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * En ordonnée : $v_G$ de $0$ à $1,5\,\text{m}\cdot\text{s}^{-1}$.
+  * En abscisse : $t$ de $0$ à $1\,\text{s}$.
+  * Vitesse limite lue graphiquement : $v_{\text{lim}} \approx 1,5\,\text{m}\cdot\text{s}^{-1}$.
+  * Temps caractéristique $\tau$ déterminé par la méthode de la tangente à l'origine.
+  * Tableau de données numériques associé (Méthode d'Euler) :
+    - $t_0 = 0\,\text{s} \implies v_{G0} = 0\,\text{m}\cdot\text{s}^{-1}, a_0 = 7,57\,\text{m}\cdot\text{s}^{-2}$
+    - $t_1 = 0,033\,\text{s} \implies v_{G1} = 0,25\,\text{m}\cdot\text{s}^{-1}, a_1$
+    - $t_2 = 0,066\,\text{s} \implies v_{G2}, a_2 = 5,27\,\text{m}\cdot\text{s}^{-2}$
+- **Formules et équations exploitables déduites de la figure** :
+  * Algorithme d'Euler : $v_{i+1} = v_i + a_i \cdot \Delta t$
+  * $a_i = \frac{dv}{dt}\big|_i = A - B \cdot v_i^n$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 13 - Chute dans l'air puis dans un liquide visqueux] ---
+- **Contexte de l'exercice** : Mécanique - Chute d'une bille métallique dans l'air et dans un liquide visqueux
+- **Description du dispositif ou montage** :
+  * Tube vertical transparent de hauteur $H$ contenant un liquide visqueux. Bille lâchée depuis un point $O$ situé à la hauteur $H$ de la surface libre du liquide.
+  * Graphe de la vitesse $v(t)$ (Figure 2) présentant deux phases distinctes :
+    1. Chute dans l'air : accélération rapide jusqu'à un pic de vitesse $v_1$ à l'instant $t_1 \approx 0,38\,\text{s}$ avec $v_1 \approx 3,0\,\text{m}\cdot\text{s}^{-1}$.
+    2. Chute dans le liquide visqueux : freinage brusque suivi d'un régime transitoire et établissement d'une vitesse limite très faible.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Axe des ordonnées : $v$ en $\text{m}\cdot\text{s}^{-1}$ (de $0$ à $3,0\,\text{m}\cdot\text{s}^{-1}$).
+  * Axe des abscisses : $t$ en secondes ($0$ à $0,60\,\text{s}$).
+  * Valeur maximale atteinte à l'entrée du liquide : $v_1 \approx 3,0\,\text{m}\cdot\text{s}^{-1}$ à $t_1 \approx 0,38\,\text{s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Dans l'air (frottement constant modélisé par $\vec{R}$) : $m\frac{dv}{dt} = mg - R$
+  * Dans le liquide visqueux : $\frac{dv}{dt} = 5,2 - 26v$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 15 - Chute comparée bille (a) dans l'air et bille (b) dans l'eau] ---
+- **Contexte de l'exercice** : Mécanique - Chute verticale avec frottement fluide ($f = K v^2$)
+- **Description du dispositif ou montage** :
+  * Dispositif expérimental : Deux tubes verticaux, l'un contenant de l'air (bille a), l'autre de l'eau sur une hauteur $h$ (bille b).
+  * Données numériques : $m = 6,0 \times 10^{-3}\,\text{kg}$, $V = 2,57 \times 10^{-6}\,\text{m}^3$, $\rho_{\text{eau}} = 1000\,\text{kg}\cdot\text{m}^{-3}$.
+  * Instants de chute au sol : $t_a = 0,41\,\text{s}$ (dans l'air), $t_b = 1,1\,\text{s}$ (dans l'eau).
+- **Analyse détaillée du graphe / de la courbe (Figure 2)** :
+  * Graphe de $v(t)$ pour la bille (b) dans l'eau :
+    - Vitesse limite atteinte : $v_{\text{lim}} = 0,85\,\text{m}\cdot\text{s}^{-1}$ (asymptote horizontale).
+    - À $t = 0$, $v = 0$ (lâchée sans vitesse initiale).
+- **Formules et équations exploitables déduites de la figure** :
+  * Pour la bille (b) dans l'eau : $m\frac{dv}{dt} = mg - \rho_{\text{eau}} V g - K v^2$
+  * Vitesse limite : $v_{\text{lim}} = \sqrt{\frac{m g (1 - \frac{\rho_{\text{eau}} V}{m})}{K}}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 16 - Chute d'une bille en acier dans un fluide visqueux] ---
+- **Contexte de l'exercice** : Mécanique - Chute verticale avec frottement linéaire ($\vec{f} = -h\vec{v}$)
+- **Description du dispositif ou montage** :
+  * Éprouvette graduée, axe vertical $Ox$ orienté vers le bas, origine $G_0$ à $t=0$.
+  * Bilan des forces : Poids ($m\vec{g}$), Poussée d'Archimède ($\vec{F}_A = -\rho_s V \vec{g}$), Frottement ($\vec{f} = -h\vec{v}$).
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Graphe de la vitesse $v$ en fonction du temps $t$ :
+    - En ordonnée : $v$ (en $\text{m}\cdot\text{s}^{-1}$) de $0$ à $0,6\,\text{m}\cdot\text{s}^{-1}$.
+    - En abscisse : $t$ (en secondes) de $0$ à $0,5\,\text{s}$.
+    - Vitesse limite expérimentale : $v_{\text{lim}} \approx 0,6\,\text{m}\cdot\text{s}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\frac{dv}{dt} = -\frac{h}{m}v + \alpha$ avec $\alpha = g\left(1 - \frac{\rho_s}{\rho_a}\right)$
+  * Solution analytique : $v(t) = \alpha \frac{m}{h}\left(1 - e^{-\frac{h}{m}t}\right)$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 18 - Mouvement d'une particule chargée dans un champ magnétique uniforme] ---
+- **Contexte de l'exercice** : Électromagnétisme - Mouvement d'une particule chargée dans un champ magnétique uniforme $\vec{B}$
+- **Description du dispositif ou montage** :
+  * Repère $(O, \vec{i}, \vec{j}, \vec{k})$. Champ magnétique uniforme $\vec{B}$ orthogonal au plan de la figure (orienté vers l'arrière, symbole $\otimes$).
+  * Particule de charge $q$ (ici $q < 0$), vitesse initiale $\vec{v}_0$.
+  * Base de Frenet $(\vec{u}, \vec{n})$ liée à la trajectoire circulaire de la particule.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Représentation de la force magnétique de Lorentz $\vec{F} = q\vec{v} \wedge \vec{B}$ dirigée vers le centre de courbure (centre $C$).
+  * Règle des trois doigts de la main droite (ou du trièdre direct pour $q < 0$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Rayon de la trajectoire circulaire : $r = \frac{m v}{|q| B}$
+  * Période du mouvement : $T = \frac{2\pi m}{|q| B}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure, Page 19 - Déviation magnétique d'un faisceau d'électrons] ---
+- **Contexte de l'exercice** : Électromagnétisme - Déflexion magnétique d'une particule chargée
+- **Description du dispositif ou montage** :
+  * Faisceau d'électrons pénétrant en $O$ avec une vitesse horizontale $\vec{v}_0$ dans une région de largeur $l$ où règne un champ magnétique uniforme $\vec{B}$ (dirigé selon $\vec{k}$, $\otimes$).
+  * Écran fluorescent $E$ situé à la distance $L$ du point $O$.
+  * Déflexion magnétique $D_m = O'P$ sur l'écran.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Arc de cercle de rayon $r$ dans la zone de champ magnétique (de $O$ à $S$). Mouvement rectiligne uniforme de $S$ à $P$ hors du champ.
+  * Déviation angulaire $\alpha$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Rayon de courbure : $r = \frac{m v_0}{|q| B}$
+  * Déflexion magnétique : $D_m = \frac{L \cdot l}{r} = \frac{|q| L l B}{m v_0}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 21 - Lancer de projectile et saut de motard (Exercice 2)] ---
+- **Contexte de l'exercice** : Mécanique - Mouvement de projectile dans le champ de pesanteur uniforme
+- **Description du dispositif ou montage** :
+  * Piste de course menant à une rampe de saut en $D$ (à la hauteur $h$ du sol), zone de saut franchissant un obstacle $(E)$ de hauteur $L = 10\,\text{m}$ situé à une distance $d = 20\,\text{m}$.
+  * Masse du système $m = 190\,\text{kg}$, angle de la rampe $\alpha = 26^\circ$.
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Quatre courbes de vitesse $v_G(t)$ (mêmes types que l'exercice 3 de la page 7).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équations horaires du mouvement à partir de $D$ ($t_0=0, y_0=h$) :
+    - $x_G(t) = (v_D \cos\alpha) t$
+    - $y_G(t) = -\frac{1}{2}gt^2 + (v_D \sin\alpha) t + h$
+  * Équation de la trajectoire : $y(x) = -\frac{g}{2v_D^2 \cos^2\alpha}x^2 + x \tan\alpha + h$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 23 - Mouvement sur plan incliné et chute dans l'eau (Exercice 5)] ---
+- **Contexte de l'exercice** : Mécanique - Mouvement combiné (Plan incliné, mouvement dans l'air, chute dans l'eau)
+- **Description du dispositif ou montage** :
+  * Solide $(S)$ glissant sur un plan incliné $AB$, puis quittant la piste en $C$ avec une vitesse horizontale $\vec{V}_C$.
+  * Chute dans l'air sous l'action du poids et d'un vent horizontal ($\vec{f}_1 = -f_1 \vec{i}$).
+  * Pénétration dans l'eau en $D$ : mouvement vertical freiné par une force de frottement fluide $\vec{f} = 140 V^2 \vec{k}$ et la poussée d'Archimède ($F_A = 637\,\text{N}$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Schéma géométrique des repères successifs $(A, \vec{i}_1, \vec{j}_1)$ et $(O, \vec{i}, \vec{j})$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle dans l'eau : $\frac{dV(t)}{dt} - 2V^2 + 0,7 = 0$
+  * Vitesse limite dans l'eau : $V_{\text{lim}} = \sqrt{\frac{0,7}{2}}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 25 - Trajectoires de particules chargées dans un champ magnétique (Spectrographe de masse)] ---
+- **Contexte de l'exercice** : Électromagnétisme - Séparation isotopique (Spectrographe de masse)
+- **Description du dispositif ou montage** :
+  * Ions ${}^+Li$ et ${}^2X^{2+}$ pénétrant en $O$ avec la même vitesse $\vec{V}$ dans un champ magnétique uniforme $\vec{B}$ (perpendiculaire au plan, $\otimes$).
+  * Enregistrement des trajectoires semi-circulaires sur une plaque photographique (impacts à des distances $2R$ de $O$).
+  * Données : $V = 10^5\,\text{m}\cdot\text{s}^{-1}$, $B = 0,5\,\text{T}$, $e = 1,6 \times 10^{-19}\,\text{C}$, masse de ${}^+Li$ : $m_{Li} = 6,015\,\text{u}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Axe des abscisses représentant les diamètres d'impact (en unités ou en divisions de $0$ à $7$).
+  * Impact de ${}^+Li$ à $3\,\text{unités}$, impact de ${}^2X^{2+}$ à $6\,\text{unités}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Rayon de la trajectoire : $R = \frac{m V}{|q| B}$
+  * Rapport des rayons : $\frac{R_X}{R_{Li}} = \frac{m_X / |q_X|}{m_{Li} / |q_{Li}|}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 27 - Chute avec frottement et projectile (Exercice 5, S.2)] ---
+- **Contexte de l'exercice** : Mécanique - Chute avec frottement fluide et mouvement de projectile
+- **Description du dispositif ou montage** :
+  * Corps $(A)$ lâché sans vitesse initiale d'un point $H$, soumis à une force de frottement fluide $\vec{f} = -k\vec{v}_A$.
+  * Corps $(B)$ lancé depuis le point $P(0, h_p)$ avec une vitesse initiale $\vec{V}_0$ faisant un angle $\alpha$ avec l'horizontale.
+- **Analyse détaillée du graphe (Figure 2 - Courbe $v_{Ay}(t)$)** :
+  * Graphe de la composante verticale de la vitesse $v_{Ay}$ en fonction du temps $t$ :
+    - En ordonnée : $v_{Ay}$ de $0$ à $-1\,\text{m}\cdot\text{s}^{-1}$ (valeurs négatives car orienté vers le bas).
+    - En abscisse : $t$ en secondes ($0$ à $0,4\,\text{s}$).
+    - Vitesse limite asymptotique : $v_{\text{lim}_y} \approx -1\,\text{m}\cdot\text{s}^{-1}$.
+    - Constante de temps $\tau$ déterminée par la tangente à l'origine.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\frac{dv_{Ay}}{dt} + \frac{1}{\tau}v_{Ay} + g = 0$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 28 - Spectromètre de masse (S.2)] ---
+- **Contexte de l'exercice** : Électromagnétisme - Analyse de masses par champ magnétique
+- **Description du dispositif ou montage** :
+  * Deux particules chargées $He^{2+}$ et $O^{2-}$ introduites en $A$ avec une vitesse $\vec{V}$ dans un champ magnétique uniforme $\vec{B}$ ($\otimes$).
+  * Détection en deux points distincts $C$ et $D$ sur l'axe des impacts.
+  * Trajectoires semi-circulaires (1) et (2) de diamètres $AC$ et $AD$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Échelle graduée sur l'axe des impacts partant de $A$ vers la gauche (trajectoire 2) et vers la droite (trajectoire 1).
+- **Formules et équations exploitables déduites de la figure** :
+  * $R = \frac{m V}{|q| B}$
+  * Rapport des rayons : $\frac{R_{O^{2-}}}{R_{He^{2+}}} = \frac{m(O^{2-})}{m(He^{2+})}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 29 - Mouvement des satellites (Zarke AL Yamama)] ---
+- **Contexte de l'exercice** : Mécanique - Gravitation universelle et mouvement circulaire uniforme des satellites
+- **Description du dispositif ou montage** :
+  * Terre de centre $O$, de masse $M_T$ et de rayon $r_T = 6350\,\text{km}$. Satellite $(S)$ en orbite à une altitude $h = 1000\,\text{km}$.
+  * Repère de Frenet lié au satellite, vecteur unitaire $\vec{u}_{TS}$ dirigé de $O$ vers $S$. Force d'attraction universelle $\vec{F}$ exercée par la Terre sur $(S)$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Schéma géométrique montrant le rayon orbital $r = r_T + h$, la Terre, et le vecteur vitesse $\vec{v}_S$ tangent à l'orbite.
+- **Formules et équations exploitables déduites de la figure** :
+  * Force gravitationnelle : $F = G \frac{m \cdot M_T}{(r_T + h)^2}$
+  * Vitesse du satellite : $v_S = \sqrt{\frac{G \cdot M_T}{r_T + h}}$
+  * Troisième loi de Kepler : $\frac{T^2}{(r_T + h)^3} = \frac{4\pi^2}{G \cdot M_T}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3, Page 33 - Transfert de satellite sur orbite elliptique (Hohmann)] ---
+- **Contexte de l'exercice** : Mécanique - Lois de Kepler et transfert orbital elliptique
+- **Description du dispositif ou montage** :
+  * Terre en $O$ (foyer de l'ellipse). Orbite circulaire basse de rayon $r_1 = 6700\,\text{km}$, orbite circulaire haute de rayon $r_2 = 42200\,\text{km}$.
+  * Orbite de transfert elliptique tangente aux deux orbites circulaires. Propriété géométrique de l'ellipse : $OM + O'M = 2a$ (avec $O$ et $O'$ foyers).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Représentation des points d'apogée $P$, de périgée $A$, et du point $E$ sur le petit axe défini par $\vec{OE} = OE \cdot \vec{u}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Demi-grand axe de l'orbite de transfert : $2a = r_1 + r_2 \implies a = \frac{r_1 + r_2}{2}$
+  * Troisième loi de Kepler pour l'ellipse : $\frac{T_{\text{trans}}^2}{a^3} = \frac{4\pi^2}{G \cdot M_T}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 34 - Repérage d'un point en rotation autour d'un axe fixe] ---
+- **Contexte de l'exercice** : Mécanique - Cinématique de rotation d'un solide autour d'un axe fixe ($\Delta$)
+- **Description du dispositif ou montage** :
+  * Dispositif de rotation, point $M$ sur une trajectoire circulaire de rayon $R = OM$.
+  * Coordonnées cartésiennes $(x_M, y_M)$ dans le plan $(Oxy)$, abscisse angulaire $\theta = (\vec{Ox}, \vec{OM})$, abscisse curviligne $s = R\theta$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Représentation graphique du cercle de rayon $R$, de l'angle $\theta$, et de la base de Frenet $(\vec{u}, \vec{n})$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $x = R\cos\theta, y = R\sin\theta$
+  * $v = R\dot{\theta}$
+  * Accélération tangentielle $a_t = R\ddot{\theta}$, accélération normale $a_n = R\dot{\theta}^2 = \frac{v^2}{R}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 36 - Chute d'un solide entraînant la rotation d'un disque (Exercice 1)] ---
+- **Contexte de l'exercice** : Mécanique - Dynamique de rotation (Disque et corps suspendu par un fil inextensible)
+- **Description du dispositif ou montage** :
+  * Disque homogène de rayon $r = 5\,\text{cm}$ tournant autour d'un axe fixe $(\Delta)$. Fil inextensible enroulé sur la gorge du disque, accroché à un corps $(S)$ de masse $m = 50\,\text{g}$.
+  * Graphe de la figure 2 : Variation de $z$ en fonction de $t^2$ (carré du temps en $\text{s}^2$).
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Axe des ordonnées : $z$ en mètres (de $0$ à $0,8\,\text{m}$).
+  * Axe des abscisses : $t^2$ en $\text{s}^2$ (de $0$ à $0,8\,\text{s}^2$).
+  * Allure : Droite linéaire passant par l'origine, indiquant un mouvement uniformément varié pour le corps $(S)$.
+  * Pente de la droite : Permet de calculer directement l'accélération $a_z = \frac{1}{2} \text{pente}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi horaire : $z(t) = \frac{1}{2} a_z t^2 + v_0 t + z_0$
+  * RFD combinée (Solide + Disque) : $J_\Delta \ddot{\theta} = T \cdot r$ et $m g - T = m a_z$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 38 - Exploitation des graphes d'un pendule élastique] ---
+- **Contexte de l'exercice** : Mécanique - Oscillations mécaniques (Pendule élastique horizontal)
+- **Description du dispositif ou montage** :
+  * Graphe 2.1 : Élongation $x(t)$ en fonction du temps $t$ (en ms ou s). Amplitude $X_m = 1,5\,\text{cm}$.
+  * Graphe 3 (Enregistrement par points) : Détermination de la pseudo-période $T = 16\tau$.
+  * Graphe 4 ($x=f(t)$) : Période propre $T_0 = 3,2\,\text{ms}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Amplitude maximale $X_m$ lue sur l'axe vertical (pics de la sinusoïde).
+  * Période $T_0$ lue sur l'axe horizontal comme la durée d'un motif élémentaire complet.
+- **Formules et équations exploitables déduites de la figure** :
+  * $x(t) = X_m \cos\left(\frac{2\pi}{T_0}t + \varphi\right)$
+  * $T_0 = 2\pi \sqrt{\frac{m}{K}}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphes d'énergie d'un pendule élastique, Page 40] ---
+- **Contexte de l'exercice** : Mécanique - Étude énergétique des oscillations (Pendule élastique)
+- **Description du dispositif ou montage** :
+  * Graphique supérieur : Énergies $E_m$ (constante en rouge), $E_{pc}$ (élastique en cloche inversée), et $E_c$ (cinétique en cloche) en fonction de l'élongation $x$ (entre $-X_m$ et $+X_m$).
+  * Graphique inférieur : Évolution temporelle des énergies $E_c$ et $E_p$ en fonction du temps $t$ (en ms).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * À $x = \pm X_m$ : $E_c = 0$ et $E_p = E_m = E_{p,\text{max}}$.
+  * À $x = 0$ (position d'équilibre) : $E_p = 0$ et $E_c = E_m = E_{c,\text{max}}$.
+  * Fréquence des énergies : la période des variations énergétiques est égale à $\frac{T_0}{2}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_m = E_c + E_{pe} = \frac{1}{2}mv^2 + \frac{1}{2}Kx^2 = \frac{1}{2}K X_m^2 = \text{constante}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 41 - Oscillateur élastique horizontal et courbes énergétiques (Exercice 1 & 2)] ---
+- **Contexte de l'exercice** : Mécanique - Étude dynamique et énergétique d'un pendule élastique horizontal
+- **Description du dispositif ou montage** :
+  * Corps $(S)$ de masse $m = 182\,\text{g}$ relié à un ressort de raideur $K$ sur plan horizontal sans frottement.
+  * Graphe 2 (Figure 41) : Élongation $x_G(t)$ en fonction du temps $t$ (en secondes).
+    - Amplitude lue : $X_m = 8\,\text{cm}$.
+    - Période $T_0 = 0,2\,\text{s}$ (durée de 2 motifs complets entre $0$ et $0,4\,\text{s}$).
+- **Analyse détaillée du graphe (Figure 2, Exercice 2 - Page 41)** :
+  * Courbes d'énergie $E_{pe}(t)$ et $E_c(t)$ en fonction du temps (en mJ).
+  * Valeur maximale des énergies : $30\,\text{mJ}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_{m} = \frac{1}{2} K X_m^2$
+  * $K = \frac{4\pi^2 m}{T_0^2}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 42 - Oscillateur amorti par frottement fluide (Exercice 3)] ---
+- **Contexte de l'exercice** : Mécanique - Oscillations amorties d'un pendule élastique avec plaque dans un liquide visqueux
+- **Description du dispositif ou montage** :
+  * Système masse-ressort muni d'une plaque immergée dans un liquide visqueux (frottement fluide non négligeable).
+  * Graphe 2 : Évolution de l'élongation $x(t)$ (en cm) en fonction du temps $t$ (en secondes).
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Axe des ordonnées : $x$ de $-3\,\text{cm}$ à $+3\,\text{cm}$.
+  * Axe des abscisses : $t$ de $0$ à $1,8\,\text{s}$.
+  * Allure : Pseudo-périodique avec amortissement (décroissance exponentielle de l'amplitude maximale au cours du temps).
+- **Formules et équations exploitables déduites de la figure** :
+  * Pseudo-période $T$ mesurée directement entre deux maxima consécutifs.
+  * Perte d'énergie mécanique : $\Delta E_m = W_{non-conservatif}(\vec{F}_{\text{frottement}}) < 0$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 43 - Diagramme des espaces $x(t)$ (Exercice 4)] ---
+- **Contexte de l'exercice** : Mécanique - Oscillations libres non amorties d'un pendule élastique horizontal
+- **Description du dispositif ou montage** :
+  * Masse $m$, ressort de raideur $K = 20\,\text{N}\cdot\text{m}^{-1}$.
+  * Graphe 2 (Figure 43) : Courbe $x(t)$ en fonction du temps $t$ (en secondes).
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Axe des ordonnées : $x$ de $-6\,\text{cm}$ à $+6\,\text{cm}$. Amplitude $X_m = 6\,\text{cm} = 0,06\,\text{m}$.
+  * Axe des abscisses : $t$ de $0$ à $0,8\,\text{s}$.
+  * Période propre $T_0$ : Un motif complet dure $0,4\,\text{s}$ (donc $T_0 = 0,4\,\text{s}$).
+  * Phase à l'origine $\varphi$ : À $t=0$, $x(0) = X_m \implies \cos\varphi = 1 \implies \varphi = 0$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_m = \frac{1}{2} K X_m^2 = \frac{1}{2} \times 20 \times (0,06)^2 = 0,036\,\text{J} = 36\,\text{mJ}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 44 - Courbes énergétiques $E_c(x)$ et $E_{pe}(x)$ (Exercice 5)] ---
+- **Contexte de l'exercice** : Mécanique - Étude énergétique d'un pendule élastique
+- **Description du dispositif ou montage** :
+  * Système masse-ressort sans frottement.
+  * Graphe 2 (Figure 44) : Variations de $E_c$ et $E_{pe}$ en fonction de l'abscisse $x$ (en cm).
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Courbe (1) en parabole ouverte vers le haut : Énergie cinétique $E_c$ (nulle aux extrêmes $x = \pm X_m$, maximale en $x=0$).
+  * Courbe (2) en paraboles inversées : Énergie potentielle élastique $E_{pe}$ (maximale en $x = \pm X_m$, nulle en $x=0$).
+  * Amplitude maximale lue sur l'axe $x$ : $X_m = 2\,\text{cm}$.
+  * Énergie mécanique $E_m$ : Valeur maximale lue à l'intersection ou au sommet ($10\,\text{mJ}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_m = E_{pe,\text{max}} = 10\,\text{mJ}$
+  * $K = \frac{2 E_m}{X_m^2} = \frac{2 \times 10 \times 10^{-3}}{(0,02)^2} = 50\,\text{N}\cdot\text{m}^{-1}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 45 - Oscillateur élastique vertical (Exercice 1)] ---
+- **Contexte de l'exercice** : Mécanique - Oscillations d'un pendule élastique vertical (sans frottement puis avec frottement)
+- **Description du dispositif ou montage** :
+  * Ressort de raideur $K$, masse $S$ de masse $m = 200\,\text{g}$. Repère vertical $(O, \vec{k})$ orienté vers le bas.
+  * Graphe 2 (Figure 45 - Haut) : Évolution de la côte $z(t)$ (en cm) sans frottement.
+    - Amplitude $z_m = 2\,\text{cm}$.
+    - Pseudo-période $T$ lue entre deux pics consécutifs ($T \approx 0,2\,\text{s}$).
+  * Graphe 2 (Figure 45 - Bas) : Courbes (1) et (2) pour des régimes d'amortissement dans différents liquides.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allongement statique à l'équilibre : $\Delta\ell_0 = \frac{mg}{K}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\ddot{z} + \frac{K}{m}z = 0$ (avec origine choisie à la position d'équilibre statique).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 46 - Pendule élastique sur plan incliné (Exercice 2)] ---
+- **Contexte de l'exercice** : Mécanique - Pendule élastique sur plan incliné d'un angle $\alpha = 30^\circ$
+- **Description du dispositif ou montage** :
+  * Solide $(S)$ de masse $m = 100\,\text{g}$ sur plan incliné de pente $\alpha = 30^\circ$, ressort de raideur $K$.
+  * Graphe 2 (Figure 46) : Évolution de l'énergie potentielle $E_p(t)$ en fonction du temps $t$ (en secondes).
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Axe des ordonnées : $E_p$ en mJ (de $0$ à $5\,\text{mJ}$).
+  * Axe des abscisses : $t$ en secondes ($0$ à $0,2\,\text{s}$).
+  * Fréquence des variations de $E_p$ : la période de l'énergie potentielle est la moitié de la période propre du système.
+- **Formules et équations exploitables déduites de la figure** :
+  * Allongement à l'équilibre : $\Delta\ell_0 = \frac{mg \sin\alpha}{K}$
+  * $E_{p,\text{max}} = 5\,\text{mJ}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 48 - Exploitation de la courbe $T^2 = f(d^2)$ (Pendule de torsion)] ---
+- **Contexte de l'exercice** : Mécanique - Oscillations d'un pendule de torsion muni de masselottes modulables
+- **Description du dispositif ou montage** :
+  * Barre horizontale suspendue à un fil de torsion de constante $C$. Masselottes de masse $m$ réglables à la distance $d$ de l'axe.
+  * Graphe associé : Courbe $T^2$ en fonction de $d^2$ (fonction affine).
+- **Analyse détaillée du graphe (Page 48)** :
+  * Ordonnée à l'origine : $B = 4\pi^2 \frac{J_0}{C} = 0,24\,\text{s}^2$.
+  * Pente de la droite : $A = 8\pi^2 \frac{m}{C} = \frac{\Delta T^2}{\Delta d^2} = \frac{0,36}{0,015} = 24\,\text{s}^2\cdot\text{m}^{-2}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $T_0^2 = 4\pi^2 \frac{J_0 + 2md^2}{C} = \frac{8\pi^2 m}{C} d^2 + \frac{4\pi^2 J_0}{C}$
+  * Permet de déterminer expérimentalement la constante de torsion $C$ et le moment d'inertie propre $J_0$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 49 - Diagrammes d'énergie d'un pendule de torsion (Exercice 1 & 2)] ---
+- **Contexte de l'exercice** : Mécanique - Étude énergétique et dynamique d'un pendule de torsion
+- **Description du dispositif ou montage** :
+  * Fil de torsion vertical de constante $C$, tige homogène $AB$ de moment d'inertie $J_\Delta = 2,4 \times 10^{-3}\,\text{kg}\cdot\text{m}^2$. Amplitude angulaire $\theta_m = 0,4\,\text{rad}$.
+  * Graphe 2 (Figure 49) : Variations de $E_p$ et $E_c$ en fonction de l'angle $\theta$ (en rad).
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Courbe en cloche ($E_c$) et parabole ($E_p$) en fonction de $\theta$ (de $-0,6$ à $+0,6\,\text{rad}$).
+  * À $\theta = 0$ : $E_c$ est maximale ($E_{c,\text{max}} = E_m$), $E_p = 0$.
+  * Aux extrêmes $\theta = \pm \theta_m = \pm 0,4\,\text{rad}$ : $E_p$ est maximale, $E_c = 0$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_m = \frac{1}{2} C \theta_m^2 = \frac{1}{2} J_\Delta \dot{\theta}_{\text{max}}^2$
+  * Équation différentielle : $\ddot{\theta} + \frac{C}{J_\Delta}\theta = 0$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 50 - Pendule de torsion et courbe $E_{pt}(t)$ (Exercice 3)] ---
+- **Contexte de l'exercice** : Mécanique - Oscillations d'un pendule de torsion (Analyse temporelle de l'énergie potentielle)
+- **Description du dispositif ou montage** :
+  * Fil d'acier, tige homogène $AB$, moment d'inertie $J_\Delta = 2,9 \times 10^{-3}\,\text{kg}\cdot\text{m}^2$.
+  * Graphe 2 (Figure 50) : Évolution temporelle de l'énergie potentielle de torsion $E_{pt}$ (en mJ) en fonction du temps $t$ (en secondes).
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Axe des ordonnées : $E_{pt}$ de $0$ à $9\,\text{mJ}$.
+  * Axe des abscisses : $t$ de $0$ à $3\,\text{s}$.
+  * Période propre $T_0$ : Durée d'un motif complet de l'énergie potentielle (ici $T_0 = 1\,\text{s}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_{pt,\text{max}} = E_m = 9\,\text{mJ}$
+  * $T_0 = 2\pi \sqrt{\frac{J_\Delta}{C}} \implies C = \frac{4\pi^2 J_\Delta}{T_0^2}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 51 - Pendule de torsion à double section de fil (Exercice 5)] ---
+- **Contexte de l'exercice** : Mécanique - Oscillations de torsion avec fil hétérogène (constantes de torsion $C_1$ et $C_2$)
+- **Description du dispositif ou montage** :
+  * Tige $AB$ fixée en son milieu $O$ à un fil de torsion de longueur $\ell$ divisé en deux parties de longueurs $z$ et $\ell-z$.
+  * Graphe 2 (Figure 51) : Accélération angulaire $\ddot{\theta}$ en fonction de l'abscisse angulaire $\theta$ (en rad).
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Courbe représentant une fonction linéaire $\ddot{\theta} = -\frac{K'}{J_\Delta} \theta$.
+  * Pente de la droite lue sur les axes : $\ddot{\theta} = 16\,\text{rad}\cdot\text{s}^{-2}$ pour $\theta = \frac{\pi}{8}\,\text{rad}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\ddot{\theta} + \frac{C_0 \ell^2}{J_\Delta z(\ell-z)}\theta = 0$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 54 & 55 - Pendule pesant (Barre homogène) (Exercice 1, S.1)] ---
+- **Contexte de l'exercice** : Mécanique - Oscillations libres d'un pendule pesant (barre homogène de longueur $L = 1,5\,\text{m}$, masse $m = 0,203\,\text{kg}$)
+- **Description du dispositif ou montage** :
+  * Barre $AB$ mobile autour d'un axe horizontal $(\Delta)$ passant par son extrémité $A$. Centre d'inertie $G$ au milieu de $AB$.
+  * Graphe 2 (Page 55) : Évolution de l'énergie potentielle de pesanteur $E_{pp}(\theta)$ en fonction de l'abscisse angulaire $\theta$ (en rad) dans l'intervalle $[-\theta_m, \theta_m]$.
+- **Analyse détaillée du graphe (Figure 2)** :
+  * Axe des ordonnées : $E_{pp}$ en mJ (de $0$ à $20\,\text{mJ}$).
+  * Axe des abscisses : $\theta$ de $-\theta_m$ à $+\theta_m$.
+  * À $\theta = 0$ : $E_{pp} = 0$ (choisi comme référence).
+  * Aux extrêmes $\theta = \pm \theta_m$ : $E_{pp}$ est maximale ($E_{pp,\text{max}} = E_m$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_{pp}(\theta) = mgd(1 - \cos\theta) \approx \frac{1}{2} mgd \theta^2$ pour les petits angles ($d = \frac{L}{2}$).
+  * Période propre : $T_0 = 2\pi \sqrt{\frac{J_\Delta}{mgd}}$ avec $J_\Delta = \frac{1}{3}mL^2$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2 & 3, Page 55, 57, 58 - Pendule simple et pendule pesant (Exercices 2, 4, 5)] ---
+- **Contexte de l'exercice** : Mécanique - Oscillations de pendules simples et pesants (détermination de $g$, $T_0$, et $E_c$)
+- **Description du dispositif ou montage** :
+  * Pendule simple (longueur $L$, masse $m$) et pendule pesant (tige homogène $OA$).
+  * Graphe de la figure 3 (Page 58) : Énergie cinétique $E_c$ en fonction de l'abscisse angulaire $\theta$ (en rad).
+- **Analyse détaillée du graphe (Figure 3, Page 58)** :
+  * Courbe en cloche symétrique par rapport à $\theta = 0$.
+  * Valeur maximale de $E_c$ en $\theta = 0$ (passage par la position d'équilibre) : $E_{c,\text{max}} = E_m \approx 4\,\text{mJ}$ (valeur lue sur l'axe vertical).
+  * Amplitude maximale $\theta_m = \pm 0,15\,\text{rad}$ (valeurs annulant $E_c$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_m = \frac{1}{2} J_\Delta \dot{\theta}_{\text{max}}^2 = E_{c,\text{max}} = E_{pp,\text{max}}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 & 3, Page 59, 60, 61 - Pendule pesant (Disque + Tige) (S.2)] ---
+- **Contexte de l'exercice** : Mécanique - Étude énergétique et dynamique d'un pendule pesant composite (disque + tige)
+- **Description du dispositif ou montage** :
+  * Disque de masse $m_1$ fixé à l'extrémité d'une tige $OA$ de masse $m_2$. Axe horizontal $(\Delta)$ en $O$. Distance $OG = d = 50\,\text{cm}$.
+  * Graphe de la figure 3 (Page 61) : Évolution de l'énergie cinétique $E_c$ (en mJ) en fonction du carré de l'abscisse angulaire $\theta^2$ (en $10^{-3}\,\text{rad}^2$).
+- **Analyse détaillée du graphe (Figure 3, Page 61)** :
+  * Axe des ordonnées : $E_c$ de $0$ à $60\,\text{mJ}$.
+  * Axe des abscisses : $\theta^2$ de $0$ à $70 \times 10^{-3}\,\text{rad}^2$.
+  * Allure : Droite affine décroissante.
+  * Ordonnée à l'origine ($E_c$ pour $\theta = 0$) : $E_{c,\text{max}} = E_m = 60\,\text{mJ}$.
+  * Pente de la droite : $\frac{\Delta E_c}{\Delta(\theta^2)} = -\frac{(m_1 + m_2)gd}{2}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $E_c = E_m - \frac{1}{2}(m_1+m_2)gd \theta^2$
+  * Permet de déterminer graphiquement la distance $d$ et le moment d'inertie $J_\Delta$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 63 - Schéma de la pile Daniell] ---
+- **Contexte de l'exercice** : Chimie - Piles électrochimiques (Pile Cuivre-Zinc)
+- **Description du dispositif ou montage** :
+  * Deux béchers reliés par un pont salin (solution de $KCl$ ou $KNO_3$).
+  * Demi-pile 1 (Cathode) : Plaque de Cuivre immergée dans une solution de sulfate de cuivre ($\text{Cu}^{2+} + SO_4^{2-}$). Pôle positif ($\oplus$). Réduction : $\text{Cu}^{2+} + 2e^- \rightleftharpoons \text{Cu}_{(s)}$.
+  * Demi-pile 2 (Anode) : Plaque de Zinc immergée dans une solution de sulfate de zinc ($\text{Zn}^{2+} + SO_4^{2-}$). Pôle négatif ($\ominus$). Oxydation : $\text{Zn}_{(s)} \rightleftharpoons \text{Zn}^{2+} + 2e^-$.
+  * Circuit extérieur : Conducteur ohmique, ampèremètre, circulation des électrons du Zinc vers le Cuivre. Sens du courant conventionnel du Cuivre vers le Zinc.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation bilan : $\text{Cu}^{2+}_{(aq)} + \text{Zn}_{(s)} \rightarrow \text{Cu}_{(s)} + \text{Zn}^{2+}_{(aq)}$
+  * Écriture conventionnelle : $\ominus \, \text{Zn}_{(s)} / \text{Zn}^{2+}_{(aq)} \, || \, \text{Cu}^{2+}_{(aq)} / \text{Cu}_{(s)} \, \oplus$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 66 & 67 - Suivi temporel de concentration dans une pile (Exercice 4 & 5)] ---
+- **Contexte de l'exercice** : Chimie - Quantité d'électricité, avancement et cinétique de fonctionnement d'une pile
+- **Description du dispositif ou montage** :
+  * Montage de pile avec ampèremètre et résistance.
+  * Graphe (Figure 2, Page 67) : Évolution de la concentration effective des ions cuivre $[\text{Cu}^{2+}]$ (en $\text{mol}\cdot\text{L}^{-1}$) en fonction du temps $t$ (en secondes).
+- **Analyse détaillée du graphe (Figure 2, Page 67)** :
+  * Axe des ordonnées : $[\text{Cu}^{2+}]$ de $0$ à $1,0 \times 10^{-2}\,\text{mol}\cdot\text{L}^{-1}$.
+  * Axe des abscisses : $t$ en secondes ($0$ à $500\,\text{s}$).
+  * Allure : Droite décroissante (vitesse de réaction constante si $I$ est constante).
+- **Formules et équations exploitables déduites de la figure** :
+  * Quantité d'électricité : $Q = I \cdot \Delta t = n(e^-) \cdot F = 2 n(\text{Cu}^{2+}) \cdot F$
+  * $n(e^-) = \frac{I \cdot t_c}{F}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 68 - Pile à combustible hydrogène-dioxygène] ---
+- **Contexte de l'exercice** : Chimie - Piles à combustible (Conversion d'énergie chimique en énergie électrique)
+- **Description du dispositif ou montage** :
+  * Cellule de pile à combustible alimentée en dihydrogène ($H_2$) à l'anode ($\ominus$) et en dioxygène ($O_2$) à la cathode ($\oplus$).
+  * Électrodes poreuses séparées par un électrolyte acide ($H_3PO_4$). Évacuation de l'eau formée ($H_2O$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Demi-équation à l'anode : $H_{2(g)} = 2H^+_{(aq)} + 2e^-$
+  * Demi-équation à la cathode : $O_{2(g)} + 4H^+_{(aq)} + 4e^- = 2H_2O_{(\ell)}$
+  * Équation bilan : $O_{2(g)} + 2H_{2(g)} \rightarrow 2H_2O_{(\ell)}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 70 - Montage d'électrolyse (Électrolyse d'une solution de $NaCl$)] ---
+- **Contexte de l'exercice** : Chimie - Transformations forcées (Électrolyse)
+- **Description du dispositif ou montage** :
+  * Tube en $U$ contenant une solution aqueuse de chlorure de sodium ($\text{Na}^+ + \text{Cl}^-$).
+  * Générateur de tension continue $G$.
+  * Cathode reliée au pôle $\ominus$ du générateur (siège d'une réduction).
+  * Anode reliée au pôle $\oplus$ du générateur (siège d'une oxydation).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Dégagement de dichlore $\text{Cl}_2$ à l'anode et de dihydrogène $H_2$ à la cathode.
+- **Formules et équations exploitables déduites de la figure** :
+  * Réaction à l'anode : $2\text{Cl}^-_{(aq)} \rightarrow \text{Cl}_{2(g)} + 2e^-$
+  * Réaction à la cathode : $2H_2O_{(\ell)} + 2e^- \rightarrow H_{2(g)} + 2\text{HO}^-_{(aq)}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 72 & 73 - Électrolyse pour l'argenture et le dépôt métallique (Exercice 3 & 4)] ---
+- **Contexte de l'exercice** : Chimie - Électrolyse (Dépôt d'argent ou de nickel sur un métal)
+- **Description du dispositif ou montage** :
+  * Cuve électrolytique contenant une solution de nitrate d'argent ($\text{Ag}^+ + \text{NO}_3^-$) ou de sulfate de nickel.
+  * Assiette ou pièce à recouvrir jouant le rôle de cathode (reliée au pôle $\ominus$). Électrode en platine ou en métal pur jouant le rôle d'anode.
+  * Générateur $G$ délivrant un courant d'intensité constante $I$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi de Faraday : $n(\text{métal déposé}) = \frac{I \cdot \Delta t}{n_e \cdot F}$
+  * Masse déposée : $m = \frac{I \cdot \Delta t \cdot M(\text{métal})}{n_e \cdot F}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 80 - Suivi cinétique par titrage ou conductimétrie (Hydrolyse de l'ester)] ---
+- **Contexte de l'exercice** : Chimie - Cinétique chimique (Suivi temporel de l'hydrolyse d'un ester)
+- **Description du dispositif ou montage** :
+  * Graphe de l'avancement $x(t)$ (en mol) en fonction du temps $t$ (en min).
+  * Tangente $(\Delta)$ à l'origine $t=0$.
+- **Analyse détaillée du graphe (Figure 1, Page 80)** :
+  * Axe des ordonnées : $x(t)$ de $0$ à $0,09\,\text{mol}$.
+  * Axe des abscisses : $t$ de $0$ à $120\,\text{min}$.
+  * Avancement final $x_f$ : lu par l'asymptote horizontale en régime permanent ($x_f \approx 0,08\,\text{mol}$).
+  * Temps de demi-réaction $t_{1/2}$ : déterminé à l'ordonnée $x = \frac{x_f}{2}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Vitesse volumique de la réaction : $v(t) = \frac{1}{V} \frac{dx(t)}{dt}$
+  * Rendement de la réaction : $r = \frac{x_f}{x_{\text{max}}}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, Page 82 - Suivi conductimétrique de la saponification ou hydrolyse basique] ---
+- **Contexte de l'exercice** : Chimie - Cinétique chimique par conductimétrie ($\sigma(t)$)
+- **Description du dispositif ou montage** :
+  * Graphe de la conductivité $\sigma$ (en $\text{mS}\cdot\text{m}^{-1}$) en fonction du temps $t$ (en min). Tangente $(T)$ à l'origine.
+- **Analyse détaillée du graphe (Page 82)** :
+  * Axe des ordonnées : $\sigma$ de $0$ à $250\,\text{mS}\cdot\text{m}^{-1}$.
+  * Axe des abscisses : $t$ de $0$ à $30\,\text{min}$.
+  * Valeur initiale $\sigma(0) \approx 250\,\text{mS}\cdot\text{m}^{-1}$, décroissant vers une valeur limite en fin de réaction.
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation linéaire entre $x(t)$ et $\sigma(t)$ : $x(t) = -6,3 \times 10^{-3} \sigma(t) + 1,57 \times 10^{-3}$
+  * Détermination graphique de la vitesse initiale $v(0)$ à partir de la pente de la tangente à l'origine.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & 2, Page 83 & 86 - Dosage acido-basique et courbes de dosage (Synthèse d'ester)] ---
+- **Contexte de l'exercice** : Chimie - Suivi par prélèvements et titrage acido-basique
+- **Description du dispositif ou montage** :
+  * Montage de dosage pH-métrique ou colorimétrique : burette graduée (1), agitateur magnétique (2), bécher réactionnel (3), pH-mètre.
+  * Graphe (Figure 1, Page 86) : Évolution de la quantité de matière d'acide formé $n_T(t)$ (en mol) en fonction du temps $t$ (en min).
+- **Analyse détaillée du graphe (Figure 1, Page 86)** :
+  * Axe des ordonnées : $n_T$ de $0$ à $0,08\,\text{mol}$.
+  * Axe des abscisses : $t$ de $0$ à $120\,\text{min}$.
+  * Asymptote horizontale donnant la quantité de matière à l'équilibre.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence du dosage : $n(\text{acide restant}) = C_B \cdot V_{BE}$
