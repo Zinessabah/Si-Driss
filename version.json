@@ -1,7 +1,7 @@
 {
   "version": "2.2.0",
-  "commit": "bd27bbc",
-  "commitDate": "2026-12-04T15:59:00+00:00",
-  "commitMessage": "fix(rag): restaurer les données inline des examens 2008-2015 et séries",
-  "buildTime": "2026-12-04T17:13:06.464Z"
+  "commit": "d13e9a9",
+  "commitDate": "2026-12-04T17:16:49+00:00",
+  "commitMessage": "refactor(rag): supprimer l'intégration Google Drive au profit du RAG 100% local et open source",
+  "buildTime": "2026-12-04T18:00:23.873Z"
 }

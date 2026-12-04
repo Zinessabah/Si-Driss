@@ -146,9 +146,13 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
   const [memorizedChapterToast, setMemorizedChapterToast] = useState<string | null>(null);
   const [pendingAttachments, setPendingAttachments] = useState<ChatAttachment[]>([]);
   const [previewImageModal, setPreviewImageModal] = useState<{ url: string; name: string } | null>(null);
+  const [lightboxImageZoom, setLightboxImageZoom] = useState<number>(1);
 
   // (M14) Accessibilité de la visionneuse d'image
-  const lightboxRef = useModalA11y(Boolean(previewImageModal), () => setPreviewImageModal(null));
+  const lightboxRef = useModalA11y(Boolean(previewImageModal), () => {
+    setPreviewImageModal(null);
+    setLightboxImageZoom(1);
+  });
 
   const pdfInputRef = useRef<HTMLInputElement | null>(null);
   const photoInputRef = useRef<HTMLInputElement | null>(null);
@@ -1937,27 +1941,87 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
 
       {/* Lightbox Image Preview Modal */}
       {previewImageModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm animate-in fade-in">
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/90 backdrop-blur-sm animate-in fade-in"
+          onClick={() => {
+            setPreviewImageModal(null);
+            setLightboxImageZoom(1);
+          }}
+        >
           <div
             ref={lightboxRef}
             role="dialog"
             aria-modal="true"
             aria-label={`Aperçu de l'image ${previewImageModal.name}`}
             tabIndex={-1}
-            className="relative max-w-4xl max-h-[90vh] flex flex-col items-center"
+            onClick={(e) => e.stopPropagation()}
+            className="relative w-full max-w-[96vw] h-[94vh] flex flex-col bg-[#18191b] border border-[#282a2c] rounded-2xl overflow-hidden shadow-2xl"
           >
-            <button
-              onClick={() => setPreviewImageModal(null)}
-              className="absolute -top-10 right-0 p-1.5 rounded-full bg-[#282a2c] text-white hover:bg-[#3c4043] transition"
-            >
-              <X className="w-5 h-5" />
-            </button>
-            <img
-              src={previewImageModal.url}
-              alt={previewImageModal.name}
-              className="max-w-full max-h-[80vh] object-contain rounded-xl border border-[#3c4043] shadow-2xl"
-            />
-            <span className="text-xs text-[#8e918f] mt-2 font-medium">{previewImageModal.name}</span>
+            <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 bg-[#1e1f20] border-b border-[#282a2c] shrink-0">
+              <span className="text-xs sm:text-sm text-white font-medium truncate max-w-[50vw]">
+                {previewImageModal.name}
+              </span>
+              <div className="flex items-center gap-1.5">
+                <div className="flex items-center gap-0.5 bg-[#111214] border border-[#3c4043] rounded-lg p-0.5">
+                  <button
+                    type="button"
+                    disabled={lightboxImageZoom <= 1}
+                    onClick={() => setLightboxImageZoom((z) => Math.max(1, Number((z - 0.5).toFixed(2))))}
+                    className="px-2 py-1 rounded text-xs text-white disabled:opacity-35 hover:bg-[#282a2c] transition"
+                    title="Réduire"
+                  >
+                    -
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setLightboxImageZoom(1)}
+                    className="px-2 py-1 rounded text-xs font-mono text-[#c4c7c5] hover:text-white hover:bg-[#282a2c] transition min-w-[48px]"
+                    title="Réinitialiser le zoom"
+                  >
+                    {Math.round(lightboxImageZoom * 100)}%
+                  </button>
+                  <button
+                    type="button"
+                    disabled={lightboxImageZoom >= 4}
+                    onClick={() => setLightboxImageZoom((z) => Math.min(4, Number((z + 0.5).toFixed(2))))}
+                    className="px-2 py-1 rounded text-xs text-white disabled:opacity-35 hover:bg-[#282a2c] transition"
+                    title="Agrandir (jusqu'à 400 %)"
+                  >
+                    +
+                  </button>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPreviewImageModal(null);
+                    setLightboxImageZoom(1);
+                  }}
+                  className="p-1.5 rounded-lg bg-[#282a2c] text-white hover:bg-[#3c4043] transition"
+                  title="Fermer"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+            <div className="flex-1 overflow-auto p-4 bg-[#0e0f10]">
+              <div className="w-max min-w-full min-h-full flex items-center justify-center">
+                <img
+                  src={previewImageModal.url}
+                  alt={previewImageModal.name}
+                  style={
+                    lightboxImageZoom > 1
+                      ? { width: `${lightboxImageZoom * 80}vw`, height: 'auto', maxWidth: 'none', maxHeight: 'none' }
+                      : undefined
+                  }
+                  onClick={() => setLightboxImageZoom((z) => (z === 1 ? 2 : 1))}
+                  className={
+                    lightboxImageZoom === 1
+                      ? 'max-w-full max-h-[82vh] object-contain rounded-lg cursor-zoom-in'
+                      : 'rounded-lg cursor-zoom-out shadow-2xl shrink-0'
+                  }
+                />
+              </div>
+            </div>
           </div>
         </div>
       )}
