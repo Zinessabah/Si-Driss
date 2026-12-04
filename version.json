@@ -1,7 +1,7 @@
 {
   "version": "2.2.0",
-  "commit": "b0255cc",
-  "commitDate": "2026-12-04T12:17:53Z",
-  "commitMessage": "feat(ui): afficher la version de l'application au clic sur le sigle",
-  "buildTime": "2026-12-04T13:58:04.579Z"
+  "commit": "bd27bbc",
+  "commitDate": "2026-12-04T15:59:00+00:00",
+  "commitMessage": "fix(rag): restaurer les données inline des examens 2008-2015 et séries",
+  "buildTime": "2026-12-04T17:13:06.464Z"
 }

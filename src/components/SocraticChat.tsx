@@ -45,7 +45,7 @@ import {
   formatSlashHelpMarkdown,
   type SlashCommandDef,
 } from '../utils/slashCommands';
-import { fetchOfficialDocuments, type DriveDoc } from '../utils/googleDrive';
+import { fetchOfficialDocuments, type OfficialDoc } from '../utils/officialDocuments';
 import { StudentProfileModal } from './StudentProfileModal';
 import {
   loadStudentProfile,
@@ -178,7 +178,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
   const [loading, setLoading] = useState<boolean>(false);
   const [slashMenuDismissed, setSlashMenuDismissed] = useState<boolean>(false);
   const [slashActiveIndex, setSlashActiveIndex] = useState<number>(0);
-  const [officialCatalog, setOfficialCatalog] = useState<DriveDoc[]>([]);
+  const [officialCatalog, setOfficialCatalog] = useState<OfficialDoc[]>([]);
   const [officialCatalogBranch, setOfficialCatalogBranch] = useState<string>('');
   const slashMenuRef = useRef<HTMLDivElement | null>(null);
   const messagesEndRef = useRef<HTMLDivElement | null>(null);

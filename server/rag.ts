@@ -44,7 +44,7 @@ interface CachedDoc {
 
 export interface OfficialSyncStatus {
   running: boolean;
-  phase: 'idle' | 'drive_sync' | 'text_indexing' | 'vision_decoding' | 'completed' | 'partial_rate_limit' | 'error';
+  phase: 'idle' | 'text_indexing' | 'vision_decoding' | 'completed' | 'partial_rate_limit' | 'error';
   branch: 'PC' | 'SM';
   totalPdfs: number;
   processedPdfs: number;
@@ -52,7 +52,6 @@ export interface OfficialSyncStatus {
   alreadyDecodedCount: number;
   skippedCount: number;
   failedCount: number;
-  driveSyncCount: number;
   currentFile: string;
   message: string;
   lastError?: string;
@@ -2459,7 +2458,6 @@ let syncJobState: OfficialSyncStatus = {
   alreadyDecodedCount: 0,
   skippedCount: 0,
   failedCount: 0,
-  driveSyncCount: 0,
   currentFile: '',
   message: 'Prêt pour la synchronisation.',
 };
@@ -2469,15 +2467,14 @@ export function getOfficialSyncStatus(): OfficialSyncStatus {
 }
 
 /**
- * Exécute la synchronisation complète en tâche de fond (Drive -> Extraction texte -> Vision Gemini cadencée).
- * Évite tout timeout HTTP 502/503 côté proxy (Render) et tout pic 429 côté API Gemini.
+ * Exécute la ré-indexation locale complète en tâche de fond (Extraction texte -> Décodage visuel / OCR cadencé).
+ * Évite tout timeout HTTP 502/503 côté proxy et tout pic 429 côté API Vision.
  */
 export function startBackgroundOfficialSync(params: {
   branch: 'PC' | 'SM';
   visionApiKey?: string;
   customScannedOcr?: (absPath: string, fileName: string) => Promise<VisionExtractionOutcome>;
   visionProviderLabel?: string;
-  runDriveSync?: () => Promise<number>;
 }): { started: boolean; alreadyRunning: boolean; syncJob: OfficialSyncStatus } {
   if (syncJobState.running) {
     return {
@@ -2495,7 +2492,7 @@ export function startBackgroundOfficialSync(params: {
 
   syncJobState = {
     running: true,
-    phase: params.runDriveSync ? 'drive_sync' : 'text_indexing',
+    phase: 'text_indexing',
     branch,
     totalPdfs: 0,
     processedPdfs: 0,
@@ -2503,11 +2500,8 @@ export function startBackgroundOfficialSync(params: {
     alreadyDecodedCount: 0,
     skippedCount: 0,
     failedCount: 0,
-    driveSyncCount: 0,
     currentFile: '',
-    message: params.runDriveSync
-      ? 'Synchronisation Google Drive en cours…'
-      : 'Indexation textuelle des documents officiels en cours…',
+    message: 'Indexation textuelle des documents officiels en cours…',
     lastError: undefined,
     startedAt: new Date().toISOString(),
     finishedAt: undefined,
@@ -2515,18 +2509,7 @@ export function startBackgroundOfficialSync(params: {
 
   void (async () => {
     try {
-      // Phase 1 : Synchronisation Drive optionnelle
-      if (params.runDriveSync) {
-        syncJobState.phase = 'drive_sync';
-        syncJobState.message = `Synchronisation Google Drive (${branch})…`;
-        try {
-          syncJobState.driveSyncCount = await params.runDriveSync();
-        } catch (driveErr: any) {
-          console.warn('[SyncJob] Avertissement sync Drive:', driveErr?.message || driveErr);
-        }
-      }
-
-      // Phase 2 : Indexation textuelle rapide de tous les documents locaux
+      // Phase 1 : Indexation textuelle rapide de tous les documents locaux
       syncJobState.phase = 'text_indexing';
       syncJobState.message = 'Extraction textuelle et mise en cache RAG…';
       await refreshDocumentsCache(true);

@@ -150,13 +150,6 @@ async function startServer() {
         .catch(() => {});
     });
 
-    // Planificateur biquotidien Drive (actif lorsque les dossiers Drive sont configurés)
-    import('./server/driveSync').then(({ startDriveAutoSyncSchedule }) => {
-      startDriveAutoSyncSchedule();
-    }).catch((err) => {
-      console.warn('[DriveAutoSync] Impossible de démarrer le planificateur:', err);
-    });
-
     // Contrôle automatique de version locale vs Cloud (si-driss.onrender.com)
     import('./server/version').then(async ({ checkCloudVersion, isCloudEnvironment }) => {
       if (!isCloudEnvironment()) {

@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import fs from 'fs';
 import path from 'path';
-import { DOCS_DIR, ADMIN_TOKEN, GOOGLE_DRIVE_FOLDER_PC, GOOGLE_DRIVE_FOLDER_SM } from '../config';
+import { DOCS_DIR, ADMIN_TOKEN } from '../config';
 import { requireAdmin, documentMutationLimiter, safeTokenEqual } from '../security';
 import {
   extractTextFromPdf,
@@ -25,7 +25,6 @@ import {
   isVisionCapableProvider,
 } from '../scannedPdfGuard';
 import { isLikelyGeminiKey } from '../visionExtractor';
-import { syncGoogleDriveBranch, extractDriveFolderId } from '../driveSync';
 
 function resolveServerVisionKey(isAdminAuthorized: boolean): string {
   if (!isAdminAuthorized) return '';
@@ -291,22 +290,11 @@ export function createDocumentsRouter(): Router {
       );
       const branch = (String(req.body?.branch || 'PC').toUpperCase() === 'SM' ? 'SM' : 'PC') as 'PC' | 'SM';
 
-      const isAuthorizedForDriveSync = Boolean(
-        isAdminAuthorized && (!ADMIN_TOKEN ? (process.env.NODE_ENV !== 'production' && adminToken) : true)
-      );
-      const runDriveSync = isAuthorizedForDriveSync
-        ? async () => {
-            const driveResult = await syncGoogleDriveBranch({ branch });
-            return driveResult.success ? driveResult.downloadedCount : 0;
-          }
-        : undefined;
-
       const { started, alreadyRunning, syncJob } = startBackgroundOfficialSync({
         branch,
         visionApiKey: syncVision.visionApiKey,
         customScannedOcr: syncVision.customScannedOcr,
         visionProviderLabel: syncVision.visionProviderLabel,
-        runDriveSync,
       });
 
       const status = getLocalRagStatus();
@@ -317,7 +305,6 @@ export function createDocumentsRouter(): Router {
         alreadyRunning,
         syncJob,
         ...status,
-        driveSyncCount: syncJob.driveSyncCount,
         hasVisionKey: Boolean(syncVision.visionApiKey || syncVision.customScannedOcr),
         message: syncJob.message,
       });
@@ -431,67 +418,6 @@ export function createDocumentsRouter(): Router {
     } catch (err: any) {
       console.error('Erreur download document:', err);
       return res.status(500).json({ error: 'Erreur téléchargement document.' });
-    }
-  });
-
-  /**
-   * Configuration des dossiers Google Drive (RÉSERVÉ ADMIN / ENSEIGNANT).
-   */
-  router.get('/documents/drive-config', requireAdmin, (_req, res) => {
-    return res.json({
-      folderPc: GOOGLE_DRIVE_FOLDER_PC || '',
-      folderSm: GOOGLE_DRIVE_FOLDER_SM || '',
-    });
-  });
-
-  /**
-   * Synchronisation depuis Google Drive en tâche de fond (RÉSERVÉ ADMIN / ENSEIGNANT).
-   * Retourne HTTP 202 immédiatement pour prévenir tout timeout 502/503 proxy.
-   */
-  router.post('/documents/sync-drive', requireAdmin, documentMutationLimiter, (req, res) => {
-    try {
-      const branch = (String(req.body.branch || 'PC').toUpperCase() === 'SM' ? 'SM' : 'PC') as 'PC' | 'SM';
-      const folderInput = String(req.body.folderId || req.body.folderUrl || '');
-      const apiKey = String(req.body.apiKey || '').trim();
-
-      const fallbackFolder = branch === 'SM' ? GOOGLE_DRIVE_FOLDER_SM : GOOGLE_DRIVE_FOLDER_PC;
-      if (!extractDriveFolderId(folderInput || fallbackFolder || '')) {
-        return res.status(400).json({
-          error: `Aucun identifiant ou lien de dossier Google Drive configuré pour 2BAC ${branch}.`,
-        });
-      }
-
-      const syncVision = buildSyncVisionOptions(undefined, { allowServerFallback: true });
-
-      const { started, alreadyRunning, syncJob } = startBackgroundOfficialSync({
-        branch,
-        visionApiKey: syncVision.visionApiKey || resolveServerVisionKey(true),
-        customScannedOcr: syncVision.customScannedOcr,
-        visionProviderLabel: syncVision.visionProviderLabel,
-        runDriveSync: async () => {
-          const driveResult = await syncGoogleDriveBranch({
-            branch,
-            folderIdOrUrl: folderInput,
-            apiKey: apiKey || undefined,
-          });
-          return driveResult.success ? driveResult.downloadedCount : 0;
-        },
-      });
-
-      return res.status(202).json({
-        success: true,
-        started,
-        alreadyRunning,
-        syncJob,
-        downloadedCount: syncJob.driveSyncCount,
-        downloadedFiles: [],
-        ...getLocalRagStatus(),
-        message: syncJob.message,
-      });
-    } catch (err: any) {
-      console.error('Erreur synchronisation Drive:', err);
-      const msg = String(err?.message || 'Erreur inconnue');
-      return res.status(500).json({ error: `Erreur synchronisation Drive : ${msg}` });
     }
   });
 

@@ -36,18 +36,13 @@ import {
   importVaultBackup,
 } from '../utils/documentVault';
 import {
-  syncDriveFolderWithServer,
-  getStoredDriveFolder,
-  setStoredDriveFolder,
-  fetchServerDriveConfig,
   fetchRagStatus,
   fetchOfficialDocuments,
   syncOfficialDocuments,
   fetchOfficialSyncStatus,
   OfficialSyncJobStatus,
-  listOfficialDriveDocuments,
-  DriveDoc,
-} from '../utils/googleDrive';
+  OfficialDoc,
+} from '../utils/officialDocuments';
 
 interface DocumentManagerProps {
   onAskQuestionAboutDoc?: (docName: string, content?: string) => void;
@@ -93,9 +88,6 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
     smCount?: number;
     sharedCount?: number;
     visuallyDecodedCount?: number;
-    syncSchedule?: string;
-    nextSyncIso?: string | null;
-    lastSyncIso?: string | null;
     message: string;
   }>({
     active: true,
@@ -104,24 +96,17 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
     totalIndexedFiles: 0,
     sharedCount: 0,
     visuallyDecodedCount: 0,
-    syncSchedule: 'twice_daily',
-    nextSyncIso: null,
-    lastSyncIso: null,
     message: 'Base RAG active',
   });
 
-  // Admin section state (Developer only)
+  // Admin section state (Developer / Teacher only)
   const [adminTokenVal, setAdminTokenVal] = useState<string>(() => getAdminToken());
   const [isAdminMode, setIsAdminMode] = useState<boolean>(Boolean(getAdminToken()));
   const [showAdminLoginModal, setShowAdminLoginModal] = useState<boolean>(false);
   const [tempAdminInput, setTempAdminInput] = useState<string>('');
-  const [driveFolderPC, setDriveFolderPC] = useState<string>(() => getStoredDriveFolder('PC'));
-  const [driveFolderSM, setDriveFolderSM] = useState<string>(() => getStoredDriveFolder('SM'));
-  const [isSyncingDrive, setIsSyncingDrive] = useState<boolean>(false);
-  const [adminOfficialDocs, setAdminOfficialDocs] = useState<DriveDoc[]>([]);
 
   // Official documents state
-  const [officialDocs, setOfficialDocs] = useState<DriveDoc[]>([]);
+  const [officialDocs, setOfficialDocs] = useState<OfficialDoc[]>([]);
   const [isSyncingOfficial, setIsSyncingOfficial] = useState<boolean>(false);
   const [showOfficialList, setShowOfficialList] = useState<boolean>(false);
   const [officialCategoryFilter, setOfficialCategoryFilter] = useState<'all' | 'examens' | 'series' | 'corriges' | 'cours' | 'cadres'>('all');
@@ -214,10 +199,6 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
       const updatedRag = await fetchRagStatus();
       if (isMountedRef.current) setRagStatus(updatedRag);
       await refreshOfficialDocs();
-      if (isAdminMode && adminTokenVal) {
-        const updatedDocs = await listOfficialDriveDocuments(selectedBranch, adminTokenVal);
-        if (isMountedRef.current) setAdminOfficialDocs(updatedDocs);
-      }
     } catch (refreshErr) {
       console.warn('[OfficialDocs] Rafraîchissement post-sync incomplet:', refreshErr);
     }
@@ -242,7 +223,6 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
       });
     }
     setIsSyncingOfficial(false);
-    setIsSyncingDrive(false);
   };
 
   const pollBackgroundSync = (
@@ -282,7 +262,6 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
           stopSyncPolling();
           if (isMountedRef.current) {
             setIsSyncingOfficial(false);
-            setIsSyncingDrive(false);
             setStatusMsg({
               text: `${prefix ? `${prefix} ` : ''}Erreur suivi de synchronisation : ${pollErr?.message || 'Connexion interrompue'}`,
               type: 'error',
@@ -327,7 +306,7 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
   };
 
   // Prévisualisation d'un document officiel (rendu PDF identique aux examens pour tout PDF officiel, ou texte brut en mode Enseignant)
-  const handlePreviewOfficialDoc = async (doc: DriveDoc) => {
+  const handlePreviewOfficialDoc = async (doc: OfficialDoc) => {
     const isPdf = doc.mimeType === 'application/pdf' || doc.name.toLowerCase().endsWith('.pdf');
     if (isPdf) {
       setPreviewDoc({
@@ -367,17 +346,6 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
       setStatusMsg({ text: 'Erreur lors du chargement du document.', type: 'error' });
     }
   };
-
-  // If Admin mode is active, load drive config and official docs
-  useEffect(() => {
-    if (isAdminMode && adminTokenVal) {
-      fetchServerDriveConfig(adminTokenVal).then((cfg) => {
-        if (cfg.folderPc) setDriveFolderPC(cfg.folderPc);
-        if (cfg.folderSm) setDriveFolderSM(cfg.folderSm);
-      });
-      listOfficialDriveDocuments(selectedBranch, adminTokenVal).then(setAdminOfficialDocs);
-    }
-  }, [isAdminMode, adminTokenVal, selectedBranch]);
 
   // Upload file to Local Student Vault (IndexedDB)
   const handleLocalFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -531,34 +499,6 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
       setIsAdminMode(true);
       setShowAdminLoginModal(false);
       setStatusMsg({ text: 'Mode Administrateur activé avec succès.', type: 'success' });
-    }
-  };
-
-  // Admin Drive sync action (asynchrone avec suivi en direct pour éviter les 502/503 proxy)
-  const handleAdminSyncBranch = async (branchToSync: 'PC' | 'SM') => {
-    const folder = branchToSync === 'PC' ? driveFolderPC : driveFolderSM;
-    if (!folder.trim()) {
-      setStatusMsg({ text: `Veuillez spécifier l'identifiant du dossier Drive pour ${branchToSync}.`, type: 'error' });
-      return;
-    }
-
-    stopSyncPolling();
-    setIsSyncingDrive(true);
-    setStatusMsg(null);
-
-    try {
-      const res = await syncDriveFolderWithServer(folder, branchToSync, adminTokenVal);
-      if (res.syncJob?.running) {
-        pollBackgroundSync(res.syncJob, res.message, `[Admin ${branchToSync}]`);
-        return;
-      }
-      await applySyncCompletion(res.syncJob, res.message, `[Admin ${branchToSync}]`);
-    } catch (err: any) {
-      stopSyncPolling();
-      if (isMountedRef.current) {
-        setStatusMsg({ text: `Erreur synchro admin : ${err?.message || 'Erreur'}`, type: 'error' });
-        setIsSyncingDrive(false);
-      }
     }
   };
 
@@ -1022,9 +962,9 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
                   <Key className="w-3.5 h-3.5" />
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold text-white">Espace Enseignant / Développeur (RAG Backend)</h4>
+                  <h4 className="text-xs font-bold text-white">Espace Enseignant / Développeur (RAG Local & Open Source)</h4>
                   <p className="text-[10px] text-[#8e918f]">
-                    Ces réglages sont invisibles pour les élèves. Synchronisez vos dossiers Google Drive vers le RAG.
+                    100% autonome sans API externe : tous les documents sont stockés localement dans le dépôt du projet.
                   </p>
                 </div>
               </div>
@@ -1080,58 +1020,20 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
               </div>
             </div>
 
-            {/* Sync Controls */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
-              <div className="p-3 bg-[#18191b] rounded-2xl border border-[#282a2c] space-y-2">
-                <span className="text-xs font-bold text-sky-400">Dossier Google Drive 2BAC PC</span>
-                <input
-                  type="text"
-                  value={driveFolderPC}
-                  onChange={(e) => {
-                    setDriveFolderPC(e.target.value);
-                    setStoredDriveFolder('PC', e.target.value);
-                  }}
-                  placeholder="Lien ou ID du dossier Drive PC..."
-                  className="w-full bg-[#131314] border border-[#282a2c] rounded-xl px-3 py-1.5 text-xs text-white"
-                />
-                <button
-                  type="button"
-                  onClick={() => handleAdminSyncBranch('PC')}
-                  disabled={isSyncingDrive}
-                  className="px-3 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-xs flex items-center gap-1.5 transition"
-                >
-                  <RefreshCw className={`w-3.5 h-3.5 ${isSyncingDrive ? 'animate-spin' : ''}`} />
-                  <span>Synchroniser PC vers RAG</span>
-                </button>
-              </div>
-
-              <div className="p-3 bg-[#18191b] rounded-2xl border border-[#282a2c] space-y-2">
-                <span className="text-xs font-bold text-purple-400">Dossier Google Drive 2BAC SM</span>
-                <input
-                  type="text"
-                  value={driveFolderSM}
-                  onChange={(e) => {
-                    setDriveFolderSM(e.target.value);
-                    setStoredDriveFolder('SM', e.target.value);
-                  }}
-                  placeholder="Lien ou ID du dossier Drive SM..."
-                  className="w-full bg-[#131314] border border-[#282a2c] rounded-xl px-3 py-1.5 text-xs text-white"
-                />
-                <button
-                  type="button"
-                  onClick={() => handleAdminSyncBranch('SM')}
-                  disabled={isSyncingDrive}
-                  className="px-3 py-1.5 rounded-xl bg-purple-500 hover:bg-purple-400 text-white font-bold text-xs flex items-center gap-1.5 transition"
-                >
-                  <RefreshCw className={`w-3.5 h-3.5 ${isSyncingDrive ? 'animate-spin' : ''}`} />
-                  <span>Synchroniser SM vers RAG</span>
-                </button>
-              </div>
+            <div className="flex items-center justify-between pt-2 border-t border-[#282a2c]/60">
+              <p className="text-[10px] text-[#8e918f]">
+                💡 <em>Astuce CLI : pré-transcrire d’éventuels nouveaux scans locaux avec <code className="text-white bg-black/40 px-1 py-0.5 rounded">npm run ocr-scans</code>.</em>
+              </p>
+              <button
+                type="button"
+                onClick={handleSyncOfficialDocs}
+                disabled={isSyncingOfficial}
+                className="px-3.5 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 text-slate-950 font-bold text-xs flex items-center gap-1.5 transition shrink-0"
+              >
+                <RefreshCw className={`w-3.5 h-3.5 ${isSyncingOfficial ? 'animate-spin' : ''}`} />
+                <span>Ré-indexer le RAG local ({selectedBranch})</span>
+              </button>
             </div>
-
-            <p className="text-[10px] text-[#8e918f]">
-              💡 <em>Astuce : Vous pouvez aussi lancer la synchronisation directement en ligne de commande avec : <code className="text-white bg-black/40 px-1 py-0.5 rounded">npm run sync-drive</code></em>
-            </p>
           </div>
         )}
       </div>
@@ -1395,7 +1297,7 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
             </div>
 
             <p className="text-xs text-[#9aa0a6] leading-relaxed">
-              Saisissez votre jeton administrateur (variable <code className="text-amber-400">ADMIN_TOKEN</code> du serveur) pour gérer la synchronisation Google Drive.
+              Saisissez votre jeton administrateur (variable <code className="text-amber-400">ADMIN_TOKEN</code> du serveur) pour gérer l’indexation et la maintenance du RAG local.
             </p>
 
             <div>
