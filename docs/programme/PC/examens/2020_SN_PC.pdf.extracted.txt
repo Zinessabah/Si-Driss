@@ -48,24 +48,20 @@ d’ammoniac S0 de concentration C0.
 Données :
  toutes les mesures sont effectuées à
 25°C ;
- le produit ionique de l’eau : .
+ le produit ionique de l’eau : $K_e = 10^{-14}$ ;
 1. Dosage de la solution Sb
 On réalise un dosage pH-métrique d’un
 volume Vb = 15 mL de la solution Sb de
 concentration Cb par une solution aqueuse
-Sa d'acide chlorhydrique
-de concentration .
+Sa d'acide chlorhydrique $H_3O^+ + Cl^-$
+de concentration $C_a = 10^{-2}\ \text{mol.L}^{-1}$.
 La courbe de la figure1 représente les
 variations du pH du mélange en fonction
-du volume Va versé de la solution Sa:
- 	a	pH f V		
-.
+du volume $V_a$ versé de la solution $S_a$ : $\text{pH} = f(V_a)$.
 1.1. Ecrire l’équation de la réaction de dosage.
 1.2. Ecrire, à l'équivalence, la relation entre Cb, Ca, Vb et VaE le volume versé de la solution Sa à
 l'équivalence.
-1.3. Montrer que la concentration de la solution Sb est:2 1
-b	C 10 mol.L 
-	 . En déduire C0.
+1.3. Montrer que la concentration de la solution Sb est : $C_b = 10^{-2}\ \text{mol.L}^{-1}$. En déduire $C_0$.
 1.4. Choisir, parmi les indicateurs colorés suivants, l’indicateur adéquat pour réaliser ce dosage.
 Justifier votre réponse.
 Indicateur coloré hélianthine rouge de méthyle phénolphtaléine
@@ -75,19 +71,8 @@ La mesure du pH de la solution aqueuse Sb donne: pH = 10,6.
 2.1. Ecrire l’équation de la réaction de l’ammoniac avec l’eau.
 2.2. Calculer la concentration molaire effective des ions hydroxyde dans la solution Sb.
 2.3. Calculer le taux d’avancement final de cette réaction.
-2.4. Vérifier que le quotient de la réaction à l’équilibre est: .
+2.4. Vérifier que le quotient de la réaction à l’équilibre est : $Q_{r,\text{éq}} = 1{,}65 \cdot 10^{-5}$.
 2.5. En déduire la valeur du pKA du couple NH4+/ NH3.
-14
-e	K 10
-
-–
-aq( ) ( )	aq	3	H O Cl 
-2 1
-a	C 10 mol.L 
-
-HO
--5
-r,éq	Q =1,65.10
 Barème
 0,5
 0,5
@@ -213,21 +198,20 @@ EXERCICE III ( 2,5 points)
 Désintégration du polonium210
 Le polonium est un métal radioactif rare découvert en 1898 par Pierre Curie. Ce métal de symbole
 Po et de numéro atomique 84 est radioactif. Le polonium 210 est le seul isotope que l'on trouve
-dans la nature. La désintégration d’un noyau de polonium 210 produit un noyau de plomb avec
-émission d’une particule .
+dans la nature. La désintégration d’un noyau de polonium 210 produit un noyau de plomb $^{A}_{Z}\text{Pb}$ avec émission d’une particule $\alpha$.
 Données :
  La demi-vie du polonium 210 : t1/2 = 138 jours ;
  1u = 931,41 MeV/c2 ; 1 u = 1,66.10-27 kg.
 1. Ecrire l'équation de désintégration du polonium 210 en déterminant A et Z.
 2. A l’aide du diagramme d’énergie représenté ci-contre,
 calculer :
-2.1. l’énergie libérée lors de la désintégration d’un noyau
+2.1. l’énergie libérée $E_{lib}$ lors de la désintégration d’un noyau
 de polonium 210.
-2.2. le défaut de masse du noyau de polonium 210 exprimé
+2.2. le défaut de masse $\Delta m$ du noyau de polonium 210 exprimé
 en kilogramme (kg).
-3. Calculer, en s-1, la constante radioactive du polonium 210.
+3. Calculer, en s$^{-1}$, la constante radioactive $\lambda$ du polonium 210.
 4. Un échantillon de noyaux de polonium 210 a une activité
-à un instant de date t = 0.
+$a_0 = 3{,}5 \cdot 10^{11}\ \text{Bq}$ à un instant de date t = 0.
 Déterminer, en jours, l’instant de date t1 où l’activité de cet échantillon est: a1 = 3,7.104 Bq.
 EXERCICE IV ( 5 points)
 Les condensateurs et les bobines constituent les éléments principaux de la plupart des appareils
@@ -236,26 +220,6 @@ Cet exercice se propose d’étudier :
  la réponse d’un dipôle RL à un échelon de tension.
  la décharge d’un condensateur dans un dipôle RL.
  l’entretien des oscillations dans un circuit RLC série.
-A
-Z Pb
-E ib
-m	
-λ
-11
-0	a 3,5.10 Bq	
-E(MeV)
-1,955318.105
-1,971820.105
-1,955372.105
-126n + 84p
-210
-84 Po
-E(10
-5Me
-V)
-A 4
-Z 2	Pb + He
-E(105MeV)
 0,5
 0,5
 0,5
@@ -280,7 +244,7 @@ I - Réponse d’un dipôle RL à un échelon de tension
 On réalise le montage schématisé sur la figure1.
 Ce montage comporte :
 - une bobine d’inductance L et de résistance r ;
-- un conducteur ohmique de résistance 
+- un conducteur ohmique de résistance $R = 90\,\Omega$ ;
 - un générateur de force électromotrice E et de résistance
 interne négligeable ;
 - un interrupteur K.
@@ -289,20 +253,14 @@ Un système d’acquisition informatisé permet de tracer les courbes (C1) et (C
 successivement l’évolution de l’intensité du courant i(t) traversant le circuit et l’évolution de
 la tension uL (t) aux bornes de la bobine.
 La droite (T) représente la tangente à la courbe (C1) à t = 0. (figure 2).
-1. Montrer que l’équation différentielle vérifiée par l’intensité du courant i(t) s’écrit ainsi:
+1. Montrer que l’équation différentielle vérifiée par l’intensité du courant i(t) s’écrit ainsi : $\frac{di}{dt} + \frac{R+r}{L}\,i = \frac{E}{L}$.
 2. En exploitant les deux courbes (C1) et (C2) , lorsque le régime permanent est atteint, déterminer
 la valeur de r.
 3. Vérifier que L = 1H.
 II - Décharge d’un condensateur dans un dipôle RL
 On monte en série, à un instant choisi comme nouvelle origine des dates t =0, un condensateur
 de capacité C, totalement chargé, avec la bobine précédente
-et un conducteur ohmique de
-résistance .(figure 3).
-R = 90Ω
-di R+r E
-+ .i =
-dt L L
-R = 90 Ω
+et un conducteur ohmique de résistance $R = 90\,\Omega$ (figure 3).
 0,5
 0,5
 0,5
@@ -348,23 +306,17 @@ La courbe de la figure 4 représente l’évolution de la tension uC(t) aux born
 1. Quel est le régime d’oscillation mis en évidence par la courbe de la figure 4?
 2. Etablir l’équation différentielle vérifiée par la tension uC(t).
 3. Sachant que la pseudopériode est égale à la période propre, trouver la capacité C du
-condensateur. ( On prend:2 10	 	 ).
+condensateur. (On prend : $\pi^2 \approx 10$).
 III - Entretien des oscillations dans un circuit RLC série
 Pour entretenir les oscillations électriques dans le circuit précédent représenté sur la figure 3,
 on insère dans ce circuit un générateur G délivrant une tension proportionnelle à l’intensité du
-courant: . (Figure 5).
+courant : $u_G(t) = k \cdot i(t)$. (Figure 5).
 La courbe de la figure 6 représente l’évolution de l’intensité i(t) dans le circuit dans le cas où k = k0.
 1. Trouver, dans le système international d’unités, la valeur de k0.
-2 . Sachant que l’expression de l’intensité i(t) dans le circuit s’écrit ainsi:	m
-0
-2π
-i(t) = I cos ( .t + φ)
-T ,
-déterminer les valeurs de Im , T0 et	 .
+2. Sachant que l’expression de l’intensité i(t) dans le circuit s’écrit ainsi : $i(t) = I_m \cos\left(\frac{2\pi}{T_0} t + \varphi\right)$,
+déterminer les valeurs de $I_m$, $T_0$ et $\varphi$.
 3. Déterminer l’énergie totale Et du circuit.
-4. Trouver l’énergie électrique emmagasinée dans le condensateur à l’instant .
-  	 	G	u t k.i t	
-e1	E	1	t 16 ms	
+4. Trouver l’énergie électrique emmagasinée dans le condensateur à l’instant $t_1 = 16\ \text{ms}$.
 Figure 4
 5 10 15 20 25 t(ms)
 0
@@ -419,36 +371,30 @@ galiléen.
 On repère la position de G, à chaque instant t, par son ordonnée y sur
 l’axe vertical orienté vers le bas (figure 1).
 Les forces de frottement fluide exercées sur la bille sont modélisées par
-la force : ; avec v la vitesse instantanée de G et k une
+la force : $\vec{f} = -k \cdot v \cdot \vec{j}$ ; avec v la vitesse instantanée de G et k une
 constante positive.
 On néglige la poussée d’Archimède par rapport aux autres forces
 exercées sur la bille.
 Données :
- accélération de la pesanteur :2
-g 10m.s
-	 ;
--2
-m = 2,5.10 kg .
+ accélération de la pesanteur : $g = 10\ \text{m.s}^{-2}$ ;
+ $m = 2{,}5 \cdot 10^{-2}\ \text{kg}$.
 1. En appliquant la deuxième loi de Newton sur la
 bille, montrer que l’équation différentielle du
 mouvement du centre d’inertie G s’écrit :
-dv k v g
-dt m
- 	
-.
-2. Trouver l’expression de la vitesse limitev	 de G en
+$\frac{dv}{dt} + \frac{k}{m} v = g$.
+2. Trouver l’expression de la vitesse limite $v_{\lim}$ de G en
 fonction de g , m et k .
 3. La courbe de la figure 2 représente l’évolution de la
 vitesse v du centre d’inertie G de la bille.
-Déterminer graphiquement la valeur dev	 .
+Déterminer graphiquement la valeur de $v_{\lim}$.
 4. Vérifier que, dans le système international d’unités,
 l’équation différentielle du mouvement de G s’écrit
-ainsi: .
+ainsi : $\frac{dv}{dt} = 10 - 6{,}67\,v$.
 5. A l’aide des données du tableau ci-contre et de
 la méthode d’Euler, calculer :
-5.1. l’accélération à l’instant t1.
-5.2. la vitesse	3	v	 à l’instant t3 sachant que le pas
-de calcul est:	t 0,015s	 	 ../.
+5.1. l’accélération $a_1$ à l’instant $t_1$.
+5.2. la vitesse $v_3$ à l’instant $t_3$ sachant que le pas
+de calcul est : $\Delta t = 0{,}015\ \text{s}$.
 (O, j )
 
 f k.v. j
