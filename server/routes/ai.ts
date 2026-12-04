@@ -138,7 +138,24 @@ function buildPersistentSearchTerms(enrichedMessages: ClientMessage[]): string {
   // Si la discussion comporte plusieurs tours et que la dernière question est courte,
   // enrichit avec les noms d'épreuves/documents ou l'énoncé du début de discussion
   if (userMessages.length > 1) {
-    const priorText = userMessages.slice(0, -1).map((m) => m.content).join(' ');
+    const priorMessages = userMessages.slice(0, -1);
+    const priorText = priorMessages.map((m) => m.content).join(' ');
+
+    // Une relance courte (« continue pour les autres questions ») doit conserver
+    // l'examen et le numéro d'exercice du tour précédent. Sans cela, le RAG
+    // repartait d'une recherche générique et le modèle perdait les questions 3-4.
+    const priorExamMessage = [...priorMessages]
+      .reverse()
+      .map((m) => String(m.content || ''))
+      .find(
+        (content) =>
+          content.length <= 600 &&
+          /(20[012]\d|exercice\s*[1-5]|examen\s+national|annale)/i.test(content)
+      );
+    if (priorExamMessage && !searchTerms.includes(priorExamMessage)) {
+      searchTerms = `${priorExamMessage} ${searchTerms}`.trim();
+    }
+
     const docMatch = priorText.match(/(?:SN|SR|PC|SM)?[-_ ]?20\d\d[-_ ]?(?:SN|SR|PC|SM)?(?:\.pdf)?|[A-Za-z0-9_-]+\.pdf/gi);
     if (docMatch) {
       for (const dm of docMatch) {
