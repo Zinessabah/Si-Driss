@@ -1,0 +1,70 @@
+{
+  "id": "Serie_ondes_lumineuses",
+  "branche": "PC",
+  "categorie": "series",
+  "mode": "segments",
+  "titre": "Série 3 — Ondes lumineuses",
+  "pdf": "Serie_ondes_lumineuses.pdf",
+  "pages": 6,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Etude de la diffraction de la lumière :",
+      "pages": [
+        1
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Les ondes – Mesure du diamètre d’un fil :",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Les fibres optiques permettent la transmission d’informations numériques avec des",
+      "pages": [
+        3,
+        4
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Al hassan ibn al haytam (354-430 de l’hégire), est considéré comme l’un des grands",
+      "pages": [
+        4,
+        5
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 5,
+      "fichier": "exercice-05.md",
+      "titre": "Détermination du diamètre d’un fil fin",
+      "pages": [
+        5,
+        6
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 6,
+      "fichier": "exercice-06.md",
+      "titre": "Etude du phénomène de diffraction de la lumière",
+      "pages": [
+        6
+      ],
+      "figures": 1
+    }
+  ]
+}

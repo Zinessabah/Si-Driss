@@ -1,3 +1,12 @@
+---
+document: NUCLEAIRE_PC_BIOF_2008_2019
+branche: PC
+categorie: series
+exercice: 1
+titre: "Compilation nucléaire 2008-2019"
+pages: [1,2,3,4,5,6,7,8]
+source_pdf: NUCLEAIRE_PC_BIOF_2008_2019.pdf
+---
 EL GOUFIFA JIHAD                                                                         elsoufifa.jihad@gmail.com
 
 26“ BAC                                   PC                                           Nucléaire
@@ -68,8 +77,6 @@ mm mm mm on om ou me om de
 0,5
 
 0,5
-
--- 1 of 8 --
 
 SESSION DE RATTRAPAGE 2016
 
@@ -145,8 +152,6 @@ masse (u)     2,01355      3,01550      4,00150      1,00866
 est $a_0 = 2{,}0 \cdot 10^{6}\ \text{Bq}$. A l'instant de date $t_1 = 4\ \text{ans}$ , cette activité devient égale à $a_1 = 1{,}6 \cdot 10^{6}\ \text{Bq}$.
 Déter mer l'activité $a_2$ de cet échantillon à l'instant de date $t_2 = 12{,}4\ \text{ans}$ .
 
--- 2 of 8 --
-
 SESSION DE RATTRAPAGE 2015
 * Physique nucléaire (01.5 points) :
 
@@ -218,8 +223,6 @@ e $1\ \text{u} = 931{,}5\ \text{MeV}\cdot c^{-2}$.
 
 0,5
 
--- 3 of 8 --
-
 1- Etude de la désintégration du nucléide Potassium 40 :
 Le noyau de Potassium 40 est radioactif, duquel résulte un noyau d'Argon ${}^{40}_{18}\text{Ar}$.
 
@@ -286,8 +289,6 @@ décontamination des épinards par l’iode 131.
 
 0,75
 
--- 4 of 8 --
-
 SESSION NORMALE 2012
 
 Physique nucléaire (03 points) :
@@ -352,8 +353,6 @@ Le but de cet exercice est d’étudier la radioactivité du carbone 14 et la da
 0,5
 
 0.25
-
--- 5 of 8 --
 
 Données :
 
@@ -421,8 +420,6 @@ cube de l'air intérieur d'un logement a donné $a = 5 \cdot 10^{3}\ \text{Bq}$
 
 logement soit égale au maximum autorisé par l’organisation internationale de la santé. (0,5 pts)
 
--- 6 of 8 --
-
 PHYSIQUE Exercice 1 : Les transformations nucléaires - Datation d'une nappe phréatique
 
 Les eaux naturelles, contiennent du chlore 36 radioactif, et qui est constamment renouvelé dans les eaux
@@ -472,8 +469,6 @@ magnésium ${}^{24}_{12}\text{Mg}$
 1.1. Ecrire l'équation de la désintégration d'un nucléide de sodium ${}^{24}_{11}\text{Na}$ et preciser le type de cette
 radioactivité (4. Spts)
 
--- 7 of 8 --
-
 1.2. Calculer $\lambda$, la constante radioactive, de ce nucléide sachant que la demi-vie du sodium 24 est $t_{1/2} = 15\ \text{h}$
 
 (0.25pts)
@@ -499,8 +494,6 @@ En déduire le volume $V_p$ du sang perdu, en considérant que l'organisme humai
 le sodium est uniformément réparti dans le sang. (4. Spts)
 
 EL GOUFIFA Jihad                      elgoufifa. jihad@gmail.com
-
--- 8 of 8 --
 
 === TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 

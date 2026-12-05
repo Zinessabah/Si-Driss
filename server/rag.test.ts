@@ -1,6 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseExamQuery, extractExamExercise, isScannedPdfContent } from './rag';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {
+  parseExamQuery,
+  extractExamExercise,
+  isScannedPdfContent,
+  discoverProgrammeFiles,
+  resolveDocumentCategory,
+} from './rag';
 import { reorderVisionTrailingPages } from './pdfPaging';
 import { assertSafeRemoteBaseUrl } from './ai/providers';
 
@@ -129,6 +138,53 @@ test('extractExamExercise démarre à l’en-tête, pas au mot Barème isolé', 
   assert.match(result.exerciseText, /^EXERCICE I/);
   assert.doesNotMatch(result.exerciseText, /Barème/);
   assert.doesNotMatch(result.exerciseText, /exercice II/);
+});
+
+test('parseExamQuery reconnaît un numéro d’exercice au-delà de 5', () => {
+  const parsed = parseExamQuery('exercice 12 de la série nucléaire');
+  assert.equal(parsed.exerciseNumber, 12);
+});
+
+test('resolveDocumentCategory ne classe pas un cours nommé « serie » comme une série', () => {
+  const category = resolveDocumentCategory(
+    'SM/cours/circuit-rlc-serie-en-regime-sinusoidal-force.pdf',
+    'circuit-rlc-serie-en-regime-sinusoidal-force.pdf'
+  );
+  assert.equal(category, 'cours');
+});
+
+test('discoverProgrammeFiles reconnaît un dossier avec serie.json', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'si-driss-series-'));
+  try {
+    const dir = path.join(root, 'PC', 'series', 'enonces', 'Serie_test');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'Serie_test.pdf'), '%PDF-1.4 test');
+    fs.writeFileSync(
+      path.join(dir, 'exercice-01.md'),
+      '---\ndocument: Serie_test\nexercice: 1\n---\n\nExercice 1 :\nQuestion.\n'
+    );
+    fs.writeFileSync(
+      path.join(dir, 'serie.json'),
+      JSON.stringify({
+        id: 'Serie_test',
+        branche: 'PC',
+        categorie: 'series',
+        mode: 'segments',
+        pdf: 'Serie_test.pdf',
+        pages: 1,
+        exercices: [{ numero: 1, fichier: 'exercice-01.md', pages: [1] }],
+      })
+    );
+
+    const docs = discoverProgrammeFiles(root);
+    assert.equal(docs.length, 1);
+    assert.equal(docs[0].category, 'series');
+    assert.equal(docs[0].name, 'Serie_test.pdf');
+    assert.equal(docs[0].structured?.id, 'Serie_test');
+    assert.match(docs[0].relativePath.replace(/\\/g, '/'), /PC\/series\/enonces\/Serie_test\/Serie_test\.pdf$/);
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
 });
 
 test('assertSafeRemoteBaseUrl refuse loopback, privé, link-local et HTTP', async () => {

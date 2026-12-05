@@ -1,0 +1,66 @@
+{
+  "id": "Serie_onde1",
+  "branche": "ALL",
+  "categorie": "series",
+  "mode": "segments",
+  "titre": "Série 1 — Ondes mécaniques progressives",
+  "pdf": "Serie_onde1.pdf",
+  "pages": 2,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "On considère une corde élastique suffisamment longue. À un instant choisi comme origine de",
+      "pages": [
+        1
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "A l’instant t0=0, considéré comme origine des dates, on crée une perturbation au point S d",
+      "pages": [
+        1
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "On donne la formule de la célérité de propagation d’une onde le long d’une corde : 𝑣 = √\ud835",
+      "pages": [
+        1,
+        2
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Lors d’une échographie d’un fœtus, la sonde posée sur le ventre de la mère (voir schéma ci",
+      "pages": [
+        2
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 5,
+      "fichier": "exercice-05.md",
+      "titre": "Lors d’un orage, un promeneur voit en premier l’éclaire d’une foudre tombée sur une collin",
+      "pages": [
+        2
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 6,
+      "fichier": "exercice-06.md",
+      "titre": "Dans un bassin d’essais, une source sonore 𝑺 émet un bruit",
+      "pages": [
+        2
+      ],
+      "figures": 1
+    }
+  ]
+}

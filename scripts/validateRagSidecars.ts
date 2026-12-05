@@ -53,8 +53,11 @@ function walkManifests(dir: string): string[] {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      if (fs.existsSync(path.join(full, 'examen.json'))) out.push(full);
-      else out.push(...walkManifests(full));
+      if (fs.existsSync(path.join(full, 'examen.json')) || fs.existsSync(path.join(full, 'serie.json'))) {
+        out.push(full);
+      } else {
+        out.push(...walkManifests(full));
+      }
     }
   }
   return out;
@@ -64,35 +67,37 @@ function validateStructuredExams(issues: Issue[]): number {
   let checked = 0;
   for (const dir of walkManifests(DOCS)) {
     const rel = path.relative(DOCS, dir).replace(/\\/g, '/');
-    const manifestPath = path.join(dir, 'examen.json');
+    const manifestName = fs.existsSync(path.join(dir, 'examen.json')) ? 'examen.json' : 'serie.json';
+    const manifestPath = path.join(dir, manifestName);
     try {
       const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) as {
         id?: string;
         pdf?: string;
         pages?: number;
+        mode?: 'segments' | 'single';
         exercices?: { numero?: number; fichier?: string; pages?: number[] }[];
       };
       checked++;
       const pdf = path.join(dir, manifest.pdf || 'source.pdf');
       if (!fs.existsSync(pdf)) {
-        issues.push({ file: `${rel}/examen.json`, message: 'PDF source introuvable' });
+        issues.push({ file: `${rel}/${manifestName}`, message: 'PDF source introuvable' });
         continue;
       }
       const expected = pdfPageCount(pdf);
       if (expected !== null && manifest.pages !== expected) {
         issues.push({
-          file: `${rel}/examen.json`,
+          file: `${rel}/${manifestName}`,
           message: `pages du manifeste (${manifest.pages}) différentes du PDF (${expected})`,
         });
       }
       const exercises = Array.isArray(manifest.exercices) ? manifest.exercices : [];
       if (exercises.length === 0) {
-        issues.push({ file: `${rel}/examen.json`, message: 'aucun exercice déclaré' });
+        issues.push({ file: `${rel}/${manifestName}`, message: 'aucun exercice déclaré' });
       }
       const seen = new Set<number>();
       for (const ex of exercises) {
         if (!ex.fichier) {
-          issues.push({ file: `${rel}/examen.json`, message: 'exercice sans fichier' });
+          issues.push({ file: `${rel}/${manifestName}`, message: 'exercice sans fichier' });
           continue;
         }
         const exPath = path.join(dir, ex.fichier);
@@ -101,7 +106,7 @@ function validateStructuredExams(issues: Issue[]): number {
           continue;
         }
         if (typeof ex.numero === 'number') {
-          if (seen.has(ex.numero)) issues.push({ file: `${rel}/examen.json`, message: `exercice ${ex.numero} dupliqué` });
+          if (seen.has(ex.numero)) issues.push({ file: `${rel}/${manifestName}`, message: `exercice ${ex.numero} dupliqué` });
           seen.add(ex.numero);
         }
         const content = fs.readFileSync(exPath, 'utf-8');
@@ -115,12 +120,12 @@ function validateStructuredExams(issues: Issue[]): number {
           issues.push({ file: `${rel}/${ex.fichier}`, message: 'contenu trop court' });
         }
         const bodyStart = content.replace(/^---[\s\S]*?\n---\n/, '').trimStart().split('\n')[0] || '';
-        if (typeof ex.numero === 'number') {
+        if (typeof ex.numero === 'number' && manifest.mode !== 'single') {
           const roman = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'][ex.numero] || '';
           const numberPattern = roman ? `(?:${ex.numero}|${roman})` : String(ex.numero);
           const headingOk = new RegExp(
-            `^(?:Barème\\s+)?(?:Exercice|Exercise|EXERCICE|EXERCISE)\\s*(?:N[°º]\\s*)?${numberPattern}\\b`,
-            'i'
+            `^[^\\p{L}\\p{N}]*(?:(?:BAR[ÈE]ME|PHYSIQUE|CHIMIE|PHYSICS|CHEMISTRY|MATI[EÈ]RE)\\s+)?(?:Exercice|Exercise|EXERCICE|EXERCISE)\\s*(?:N[°º]\\s*)?${numberPattern}\\b|^[^\\p{L}\\p{N}]*PHYSIQUE\\s+${numberPattern}\\b`,
+            'iu'
           ).test(bodyStart);
           if (!headingOk) {
             issues.push({
@@ -134,12 +139,12 @@ function validateStructuredExams(issues: Issue[]): number {
           const invalid = ex.pages.some((p) => !Number.isInteger(p) || p < 1 || (maxPage > 0 && p > maxPage));
           const sorted = ex.pages.every((p, i) => i === 0 || p >= ex.pages![i - 1]);
           if (invalid || !sorted) {
-            issues.push({ file: `${rel}/examen.json`, message: `pages invalides pour l’exercice ${ex.numero}` });
+            issues.push({ file: `${rel}/${manifestName}`, message: `pages invalides pour l’exercice ${ex.numero}` });
           }
         }
       }
     } catch (err: any) {
-      issues.push({ file: `${rel}/examen.json`, message: `manifeste illisible : ${err?.message || err}` });
+      issues.push({ file: `${rel}/${manifestName}`, message: `manifeste illisible : ${err?.message || err}` });
     }
   }
   return checked;
@@ -213,7 +218,7 @@ function main(): void {
 
   const structuredChecked = validateStructuredExams(issues);
   console.log(`Sidecars examens/séries contrôlés : ${checked}`);
-  console.log(`Examens structurés contrôlés : ${structuredChecked}`);
+  console.log(`Documents structurés contrôlés : ${structuredChecked}`);
   if (issues.length === 0) {
     console.log('Aucune anomalie structurelle détectée.');
     return;

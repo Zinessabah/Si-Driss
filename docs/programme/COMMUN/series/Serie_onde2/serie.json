@@ -1,0 +1,77 @@
+{
+  "id": "Serie_onde2",
+  "branche": "ALL",
+  "categorie": "series",
+  "mode": "segments",
+  "titre": "Série 2 — Ondes mécaniques périodiques",
+  "pdf": "Serie_onde2.pdf",
+  "pages": 4,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "À l’aide d’un microphone, on visualise sur la voie A d’un oscilloscope le son émis par",
+      "pages": [
+        1
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Recopier le numéro de la question et écrire à côté, parmi les quatre réponses proposées, l",
+      "pages": [
+        1,
+        2
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Une corde soumise à un vibreur est photographiée à l’instant 𝑡 = 0,060 𝑠, le vibreur aya",
+      "pages": [
+        2
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Pour étudier la propagation des ondes mécaniques à la surface de I 'eau, on utilise une",
+      "pages": [
+        2
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 5,
+      "fichier": "exercice-05.md",
+      "titre": "Détermination de la célérité d’une onde ultrasonore dans un liquide.",
+      "pages": [
+        2,
+        3
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 6,
+      "fichier": "exercice-06.md",
+      "titre": "On étudie la propagation de l’onde de tsunami dans une partie de l’océan de profondeur",
+      "pages": [
+        3,
+        4
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 7,
+      "fichier": "exercice-07.md",
+      "titre": "La prospection par échographie qui utilise les ondes ultra sonores est l'une des méthodes",
+      "pages": [
+        4
+      ],
+      "figures": 1
+    }
+  ]
+}

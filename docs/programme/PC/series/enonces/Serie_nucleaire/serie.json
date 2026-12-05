@@ -1,0 +1,122 @@
+{
+  "id": "Serie_nucleaire",
+  "branche": "PC",
+  "categorie": "series",
+  "mode": "segments",
+  "titre": "Série nucléaire — Énergie du noyau",
+  "pdf": "Serie_nucleaire.pdf",
+  "pages": 4,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "On considère la réaction nucléaire suivante d’équation :",
+      "pages": [
+        1
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "L’uranium est constitué de deux isotopes 23592U et 23892U.",
+      "pages": [
+        1
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "On considère la réaction nucléaire d’équation :",
+      "pages": [
+        1
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "La transformation de 1 g d’hydrogène en hélium 4 selon la réaction :",
+      "pages": [
+        1,
+        2
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 5,
+      "fichier": "exercice-05.md",
+      "titre": "On considère la réaction de fission nucléaire d’équation : 23592U + 10n → 14054Xe + 9538Sr",
+      "pages": [
+        2
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 6,
+      "fichier": "exercice-06.md",
+      "titre": "On considère la réaction de fission nucléaire d’équation :",
+      "pages": [
+        2
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 7,
+      "fichier": "exercice-07.md",
+      "titre": "On considère trois noyaux de bore : 85B, 105B et 115B présentant les caractéristiques suiv",
+      "pages": [
+        2
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 8,
+      "fichier": "exercice-08.md",
+      "titre": "On considère les réactions nucléaires d’équations :",
+      "pages": [
+        2,
+        3
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 9,
+      "fichier": "exercice-09.md",
+      "titre": "Soit un noyau AZX avec A >> 4 et Z >> 2.",
+      "pages": [
+        3
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 10,
+      "fichier": "exercice-10.md",
+      "titre": "1) Calculer la perte de masse du Soleil liée à la réaction nucléaire d’équation : 4 (11H)",
+      "pages": [
+        3
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 11,
+      "fichier": "exercice-11.md",
+      "titre": "1) La demie-vie du carbone 146C est de 5 590 années. Un échantillon de bois trouvé dans un",
+      "pages": [
+        3
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 12,
+      "fichier": "exercice-12.md",
+      "titre": "Un noyau d’uranium 23592U bombardé par un neutron 10n donne du xénon 14054Xe et du stronti",
+      "pages": [
+        3,
+        4
+      ],
+      "figures": 0
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "Serie_RC",
+  "branche": "PC",
+  "categorie": "series",
+  "mode": "segments",
+  "titre": "Série RC — Dipôle RC",
+  "pdf": "Serie_RC.pdf",
+  "pages": 4,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "À l’aide d’un générateur de courant délivrant une intensité",
+      "pages": [
+        1
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "1. On réalise le montage suivant ci-contre :",
+      "pages": [
+        1
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Pour déterminer la capacité d’un condensateur",
+      "pages": [
+        1,
+        2
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "1. Les téléphones portables contiennent des résistors, des condensateurs, …. Cet exercice",
+      "pages": [
+        2
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 5,
+      "fichier": "exercice-05.md",
+      "titre": "La minuterie est utilisée pour contrôler la consommation d’énergie dans les immeubles. C’e",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "figures": 1
+    }
+  ]
+}

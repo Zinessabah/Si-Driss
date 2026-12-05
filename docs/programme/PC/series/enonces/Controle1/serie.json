@@ -1,0 +1,21 @@
+{
+  "id": "Controle1",
+  "branche": "PC",
+  "categorie": "series",
+  "mode": "single",
+  "titre": "Contrôle N°1 2020-2021 — Ondes",
+  "pdf": "Controle1.pdf",
+  "pages": 2,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Contrôle N°1 2020-2021 — Ondes",
+      "pages": [
+        1,
+        2
+      ],
+      "figures": 5
+    }
+  ]
+}

@@ -1,3 +1,12 @@
+---
+document: Controle1
+branche: PC
+categorie: series
+exercice: 1
+titre: "Contrôle N°1 2020-2021 — Ondes"
+pages: [1,2]
+source_pdf: Controle1.pdf
+---
 Nom & prénom: ……………………….…….. Contrôle N° 1 2020 / 2021
 ECOPLUS 2eme BAC PC Physique & chimie Pr. D. Zinessabah
 Jeudi le 19 / 11 / 2020
@@ -37,8 +46,6 @@ d. Une onde progressive sinusoïdale de fréquence f=50Hz se propage à la surfa
 liquide au repos avec la célérité v=0,25m.s-1. La distance qui sépare deux points
 consécutifs du liquide qui vibrent en phase est alors égale à :
  2,5mm  5mm  10mm  20mm
-
--- 1 of 2 --
 
 8
 1-Détermination de la vitesse de propagation d’une onde ultrasonore dans l’air
@@ -115,8 +122,6 @@ Figure 4	0 0,2 0,4
 2
 1,25
 Exercice : (6,5 points)
-
--- 2 of 2 --
 
 === TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 

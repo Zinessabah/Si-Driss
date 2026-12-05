@@ -1,0 +1,27 @@
+{
+  "id": "NUCLEAIRE_PC_BIOF_2008_2019",
+  "branche": "PC",
+  "categorie": "series",
+  "mode": "single",
+  "titre": "Compilation nucléaire 2008-2019",
+  "pdf": "NUCLEAIRE_PC_BIOF_2008_2019.pdf",
+  "pages": 8,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Compilation nucléaire 2008-2019",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "figures": 2
+    }
+  ]
+}

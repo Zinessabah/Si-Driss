@@ -1,3 +1,12 @@
+---
+document: examens_elect08_18
+branche: PC
+categorie: series
+exercice: 1
+titre: "Compilation électricité 2008-2018"
+pages: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38]
+source_pdf: examens_elect08_18.pdf
+---
 1
 0,5
 0,5
@@ -43,8 +52,6 @@ On donne R=10 kΩ.
 1-5- Calculer l’énergie électrique emmagasinée par le condensateur en régime
 permanent.
 
--- 1 of 38 --
-
 La tension aux bornes du condensateur varie
 selon l’équation
 t
@@ -79,8 +86,6 @@ condensateur précédent est chargé par un circuit électronique permettant d�
 une tension continu entre ses bornes de valeur Uc = 360V.
 On décharge le condensateur, à l’instant t = 0, dans la lampe du flash d’un appareil
 photo qu’on modélise par un conducteur ohmique de résistance r. (Figure 3)
-
--- 2 of 38 --
 
 Partie I : Etablissement du courant dans le circuit primaire :
 On modélise le circuit primaire par le montage de la figure 2, où :
@@ -126,8 +131,6 @@ i(t) = B(1-e )
 i(t) = Be
  , où B est une constante
 
--- 3 of 38 --
-
 2-2- Sur la figure 4 sont
 représentées les courbes (a)
 et (b) traduisant les
@@ -171,8 +174,6 @@ valeur de r.
 1-4- Déterminer graphiquement la valeur de τ.
 1-5- Déduire la valeur de L.
 
--- 4 of 38 --
-
 2- Les élèves du deuxième groupe
 ont procédé à la charge totale
 d’un condensateur de capacité
@@ -213,8 +214,6 @@ On ferme l’interrupteur à l’instant t = 0, le circuit est alors
 traversé par un courant d’intensité I = 0,3 A.
 l’étude des variations de la tension uC aux bornes du condensateur permet de tracer le
 graphe de la figure 2
-
--- 5 of 38 --
 
 1-2- Par exploitation du graphe de la figure 2,
 déduire si le condensateur était chargé ou
@@ -263,8 +262,6 @@ et λ sont des constantes
 2-3-2- Déduire la valeur de L.
 Figure 3
 
--- 6 of 38 --
-
 3- On charge complétement le condensateur précédent et on le décharge à travers la
 bobine (b). La visualisation des variations de la tension uC en fonction du temps,
 permet d’obtenir l’un des graphes (c) et (d) représentés ci-dessous.
@@ -297,8 +294,6 @@ en convention récepteur :
 condensateur ;
  La tension uR aux bornes du
 conducteur ohmique. Figure 2
-
--- 7 of 38 --
 
 1-2- Montrer sur le montage précédent, comment faut-il brancher un oscilloscope
 à mémoire pour visualiser la tension uc.
@@ -340,8 +335,6 @@ condensateur de capacité C sous une tension continue
 U, et l’ont déchargé dans une bobine (b) d’inductance
 L et de résistance négligeable (Figure 1). Figure 1
 
--- 8 of 38 --
-
 1-1- Recopier sur la copie de rédaction, la figure1 et représenter dessus, en
 convention récepteur les tensions uC et uL respectivement aux bornes du
 condensateur et de la bobine.
@@ -375,8 +368,6 @@ Figure 2
 On rappelle que : 2 1
 sin ( ) (1 cos 2 )
 
--- 9 of 38 --
-
 2- Modulation d’un signal :
 Pour transmettre un signal S(t) de fréquence fS, le
 groupe précédent d’élèves, réalise dans un deuxième
@@ -400,8 +391,6 @@ immeubles. C’est un appareil qui permet d’éteindre automatiquement les lamp
 des escaliers et couloirs après une durée préalablement ajustable.
 On vise à étudier le principe de fonctionnement d’une minuterie.
 Figure 1
-
--- 10 of 38 --
 
 0,5
 0,75
@@ -442,8 +431,6 @@ R, sachant que la capacité du condensateur est : C = 220 μF.
 dt
   .
 
--- 11 of 38 --
-
 2- Détermination de la durée de fonctionnement de la minuterie:
 La durée nécessaire pour qu’un habitant d’un l’immeuble arrive à la porte de sa
 maison est Δt = 80 s.
@@ -481,8 +468,6 @@ expérimental permettant d’obtenir cette
 courbe.
 Figure 1
 
--- 12 of 38 --
-
 0,5
 0,5
 0,5
@@ -518,8 +503,6 @@ Figure 3
 du condensateur.
 2-2- Déterminer graphiquement la valeur de la pseudopériode T.
 
--- 13 of 38 --
-
 2-3- On considère que la valeur de la pseudopériode T est égale à la valeur de la
 période propre T0 de l’oscillateur LC. En déduire la valeur de L.
 2-4- Calculer la valeur de l’énergie totale emmagasinée dans le circuit à l’instant
@@ -551,8 +534,6 @@ Figure 2
 1- Recopier la figure 1 sur votre copie, et représenter dessus, la tension uR aux
 bornes du résistor, et la tension ub aux bornes de la bobine, en convention
 récepteur.
-
--- 14 of 38 --
 
 2-2- La solution de l’équation différentielle est : t
 τ	
@@ -593,8 +574,6 @@ t1 = 2 ms et t2 = 3 ms.
 expressions de A et τ en fonction des paramètres du circuit ?
 Deuxième partie : Influence de la résistance électrique sur l’énergie électrique
 totale d’un circuit série RLC libre :
-
--- 15 of 38 --
 
 Electricité (05 points) :2012 SR
 Les condensateurs et les bobines jouent un role très important dans la transmission
@@ -639,8 +618,6 @@ condensateur et la bobine.
 Montrer que l’énergie ET se conserve. Calculer sa valeur.
 différentielle.
 
--- 16 of 38 --
-
 Deuxième partie : Réception d’une onde modulée en amplitude et démodulation :
 Pour recevoir une onde issue d’une station de diffusion, on utilise le dispositif
 simplifié, qui est constitué de trois parties comme l’indique la figure 3.
@@ -658,8 +635,6 @@ rôle de chacune des deux parties dans la démodulation ?
 obtient les courbes suivantes :
 (a) (b) (c)
 Associer chacune des courbes (a), (b) et (c), à la tension corréspondante. Justifier.
-
--- 17 of 38 --
 
 Electricité (04,5 points):2013 SN
 Le but de cet exercice est de s’assurer expérimentalement de la valeur de la capacité C
@@ -710,8 +685,6 @@ Figure 4
 de l’oscillateur, déterminer la valeur du coefficient L.
 2-4- Calculer l’énergie dissipée par effet joule entre les instant t1 = 0 et t2 = 2T.
 
--- 18 of 38 --
-
 3- Récéption d’un signal modulé en amplitude :
 On réalise le circuit simple de réception d’une onde AM, représenté sur la figure 5, et
 qui est constitué de trois parties principales. La première partie est constituée d’une
@@ -739,8 +712,6 @@ Juste après la fermeture du circuit, on visualise à l’aide d’un dispositif
 convenable, l’évolution de la tension uR en fonction du temps. (Figure 2)
 Figure 1
 Figure 2
-
--- 19 of 38 --
 
 0,75
 0,5
@@ -787,8 +758,6 @@ condensateur.
 électriques sinusoïdales. Vérifier la valeur de la résistance r de la bobine
 0,5
 étudiée.
-
--- 20 of 38 --
 
 Electricité (04,5 points) :2014SN
 On trouve dans les laboatoires des produits chimiques sensibles à l’humidité de
@@ -839,8 +808,6 @@ coefficient d’inductance L ;
  Un générateur G délivrant une tension uG = k.i(t), où k
 est un paramètre positif ajustable.
 
--- 21 of 38 --
-
 Après avoir chargé complétement le condensateur, le technicien bascule l’interrupteur
 vers la position 2, à un instant t0 = 0. (Figure 2)
 La courbe de la figure 3 représente la tension
@@ -882,8 +849,6 @@ courant d’intensité constante I0 = 72 μA.
 Figure 1
 Figure 2
 
--- 22 of 38 --
-
 1-1- Recopier le schéma de la figure 1, et représenter dessus la desion uC(t), en
 convension récepteur ;
 1-2- La figure 2 représente les variations de la tension uC ainsi visualusée.
@@ -918,8 +883,6 @@ Déterminer la valeur de τ, et s’assurer de la valeur de la capacité C du
 condensateur.
 Figure 4
 
--- 23 of 38 --
-
 3- Utilisation du condensateur dans un circuit détecteur de crêtes :
 La figure 5 représente le dispositif simple utilisé par les élèves pour recevoir une
 onde radio AM.
@@ -948,8 +911,6 @@ Les thérmomètres électroniques permettent le repérage des hautes températur
 repérables à l’aide des thérmomètres à mercure ou à alcool. Le fonctionnent de
 certains de ces thérmomètres utilise le comportement du circuit RC soumis à un
 échelon de tension ascendant, où R est la résistance d’une thermistance.
-
--- 24 of 38 --
 
 0,5
 0,5
@@ -992,8 +953,6 @@ du même montage précédent (Figure 1), la constante de temps τ2.
 Elle trouve comme valeur :
 0,5
 
--- 25 of 38 --
-
 Au cours d’une séance de travaux pratiques, un
 groupe d’élèves applique à l’entrée E1 du circuit
 multiplieur une tension sinusoïdale d’expression
@@ -1020,8 +979,6 @@ l’onde porteuse.
 taux de modulation m, que la
 modulation est bonne. Figure 5
 
--- 26 of 38 --
-
 Exercice 3 : (04,5 points) 2015 SR
 Les résistors, les condensateurs et les bobines, sont parmi les composants essentiels
 entrant dans la composition de plusieurs appareils électroniques qu’on utilise dans
@@ -1047,8 +1004,6 @@ b- La valeur de la constante de temps τ.
 c- La résistance r de la bobine.
 1-3- Vérifier que la valeur du coefficient d’inductance de la bobine est : L = 0,2 H.
 Figure 2
-
--- 27 of 38 --
 
 2- Oscillations libres dans un circuit RLC série :
 Pour obtenir des oscillations
@@ -1095,8 +1050,6 @@ C
 (1)
 c	u
 r
-
--- 28 of 38 --
 
 0
 Figure 2
@@ -1145,8 +1098,6 @@ En déduire la valeur de la résistance électrique
 br de la bobine (b).
 Figure 3
 6 12
-
--- 29 of 38 --
 
 EXERCICE III ( 5 points)2016SR
 7
@@ -1208,8 +1159,6 @@ t
 
  .
 
--- 30 of 38 --
-
 Partie II : Réception d’une onde modulée en amplitude (1,5 pts)
 Pour recevoir une onde radio, modulée en amplitude de fréquence 0	f 594kHz	 , on utilise le
 dispositif simplifié représenté par le schéma de la figure 3.
@@ -1246,8 +1195,6 @@ partie 3
 Figure 3
 partie 1 partie 2
 10
-
--- 31 of 38 --
 
 Exercice III ( 5 points )2017 SN17
 )	1	(
@@ -1313,8 +1260,6 @@ b - Vérifier que la valeur de l’inductance de la bobine est L =182 m H .
 mettant l’interrupteur K sur la position(1).
 1.1- Recopier le schéma de la figure 1, et représenter en convention récepteur, la tension R
 
--- 32 of 38 --
-
 Figure 3
 1	E
 S	u (t)
@@ -1373,8 +1318,6 @@ schématisé sur la figure 1 constitué de :
 - Un condensateur de capacité C ;
 - Une bobine d’inductance L et de résistance négligeable ;
 - Un interrupteur K à double position.
-
--- 33 of 38 --
 
 Figure 2
 T1
@@ -1440,7 +1383,6 @@ T
 t 4
 = . Justifier le résultat obtenu.
 
--- 34 of 38 --
 0,5
 0,75
 
@@ -1514,7 +1456,6 @@ mil
 
 nce de travaux pratiques de physique pour :
 
--- 35 of 38 --
 0,5
 
 0,5
@@ -1588,7 +1529,6 @@ B             Le
 
 Figure 5                                                               Figure 6
 
--- 36 of 38 --
 0,25
 
 0,5
@@ -1701,7 +1641,6 @@ _mmm_—_—_……_—.…
 Partie                             Partie?                          Partie3
 Figure 3
 
--- 37 of 38 --
 0,5
 
 0,5
@@ -1734,8 +1673,6 @@ A : $50\ \mu\text{F}$          B : $20\ \mu\text{F}$          C : $50\ \text{mF}
 . | À : Moduler              B | Sélectionner la       © ٠ Eliminer la            D | Détecter
 l'amplitude.                 fréquence de                  composante                  l'enveloppe.
 l’onde.           continue.
-
--- 38 of 38 --
 
 === TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 

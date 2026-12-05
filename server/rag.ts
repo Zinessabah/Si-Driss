@@ -44,8 +44,9 @@ export interface StructuredExercise {
 
 export interface StructuredExamManifest {
   id: string;
-  branche?: 'PC' | 'SM';
+  branche?: 'PC' | 'SM' | 'ALL';
   categorie?: DocumentCategory;
+  mode?: 'segments' | 'single';
   annee?: number;
   session?: 'SN' | 'SR' | null;
   titre?: string;
@@ -202,11 +203,17 @@ export function parseExamQuery(query: string): ParsedExamQuery {
 
   // 4. Détection éventuelle du numéro d'exercice (ex: "exercice 2", "ex II")
   let exerciseNumber: number | null = null;
-  const exNumMatch = q.match(/\b(?:exercice|exercise|ex)\s*(?:n[°o]?\s*)?(1|2|3|4|5|iv|iii|ii|i|v)\b/i);
+  const exNumMatch = q.match(
+    /\b(?:exercice|exercise|ex)\s*(?:n[°o]?\s*)?(\d{1,2}|xii|xi|ix|viii|vii|vi|iv|iii|ii|i|v|x)\b/i
+  );
   if (exNumMatch) {
     const token = exNumMatch[1].toLowerCase();
-    const romanMap: Record<string, number> = { i: 1, ii: 2, iii: 3, iv: 4, v: 5 };
-    exerciseNumber = romanMap[token] || parseInt(token, 10) || null;
+    const romanMap: Record<string, number> = {
+      i: 1, ii: 2, iii: 3, iv: 4, v: 5,
+      vi: 6, vii: 7, viii: 8, ix: 9, x: 10, xi: 11, xii: 12,
+    };
+    const parsedNumber = romanMap[token] || parseInt(token, 10) || null;
+    exerciseNumber = parsedNumber && parsedNumber <= 20 ? parsedNumber : null;
   }
 
   // 5. Détection de requêtes de cours, définitions, formules, pièges ou cadre de référence
@@ -917,12 +924,13 @@ export function resolveDocumentCategory(relativePath: string, fileName: string):
   }
 
   // 2. Énoncés de séries d'exercices ou devoirs (dossier enonces/ ou series/)
+  const inCourseDir = normPath.includes('/cours/') || normPath.startsWith('cours/');
   if (
     normPath.includes('/enonces/') ||
     normPath.startsWith('enonces/') ||
     normPath.includes('/series/') ||
     normPath.startsWith('series/') ||
-    /(?:^|[_\-\s])(serie|enonce|devoir)(?:[_\-\s.]|$)/i.test(normName)
+    (!inCourseDir && /(?:^|[_\-\s])(serie|enonce|devoir)(?:[_\-\s.]|$)/i.test(normName))
   ) {
     return 'series';
   }
@@ -954,9 +962,15 @@ export function discoverProgrammeFiles(dir: string, baseDir: string = dir): Disc
     if (entry.isDirectory()) {
       if (entry.name.startsWith('.')) continue;
 
-      // Examen structuré : un dossier + examen.json + un fichier par exercice.
-      const manifestPath = path.join(fullPath, 'examen.json');
-      if (fs.existsSync(manifestPath)) {
+      // Document structuré : un dossier + examen.json/serie.json + un fichier par exercice.
+      const examManifestPath = path.join(fullPath, 'examen.json');
+      const seriesManifestPath = path.join(fullPath, 'serie.json');
+      const manifestPath = fs.existsSync(examManifestPath)
+        ? examManifestPath
+        : fs.existsSync(seriesManifestPath)
+        ? seriesManifestPath
+        : null;
+      if (manifestPath) {
         try {
           const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) as StructuredExamManifest;
           const pdfName = manifest.pdf || 'source.pdf';
@@ -973,7 +987,8 @@ export function discoverProgrammeFiles(dir: string, baseDir: string = dir): Disc
           }
           const name = path.basename(pdfPath);
           const branch = (manifest.branche || resolveDocumentBranch(relPath, name)) as DocumentBranch;
-          const category = (manifest.categorie || 'examens') as DocumentCategory;
+          const category = (manifest.categorie ||
+            (manifestPath === seriesManifestPath ? 'series' : 'examens')) as DocumentCategory;
           if (branch === 'ALL' && (category === 'examens' || isExamPaperFileName(manifest.id || name))) {
             console.warn(`[RAG] Examen structuré ignoré car partagé : ${relPath}.`);
             continue;
@@ -989,7 +1004,7 @@ export function discoverProgrammeFiles(dir: string, baseDir: string = dir): Disc
             structured: manifest,
           });
         } catch (err: any) {
-          console.warn(`[RAG] Examen structuré ignoré (${manifestPath}) : ${err?.message || err}`);
+          console.warn(`[RAG] Document structuré ignoré (${manifestPath}) : ${err?.message || err}`);
         }
         continue;
       }
@@ -1160,9 +1175,15 @@ export function hasVisualMarker(pdfPath: string): boolean {
     }
   }
 
-  // Examen structuré : les figures sont dans les fichiers d'exercices.
-  const manifestPath = path.join(path.dirname(pdfPath), 'examen.json');
-  if (fs.existsSync(manifestPath)) {
+  // Document structuré : les figures sont dans les fichiers d'exercices.
+  const examManifestPath = path.join(path.dirname(pdfPath), 'examen.json');
+  const seriesManifestPath = path.join(path.dirname(pdfPath), 'serie.json');
+  const manifestPath = fs.existsSync(examManifestPath)
+    ? examManifestPath
+    : fs.existsSync(seriesManifestPath)
+    ? seriesManifestPath
+    : null;
+  if (manifestPath) {
     try {
       const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) as StructuredExamManifest;
       for (const ex of manifest.exercices || []) {
@@ -1793,6 +1814,83 @@ function buildCourseExcerptAndPages(
   };
 }
 
+function buildStructuredSeriesResponse(
+  doc: CachedDoc,
+  branchUpper: 'PC' | 'SM',
+  exerciseNumber: number | null,
+  topic: ExamTopic | null
+): { contextText: string; officialSource: OfficialSourceRef; isScannedPdf: boolean } | null {
+  const structured = doc.structured;
+  if (!structured || structured.exercises.length === 0) return null;
+  const manifest = structured.manifest;
+  const totalPages = manifest.pages || 1;
+
+  let exercise = exerciseNumber
+    ? structured.exercises.find((ex) => ex.numero === exerciseNumber)
+    : undefined;
+
+  if (!exercise && topic) {
+    let bestScore = 0;
+    for (const ex of structured.exercises) {
+      const text = `${ex.titre || ''}\n${ex.content}`;
+      const score = TOPIC_VISION_PATTERNS[topic].filter((re) => re.test(text)).length;
+      if (score > bestScore) {
+        bestScore = score;
+        exercise = ex;
+      }
+    }
+  }
+
+  if (!exercise && structured.exercises.length === 1) {
+    exercise = structured.exercises[0];
+  }
+
+  const baseSource: OfficialSourceRef = {
+    name: doc.name,
+    relativePath: doc.relativePath,
+    branch: doc.branch,
+    category: 'series',
+    topic,
+    pages: [1],
+    totalPages,
+    isPdf: true,
+  };
+
+  if (!exercise) {
+    const list = structured.exercises
+      .map((ex) => `- Exercice ${ex.numero} : ${ex.titre || 'sans titre'}`)
+      .join('\n');
+    const contextText =
+      `[Cadre Officiel 2BAC ${branchUpper} - Série d'Exercices Officielle]\n` +
+      `Document officiel : ${doc.name} | ${manifest.titre || 'Série'} | ${structured.exercises.length} exercices\n` +
+      `\n--- SOMMAIRE DE LA SÉRIE ---\n${list}\n\n` +
+      `Demande à l'élève quel exercice il souhaite traiter (ou précise « exercice N »). ` +
+      `Ne donne aucune solution ni correction d'emblée.\n`;
+    return { contextText, officialSource: baseSource, isScannedPdf: false };
+  }
+
+  const pages = exercise.pages?.length ? exercise.pages : [1];
+  const source: OfficialSourceRef = { ...baseSource, pages };
+  const content = exercise.content.trim().slice(0, MAX_GENERIC_BODY_CHARS);
+  const truncated = exercise.content.trim().length > MAX_GENERIC_BODY_CHARS;
+  const isSingle = manifest.mode === 'single';
+  const documentLabel = isSingle
+    ? `${manifest.titre || 'Série'} — document entier`
+    : `Exercice ${exercise.numero} — ${exercise.titre || ''}`;
+  const sectionTitle = isSingle
+    ? '--- CONTENU DE LA SÉRIE ---'
+    : `--- ÉNONCÉ DE L'EXERCICE ${exercise.numero} ---`;
+  const contextText =
+    `[Cadre Officiel 2BAC ${branchUpper} - Série d'Exercices Officielle]\n` +
+    `Document officiel : ${doc.name} | ${documentLabel} | ` +
+    `Page(s) PDF ciblée(s) : ${pages.join(', ')}/${totalPages}\n` +
+    (topic ? `Discipline / Thème : ${topic.toUpperCase()}\n` : '') +
+    `\n${sectionTitle}\n${content}\n` +
+    (truncated ? `\n[Extrait tronqué — consulter les pages PDF pour la suite.]\n` : '');
+
+  return { contextText, officialSource: source, isScannedPdf: false };
+}
+
 function buildOfficialCourseResponse(
   doc: CachedDoc,
   branchUpper: 'PC' | 'SM',
@@ -1801,6 +1899,11 @@ function buildOfficialCourseResponse(
   exerciseNumber: number | null = null,
   userQuery = ''
 ): { contextText: string; officialSource: OfficialSourceRef; isScannedPdf: boolean } {
+  if (doc.structured && doc.category === 'series') {
+    const structuredResponse = buildStructuredSeriesResponse(doc, branchUpper, exerciseNumber, topic);
+    if (structuredResponse) return structuredResponse;
+  }
+
   const fullContent = readDocumentFullText(doc);
   const markerIdx = fullContent.indexOf(SCIENTIFIC_VISION_MARKER);
   const bodyOnly = markerIdx !== -1 ? fullContent.slice(0, markerIdx) : fullContent;
@@ -2416,6 +2519,31 @@ export async function searchLocalDocumentsDetailed(
           branchUpper,
           courseParsed.tokens,
           courseParsed.topic
+        );
+      }
+    }
+
+    // 1.8 ROUTE PRIORITAIRE : SÉRIE D'EXERCICES DEMANDÉE EN LANGAGE NATUREL
+    // (« exercice 2 de la série RC », « série ondes exercice 3 »).
+    if (
+      !shouldSkipOfficialSource &&
+      !parsed.isExamQuery &&
+      parsed.exerciseNumber &&
+      /\b(?:s[ée]ries?|contr[oô]les?|devoirs?)\b/i.test(query)
+    ) {
+      const matchedSeries = findBestPdfByCategory(
+        'series',
+        branchUpper,
+        courseParsed.tokens,
+        courseParsed.topic || parsed.topic
+      );
+      if (matchedSeries) {
+        return buildOfficialCourseResponse(
+          matchedSeries.doc,
+          branchUpper,
+          courseParsed.tokens,
+          courseParsed.topic || parsed.topic,
+          parsed.exerciseNumber
         );
       }
     }
