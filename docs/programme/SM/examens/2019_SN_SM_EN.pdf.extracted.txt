@@ -1,288 +1,366 @@
--- 1 of 6 --
-الصفحة
-1
-8
-NS30E
-الامتحان الوطني الموحد - الدورة العادية - 2019 - الشعبة: العلوم التجريبية
-مادة الحياة والأرض
-اللغة العربية
-العربية
-4
-مادة الحياة والأرض
-اللغة العربية
-7
-الفلسفة
-شعبة: العلوم التجريبية (فرع: (ب) و (i))
-اللغة العربية
-The use of the non-programmable scientific calculator is allowed.
-This exam paper consists of four exercises, one in Chemistry and three in Physics.
+-- 1 of 4 --
 
-**Exercise 1 : Chemistry (7 points)**
+**الامتحان الوطني الموحد للبكالوريا (المسالك الدولية) - الدورة العادية 2019**
+**- الموضوع -**
+**المادة:** الفيزياء والكيمياء
+**الشعبة أو المسلك:** شعبة العلوم الرياضية: (أ) و (ب) خيار أنجليزية
+**مدة الإنجاز:** 4 ساعات
+**المعامل:** 7
+**رمز الامتحان:** NS30E
+
+---
+
+### **The use of the non-programmable scientific calculator is allowed.**
+
+This exam paper consists of four exercises; one in Chemistry and three in Physics.
+
+#### **Exercise 1: Chemistry (7 points)**
 - Volumetric rate of a reaction and half-life of a chemical reaction
 - Acid-base titration
 - The electrolysis of an aqueous solution
 
-**Exercise 2 : Nuclear transformations (2,5 points)**
+#### **Exercise 2: Nuclear transformations (2,5 points)**
 - Study of a fusion reaction
 
-**Exercise 3 : Electricity (5 points)**
+#### **Exercise 3: Electricity (5 points)**
 - Charge of a capacitor
 - Free oscillations and forced oscillations in RLC series circuit
 - Reception of a hertzian wave
 
-**Exercise 4 : Mechanics (5,5 points)**
+#### **Exercise 4: Mechanics (5,5 points)**
 - Fall of a ball
 - Motion of an oscillator
 
--- 2 of 6 --
-الصفحة
-2
-8
-NS30E
-الامتحان الوطني الموحد - الدورة العادية - 2019 - الشعبة: العلوم التجريبية - مادة: الفلسفة والعلوم الطبيعية - شعبة: العلوم التجريبية (فرع: (ب) و (i)) - اللغة العربية
-8
-Exercise 1 : Chemistry (7 points)
-Parts I, II and III are independent
+---
 
-The hydrochloric acid has several uses such as the elimination of calcareous deposits in various devices and in water pipes, the basic titration and the preparation of some gases in the laboratory....
+### **Exercise 1: Chemistry (7 points)**
+
+**Parts I, II and III are independent**
+
+#### **I- Kinetic Monitoring by a gas volume measurement**
+
+The hydrochloric acid has a several uses such as the elimination of calcareous deposits in various devices and in water pipes, the basic titration and the preparation of some of gases in the laboratory...
 In this exercise we study some chemical transformations which involve hydrochloric acid.
 
-**I- Kinetic Monitoring by a gas volume measurement**
-The limestone, mainly constituted of calcium carbonate CaCO$_3$, reacts with a solution of the hydrochloric acid according to the equation:
-$$CaCO_{3(s)} + 2H_3O^+_{(aq)} \longrightarrow Ca^{2+}_{(aq)} + CO_{2(g)} + 3H_2O_{(l)}$$
-In this first part of the exercise we propose to study the kinetic of this reaction. For that we perform in a balloon, at the date t = 0, the mixture of an amount n$_{0}$ of a calcium carbonate CaCO$_{3(s)}$ with an excess of an aqueous solution of the hydrochloric acid H$_3$O$^+_{(aq)}$ + Cl$^-_{(aq)}$. We obtain a mixture of a volume V$_0$=100mL. The formed carbon dioxide is collected in a graduated test tube. The graph shown in figure 1 represents the variation of the volume V(CO$_2$) of the cleared carbon dioxide in function of the time.
-During the experiment we keep the temperature and the pressure of the cleared gas constant: T= 25$^\circ$C =298K and P=1,02.10$^5$ Pa. We consider the volume of the reaction mixture remains constant.
+The limestone, mainly constituted of calcium carbonate $\text{CaCO}_{3(\text{s})}$, reacts with a solution of the hydrochloric acid according to the equation:
+$$\text{CaCO}_{3(\text{s})} + 2\text{H}_3\text{O}^+_{(\text{aq})} \rightarrow \text{Ca}^{2+}_{(\text{aq})} + \text{CO}_{2(\text{g})} + 3\text{H}_2\text{O}_{(\ell)}$$
+
+In this first part of the exercise we propose to study the kinetic of this reaction. For that we perform in a balloon, at the date $t = 0$, the mixture of an amount $n_0$ of a calcium carbonate $\text{CaCO}_{3(\text{s})}$ with an excess of an aqueous solution of the hydrochloric acid $\text{H}_3\text{O}^+_{(\text{aq})} + \text{Cl}^-_{(\text{aq})}$. We obtain a mixture of a volume $V_S = 100\text{ mL}$. The formed carbon dioxide is collected in a graduated test tube. The graph shown in figure 1 represents the variation of the volume $V(\text{CO}_2)$ of the cleared carbon dioxide in function of the time.
+
+During the experiment we keep the temperature and the pressure of the cleared gas constant: $T = 25^\circ\text{C} = 298\text{ K}$ and $P = 1.02 \cdot 10^5\text{ Pa}$. We consider the volume of the reaction mixture remains constant.
+
 We assume that the carbon dioxide collected is an ideal gas and we remind that the equation of state of the ideal gas is:
-PV = nRT. We give the constant of the ideal gas: R= 8,31J.K$^{-1}$.mol$^{-1}$.
+$$PV = nRT$$
 
-1- Using the progress table of the reaction and the equation of state of the ideal gas, show, in the international system of units, that the expression of the progress x of the reaction at a date t is written as:
-x = 41,2V(CO$_2$). (0,5 pt)
+We give the constant of the ideal gas: $R = 8.31\text{ J}\cdot\text{K}^{-1}\cdot\text{mol}^{-1}$.
 
-2- Determine graphically t$_{1/2}$ the half-life of a chemical reaction. (0,5 pt)
+1- Using the progress table of the reaction and the equation of state of the ideal gas, show, in the international system of units, that the expression of the progress $x$ of the reaction at a date $t$ is written as:
+$$x = 41.2 \cdot V(\text{CO}_2) \quad \text{(0.5 pt)}$$
 
-3- Determine, in the international system of units, the volumetric rate of the reaction, at the instant of date t$_1$ = 390s. Line (T) represents the tangent of the curve at the instant t$_1$. (0,5 pt)
+2- Determine graphically $t_{1/2}$, the half-life of a chemical reaction. **(0.5 pt)**
 
-**II- Titration of an aqueous solution of ammonia by an aqueous solution of hydrochloric acid**
-In this second part of the exercise, we propose to study, the titration of an aqueous solution of the ammonia NH$_3$, contained in a detergent, by an aqueous solution of the hydrochloric acid.
-The detergent is concentrated to be titrated. For that, we take a volume of this detergent and we dilute it 100 times, thus obtain a solution denoted(S).
+3- Determine, in the international system of units, the volumetric rate of the reaction, at the instant of date $t_1 = 390\text{ s}$. Line (T) represents the tangent of the curve at the instant $t_1$. **(0.5 pt)**
 
-Given: - All measurements are performed at 25$^\circ$C ;
-- The ionic product of water: K$_e$=10$^{-14}$ ;
+---
 
--- 3 of 6 --
-الصفحة
-3
-8
-NS30E
-الامتحان الوطني الموحد - الدورة العادية - 2019 - الشعبة: العلوم التجريبية - مادة: الفلسفة والعلوم الطبيعية - شعبة: العلوم التجريبية (فرع: (ب) و (i)) - اللغة العربية
-8
-We titrate a volume V$_b$ = 20mL of the solution (S), by following the variations of the pH of the reaction mixture in function of the volume V$_a$ poured of an aqueous solution of the hydrochloric acid H$_3$O$^+_{(aq)}$ + Cl$^-_{(aq)}$ of molar concentration C$_a$ = 2.10$^{-2}$mol.L$^{-1}$.
-The pH-metric monitoring of the transformation allowing obtaining curve (1) of figure 2. Otherwise, an adapted software allowed obtaining curves (2) and (3) which show the variations of the concentration of the acid species and that of the base species of the pair NH$_4^+_{(aq)}$ / NH$_3_{(aq)}$ in function of the volume V$_a$ poured (figure 3).
+-- 2 of 4 --
 
-1- Write the chemical equation of the reaction of the titration. (0,5 pt)
+#### **II- Titration of an aqueous solution of ammonia by an aqueous solution of hydrochloric acid**
 
-2- Determine graphically the volume V$_{aE}$ of the aqueous solution of hydrochloric acid poured at the equivalence point. (0,25 pt)
+We titrate a volume $V_B = 20\text{ mL}$ of the solution $(S_1)$, by following the variations of the pH of the reaction mixture in function of the volume $V_A$ poured of an aqueous solution of the hydrochloric acid $\text{H}_3\text{O}^+_{(\text{aq})} + \text{Cl}^-_{(\text{aq})}$ of molar concentration $C_A = 2 \cdot 10^{-2}\text{ mol}\cdot\text{L}^{-1}$.
 
-3- Show that the molar concentration C$_D$ of the ammonia brought from the detergent is C$_D$ =1mol.L$^{-1}$. (0,5 pt)
+The pH-metric monitoring of the transformation allowed obtaining curve (1) of figure 2. Otherwise, an adapted software allowed obtaining curves (2) and (3) which show the variations of the concentration of the acid species and that of the base species of the pair $\text{NH}_{4(\text{aq})}^+ / \text{NH}_{3(\text{aq})}$ in function of the volume $V_A$ poured (figure 3).
 
-4- For the previously dosed solution (S) :
-4-1- Write the chemical equation of the reaction of the ammonia with water. (0,25 pt)
-4-2- With the help of the curve (1), determine the pH of the solution (S). (0,25 pt)
-4-3- By calculation, determine the molar concentrations [NH$_3_{(aq)}$] and [NH$_4^+_{(aq)}$] in the solution (S). (0,5pt)
-4-4- Deduce the value of the pK$_a$(NH$_4^+_{(aq)}$ / NH$_3_{(aq)}$). (0,5 pt)
+1- Write the chemical equation of the reaction of the titration. **(0.5 pt)**
 
-5- Find out again, by using the 3 curves, the value of the pK$_a$(NH$_4^+_{(aq)}$ / NH$_3_{(aq)}$) deduced previously. (0,5 pt)
+2- Determine graphically the volume $V_{AE}$ of the aqueous solution of hydrochloric acid poured at the equivalence point. **(0.25 pt)**
 
-6/6-1- Indicate the curve that corresponds to the evolution of [NH$_4^+_{(aq)}$] with the volume V$_a$ poured.(0,25 pt)
-6-2- Find out, by using curve (1) and one of the two curves (2) or (3), the molar concentration [NH$_4^+_{(aq)}$] when the pH of the reaction mixture is pH=8,8. (0,5 pt)
+3- Show that the molar concentration $C_D$ of the ammonia brought from the detergent is $C_D = 1\text{ mol}\cdot\text{L}^{-1}$. **(0.5 pt)**
 
--- 4 of 6 --
+4- For the previously dosed solution $(S_1)$:
+- 4-1- Write the chemical equation of the reaction of the ammonia with water. **(0.25 pt)**
+- 4-2- With the help of the curve (1), determine the pH of the solution $(S_1)$. **(0.25 pt)**
+- 4-3- By calculation, determine the molar concentrations $[\text{NH}_{3(\text{aq})}]$ and $[\text{NH}_{4(\text{aq})}^+]$ in the solution $(S_1)$. **(0.5 pt)**
+- 4-4- Deduce the value of the $pK_A(\text{NH}_{4(\text{aq})}^+ / \text{NH}_{3(\text{aq})})$. **(0.5 pt)**
 
-**Exercise 4 : Mechanics (5.5 points)**
+5- Find out again, by using the 3 curves, the value of the $pK_A(\text{NH}_{4(\text{aq})}^+ / \text{NH}_{3(\text{aq})})$ deduced previously. **(0.5 pt)**
+
+6- 
+- 6-1- Indicate the curve that corresponds to the evolution of $[\text{NH}_{4(\text{aq})}^+]$ with the volume $V_A$ poured. **(0.25 pt)**
+- 6-2- Find out, by using curve (1) and one of the two curves (2) or (3), the molar concentration $[\text{NH}_{3(\text{aq})}]$ when the pH of the reaction mixture is $\text{pH} = 8.8$. **(0.5 pt)**
+
+---
+
+#### **III- Electrolysis of an aqueous solution of the hydrochloric acid**
+
+We perform the electrolysis of an aqueous solution of the hydrochloric acid $\text{H}_3\text{O}^+_{(\text{aq})} + \text{Cl}^-_{(\text{aq})}$ of volume $V_0 = 500\text{ mL}$ and of molar concentration $C_0 = 5 \cdot 10^{-2}\text{ mol}\cdot\text{L}^{-1}$. For that we use two carbon graphite electrodes linked by a generator of voltage. We observe a release of dihydrogen at one electrode and chlorine at the other electrode.
+
+**Given:**
+- The pairs Ox/Red involved in this electrolysis are: $\text{Cl}_{2(\text{g})} / \text{Cl}^-_{(\text{aq})}$; $\text{H}^+_{(\text{aq})} / \text{H}_{2(\text{g})}$.
+- Faraday constant: $1\text{F} = 9.65 \cdot 10^4\text{ C}\cdot\text{mol}^{-1}$.
+
+1- Write the chemical equation occurring at the anode. **(0.5 pt)**
+
+2- Write the overall equation of the reaction of this electrolysis. **(0.5 pt)**
+
+3- From the instant $t = 0$, an electric current of a constant intensity $I = 0.50\text{ A}$ flows in the electrolysis circuit.
+Find out the value of the pH of the solution at the instant $t = 30\text{ min}$. **(0.5 pt)**
+
+---
+
+### **Exercise 2: Nuclear transformations (2,5 points)**
+
+The combustible of fusion reactions in future nuclear stations is the mixture of the deuterium ${}_1^2\text{H}$ and the tritium ${}_1^3\text{H}$.
+
+We study the formation of the helium ${}_2^4\text{He}$ from the fusion reaction of the deuterium and the tritium, this nuclear reaction releases also a neutron.
+
+**Given:**
+- Avogadro constant: $N_A = 6.022 \cdot 10^{23}\text{ mol}^{-1}$
+- $1\text{ MeV} = 1.6022 \cdot 10^{-13}\text{ J}$
+
+1- Write the equation of the reaction of this fusion. **(0.25 pt)**
+
+2- From the following statements, how many are accurate? (Give only the number): **(0.5 pt)**
+- a- The binding energy of a nucleus is equal to the product of the mass defect of the nucleus and the speed of light in the vacuum.
+- b- The mass of the nucleus is less than the sum of the mass of the nucleons constituting this nucleus.
+- c- The nuclear fission concerns only the light nuclei whose mass number $A < 20$.
+- d- The reaction ${}_4^9\text{Be} + {}_2^4\text{He} \rightarrow {}_6^{12}\text{C}$ is a fusion reaction.
+- e- The nuclear fission is a spontaneous reaction.
+
+3- By using the energy diagram on the right, calculate in MeV unit:
+- 3-1- The binding energy $E_\ell$ of the nucleus of the helium. **(0.5 pt)**
+- 3-2- The energy released $|\Delta E|$ from this fusion reaction. **(0.5 pt)**
+
+4- Deduce, in MeV unit, the released energy that could be obtained if we perform the fusion reaction of a mole of deuterium nuclei with a mole of tritium nuclei. **(0.25 pt)**
+
+---
+
+-- 3 of 4 --
+
+5- The ton of equivalent of petrol (tep) is an energy unit used in industry and economics. It is used to compare the energies obtained from different sources.
+The ton of equivalent of petrol (tep) represents $4.2 \cdot 10^{10}\text{ J}$, which means the released energy on average from the combustion of a ton of petrol.
+Suppose $n$ is the number of tons of petrol to burn to obtain an energy equivalent to that released from the fusion of $2\text{ g}$ of deuterium ($1\text{ mol}$) and that of $3\text{ g}$ of tritium ($1\text{ mol}$). Find out $n$. **(0.5 pt)**
+
+---
+
+### **Exercise 3: Electricity (5 points)**
+
+The circuits of many electronic devices are formed by components such as resistors, capacitors, conductors, diodes...
+
+In this exercise, we propose to study:
+- The response of the RC dipole to a step of voltage;
+- Free oscillations and forced oscillations in RLC series circuit;
+- Reception of a hertzian wave.
+
+#### **1- Charge of a capacitor - Free oscillations in RLC series circuit.**
+
+The electric mounting schematized in figure 1 consists of:
+- An ideal generator of voltage of e.m.f $E$.
+- Two capacitors of a same capacitance $C$;
+- A resistor of variable resistance $R$;
+- An inductor of variable inductance $L$ and a negligible resistance;
+- A double switch $K$;
+
+We adjust the value of the resistance to the value $R = R_0 = 1\text{ k}\Omega$ and we put the switch $K$ at position (1), at an instant chosen as origin of dates ($t = 0$). A suitable computing system allowed to trace the curve representing the voltage $u_C(t)$ (fig 2).
+(T) represents the tangent of the curve at the instant $t = 0$.
+
+1-1- Find out the differential equation for the voltage $u_C(t)$. **(0.5 pt)**
+
+1-2- Determine the value of the current intensity $i$ just after closing the circuit. **(0.25 pt)**
+
+1-3- Check that the value of the capacitance is $C = 120\text{ nF}$. **(0.5 pt)**
+
+1-4- When the steady state is reached; we switch the switch $K$ in position (2), at an instant $t$ chosen as a new origin of dates ($t = 0$).
+- 1-4-1- Find out the differential equation for the charge $q(t)$ of the equivalent capacitor of the two capacitors. **(0.5 pt)**
+- 1-4-2- Establish the expression of the derivative of the total energy $E_T$ of the circuit with respect to time in terms of $R_0$ and the current intensity $i(t)$ in the circuit, and justify the diminution of $E_T$ during the time. **(0.75 pt)**
+
+---
+
+#### **2- RLC series oscillator in forced state**
+
+We supply a circuit, formed by the inductor, the resistor and one of the two previously capacitors used, by a generator GBF delivering a sinusoidal alternating of adjustable frequency $N$ and constant amplitude $U_m = 100\text{ V}$ (figure 3).
+
+We adjust the inductance $L$ to the value $L_1 = 2.5\text{ mH}$ and the resistance $R$ to the value $R_1$.
+For frequency $N_0$, the value of the effective current intensity is maximum: $I_0 = 0.71\text{ A}$.
+For frequencies $N_1 = 6.54\text{ kHz}$, and $N_2 = 12.90\text{ kHz}$ this intensity is: $I_{\text{eff}} = 0.50\text{ A}$.
+
+2-1- Determine the frequency $N_0$. **(0.5 pt)**
+
+2-2- Check that $N_1$ and $N_2$ delineate the bandwidth at $-3\text{ dB}$ and deduce the value of the quality factor $Q$. **(0.5 pt)**
+
+2-3- Calculate the value of $R_1$. **(0.25 pt)**
+
+2-4- Calculate, at the resonance the value of the average power dissipated by Joule effect. **(0.5 pt)**
+
+---
+
+#### **3- Reception of a hertzian wave**
+
+To receive a hertzian wave, we use the receiving mounting formed by an electronic chain consisted by several stages.
+After receiving the modulated signal, we demodulate it by connecting the bung circuit LC with the circuit of a demodulation as shown in figure 4.
+
+3-1- What is the meaning of "demodulate the received signal"? **(0.25 pt)**
+
+3-2- The graphs (1), (2), (3) and (4) of figure 5 represent the voltages displayed with the help of an adequate system:
+- $u_{PM}$ by the switches $K_1$ and $K_2$ opened;
+- $u_{QM}$ by the switches $K_1$ and $K_2$ opened;
+- $u_{SM}$ by $K_1$ closed and $K_2$ opened;
+- $u_{TM}$ by the switches $K_1$ and $K_2$ closed.
+
+Associate, by justifying, the graph corresponding to $u_{QM}$ and the one corresponding to $u_{TM}$. **(0.5 pt)**
+
+---
+
+-- 4 of 4 --
+
+### **Exercise 4: Mechanics (5,5 points)**
 
 **Parts I and II are independent**
 
-**Part I : Study of the fall of a ball**
+#### **Part I: Study of the fall of a ball**
 
-In the gravitational field, we give up from a point O, without initial velocity at the instant $t=0$, a small ball (S) of mass m, (figure1).
-
+In the gravitational field, we give up from a point O, without initial velocity at the instant $t = 0$, a small ball (S) of mass $m$, (figure 1).
 The ball obeys to two forces:
 - Its weight $\vec{P}$;
-- The air resistance which is model by the force $\vec{R}=-\lambda.\vec{v}$, with $\lambda$ is a positive coefficient and $\vec{v}=v.\vec{k}$ is the velocity vector of the ball.
+- The air resistance which is model by the force: $\vec{R} = -\lambda \vec{v}$, with $\lambda$ is a positive coefficient and $\vec{v} = v\vec{k}$ is the velocity vector of the ball.
 
-We study the motion of the ball in the frame of reference $(O,\vec{k})$ linked to the earth assumed Galilean.
+We study the motion of the ball in the frame of reference $(O, \vec{k})$ linked to the earth assumed Galilean.
 
-**Given :** m=100g ; g=10ms$^{-2}$ (the gravitational field strength ).
+**Given:** $m = 100\text{ g}$; $g = 10\text{ m}\cdot\text{s}^{-2}$ (the gravitational field strength).
 
 The graph shown in figure 2 represents the evolution, during the time, of the velocity of the ball.
 
-1- Show that the differential equation of the motion of the ball verified by velocity v is written as:
-$$ \frac{dv}{dt} + \frac{\lambda}{m}.v = g \quad \text{(0.5 pt)} $$
+1- Show that the differential equation of the motion of the ball verified by velocity $v$ is written as:
+$$\frac{dv}{dt} + \frac{\lambda}{m}v = g \quad \text{(0.5 pt)}$$
 
-2- Find out the value of $\frac{\lambda}{m}$. (0.5 pt)
+2- Find out the value of $\lambda$. **(0.5 pt)**
 
-3- Compare the magnitude of the resistance $\vec{R}$ and that of the weight $\vec{P}$ during the transient state and during the steady state. (0.5 pt)
+3- Compare the magnitude of the resistance $\vec{R}$ and that of the weight $\vec{P}$ during the transient state and during the steady state. **(0.5 pt)**
 
-4- We now launch the ball from the point O at the instant t=0, vertically down, by a velocity $\vec{V}_o=V_o.\vec{k}$ where $V_o > v_t$ ($v_t$ being the terminal velocity of the motion of the ball)
+4- We now launch the ball from the point O at the instant $t = 0$, vertically down, by a velocity $\vec{V}_0 = V_0 \vec{k}$ where $V_0 > V_\ell$ ($V_\ell$ being the terminal velocity of the motion of the ball).
+The solution of the differential equation is written: $v(t) = A + B e^{-t/\tau}$ where $A$ and $B$ are two constants and $\tau$ the characteristic time of the motion.
+Trace the shape of the curve representing the evolution of the velocity $v(t)$ of the ball during its motion. **(0.5 pt)**
 
-The solution of the differential equation is written: $v(t)=A+Be^{-\frac{t}{\tau}}$ where A and B are two constants and $\tau$ the characteristic time of the motion.
+---
 
-Trace the shape of the curve representing the evolution of the velocity v(t) of the ball during its motion.(0.5pt)
+#### **Part II: Study of the motion of an oscillator: the gravimeter**
 
-**Part II: Study of the motion of an oscillator: the gravimeter**
-
-A gravimeter is an instrument which allows the measurement of the magnitude of the gravity g with a high precision.
-
-We model a gravimeter by an oscillator constituted by :
-
-- A rod OA of center of inertia G, of mass m and of moment of inertia $J_\Delta$ about the horizontal rotation axis through point O. The rod is able to rotate around the axis ($\Delta$) at the vertical plane (Oxy) and its center of inertia G is at the distance $OG=\ell$ from the axis ($\Delta$) (figure3).
-
-- A spiral spring tends to bring back the rod into the vertical position acting on it by couples of moment $M_\Delta = -C.\theta$ about the axis of rotation ($\Delta$) where C is a positive constant and $\theta$ is the angle of rotation expressed in radian.
-
--- 5 of 6 --
+A gravimeter is an instrument which allows the measurement of the magnitude of the gravity $g$ with a high precision.
+We model a gravimeter by an oscillator constituted by:
+- A rod OA of center of inertia G, of mass $m$ and of moment of inertia $J_\Delta$ about the horizontal rotation axis through point O. The rod is able to rotate around the axis $(\Delta)$ at the vertical plane (Oxy) and its center of inertia G is at the distance $OG = \ell$ from the axis $(\Delta)$ (figure 3).
+- A spiral spring tends to bring back the rod into the vertical position acting on it by couples of moment $M_\Delta = -C\theta$ about the axis of rotation $(\Delta)$ where $C$ is a positive constant and $\theta$ is the angle of rotation expressed in radian.
 
 **Given:**
-- m=0,1kg ; $\ell=58,4$cm ;
-- $J_\Delta=2,5.10^2 kg.m^2$ ; C=1,4 N.m.rad$^{-1}$
-- For small angles: $cos\theta \approx 1-\frac{\theta^2}{2}$ and $sin\theta=\theta$ where $\theta$ is expressed in radian unit ;
-- We take : $\pi^2=10$ .
+- $m = 0.1\text{ kg}$; $\ell = 58.4\text{ cm}$;
+- $J_\Delta = 2.5 \cdot 10^{-2}\text{ kg}\cdot\text{m}^2$; $C = 1.4\text{ N}\cdot\text{m}\cdot\text{rad}^{-1}$
+- For small angles: $\cos\theta \approx 1 - \frac{\theta^2}{2}$ and $\sin\theta \approx \theta$ where $\theta$ is expressed in radian unit;
+- We take: $\pi^2 = 10$.
 
 We neglect frictions.
-
-We locate the position of the rod OA at every instant t by its angular displacement $\theta$ about its stable equilibrium position.
-
-We move the rod from its vertical equilibrium position with a small angle $\theta_m$ in the positive direction and we liberate it without an initial velocity at the instant of date t=0.
+We locate the position of the rod OA at every instant $t$ by its angular displacement $\theta$ about its stable equilibrium position.
+We move the rod from its vertical equilibrium position with a small angle $\theta_m$ in the positive direction and we liberate it without an initial velocity at the instant of date $t = 0$.
 
 We study the motion of the oscillator in a frame of reference linked to the earth assumed Galilean.
 
-1- By applying the fundamental relationship of dynamics in the case of rotation; establish the differential equation of the angular displacement $\theta$ in the case of small amplitudes. (0.5 pt)
+1- By applying the fundamental relationship of dynamics in the case of rotation; establish the differential equation of the angular displacement $\theta$ in the case of small amplitudes. **(0.5 pt)**
 
-2- We choose the position where $\theta=0$ as a reference level of the torsional potential energy ($E_p=0$) and the horizontal plane passes through O as reference level of the gravitational potential energy ($E_{pp}=0$).
+2- We choose the position where $\theta = 0$ as a reference level of the torsional potential energy ($E_{pt} = 0$) and the horizontal plane passes through O as reference level of the gravitational potential energy ($E_{pp} = 0$).
 
-2-1- Show that the expression of the total potential energy of the oscillator $E_p$ at an instant t is :
-$$ E_p=\frac{1}{2}(C-mg\ell).\theta^2+mg\ell \quad \text{(0,75 pt)} $$
+2-1- Show that the expression of the total potential energy of the oscillator $E_p = E_{pp} + E_{pt}$ at an instant $t$ is:
+$$E_p = \frac{1}{2}(C - mg\ell)\theta^2 + mg\ell \quad \text{(0.75 pt)}$$
 
-2-2- By using an energetic study, establish the differential equation of the motion, in the case of small amplitudes. (0.5 pt)
+2-2- By using an energetic study, establish the differential equation of the motion, in the case of small amplitudes. **(0.5 pt)**
 
-2-3-In the case where $C > mg\ell$, the solution of the differential equation is written as:
-$$ \theta(t)=\theta_m cos\left(\frac{2\pi}{T_0}t+\phi\right) $$
-
-2-3-1- Find out the expression of the natural period $T_0$ in terms of C, m, $\ell$, $J_\Delta$ and g. (0.5 pt)
-
-2-3-2- Calculate g knowing that $T_0=1,1s$. (0.5 pt)
+2-3- In the case where $C > mg\ell$, the solution of the differential equation is written as:
+$$\theta(t) = \theta_m \cos\left(\frac{2\pi}{T_0} t + \phi\right)$$
+- 2-3-1- Find out the expression of the natural period $T_0$ in terms of $C, m, \ell, J_\Delta$ and $g$. **(0.5 pt)**
+- 2-3-2- Calculate $g$ knowing that $T_0 = 1.1\text{ s}$. **(0.5 pt)**
 
 2-4- The curve shown in figure 4 represents the variation of the total potential energy $E_p$ in function of $\theta$.
+- 2-4-1- Determine graphically the value of the mechanical energy. **(0.25 pt)**
+- 2-4-2- Find out the absolute value of the angular velocity $\dot{\theta}$ for $\theta = 0.125\text{ rad}$. **(0.5 pt)**
 
-2-4-1- Determine graphically the value of the mechanical energy. (0,25 pt)
-
-2-4-2- Find out the absolute value of the angular velocity $\dot{\theta}$ for $\theta=0,125rad$. (0,5 pt)
-
--- 6 of 6 --
-
-**Exercice1 : Chemistry ( 7 points)**
-
-| Question | Answer elements | Marking scheme | Reference of the answer in the reference framework |
-| :--- | :--- | :--- | :--- |
-| 1- 1 | Lead to the expression. | 0,5 | -Draw the progress table of reaction and exploit it. |
-| 2 | Method : $t_{1/2}=2$min | 2x0,25 | -Exploitithe different curves of time-evolution of the following: theamountof substance of a chemical specie, its concentration, the progress of a reaction, conductivity, conductance pressure and volume. |
-| 3 | Method ; v≈1,5.10$^{-3}$ mol.m$^{-3}$.s$^{-1}$. | 2x0,25 | -Determine the half-time t$_{1/2}$of a chemical reaction. -Determine the half-fit$_{1/2}$of the chemical reaction graphically or through exploiting the experimental results. -Know the expression of the volume rate of reaction. -Determine graphically the value of the volumetric rate of reaction |
-| II- 1 | Equation of the reaction. | 0,5 | -Write the equation of titration reaction (unevenly one arrow) |
-| 2 | $V_{AE}$=10mL . | 0,25 | -Exploit the curve or the results of the titration. -Determine and exploit the point of equivalence. |
-| 3 | $C_D$=100-$\frac{C_A.V_{AE}}{V_B}$ ; $C_D$=1mol.L$^{-1}$ | 0,25+0,25 | |
-| 4-1 | Equation of the reaction. | 0,25 | -Exploit the curve or the results of the titration. -Draw the progress table of a reaction and exploit it. -Write the equation of the acid-base reaction and identify the two pairs involved. |
-| 4-2 | pH=10,6 . | 0,25 | -Find out the pH for an aqueous solution. -Know that the ionic product of water $K_w$ is the equilibrium constant associated with the equation of the reaction of water autoprotolysis (self-ionization of water). |
-| 4-3 | $\left[NH_{4(aq)}^+\right]$=9,6.10$^{-5}$ mol.L$^{-1}$ , $\left[NH_{3(aq)}\right]$=4.10$^{-4}$ mol.L$^{-1}$ | 0,25 0,25 | |
-| 4-4 | Method $pK_a\left(NH_{4(aq)}^+/NH_{3(aq)}\right)$=9,2 | 0,25 0,25 | -Write and use the expression of the acid dissociation constant$K_a$ associated with the reaction of an acid with water. -Know the relationship $pK_a$=-log$K_a$. |
-| 5 | Check of $pK_a\left(NH_{4(aq)}^+/NH_{3(aq)}\right)$ by using tree curves. | 0,5 | |
-| 6-1 | Curve (3) | 0,25 | -Explot the curve or the results of the titration. |
-| 6-2 | Method : $\left[NH_{3(aq)}\right]$=2.10$^{-3}$ mol.L$^{-1}$ | 0,25 0,25 | |
-
-**Exercise2 : Nuclear transformations (2.5 points)**
-
-| Questionn | Answer elements | Marking scheme | Reference of the answer in the reference framework |
-| :--- | :--- | :--- | :--- |
-| 1 | Equation of the reaction | 0,25 | Write the equations of nuclear fission and fusion by applying the two laws of conservation. |
-| 2 | 02 | 0,5 | - Define and calculate the mass defect and the binding energy. - Calculate the energy released (produced) by a nuclear reaction. $E_{pro}=\left|\Delta E\right|$ . - Define the fission and fusion. |
-| 3-1 | $E_\nu$=E$_1$-E$_2$=28,29 MeV | 0,5 | - Define and calculate the mass defect and the binding energy. - Establish the energy balance $\Delta E$ of a nuclear reaction using: mass energies and/or binding energies and/or the energy diagram. - Calculate the energy released (produced) by a nuclear reaction: $E_{pro}=\left|\Delta E\right|$ . |
-| 3-2 | $\left|\Delta E\right|$=E$_2$-E$_3$=17,59 MeV . | 0,5 | |
-| 4 | $\left|\Delta E\right|$=N$_A$.$\left|\Delta E\right|$=1,06.10$^{25}$ MeV | 0,25 | |
-| 5 | n=40,4 | 0,5 | |
-
-**III-1 Equation of the reaction at the anode** | 0,5 | -Write the half-equationthat occurred in each electrode (use double arrows) and write the overall equation of the reaction during electrolysis (use one arrow).
-**2** | $2Cl^-_{(aq)} + 2H^+_{(aq)} \longrightarrow H_{2(g)} + Cl_{2(g)}$ | 0,5 |
-**3** | Method; pH=1,5 . | 0,25+0,25 | -Determine the pH for an aqueous solution. -Establish the relationship between the amount of substance of chemical species produced or consumed, the current intensity and the duration of electrolysis. Use this relation to determine other quantities (quantity of charge, progress of the reaction, changeof the mass, volume of a gas, etc.)
-
--- 6 of 6 --
-
-**Exercice 3 : Electricity (5 points)**
-
-| Question | Answer elements | Marking scheme | Reference of the answer in the reference framework |
-| :--- | :--- | :--- | :--- |
-| 1/1-1 | Differential equation. | 0,5 | - Know and exploit the relationship $i=\frac{dq}{dt}$ for a capacitor in receiver convention. |
-| 1-2 | i=6mA | 0,25 | - Know and exploit the relationship q=C.u. |
-| 1-3 | Check the value of C. | 0,5 | - Find out the differential equation and verify its solution when the RC dipole is submitted to a step voltage. - Know the capacitance of the equivalent capacitor in series or in parallelassemblies; and recalculate the interest of each one |
-| | | | - Recognise that the voltage between capacitor terminals is a continuous function of time at t=0, and the current intensity is a discontinuous function at t=0. |
-| | | | - Recognise and represent the variation curves of $u_c(t)$ between the capacitor terminals and different physical quantities associated to it, and exploit them. |
-| | | | - Know and exploit the time-constant expression. |
-| 1-4-1 | Differential equation. | 0,5 | - Find out the differential equation for the voltage between the capacitor terminals or for its charge $q(t)$ in the damping case. |
-| 1-4-2 | Lead to $\frac{dE_1}{dt}=-R_q.i^2$ | 0,5 | - Know and exploit the expression of the total energy in the circuit.. |
-| | Justification of the diminution | 0,25 | |
-| 2/2-1 | Method, $N_0$=9,19kHz | 2x0,25 | - Recognise the electric resonance phenomenon and its characteristics |
-| 2-2 | Check of the boundary ; Q=1,4. | 0,25 0,25 | - Know and exploit the impedance expression $Z=\frac{U}{I}$ of a circuit. |
-| 2-3 | R=99,6 $\Omega$ | 0,25 | - Know and exploit the quality factor expression $Q=\frac{N_0}{\Delta N}$ |
-| 2-4 | The expression ; P=50 W | 2x0,25 | - Find out and exploit the average power expression P=U.I.cos $\varphi$ |
-| 3/3-1 | Meaning. | 0,25 | - Exploit the different experimental obtained curves - Recognise the different stages of amplitude modulation and amplitude demodulation through their corresponding assembly schemes. |
-| 3-2 | (1)------ $u_{Qc}$ ; (2)------ $u_{TM}$ | 2x0,25 | - Know the role of different used filters. - Know the stages of demodulation. - Recognise the essential components required to assemble an AM radio, and their roles in the demodulation. |
-
-**Exercise 4 : Mechanics (5 points)**
-
-| Question | Answer elements | Marking scheme | Reference of the answer in the reference framework |
-| :--- | :--- | :--- | :--- |
-| Part I | 1 | Demonstration | 0,5 | -Apply Newton's second law to find outthe differential equation of a solid's centre of inertia motion in frictional vertical fall. |
-| | 2 | $\lambda=\frac{m.g}{v_t}$ ; $\lambda$=5,10$^{-2}$ SI . | 2x0,25 | -Exploit the curve $v_G=f(t)$ to determine: * theterminal speed; * the characteristic time $\tau$ ; * the initial state and the steady state |
-| | 3 | - Transient state : P>R ; - Steady state: P=R . | 0,25 0,25 | |
-| | 4 | Appearance of the curve | 0,5 | |
-| Part II | 1 | Lead to the differential equation. | 0,5 | -Know and apply the fundamental relationship of dynamics in the case of rotation around a fixed axis in order to establish the differential equation of the motion, and solve it. |
-| | 2-2-1 | Lead to the requested expression. | 0,75 | -Know and exploit the expression of the torsional potential energy. |
-| | 2-2 | $\ddot{\theta}+\frac{C-mg\ell}{J_\Delta}\theta=0$ . | 0,5 | - Exploit the conservation and the non-conservation of the mechanical energy of the torsional pendulum. -Exploit the conservation of the mechanical energy of a physical pendulum in the small oscillations case. |
-| | 2-3-1 | Lead to $T_0=2\pi\sqrt{\frac{J_\Delta}{C-mg\ell}}$ | 0,5 | -- Establish the expression of the natural period of the torsional pendulum. -Establish the expression of the natural period for the physical pendulum. |
-| | 2-3-2 | g=9,82ms$^{-2}$ . | 0,5 | |
-| | 2-4-1 | E$_m$=0,59J | 0,25 | -Exploit the energy diagrams. -Exploit the conservation of the mechanical energy of a physical pendulum in the small oscillations case. |
-| | 2-4-2 | Method; $\left|\dot{\theta}\right|$=0,9 rad.s$^{-1}$ . | 2x0,25 | -Exploit the expression of the gravitational potential energy and the expression of the kinetic energy to determine the mechanical energy of the physical pendulum in the small oscillations case. - Know and exploit the expression of the mechanical energy of a torsional pendulum. |
+---
 
 === TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
-- **Contexte de l'exercice** : Chimie - Cinétique chimique (Partie I)
-- **Description du dispositif ou montage** : Graphique représentant le volume de dioxyde de carbone collecté en fonction du temps. Axe des abscisses : t (s). Axe des ordonnées : V(CO$_2$)(mL).
-- **Analyse détaillée du graphe / courbe / tableau** : La courbe commence à l'origine (0,0), augmente rapidement puis tend vers une asymptote horizontale autour de 60 mL. Une tangente (T) est tracée au point d'abscisse t$_1$ = 390 s.
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercise 1 - Figure 1] ---
+- **Contexte de l'exercice** : Chimie - Suivi cinétique par mesure de volume de gaz ($\text{CO}_2$).
+- **Description du dispositif ou montage** : Graphe représentant la variation du volume $V(\text{CO}_2)$ (en $\text{mL}$) en fonction du temps $t$ (en seconds $\text{s}$).
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe des ordonnées** : $V(\text{CO}_2)$ en $\text{mL}$. Graduations principales marquées à 0, 12, 24, ..., jusqu'à 60 mL ($V_{\max} = 60\text{ mL}$).
+  - **Axe des abscisses** : Temps $t$ en $\text{s}$. Graduations principales à 0, 200, 400 s.
+  - **Ligne remarquable** : Droite (T) tangente à la courbe à la date $t_1 = 390\text{ s}$.
+  - **Comportement** : Croissance monotone depuis $V=0$ à $t=0$, asymptotique vers la valeur maximale $V_\infty = 60\text{ mL}$.
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
-- **Contexte de l'exercice** : Chimie - Titrage acido-basique (Partie II)
-- **Description du dispositif ou montage** : Graphique représentant le pH du mélange en fonction du volume d'acide versé. Axe des abscisses : V$_a$ (mL). Axe des ordonnées : pH.
-- **Analyse détaillée du graphe / courbe / tableau** : Courbe (1) montrant une chute de pH. La courbe commence à un pH élevé (autour de 12) pour V$_a$=0, descend brusquement vers l'équivalence, puis se stabilise à un pH faible (autour de 2).
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercise 1 - Figure 2] ---
+- **Contexte de l'exercice** : Chimie - Titrage pH-métrique de l'ammoniaque par l'acide chlorhydrique.
+- **Description du dispositif ou montage** : Courbe de titrage du pH en fonction du volume d'acide versé $V_A$ (en $\text{mL}$).
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe des ordonnées** : pH de la solution (gradué de 0 à 12, traits principaux à 2, 4, ...).
+  - **Axe des abscisses** : Volume $V_A$ en $\text{mL}$ (gradué de 0 à 4...).
+  - **Caractéristique de la courbe (1)** : Le pH initial (à $V_A=0$) est supérieur à 10 (environ 10.6). La courbe présente un saut de pH à l'équivalence.
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3] ---
-- **Contexte de l'exercice** : Chimie - Titrage acido-basique (Partie II)
-- **Description du dispositif ou montage** : Graphique représentant les concentrations molaires des espèces en fonction du volume d'acide versé. Axe des abscisses : V$_a$ (mL). Axe des ordonnées : [NH$_3_{(aq)}$] ; [NH$_4^+_{(aq)}$] (mmol L$^{-1}$).
-- **Analyse détaillée du graphe / courbe / tableau** : Deux courbes (2) et (3). L'une décroît, l'autre croît puis décroît (ou inversement selon l'interprétation des espèces). Les courbes se coupent au point d'équivalence.
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercise 1 - Figure 3] ---
+- **Contexte de l'exercice** : Chimie - Suivi des concentrations des espèces de la forme acide/base de $\text{NH}_4^+/\text{NH}_3$.
+- **Description du dispositif ou montage** : Courbes de variations des concentrations $[\text{NH}_{3(\text{aq})}]$ et $[\text{NH}_{4(\text{aq})}^+]$ (en $\text{mmol}\cdot\text{L}^{-1}$) en fonction de $V_A$ (en $\text{mL}$).
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe des ordonnées** : Concentrations en $\text{mmol}\cdot\text{L}^{-1}$ (graduations à 2, 4...).
+  - **Axe des abscisses** : $V_A$ en $\text{mL}$ (0, 2, 4...).
+  - **Courbe (2)** : Part de zéro à $V_A=0$ et augmente de façon quasi-linéaire (représente l'acide conjugué $\text{NH}_4^+$ formé).
+  - **Courbe (3)** : Diminue à partir d'une valeur initiale non nulle (représente la base $\text{NH}_3$ consommée).
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
-- **Contexte de l'exercice** : Physique - Mécanique (Étude de la chute d'une balle)
-- **Description du dispositif ou montage** : Schéma montrant un point O, une balle (S) de masse m. Un axe vertical z orienté vers le bas avec l'unité $\vec{k}$. Vecteur vitesse $\vec{v}$.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma de dispositif).
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercise 2 - Diagramme d'énergie] ---
+- **Contexte de l'exercice** : Physique - Transformations nucléaires (Fusion du deutérium et du tritium).
+- **Description du dispositif ou montage** : Diagramme des niveaux d'énergie nucléaire pour les réactifs et les produits.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe vertical** : Énergie $E$ en $10^3\text{ MeV}$.
+  - **Niveau 1 (état nucléons séparés)** : $3\text{n} + 2\text{p}$, niveau supérieur $E_1 = 4.69526 \times 10^3\text{ MeV}$.
+  - **Niveau 2 (état initial réactifs)** : ${}_1^2\text{H} + {}_1^3\text{H}$, niveau intermédiaire $E_2 = 4.68456 \times 10^3\text{ MeV}$.
+  - **Niveau 3 (état final produits)** : ${}_2^4\text{He} + {}_0^1\text{n}$, niveau inférieur $E_3 = 4.66697 \times 10^3\text{ MeV}$.
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
-- **Contexte de l'exercice** : Physique - Mécanique (Étude de la chute d'une balle)
-- **Description du dispositif ou montage** : Graphe représentant l'évolution de la vitesse v(t) en fonction du temps.
-- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : v (m.s$^{-1}$), échelle de 0 à 20. Axe des abscisses : t (s), échelle de 0 à 8. La courbe part de l'origine, croît de manière concave et tend vers une asymptote horizontale (vitesse terminale).
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercise 3 - Figure 1] ---
+- **Contexte de l'exercice** : Électricité - Charge d'un condensateur et décharge dans un circuit RLC.
+- **Description du dispositif ou montage** : Schéma du circuit comportant :
+  - Générateur idéal de tension $E$.
+  - Interrupteur bipolaire (double switch) $K$ à 2 positions : (1) branchement du générateur pour la charge de deux condensateurs identiques en série/parallèle, (2) basculement sur la bobine d'inductance $L$ et résistance variable $R$.
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3] ---
-- **Contexte de l'exercice** : Physique - Mécanique (Le gravimètre)
-- **Description du dispositif ou montage** : Schéma d'une tige OA tournant autour d'un axe $\Delta$ (vertical). Plan (Oxy). Point G (centre d'inertie) à distance OG = $\ell$ de l'axe. Angle $\theta$ indiqué entre la tige et la verticale. Vecteurs $\vec{i}, \vec{j}, \vec{k}$.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma de dispositif).
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercise 3 - Figure 2] ---
+- **Contexte de l'exercice** : Électricité - Charge d'un condensateur (réponse à un échelon de tension).
+- **Description du dispositif ou montage** : Courbe $u_C(t)$ en volts (V) en fonction du temps $t$ (en ms).
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe des ordonnées** : Tension $u_C(\text{V})$, gradué à 0, 2, 4 V. Tension finale à l'état permanent $E = 6\text{ V}$.
+  - **Axe des abscisses** : Temps $t(\text{ms})$, gradué à 0, 0.24, 0.48 ms.
+  - **Ligne remarquable** : Tangente (T) à $t=0$, coupant l'asymptote $u_C = 6\text{ V}$ à la date $\tau = 0.24\text{ ms}$.
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 4] ---
-- **Contexte de l'exercice** : Physique - Mécanique (Le gravimètre)
-- **Description du dispositif ou montage** : Graphe représentant l'énergie potentielle totale $E_p$ en fonction de l'angle $\theta$.
-- **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : $E_p$ (mJ), valeurs visibles autour de 565, 575, 580. Axe des abscisses : $\theta$ (rad), de -0,2 à 0,2. La courbe est une parabole ouverte vers le haut avec un minimum en $\theta=0$.
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercise 3 - Figure 3] ---
+- **Contexte de l'exercice** : Électricité - Circuit RLC série en régime forcé.
+- **Description du dispositif ou montage** : Circuit en série alimenté par un GBF (Générateur Basse Fréquence) délivrant une tension sinusoïdale, relié à un résistor $R$, une bobine $L$ et un condensateur $C$, avec un ampèremètre A.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercise 3 - Figure 4 et 5] ---
+- **Contexte de l'exercice** : Électricité - Chaîne de réception et démodulation d'un signal hertzien.
+- **Description du dispositif ou montage** : 
+  - **Figure 4** : Circuit démodulateur avec circuit d'accord LC, diode, filtre passe-bas ($R, C_0$), et filtre passe-haut/éliminateur de composante continue ($C_1, R_2$) muni des interrupteurs $K_1$ et $K_2$. Points de mesure $P, Q, S, T, M$.
+  - **Figure 5** : Oscillogrammes enregistrés (1), (2), (3), (4).
+    - Signal (1) : Sinusoïde modulée haute fréquence (signal modulé avec porteuse).
+    - Signal (2) : Enveloppe supérieure redressée avec ondulations.
+    - Signal (3) : Enveloppe lissée positive (composante continue présente).
+    - Signal (4) : Signal basse fréquence sinusoïdal centré sur zéro (signal modulant démodulé).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercise 4 - Part I - Figure 1 & 2] ---
+- **Contexte de l'exercice** : Mécanique - Chute verticale d'une bille dans un fluide.
+- **Description du dispositif ou montage** :
+  - **Figure 1** : Bille (S) de masse $m$ chutant suivant l'axe vertical $(O, \vec{k})$ orienté vers le bas (axe $Oz$). Forces représentées : Poids $\vec{P}$ et frottement fluide $\vec{R}$.
+  - **Figure 2** : Graphique de la vitesse $v(\text{m}\cdot\text{s}^{-1})$ en fonction du temps $t(\text{s})$.
+- **Analyse détaillée du graphe / courbe / tableau (Figure 2)** :
+  - **Axe des ordonnées** : Vitesse $v(\text{m}\cdot\text{s}^{-1})$, gradué à 0, 10, 20. Vitesse limite $v_\ell = 20\text{ m}\cdot\text{s}^{-1}$.
+  - **Axe des abscisses** : Temps $t(\text{s})$, gradué à 0, 4, 8.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercise 4 - Part II - Figure 3 & 4] ---
+- **Contexte de l'exercice** : Mécanique - Oscillateur rotatif (Gravimètre à tige et ressort spi).
+- **Description du dispositif ou montage** :
+  - **Figure 3** : Tige OA pivotant autour de l'axe horizontal $(\Delta)$ passant par O, de centre d'inertie G à la distance $OG=\ell$, repérée par l'angle $\theta$ par rapport à la verticale. Ressort spiral lié à l'axe.
+  - **Figure 4** : Graphique de l'énergie potentielle totale $E_p$ (en $\text{mJ}$) en fonction de l'écart angulaire $\theta$ (en $\text{rad}$).
+- **Analyse détaillée du graphe / courbe / tableau (Figure 4)** :
+  - **Axe des ordonnées** : $E_p(\text{mJ})$, gradué avec des valeurs remarquables à 570, 575, 580, 585 mJ. Le minimum de la parabole se situe à $\theta = 0$, $E_{p,\min} = 570\text{ mJ}$.
+  - **Axe des abscisses** : Angle $\theta(\text{rad})$, gradué de -0.2 à +0.2 rad (marqué à -0.2, -0.1, 0, 0.1, 0.2).
