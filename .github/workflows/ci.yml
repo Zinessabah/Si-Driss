@@ -37,5 +37,11 @@ jobs:
       - name: Tests
         run: npm test
 
+      - name: Install poppler-utils
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+
+      - name: Validation structurelle du corpus RAG
+        run: npm run validate:rag
+
       - name: Build
         run: npm run build

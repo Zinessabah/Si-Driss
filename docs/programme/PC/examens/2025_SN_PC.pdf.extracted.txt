@@ -1,13 +1,11 @@
-|  الصفحة | الامتحان الوطني الموحد للبكالوريا المسالك الدولية - الدورة العادية 2025 - الموضوع - | المملكة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للامتحانات المدرسية وتقييم التعلمات  |   |
-| --- | --- | --- | --- |
-|  1  |   |   |   |
-|  6  |   |   |   |
-|  7* | NS28F |   |   |
-|  ▽ |   |   |   |
+الصفحة الامتحان الوطني الموحد للبكالوريا المسالك الدولية - الدورة العادية 2025 - الموضوع - المملكة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للامتحانات المدرسية وتقييم التعلمات
+1
+6
+7* NS28F
+▽
 
-|  3h | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-| --- | --- | --- | --- |
-|  7 | المعامل | شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) | الشعبة والمسلك  |
+3h مدة الإنجاز الفيزياء والكيمياء المادة
+7 المعامل شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) الشعبة والمسلك
 
 - ➤ L'usage de la calculatrice scientifique **non programmable** est autorisé.
 - ➤ On donnera les expressions littérales avant de passer aux applications numériques.
@@ -117,11 +115,10 @@ Le cadmium radioactif $^{107}_{48}\text{Cd}$, donne, en se désintégrant, le no
 
 1- Choisir parmi les affirmations suivantes l'affirmation juste : (0,5 pt)
 
-|  A | Dans le noyau $^{107}_{48}\text{Cd}$ il y a 59 protons.  |
-| --- | --- |
-|  B | La désintégration d'un échantillon radioactif est d'autant plus rapide que sa constante radioactive $\lambda$ est plus petite.  |
-|  C | Dans le diagramme (N, Z) de Segré, les isotopes sont sur une ligne perpendiculaire à l'axe des Z.  |
-|  D | La cohésion du noyau est d'autant plus forte que son énergie de liaison par nucléon est petite.  |
+A Dans le noyau $^{107}_{48}\text{Cd}$ il y a 59 protons.
+B La désintégration d'un échantillon radioactif est d'autant plus rapide que sa constante radioactive $\lambda$ est plus petite.
+C Dans le diagramme (N, Z) de Segré, les isotopes sont sur une ligne perpendiculaire à l'axe des Z.
+D La cohésion du noyau est d'autant plus forte que son énergie de liaison par nucléon est petite.
 
 2- Écrire l'équation de désintégration d'un noyau de cadmium $^{107}_{48}\text{Cd}$ en précisant le type de cette désintégration. (0,5 pt)
 

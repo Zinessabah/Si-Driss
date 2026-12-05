@@ -1,12 +1,10 @@
-|  الصفحة | الامتحان الوطني الموحد للبكالوريا الدورة العادية 2024 -الموضوع - | المملكة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للتقويم والامتحانات  |   |
-| --- | --- | --- | --- |
-|  1 6  |   |   |   |
-|  *\| |  |   |   |
-|  α | SSSSSSSSSSSSSSSSSS-SSSS | NS 28F |   |
+الصفحة الامتحان الوطني الموحد للبكالوريا الدورة العادية 2024 -الموضوع - المملكة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للتقويم والامتحانات
+1 6
+*\
+α SSSSSSSSSSSSSSSSSS-SSSS NS 28F
 
-|  3h | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-| --- | --- | --- | --- |
-|  7 | المعامل | شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) | الشعبة المسلك  |
+3h مدة الإنجاز الفيزياء والكيمياء المادة
+7 المعامل شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) الشعبة المسلك
 
 Www.AdrarPhysic.Fr
 
@@ -112,19 +110,17 @@ On se propose dans cet exercice d'étudier la propagation d'un signal mécanique
 
 1- Choisir la proposition juste parmi les propositions suivantes : (0,5pt)
 
-|  A | Une onde progressive périodique est caractérisée par sa célérité.  |
-| --- | --- |
-|  B | Un milieu est dispersif si la célérité de l'onde dépend de sa période T.  |
-|  C | Lors de la diffraction dans un même milieu, la célérité de l'onde est modifiée.  |
-|  D | Les ondes mécaniques progressives peuvent se propager dans le vide.  |
+A Une onde progressive périodique est caractérisée par sa célérité.
+B Un milieu est dispersif si la célérité de l'onde dépend de sa période T.
+C Lors de la diffraction dans un même milieu, la célérité de l'onde est modifiée.
+D Les ondes mécaniques progressives peuvent se propager dans le vide.
 
 2- La figure suivante donne l'aspect de la surface de l'eau à deux instants $t_1$ et $t_2$.
 
 Le tableau suivant donne les valeurs des rayons du front d'onde à des instants donnés :
 
-|  t(s) | 0 | $t_1$ | $t_2 = t_1 + 1,5$  |
-| --- | --- | --- | --- |
-|  r(cm) | 0 | $r_1 = 14$ | $r_2 = 56$  |
+t(s) 0 $t_1$ $t_2 = t_1 + 1,5$
+r(cm) 0 $r_1 = 14$ $r_2 = 56$
 
 2-1- Déterminer la valeur de la célérité v de l'onde. (0,5pt)
 

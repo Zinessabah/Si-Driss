@@ -1,7 +1,6 @@
-|  الصفحة  |
-| --- |
-|  1  |
-|  8  |
+الصفحة
+1
+8
 
 الامتحان الوطني الموحد للبكالوريا
 المسالك الدولية – خيار فرنسية
@@ -10,9 +9,8 @@
 المركز الوطني للتقويم
 والامتحانات والتوجيه
 
-|  3 | مدة الإنجاز: | الفيزياء والكيمياء | المادة :  |
-| --- | --- | --- | --- |
-|  7 | المعامل: | مسلك العلوم الفيزيائية (خيار فرنسية) | الشعبة / المسلك:  |
+3 مدة الإنجاز: الفيزياء والكيمياء المادة :
+7 المعامل: مسلك العلوم الفيزيائية (خيار فرنسية) الشعبة / المسلك:
 
 WWW.PC1.MA
 
@@ -63,11 +61,10 @@ On mesure le pH de la solution (Sₐ) et on trouve pH=3,41
 1.1. Recopier sur votre copie le tableau descriptif de l'évolution du système chimique et le compléter.
 (0,75pts)
 
-|  Equation de la réaction | AH(aq) + H₂O(aq) ⇌ H⁻(aq) + H₃O⁺(aq)  |   |   |   |   |
-| --- | --- | --- | --- | --- | --- |
-|  Etat du système | Avancement X | Quantité de matière en mol  |   |   |   |
-|  Etat initial | X = 0 | n₁(AH) | En excès | ... | ...  |
-|  Etat d'équilibre | X = Xéq | ... | ... | ... | ...  |
+Equation de la réaction AH(aq) + H₂O(aq) ⇌ H⁻(aq) + H₃O⁺(aq)
+Etat du système Avancement X Quantité de matière en mol
+Etat initial X = 0 n₁(AH) En excès ... ...
+Etat d'équilibre X = Xéq ... ... ... ...
 
 1.2. Donner l'expression de l'avancement de la réaction $ \mathrm{X}_{\mathrm{eq}} $ à l'équilibre en fonction de $ \mathrm{V}_{\mathrm{A}} $ et $ [\mathrm{H}_3\mathrm{O}^+]_{\mathrm{eq}} $ (concentration des ions oxonium à l'équilibre). (0,75pts)
 1.3. Trouver l'expression du taux d'avancement final $\tau$ à l'équilibre en fonction de pH et $C_A$, puis calculer sa valeur. Que peut-on déduire? (0,75pts)
@@ -116,10 +113,9 @@ Cet exercice a pour but de dater une nappe phréatique stagnante en utilisant le
 
 Données :
 
-|  Noyau | Chlore 36 | Neutron | Proton  |
-| --- | --- | --- | --- |
-|  Symbole | $$\frac{36}{17}Cl$$ | $$\frac{1}{0}n$$ | $$\frac{1}{1}p$$  |
-|  Masse (u) | 35,9590 | 1,0087 | 1,0073  |
+Noyau Chlore 36 Neutron Proton
+Symbole $$\frac{36}{17}Cl$$ $$\frac{1}{0}n$$ $$\frac{1}{1}p$$
+Masse (u) 35,9590 1,0087 1,0073
 
 Le temps de demi-vie du chlore 36: $t_{1 / 2} = 3,01.10^{5}$ ans
 $\mathrm{1u} = 931,5\mathrm{MeV.C^{-2}}$

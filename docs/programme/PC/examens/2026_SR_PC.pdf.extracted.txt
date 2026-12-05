@@ -14,8 +14,6 @@
 الدورة الاستدراكية 2026
 - الموضوع -
 
-||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
-
 RS 28F
 
 المملكة المغربية
@@ -129,9 +127,8 @@ Figure 2
 4.1- En utilisant l'expression de la constante d'acidité $K_A$ en considérant que la réaction de AH avec l'eau est très limitée $\left( [\text{AH}_{(\text{aq})}]_{\text{éq}} \approx C_A \right)$, montrer que l'expression du pH s'écrit: pH = $a \log C_A + b$ avec $a = -\frac{1}{2}$ et $b = \frac{1}{2} \text{p}K_A$. (0.75 pt)
 4.2- En exploitant la courbe de la figure 2, déterminer la valeur du p$K_A$ du couple AH$_{(\text{aq})}$ / A$_{(\text{aq})}$ et identifier l'acide AH parmi les acides des couples indiqués dans le tableau suivant : (0.75 pt)
 
-|  Couple acide/base | CH$_3$COOH / CH$_3$COO$^-$ | HCOOH / HCOO$^-$ | NH$_4^+$ / NH$_3$  |
-| --- | --- | --- | --- |
-|  pK$_A$ | 4,8 | 3,75 | 9,2  |
+Couple acide/base CH$_3$COOH / CH$_3$COO$^-$ HCOOH / HCOO$^-$ NH$_4^+$ / NH$_3$
+pK$_A$ 4,8 3,75 9,2
 
 4.3- Pour une solution de l'acide AH de concentration molaire $C_A = 10^{-2} \text{ mol} \cdot \text{L}^{-1}$, déterminer, parmi les espèces AH et A$^-$, l'espèce prédominante dans cette solution. (0.5 pt)
 
@@ -210,11 +207,10 @@ Figure 3
 
 2.1- Choisir l'affirmation juste parmi les affirmations suivantes : (0.5 pt)
 
-|  A | La fréquence de u₁(t) est celle de la tension modulante.  |
-| --- | --- |
-|  B | u₂(t) est la tension modulée.  |
-|  C | u₃(t) est la tension démodulée.  |
-|  D | Le circuit de la partie encadrée en pointillés dans la figure 3 joue le rôle d'un filtre passe-bas.  |
+A La fréquence de u₁(t) est celle de la tension modulante.
+B u₂(t) est la tension modulée.
+C u₃(t) est la tension démodulée.
+D Le circuit de la partie encadrée en pointillés dans la figure 3 joue le rôle d'un filtre passe-bas.
 
 2.2- Calculer F la fréquence du signal sélectionné. (0.75 pt)
 

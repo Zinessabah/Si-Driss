@@ -13,8 +13,6 @@
 الدورة الاستدراكية 2026
 - الموضوع -
 
-||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
-
 NS 30F
 
 المملكة المغربية
@@ -207,9 +205,8 @@ Données:
 - $1u = 931,5 \text{ MeV.c}^{-2}$;
 - Les masses:
 
-|  Noyau ou particules | $\frac{1}{1}\text{p}$ | $\frac{1}{0}\text{n}$ | $\frac{238}{92}\text{U}$  |
-| --- | --- | --- | --- |
-|  Masse en u | 1,0073 | 1,0087 | 238,0508  |
+Noyau ou particules $\frac{1}{1}\text{p}$ $\frac{1}{0}\text{n}$ $\frac{238}{92}\text{U}$
+Masse en u 1,0073 1,0087 238,0508
 
 1- Calculer l'énergie de liaison $E_{\ell_1}$ du noyau de l'uranium 238 et déduire le noyau le plus stable parmi les noyaux $\frac{238}{92}\text{U}$ et $\frac{206}{92}\text{Pb}$. (0.5pt)
 2- Déterminer la valeur de $x$ et celle de $y$. (0.5pt)

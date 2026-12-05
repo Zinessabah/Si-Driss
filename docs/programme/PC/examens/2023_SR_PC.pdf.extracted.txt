@@ -1,8 +1,7 @@
-|  الصفحة 1 6 *1 | **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة الاستدراكية 2023** |   | الصفحة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للتقويم والامتحانات  |
-| --- | --- | --- | --- |
-|   | SSSSSSSSSSSSSSSSSS-SSS | الموضوع | RS 28F  |
-|  3h | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-|  7 | المعامل | شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) | الشعبة أو المسلك  |
+الصفحة 1 6 *1 **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة الاستدراكية 2023** الصفحة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للتقويم والامتحانات
+SSSSSSSSSSSSSSSSSS-SSS الموضوع RS 28F
+3h مدة الإنجاز الفيزياء والكيمياء المادة
+7 المعامل شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) الشعبة أو المسلك
 
 *L'usage de la calculatrice scientifique non programmable est autorisé.*
 
@@ -44,11 +43,10 @@ Données : - Couples (Ox / Red) intervenant dans cette électrolyse :  $ Br_{2(a
 
 1- Parmi les propositions suivantes, choisir la proposition juste. (0,5pt)
 
-|  A | L’électrode (A) est l’anode.  |
-| --- | --- |
-|  B | L’électrode (B) est le siège d’une oxydation.  |
-|  C | Au cours de l’électrolyse le système est en équilibre.  |
-|  D | $ \left[\mathrm{Br}_{\text{(aq)}}\right] $ augmente au cours du temps.  |
+A L’électrode (A) est l’anode.
+B L’électrode (B) est le siège d’une oxydation.
+C Au cours de l’électrolyse le système est en équilibre.
+D $ \left[\mathrm{Br}_{\text{(aq)}}\right] $ augmente au cours du temps.
 
 2- Ecrire l'équation de la réaction qui se produit au niveau de la cathode et celle qui se produit au niveau de l'anode. (1pt)
 3- Ecrire l'équation bilan de la réaction de cette électrolyse. (0,25pt)
@@ -82,9 +80,8 @@ La courbe représentant la variation du pH du mélange réactionnel en fonction 
 5- Justifier la nature acide (pH$_E$ < 7) du mélange réactionnel à l'équivalence. (0,5pt)
 6- Parmi les indicateurs colorés cités dans le tableau ci-dessous, indiquer en justifiant celui qui convient le mieux pour ce dosage. (0,5pt)
 
-|  Indicateur coloré | Hélianthine | Rouge de méthyle | phénolphtaléine  |
-| --- | --- | --- | --- |
-|  Zone de virage | 3,1- 4,4 | 4,2- 6,2 | 8,2- 10,0  |
+Indicateur coloré Hélianthine Rouge de méthyle phénolphtaléine
+Zone de virage 3,1- 4,4 4,2- 6,2 8,2- 10,0
 
 7- En se basant sur le tableau d'avancement de la réaction de dosage, trouver la valeur du rapport
 
@@ -114,11 +111,10 @@ Donnée : On prend la célérité d'une onde lumineuse dans le vide et dans l'ai
 
 1- Choisir, parmi les propositions suivantes, celle qui est juste : (0,5pt)
 
-|  A | La longueur d'onde d'une radiation monochromatique ne dépend pas du milieu de propagation.  |
-| --- | --- |
-|  B | Dans un milieu dispersif, la célérité d'une onde lumineuse ne varie pas avec la fréquence.  |
-|  C | Une onde lumineuse monochromatique est caractérisée par sa fréquence.  |
-|  D | Les limites des longueurs d'onde dans le vide du spectre visible sont 400μm et 800μm.  |
+A La longueur d'onde d'une radiation monochromatique ne dépend pas du milieu de propagation.
+B Dans un milieu dispersif, la célérité d'une onde lumineuse ne varie pas avec la fréquence.
+C Une onde lumineuse monochromatique est caractérisée par sa fréquence.
+D Les limites des longueurs d'onde dans le vide du spectre visible sont 400μm et 800μm.
 
 2- Sachant que l'écart angulaire $\theta$ est petit pour prendre $\tan \theta \approx \theta$, trouver l'expression de la largeur a de la fente en fonction de $L_j$, D et $\lambda_{0j}$. Calculer la valeur de a. (0,75pt)
 

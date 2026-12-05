@@ -1,13 +1,11 @@
-|  الصفحة | الامتحان الوطني الموحد للبكالوريا المسالك الدولية - الدورة الاستدراكية 2025 - -الموضوع- | المملكة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للامتحانات المدرسية وتقييم التعلمات  |   |
-| --- | --- | --- | --- |
-|  1  |   |   |   |
-|  6  |   |   |   |
-|  7* |  |   |   |
-|  Ω | RS28F |  |   |
+الصفحة الامتحان الوطني الموحد للبكالوريا المسالك الدولية - الدورة الاستدراكية 2025 - -الموضوع- المملكة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للامتحانات المدرسية وتقييم التعلمات
+1
+6
+7*
+Ω RS28F
 
-|  3h | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-| --- | --- | --- | --- |
-|  7 | المعامل | شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) | الشعبة والمسلك  |
+3h مدة الإنجاز الفيزياء والكيمياء المادة
+7 المعامل شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) الشعبة والمسلك
 
 ✓ L'usage de la calculatrice scientifique non programmable est autorisé.
 ✓ On donnera les expressions littérales avant de passer aux applications numériques.
@@ -105,11 +103,10 @@ Données : - La célérité de la lumière dans le vide ou dans l'air : c = 3.10
 
 1- Choisir la proposition juste parmi les propositions suivantes : (0,5pt)
 
-|  A | La lumière émise par la source laser est une onde mécanique.  |
-| --- | --- |
-|  B | La vitesse de la lumière est plus grande dans les fibres optiques en verre que dans le vide.  |
-|  C | Les radiations du spectre visible ont des longueurs d'onde dans le vide comprises entre 0,4 nm et 0,8 nm.  |
-|  D | La fréquence d'une lumière monochromatique ne dépend pas du milieu de propagation.  |
+A La lumière émise par la source laser est une onde mécanique.
+B La vitesse de la lumière est plus grande dans les fibres optiques en verre que dans le vide.
+C Les radiations du spectre visible ont des longueurs d'onde dans le vide comprises entre 0,4 nm et 0,8 nm.
+D La fréquence d'une lumière monochromatique ne dépend pas du milieu de propagation.
 
 2- Le dispositif expérimental représenté sur la figure ci-contre est constitué de:
 
@@ -187,8 +184,7 @@ Juste après l'ouverture de K (à l'instant t=0°):
 
 -- 4 of 6 --
 
-|  الصفحة 5 6 | RS28F | الامتحان الوطني الموحد للبكالوريا - الدورة الاستدراكية 2025 - الموضوع - مادة: الفيزياء والكيمياء - شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) | Ω  |
-| --- | --- | --- | --- |
+الصفحة 5 6 RS28F الامتحان الوطني الموحد للبكالوريا - الدورة الاستدراكية 2025 - الموضوع - مادة: الفيزياء والكيمياء - شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) Ω
 
 2-3- déduire la valeur de $ u_{\mathrm{bo}} $ la tension aux bornes de la bobine. (0,25pt)
 3- On forme un circuit oscillant LC considere ideal par la bobine precedente et un condensateur de capacite $C = 1\mu F$ totalement charge par le genérateur de f.e.m E.

@@ -23,7 +23,7 @@ Laser
 Fente
 θ
 EXERCICE 2
-Exercice 1 – Les ondes – Mesure du diamètre d’un fil :
+Exercice 2 – Les ondes – Mesure du diamètre d’un fil :
 Les rayons lasers sont utilisés dans plusieurs domaines, grâce à leurs propriétés
 optiques et énergétiques. Parmi ces utilisations, on cite la détermination des
 dimensions microscopiques de quelques corps.

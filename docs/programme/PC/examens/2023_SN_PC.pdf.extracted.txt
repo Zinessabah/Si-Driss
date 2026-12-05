@@ -1,8 +1,7 @@
-|  الصفحة 1 6 *\| | **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة العادية 2023** |   | المملكة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للتقويم والامتحانات  |
-| --- | --- | --- | --- |
-|   | 555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555 | **الموضوع** | **NS 28F**  |
-|  3h | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-|  7 | المعامل | شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) | الشعبة أو المسلك  |
+الصفحة 1 6 *\ **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة العادية 2023** المملكة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للتقويم والامتحانات
+555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555 **الموضوع** **NS 28F**
+3h مدة الإنجاز الفيزياء والكيمياء المادة
+7 المعامل شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) الشعبة أو المسلك
 
 *L'usage de la calculatrice scientifique non programmable est autorisé.*
 
@@ -102,9 +101,8 @@ Données : - On prend la masse molaire du tritium : M(³₁H) = 3 g.mol⁻¹ ;
 
 - Energies de liaison de quelques noyaux :
 
-|  Noyau | ²₁H | ³₁H | ⁴₂He  |
-| --- | --- | --- | --- |
-|  E_{γ} (MeV) | 2,366 | 8,475 | 28,296  |
+Noyau ²₁H ³₁H ⁴₂He
+E_{γ} (MeV) 2,366 8,475 28,296
 
 - On prend : 1 an = 3,16.10⁷ s .
 
@@ -114,12 +112,11 @@ Le tritium est un isotope radioactif émetteur β⁻. Le noyau formé est l'un d
 
 1-1- Choisir parmi les affirmations suivantes l'affirmation juste : (0,5 pt)
 
-|  **A** | Le noyau ³₂He a un nombre de masse égal à 5.  |
-| --- | --- |
-|  **B** | La radioactivité β⁻ est caractéristique des noyaux très lourds.  |
-|  **C** | Au bout du temps t = 2t₁/₂ , à partir du début de désintégration, le nombre de noyaux désintégrés dans un échantillon radioactif représente 25% du nombre de noyaux initial.  |
-|  **D** | La masse d'un noyau atomique est égale à la somme des masses de ses nucléons.  |
-|  **E** | Lors d'une réaction de fission nucléaire, de la masse est convertie en énergie.  |
+**A** Le noyau ³₂He a un nombre de masse égal à 5.
+**B** La radioactivité β⁻ est caractéristique des noyaux très lourds.
+**C** Au bout du temps t = 2t₁/₂ , à partir du début de désintégration, le nombre de noyaux désintégrés dans un échantillon radioactif représente 25% du nombre de noyaux initial.
+**D** La masse d'un noyau atomique est égale à la somme des masses de ses nucléons.
+**E** Lors d'une réaction de fission nucléaire, de la masse est convertie en énergie.
 
 1-2- Ecrire l'équation de la réaction de désintégration du noyau du tritium. (0,25pt)
 
@@ -210,11 +207,10 @@ une constante, m est le taux de modulation, f_s et f_p sont respectivement les f
 
 3-1- Choisir la bonne proposition : (0,5 pt)
 
-|  A | La fréquence du signal modulant est de 4 kHz.  |
-| --- | --- |
-|  B | La fréquence de la porteuse est de 4 kHz.  |
-|  C | La fréquence du signal modulant est de 100 Hz  |
-|  D | La fréquence de la porteuse est de 200 Hz.  |
+A La fréquence du signal modulant est de 4 kHz.
+B La fréquence de la porteuse est de 4 kHz.
+C La fréquence du signal modulant est de 100 Hz
+D La fréquence de la porteuse est de 200 Hz.
 
 [FIGURE NON TRANSCRITE : img-5.jpeg — consulter la page PDF]
 

@@ -32,6 +32,28 @@ export type DocumentBranch = 'PC' | 'SM' | 'ALL';
 
 export type DocumentCategory = 'examens' | 'series' | 'corriges' | 'cours' | 'cadres' | 'autre';
 
+export interface StructuredExercise {
+  numero: number;
+  fichier: string;
+  titre?: string;
+  pages?: number[];
+  points?: number;
+  figures?: number;
+  content?: string;
+}
+
+export interface StructuredExamManifest {
+  id: string;
+  branche?: 'PC' | 'SM';
+  categorie?: DocumentCategory;
+  annee?: number;
+  session?: 'SN' | 'SR' | null;
+  titre?: string;
+  pdf: string;
+  pages: number;
+  exercices: StructuredExercise[];
+}
+
 interface CachedDoc {
   name: string;
   relativePath: string;
@@ -40,6 +62,10 @@ interface CachedDoc {
   category: DocumentCategory;
   mtime: number;
   sections: CachedDocSection[];
+  structured?: {
+    manifest: StructuredExamManifest;
+    exercises: (StructuredExercise & { content: string })[];
+  };
 }
 
 export interface OfficialSyncStatus {
@@ -66,6 +92,8 @@ export interface DiscoveredFile {
   branch: DocumentBranch;
   category: DocumentCategory;
   mtime: number;
+  structuredManifestPath?: string;
+  structured?: StructuredExamManifest;
 }
 
 let documentsCache: CachedDoc[] = [];
@@ -423,7 +451,7 @@ function findSectionByExerciseNumber(normBody: string, exerciseNumber: number): 
   const summaryBoundary = computeSummaryBoundary(normBody);
   const arOrdAll = '(?:الاول|الثاني|الثالث|الرابع|الخامس|[1-5])';
   const nextRe = new RegExp(
-    `^[\\s>*#]*(?:EXERCICE|EXERCISE)\\s*(?:[1-5]|[I]{1,3}|IV|V)\\b|^[\\s>*#]*(?:التمرين\\s*${arOrdAll}|${arOrdAll}\\s*التمرين)(?:\\s|\\(|$)|===+\\s*TRANSCRIPTION\\s*VISUELLE`,
+    `^[\\s>*#|]*(?:EXERCICE|EXERCISE)\\s*(?:[1-5]|[I]{1,3}|IV|V)\\b|^[\\s>*#|]*(?:التمرين\\s*${arOrdAll}|${arOrdAll}\\s*التمرين)(?:\\s|\\(|$)|===+\\s*TRANSCRIPTION\\s*VISUELLE`,
     'im'
   );
 
@@ -449,7 +477,13 @@ function findSectionByExerciseNumber(normBody: string, exerciseNumber: number): 
     const lineStart = normBody.lastIndexOf('\n', m.index) + 1;
     const lineEnd = normBody.indexOf('\n', m.index);
     const line = normBody.slice(lineStart, lineEnd === -1 ? normBody.length : lineEnd);
-    if (line.length > 200 || !/\*\*|physique|chimie|mati[eè]re/i.test(line)) continue;
+    // Certains sidecars Markdown mettent l'en-tête dans une ligne de tableau
+    // (« | Exercice II (3,5 points)... »), plus longue que 200 caractères.
+    // L'en-tête doit être en début de ligne (après « | »), sinon une question
+    // qui cite « l'exercice II » serait prise pour le vrai titre.
+    const isTableHeading = line.includes('|') && line.length <= 6000 && m.index - lineStart <= 12;
+    if (line.length > 200 && !isTableHeading) continue;
+    if (!isTableHeading && !/\*\*|physique|chimie|mati[eè]re/i.test(line)) continue;
     if (candidates.some((c) => Math.abs(c.start - m.index) < 5)) continue;
     const headingEnd = m.index + m[0].length;
     const after = normBody.slice(headingEnd);
@@ -915,10 +949,49 @@ export function discoverProgrammeFiles(dir: string, baseDir: string = dir): Disc
     const fullPath = path.join(dir, entry.name);
 
     if (entry.isDirectory()) {
-      // Ignorer les dossiers cachés
-      if (!entry.name.startsWith('.')) {
-        results.push(...discoverProgrammeFiles(fullPath, baseDir));
+      if (entry.name.startsWith('.')) continue;
+
+      // Examen structuré : un dossier + examen.json + un fichier par exercice.
+      const manifestPath = path.join(fullPath, 'examen.json');
+      if (fs.existsSync(manifestPath)) {
+        try {
+          const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) as StructuredExamManifest;
+          const pdfName = manifest.pdf || 'source.pdf';
+          const pdfPath = path.join(fullPath, pdfName);
+          if (!fs.existsSync(pdfPath)) {
+            throw new Error(`PDF "${pdfName}" introuvable dans ${fullPath}`);
+          }
+          const relPath = path.relative(baseDir, pdfPath);
+          const stat = fs.statSync(pdfPath);
+          let mtime = Math.max(stat.mtimeMs, fs.statSync(manifestPath).mtimeMs);
+          for (const ex of manifest.exercices || []) {
+            const exPath = path.join(fullPath, ex.fichier);
+            if (fs.existsSync(exPath)) mtime = Math.max(mtime, fs.statSync(exPath).mtimeMs);
+          }
+          const name = path.basename(pdfPath);
+          const branch = (manifest.branche || resolveDocumentBranch(relPath, name)) as DocumentBranch;
+          const category = (manifest.categorie || 'examens') as DocumentCategory;
+          if (branch === 'ALL' && (category === 'examens' || isExamPaperFileName(manifest.id || name))) {
+            console.warn(`[RAG] Examen structuré ignoré car partagé : ${relPath}.`);
+            continue;
+          }
+          results.push({
+            absolutePath: pdfPath,
+            relativePath: relPath,
+            name,
+            branch,
+            category,
+            mtime,
+            structuredManifestPath: manifestPath,
+            structured: manifest,
+          });
+        } catch (err: any) {
+          console.warn(`[RAG] Examen structuré ignoré (${manifestPath}) : ${err?.message || err}`);
+        }
+        continue;
       }
+
+      results.push(...discoverProgrammeFiles(fullPath, baseDir));
     } else if (entry.isFile()) {
       // Ignorer les sidecars d'extraction, les fichiers cachés et le README racine
       if (entry.name.startsWith('.') || entry.name.endsWith('.extracted.txt')) {
@@ -1075,13 +1148,31 @@ function deduplicateDiscoveredFiles(files: DiscoveredFile[]): DiscoveredFile[] {
  */
 export function hasVisualMarker(pdfPath: string): boolean {
   const txtPath = `${pdfPath}.extracted.txt`;
-  if (!fs.existsSync(txtPath)) return false;
-  try {
-    const text = fs.readFileSync(txtPath, 'utf-8');
-    return text.includes(SCIENTIFIC_VISION_MARKER);
-  } catch {
-    return false;
+  if (fs.existsSync(txtPath)) {
+    try {
+      const text = fs.readFileSync(txtPath, 'utf-8');
+      return text.includes(SCIENTIFIC_VISION_MARKER);
+    } catch {
+      return false;
+    }
   }
+
+  // Examen structuré : les figures sont dans les fichiers d'exercices.
+  const manifestPath = path.join(path.dirname(pdfPath), 'examen.json');
+  if (fs.existsSync(manifestPath)) {
+    try {
+      const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) as StructuredExamManifest;
+      for (const ex of manifest.exercices || []) {
+        const exPath = path.join(path.dirname(pdfPath), ex.fichier);
+        if (!fs.existsSync(exPath)) continue;
+        const text = fs.readFileSync(exPath, 'utf-8');
+        if (/---\s*\[FIGURE\s*\/\s*SCHÉMA\s*DÉCODÉ/i.test(text)) return true;
+      }
+    } catch {
+      return false;
+    }
+  }
+  return false;
 }
 
 function buildCachedDoc(file: DiscoveredFile, content: string): CachedDoc {
@@ -1103,6 +1194,29 @@ function buildCachedDoc(file: DiscoveredFile, content: string): CachedDoc {
   };
 }
 
+function buildStructuredCachedDoc(file: DiscoveredFile): CachedDoc {
+  const manifest = file.structured!;
+  const dir = path.dirname(file.absolutePath);
+  const exercises = manifest.exercices.map((ex) => {
+    let content = '';
+    try {
+      content = fs
+        .readFileSync(path.join(dir, ex.fichier), 'utf-8')
+        .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '')
+        .trim();
+    } catch (err) {
+      console.warn(`[RAG] Exercice introuvable : ${ex.fichier}`);
+    }
+    return { ...ex, content };
+  });
+  const combined = exercises
+    .map((ex) => `## Exercice ${ex.numero} — ${ex.titre || ''}\n\n${ex.content}`)
+    .join('\n\n');
+  const doc = buildCachedDoc(file, combined);
+  doc.structured = { manifest, exercises };
+  return doc;
+}
+
 export function upsertCachedDoc(file: DiscoveredFile, content: string): void {
   if (!content) return;
   const cached = buildCachedDoc(file, content);
@@ -1115,6 +1229,11 @@ export function upsertCachedDoc(file: DiscoveredFile, content: string): void {
 }
 
 function readDocumentFullText(doc: CachedDoc): string {
+  if (doc.structured) {
+    return doc.structured.exercises
+      .map((ex) => `## Exercice ${ex.numero} — ${ex.titre || ''}\n\n${ex.content}`)
+      .join('\n\n');
+  }
   try {
     const isPdf = doc.name.toLowerCase().endsWith('.pdf');
     const target = isPdf ? `${doc.absolutePath}.extracted.txt` : doc.absolutePath;
@@ -1158,6 +1277,14 @@ export async function refreshDocumentsCache(force: boolean = false, _apiKey?: st
       const updatedCache: CachedDoc[] = [];
 
       for (const file of discovered) {
+        if (file.structured) {
+          const existingStructured = documentsCache.find(
+            (d) => d.relativePath === file.relativePath && d.mtime === file.mtime
+          );
+          updatedCache.push(existingStructured || buildStructuredCachedDoc(file));
+          continue;
+        }
+
         const isPdf = file.name.toLowerCase().endsWith('.pdf');
 
         const existing = documentsCache.find(
@@ -1750,6 +1877,94 @@ function buildOfficialCourseResponse(
   return { contextText, officialSource, isScannedPdf };
 }
 
+function findStructuredExam(
+  query: string,
+  branchUpper: 'PC' | 'SM',
+  parsed: ParsedExamQuery
+): CachedDoc | null {
+  const q = query.toLowerCase();
+  let best: CachedDoc | null = null;
+  let bestScore = 0;
+
+  for (const doc of documentsCache) {
+    if (!doc.structured || doc.category !== 'examens') continue;
+    if (doc.branch !== 'ALL' && doc.branch !== branchUpper) continue;
+    const manifest = doc.structured.manifest;
+    if (parsed.year && manifest.annee && manifest.annee !== parsed.year) continue;
+    if (parsed.session && manifest.session && manifest.session !== parsed.session) continue;
+
+    let score = 10;
+    if (q.includes(manifest.id.toLowerCase()) || q.includes(doc.name.toLowerCase())) score += 100;
+    if (parsed.year && manifest.annee === parsed.year) score += 20;
+    if (parsed.session && manifest.session === parsed.session) score += 10;
+    if (score > bestScore) {
+      bestScore = score;
+      best = doc;
+    }
+  }
+
+  return best;
+}
+
+function buildStructuredExamResponse(
+  doc: CachedDoc,
+  branchUpper: 'PC' | 'SM',
+  parsed: ParsedExamQuery
+): { contextText: string; officialSource: OfficialSourceRef; isScannedPdf: boolean } | null {
+  const structured = doc.structured;
+  if (!structured || structured.exercises.length === 0) return null;
+  const manifest = structured.manifest;
+
+  let exercise = parsed.exerciseNumber
+    ? structured.exercises.find((ex) => ex.numero === parsed.exerciseNumber)
+    : undefined;
+
+  if (!exercise && parsed.topic) {
+    let bestScore = 0;
+    for (const ex of structured.exercises) {
+      const text = `${ex.titre || ''}\n${ex.content}`;
+      const score = TOPIC_VISION_PATTERNS[parsed.topic].filter((re) => re.test(text)).length;
+      if (score > bestScore) {
+        bestScore = score;
+        exercise = ex;
+      }
+    }
+  }
+
+  if (!exercise) exercise = structured.exercises[0];
+
+  const pages = exercise.pages?.length ? exercise.pages : [1];
+  const totalPages = manifest.pages || pages[pages.length - 1] || 1;
+  const sessionLabel =
+    manifest.session === 'SN'
+      ? 'Session Normale'
+      : manifest.session === 'SR'
+      ? 'Session de Rattrapage'
+      : 'Épreuve Officielle';
+
+  const officialSource: OfficialSourceRef = {
+    name: doc.name,
+    relativePath: doc.relativePath,
+    branch: doc.branch,
+    category: 'examens',
+    year: manifest.annee ?? parsed.year,
+    session: manifest.session ?? parsed.session,
+    topic: parsed.topic,
+    pages,
+    totalPages,
+    isPdf: true,
+  };
+
+  const contextText =
+    `[Cadre Officiel 2BAC ${branchUpper} - Épreuve Nationale du Baccalauréat marocain]\n` +
+    `Document officiel : ${doc.name} | ${sessionLabel} ${manifest.annee || ''} | ` +
+    `Exercice ${exercise.numero} | Page(s) PDF ciblée(s) : ${pages.join(', ')}/${totalPages}\n` +
+    (parsed.topic ? `Discipline / Thème : ${parsed.topic.toUpperCase()}\n` : '') +
+    `\n--- ÉNONCÉ OFFICIEL EXTRAIT DU SUJET NATIONAL ---\n${exercise.content}\n`;
+
+  return { contextText, officialSource, isScannedPdf: false };
+}
+
 function findExplicitOfficialPdfByName(
   query: string,
   branchUpper: 'PC' | 'SM',
@@ -1909,7 +2124,16 @@ export async function searchLocalDocumentsDetailed(
         options?.hasUserAttachments && !options?.explicitExamRequested && !options?.explicitOfficialRequested
       );
 
-    // 0. ROUTE PRIORITAIRE ABSOLUE : NOM DE DOCUMENT OFFICIEL EXPLICITE (ex: bouton "Interroger" ou nom exact .pdf)
+    // 0. ROUTE PRIORITAIRE : EXAMEN STRUCTURÉ (dossier + examen.json + un .md par exercice)
+    if (!shouldSkipOfficialSource && parsed.isExamQuery) {
+      const structuredDoc = findStructuredExam(intentSource || query, branchUpper, parsed);
+      if (structuredDoc) {
+        const structuredResponse = buildStructuredExamResponse(structuredDoc, branchUpper, parsed);
+        if (structuredResponse) return structuredResponse;
+      }
+    }
+
+    // 0.5 ROUTE PRIORITAIRE ABSOLUE : NOM DE DOCUMENT OFFICIEL EXPLICITE (ex: bouton "Interroger" ou nom exact .pdf)
     if (!shouldSkipOfficialSource) {
       const explicitDoc =
         findExplicitOfficialPdfByName(intentSource, branchUpper, forcedCmd) ||

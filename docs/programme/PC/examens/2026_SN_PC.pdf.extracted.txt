@@ -14,8 +14,6 @@
 
 – الموضوع –
 
-||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
-
 NS 28F
 
 المملكة المغربية
@@ -132,8 +130,7 @@ Données:
 
 - Extrait de la classification périodique des éléments chimiques:
 
-|  _{13}Al | _{14}Si | _{15}P | _{16}S | _{17}Cl | _{18}Ar  |
-| --- | --- | --- | --- | --- | --- |
+_{13}Al _{14}Si _{15}P _{16}S _{17}Cl _{18}Ar
 
 - Masses: $m(^{35}_{16}\text{S}) = 34,96027$ u ; $m(^A_Z\text{Y}) = 34,95954$ u ; $m(^A_Z'\text{e}) = 5,48560 \cdot 10^{-4}$ u ;
 - 1 u = 931,5 MeV.c$^{-2}$.
@@ -165,11 +162,10 @@ Le montage de la figure 1 comporte un générateur idéal de tension de f.é.m. 
 
 Figure 1
 
-|   | $E$ (V) | $R$ ($\Omega$) | $L$ (H)  |
-| --- | --- | --- | --- |
-|  Expérience (1) | 9 | 80 | $L_1$  |
-|  Expérience (2) | 4,5 | 80 | $L_2$  |
-|  Expérience (3) | 6,4 | 150 | $L_3$  |
+$E$ (V) $R$ ($\Omega$) $L$ (H)
+Expérience (1) 9 80 $L_1$
+Expérience (2) 4,5 80 $L_2$
+Expérience (3) 6,4 150 $L_3$
 
 -- 4 of 9 --
 
@@ -279,10 +275,9 @@ Figure 2
 
 En utilisant la méthode d'Euler, déterminer les vitesses $v_{z_1}$ et $v_{z_2}$ indiquées dans le tableau suivant : (0.5 pt)
 
-|  $t_i$ (s) | $t_0 = 0$ | $t_1 = 0,5$ | $t_2 = 1$  |
-| --- | --- | --- | --- |
-|  $v_{z_i}$ (m.s$^{-1}$) | 0 | $v_{z_1}$ | $v_{z_2}$  |
-|  $a_{z_i} = \frac{dv_z}{dt}$ (m.s$^{-2}$) | $a_{z_0} = 9,8$ | $a_{z_1}$ | $a_{z_2}$  |
+$t_i$ (s) $t_0 = 0$ $t_1 = 0,5$ $t_2 = 1$
+$v_{z_i}$ (m.s$^{-1}$) 0 $v_{z_1}$ $v_{z_2}$
+$a_{z_i} = \frac{dv_z}{dt}$ (m.s$^{-2}$) $a_{z_0} = 9,8$ $a_{z_1}$ $a_{z_2}$
 
 Partie II : Étude d'un système oscillant
 

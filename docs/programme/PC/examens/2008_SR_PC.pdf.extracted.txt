@@ -108,7 +108,6 @@ On éclaire une plaque (P) comportant une fente de largeur $a_1$ par une lumièr
 
 Traduction : A. EL AAMRANI
 
-
 -- 4 of 7 --
 
 1.4. La courbe de la figure 3 (Page 4) représente les variations de $\theta$ en fonction de $(1/a)$.
@@ -213,7 +212,6 @@ Zarkae Al Yamama a été placée dans son orbite le 10 décembre 2001 à une hau
 • On néglige les dimensions de (S) devant la distance qui le sépare du centre de la terre.
 
 Traduction : A. EL AAMRANI
-
 
 -- 7 of 7 --
 

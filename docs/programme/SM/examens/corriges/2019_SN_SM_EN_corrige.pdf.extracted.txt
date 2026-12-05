@@ -2,32 +2,30 @@
 
 **Exercice1 : Chemistry ( 7 points)**
 
-| Question | Answer elements | Marking scheme | Reference of the answer in the reference framework |
-| :--- | :--- | :--- | :--- |
-| 1- 1 | Lead to the expression. | 0,5 | -Draw the progress table of reaction and exploit it. |
-| 2 | Method : $t_{1/2}=2$min | 2x0,25 | -Exploitithe different curves of time-evolution of the following: theamountof substance of a chemical specie, its concentration, the progress of a reaction, conductivity, conductance pressure and volume. |
-| 3 | Method ; v≈1,5.10$^{-3}$ mol.m$^{-3}$.s$^{-1}$. | 2x0,25 | -Determine the half-time t$_{1/2}$of a chemical reaction. -Determine the half-fit$_{1/2}$of the chemical reaction graphically or through exploiting the experimental results. -Know the expression of the volume rate of reaction. -Determine graphically the value of the volumetric rate of reaction |
-| II- 1 | Equation of the reaction. | 0,5 | -Write the equation of titration reaction (unevenly one arrow) |
-| 2 | $V_{AE}$=10mL . | 0,25 | -Exploit the curve or the results of the titration. -Determine and exploit the point of equivalence. |
-| 3 | $C_D$=100-$\frac{C_A.V_{AE}}{V_B}$ ; $C_D$=1mol.L$^{-1}$ | 0,25+0,25 | |
-| 4-1 | Equation of the reaction. | 0,25 | -Exploit the curve or the results of the titration. -Draw the progress table of a reaction and exploit it. -Write the equation of the acid-base reaction and identify the two pairs involved. |
-| 4-2 | pH=10,6 . | 0,25 | -Find out the pH for an aqueous solution. -Know that the ionic product of water $K_w$ is the equilibrium constant associated with the equation of the reaction of water autoprotolysis (self-ionization of water). |
-| 4-3 | $\left[NH_{4(aq)}^+\right]$=9,6.10$^{-5}$ mol.L$^{-1}$ , $\left[NH_{3(aq)}\right]$=4.10$^{-4}$ mol.L$^{-1}$ | 0,25 0,25 | |
-| 4-4 | Method $pK_a\left(NH_{4(aq)}^+/NH_{3(aq)}\right)$=9,2 | 0,25 0,25 | -Write and use the expression of the acid dissociation constant$K_a$ associated with the reaction of an acid with water. -Know the relationship $pK_a$=-log$K_a$. |
-| 5 | Check of $pK_a\left(NH_{4(aq)}^+/NH_{3(aq)}\right)$ by using tree curves. | 0,5 | |
-| 6-1 | Curve (3) | 0,25 | -Explot the curve or the results of the titration. |
-| 6-2 | Method : $\left[NH_{3(aq)}\right]$=2.10$^{-3}$ mol.L$^{-1}$ | 0,25 0,25 | |
+Question Answer elements Marking scheme Reference of the answer in the reference framework
+1- 1 Lead to the expression. 0,5 -Draw the progress table of reaction and exploit it.
+2 Method : $t_{1/2}=2$min 2x0,25 -Exploitithe different curves of time-evolution of the following: theamountof substance of a chemical specie, its concentration, the progress of a reaction, conductivity, conductance pressure and volume.
+3 Method ; v≈1,5.10$^{-3}$ mol.m$^{-3}$.s$^{-1}$. 2x0,25 -Determine the half-time t$_{1/2}$of a chemical reaction. -Determine the half-fit$_{1/2}$of the chemical reaction graphically or through exploiting the experimental results. -Know the expression of the volume rate of reaction. -Determine graphically the value of the volumetric rate of reaction
+II- 1 Equation of the reaction. 0,5 -Write the equation of titration reaction (unevenly one arrow)
+2 $V_{AE}$=10mL . 0,25 -Exploit the curve or the results of the titration. -Determine and exploit the point of equivalence.
+3 $C_D$=100-$\frac{C_A.V_{AE}}{V_B}$ ; $C_D$=1mol.L$^{-1}$ 0,25+0,25
+4-1 Equation of the reaction. 0,25 -Exploit the curve or the results of the titration. -Draw the progress table of a reaction and exploit it. -Write the equation of the acid-base reaction and identify the two pairs involved.
+4-2 pH=10,6 . 0,25 -Find out the pH for an aqueous solution. -Know that the ionic product of water $K_w$ is the equilibrium constant associated with the equation of the reaction of water autoprotolysis (self-ionization of water).
+4-3 $\left[NH_{4(aq)}^+\right]$=9,6.10$^{-5}$ mol.L$^{-1}$ , $\left[NH_{3(aq)}\right]$=4.10$^{-4}$ mol.L$^{-1}$ 0,25 0,25
+4-4 Method $pK_a\left(NH_{4(aq)}^+/NH_{3(aq)}\right)$=9,2 0,25 0,25 -Write and use the expression of the acid dissociation constant$K_a$ associated with the reaction of an acid with water. -Know the relationship $pK_a$=-log$K_a$.
+5 Check of $pK_a\left(NH_{4(aq)}^+/NH_{3(aq)}\right)$ by using tree curves. 0,5
+6-1 Curve (3) 0,25 -Explot the curve or the results of the titration.
+6-2 Method : $\left[NH_{3(aq)}\right]$=2.10$^{-3}$ mol.L$^{-1}$ 0,25 0,25
 
 **Exercise2 : Nuclear transformations (2.5 points)**
 
-| Questionn | Answer elements | Marking scheme | Reference of the answer in the reference framework |
-| :--- | :--- | :--- | :--- |
-| 1 | Equation of the reaction | 0,25 | Write the equations of nuclear fission and fusion by applying the two laws of conservation. |
-| 2 | 02 | 0,5 | - Define and calculate the mass defect and the binding energy. - Calculate the energy released (produced) by a nuclear reaction. $E_{pro}=\left|\Delta E\right|$ . - Define the fission and fusion. |
-| 3-1 | $E_\nu$=E$_1$-E$_2$=28,29 MeV | 0,5 | - Define and calculate the mass defect and the binding energy. - Establish the energy balance $\Delta E$ of a nuclear reaction using: mass energies and/or binding energies and/or the energy diagram. - Calculate the energy released (produced) by a nuclear reaction: $E_{pro}=\left|\Delta E\right|$ . |
-| 3-2 | $\left|\Delta E\right|$=E$_2$-E$_3$=17,59 MeV . | 0,5 | |
-| 4 | $\left|\Delta E\right|$=N$_A$.$\left|\Delta E\right|$=1,06.10$^{25}$ MeV | 0,25 | |
-| 5 | n=40,4 | 0,5 | |
+Questionn Answer elements Marking scheme Reference of the answer in the reference framework
+1 Equation of the reaction 0,25 Write the equations of nuclear fission and fusion by applying the two laws of conservation.
+2 02 0,5 - Define and calculate the mass defect and the binding energy. - Calculate the energy released (produced) by a nuclear reaction. $E_{pro}=\left \Delta E\right $ . - Define the fission and fusion.
+3-1 $E_\nu$=E$_1$-E$_2$=28,29 MeV 0,5 - Define and calculate the mass defect and the binding energy. - Establish the energy balance $\Delta E$ of a nuclear reaction using: mass energies and/or binding energies and/or the energy diagram. - Calculate the energy released (produced) by a nuclear reaction: $E_{pro}=\left \Delta E\right $ .
+3-2 $\left \Delta E\right $=E$_2$-E$_3$=17,59 MeV . 0,5
+4 $\left \Delta E\right $=N$_A$.$\left \Delta E\right $=1,06.10$^{25}$ MeV 0,25
+5 n=40,4 0,5
 
 **III-1 Equation of the reaction at the anode** | 0,5 | -Write the half-equationthat occurred in each electrode (use double arrows) and write the overall equation of the reaction during electrolysis (use one arrow).
 **2** | $2Cl^-_{(aq)} + 2H^+_{(aq)} \longrightarrow H_{2(g)} + Cl_{2(g)}$ | 0,5 |
@@ -37,36 +35,34 @@
 
 **Exercice 3 : Electricity (5 points)**
 
-| Question | Answer elements | Marking scheme | Reference of the answer in the reference framework |
-| :--- | :--- | :--- | :--- |
-| 1/1-1 | Differential equation. | 0,5 | - Know and exploit the relationship $i=\frac{dq}{dt}$ for a capacitor in receiver convention. |
-| 1-2 | i=6mA | 0,25 | - Know and exploit the relationship q=C.u. |
-| 1-3 | Check the value of C. | 0,5 | - Find out the differential equation and verify its solution when the RC dipole is submitted to a step voltage. - Know the capacitance of the equivalent capacitor in series or in parallelassemblies; and recalculate the interest of each one |
-| | | | - Recognise that the voltage between capacitor terminals is a continuous function of time at t=0, and the current intensity is a discontinuous function at t=0. |
-| | | | - Recognise and represent the variation curves of $u_c(t)$ between the capacitor terminals and different physical quantities associated to it, and exploit them. |
-| | | | - Know and exploit the time-constant expression. |
-| 1-4-1 | Differential equation. | 0,5 | - Find out the differential equation for the voltage between the capacitor terminals or for its charge $q(t)$ in the damping case. |
-| 1-4-2 | Lead to $\frac{dE_1}{dt}=-R_q.i^2$ | 0,5 | - Know and exploit the expression of the total energy in the circuit.. |
-| | Justification of the diminution | 0,25 | |
-| 2/2-1 | Method, $N_0$=9,19kHz | 2x0,25 | - Recognise the electric resonance phenomenon and its characteristics |
-| 2-2 | Check of the boundary ; Q=1,4. | 0,25 0,25 | - Know and exploit the impedance expression $Z=\frac{U}{I}$ of a circuit. |
-| 2-3 | R=99,6 $\Omega$ | 0,25 | - Know and exploit the quality factor expression $Q=\frac{N_0}{\Delta N}$ |
-| 2-4 | The expression ; P=50 W | 2x0,25 | - Find out and exploit the average power expression P=U.I.cos $\varphi$ |
-| 3/3-1 | Meaning. | 0,25 | - Exploit the different experimental obtained curves - Recognise the different stages of amplitude modulation and amplitude demodulation through their corresponding assembly schemes. |
-| 3-2 | (1)------ $u_{Qc}$ ; (2)------ $u_{TM}$ | 2x0,25 | - Know the role of different used filters. - Know the stages of demodulation. - Recognise the essential components required to assemble an AM radio, and their roles in the demodulation. |
+Question Answer elements Marking scheme Reference of the answer in the reference framework
+1/1-1 Differential equation. 0,5 - Know and exploit the relationship $i=\frac{dq}{dt}$ for a capacitor in receiver convention.
+1-2 i=6mA 0,25 - Know and exploit the relationship q=C.u.
+1-3 Check the value of C. 0,5 - Find out the differential equation and verify its solution when the RC dipole is submitted to a step voltage. - Know the capacitance of the equivalent capacitor in series or in parallelassemblies; and recalculate the interest of each one
+- Recognise that the voltage between capacitor terminals is a continuous function of time at t=0, and the current intensity is a discontinuous function at t=0.
+- Recognise and represent the variation curves of $u_c(t)$ between the capacitor terminals and different physical quantities associated to it, and exploit them.
+- Know and exploit the time-constant expression.
+1-4-1 Differential equation. 0,5 - Find out the differential equation for the voltage between the capacitor terminals or for its charge $q(t)$ in the damping case.
+1-4-2 Lead to $\frac{dE_1}{dt}=-R_q.i^2$ 0,5 - Know and exploit the expression of the total energy in the circuit..
+Justification of the diminution 0,25
+2/2-1 Method, $N_0$=9,19kHz 2x0,25 - Recognise the electric resonance phenomenon and its characteristics
+2-2 Check of the boundary ; Q=1,4. 0,25 0,25 - Know and exploit the impedance expression $Z=\frac{U}{I}$ of a circuit.
+2-3 R=99,6 $\Omega$ 0,25 - Know and exploit the quality factor expression $Q=\frac{N_0}{\Delta N}$
+2-4 The expression ; P=50 W 2x0,25 - Find out and exploit the average power expression P=U.I.cos $\varphi$
+3/3-1 Meaning. 0,25 - Exploit the different experimental obtained curves - Recognise the different stages of amplitude modulation and amplitude demodulation through their corresponding assembly schemes.
+3-2 (1)------ $u_{Qc}$ ; (2)------ $u_{TM}$ 2x0,25 - Know the role of different used filters. - Know the stages of demodulation. - Recognise the essential components required to assemble an AM radio, and their roles in the demodulation.
 
 **Exercise 4 : Mechanics (5 points)**
 
-| Question | Answer elements | Marking scheme | Reference of the answer in the reference framework |
-| :--- | :--- | :--- | :--- |
-| Part I | 1 | Demonstration | 0,5 | -Apply Newton's second law to find outthe differential equation of a solid's centre of inertia motion in frictional vertical fall. |
-| | 2 | $\lambda=\frac{m.g}{v_t}$ ; $\lambda$=5,10$^{-2}$ SI . | 2x0,25 | -Exploit the curve $v_G=f(t)$ to determine: * theterminal speed; * the characteristic time $\tau$ ; * the initial state and the steady state |
-| | 3 | - Transient state : P>R ; - Steady state: P=R . | 0,25 0,25 | |
-| | 4 | Appearance of the curve | 0,5 | |
-| Part II | 1 | Lead to the differential equation. | 0,5 | -Know and apply the fundamental relationship of dynamics in the case of rotation around a fixed axis in order to establish the differential equation of the motion, and solve it. |
-| | 2-2-1 | Lead to the requested expression. | 0,75 | -Know and exploit the expression of the torsional potential energy. |
-| | 2-2 | $\ddot{\theta}+\frac{C-mg\ell}{J_\Delta}\theta=0$ . | 0,5 | - Exploit the conservation and the non-conservation of the mechanical energy of the torsional pendulum. -Exploit the conservation of the mechanical energy of a physical pendulum in the small oscillations case. |
-| | 2-3-1 | Lead to $T_0=2\pi\sqrt{\frac{J_\Delta}{C-mg\ell}}$ | 0,5 | -- Establish the expression of the natural period of the torsional pendulum. -Establish the expression of the natural period for the physical pendulum. |
-| | 2-3-2 | g=9,82ms$^{-2}$ . | 0,5 | |
-| | 2-4-1 | E$_m$=0,59J | 0,25 | -Exploit the energy diagrams. -Exploit the conservation of the mechanical energy of a physical pendulum in the small oscillations case. |
-| | 2-4-2 | Method; $\left|\dot{\theta}\right|$=0,9 rad.s$^{-1}$ . | 2x0,25 | -Exploit the expression of the gravitational potential energy and the expression of the kinetic energy to determine the mechanical energy of the physical pendulum in the small oscillations case. - Know and exploit the expression of the mechanical energy of a torsional pendulum. |
+Question Answer elements Marking scheme Reference of the answer in the reference framework
+Part I 1 Demonstration 0,5 -Apply Newton's second law to find outthe differential equation of a solid's centre of inertia motion in frictional vertical fall.
+2 $\lambda=\frac{m.g}{v_t}$ ; $\lambda$=5,10$^{-2}$ SI . 2x0,25 -Exploit the curve $v_G=f(t)$ to determine: * theterminal speed; * the characteristic time $\tau$ ; * the initial state and the steady state
+3 - Transient state : P>R ; - Steady state: P=R . 0,25 0,25
+4 Appearance of the curve 0,5
+Part II 1 Lead to the differential equation. 0,5 -Know and apply the fundamental relationship of dynamics in the case of rotation around a fixed axis in order to establish the differential equation of the motion, and solve it.
+2-2-1 Lead to the requested expression. 0,75 -Know and exploit the expression of the torsional potential energy.
+2-2 $\ddot{\theta}+\frac{C-mg\ell}{J_\Delta}\theta=0$ . 0,5 - Exploit the conservation and the non-conservation of the mechanical energy of the torsional pendulum. -Exploit the conservation of the mechanical energy of a physical pendulum in the small oscillations case.
+2-3-1 Lead to $T_0=2\pi\sqrt{\frac{J_\Delta}{C-mg\ell}}$ 0,5 -- Establish the expression of the natural period of the torsional pendulum. -Establish the expression of the natural period for the physical pendulum.
+2-3-2 g=9,82ms$^{-2}$ . 0,5
+2-4-1 E$_m$=0,59J 0,25 -Exploit the energy diagrams. -Exploit the conservation of the mechanical energy of a physical pendulum in the small oscillations case.
+2-4-2 Method; $\left \dot{\theta}\right $=0,9 rad.s$^{-1}$ . 2x0,25 -Exploit the expression of the gravitational potential energy and the expression of the kinetic energy to determine the mechanical energy of the physical pendulum in the small oscillations case. - Know and exploit the expression of the mechanical energy of a torsional pendulum.

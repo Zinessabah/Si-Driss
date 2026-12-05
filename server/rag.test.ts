@@ -84,6 +84,20 @@ test('isScannedPdfContent détecte un scan quasi vide', () => {
   );
 });
 
+test('extractExamExercise gère un en-tête enfermé dans une ligne de tableau', () => {
+  const raw = [
+    '| Exercice II (3,5 points)Partie 1 - Propagation onde N=20 Hz |  |  |',
+    '| 1. Question de l’exercice II |  |  |',
+    '| Exercice III (4,5 points) Électricité |  |  |',
+    '| 1. Question de l’exercice III |  |  |',
+  ].join('\n');
+
+  const result = extractExamExercise(raw, null, 2);
+  assert.equal(result.matchedSection, true);
+  assert.match(result.exerciseText, /N=20 Hz/);
+  assert.doesNotMatch(result.exerciseText, /exercice III/);
+});
+
 test('assertSafeRemoteBaseUrl refuse loopback, privé, link-local et HTTP', async () => {
   const refused = [
     'http://example.com/v1',

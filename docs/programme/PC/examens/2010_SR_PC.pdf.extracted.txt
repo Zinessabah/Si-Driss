@@ -21,9 +21,8 @@
 المركز الوطني للتقويم
 والامتحانات والتوجيه
 
-|  3 | مدة الإنجاز : | الفيزياء والكيمياء | المادة :  |
-| --- | --- | --- | --- |
-|  7 | المعامل : | مسلك العلوم الفيزيائية (خيار فرنسية) | الشعبة / المسلك:  |
+3 مدة الإنجاز : الفيزياء والكيمياء المادة :
+7 المعامل : مسلك العلوم الفيزيائية (خيار فرنسية) الشعبة / المسلك:
 
 *L'usage de la calculatrice scientifique non programmable est autorisé*
 
@@ -61,12 +60,11 @@ Données :
 - Toutes les mesures ont été effectuées à 25 °C
 - Le tableau suivant donne les noms des réactifs et des produits et quelques valeurs de leurs caractéristiques :
 
-|  Nom | Anhydride éthanoïque | Acide éthanoïque | Acide acétylsalicylique | Acide salicylique  |
-| --- | --- | --- | --- | --- |
-|  Formule brute | C_{4}H_{6}O_{3} | C_{2}H_{4}O_{2} | C_{9}H_{8}O_{4} | C_{7}H_{6}O_{3}  |
-|  Formule semi-développées |  | CH_{3}-COOH |  |   |
-|  Masse molaire (g.mol^{-1}) | 102 | 60 | 180 | 138  |
-|  Masse volumique (g.mL^{-1}) | 1,08 | - | - | -  |
+Nom Anhydride éthanoïque Acide éthanoïque Acide acétylsalicylique Acide salicylique
+Formule brute C_{4}H_{6}O_{3} C_{2}H_{4}O_{2} C_{9}H_{8}O_{4} C_{7}H_{6}O_{3}
+Formule semi-développées CH_{3}-COOH
+Masse molaire (g.mol^{-1}) 102 60 180 138
+Masse volumique (g.mL^{-1}) 1,08 - - -
 
 - On symbolise l'acide acétylsalicylique par AH et sa base conjuguée par A$^{-}$.
 - La constante d'acidité du couple (AH/A$^{-}$) : pK$_{A}$ = 3,5.

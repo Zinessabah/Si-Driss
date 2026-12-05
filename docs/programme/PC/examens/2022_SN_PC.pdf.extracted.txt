@@ -1,9 +1,8 @@
 F1
 
-|  الصفحة 1 8 *1 & | **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة العادية 2022** **- الموضوع -** |   | المملكة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للتقويم والامتحانات  |
-| --- | --- | --- | --- |
-|  3h | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-|  7 | المعامل | شعبة العلوم التجريبية: مسلك العلوم الفيزيائية - خيار فرنسية | الشعبة أو المسلك  |
+الصفحة 1 8 *1 & **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة العادية 2022** **- الموضوع -** المملكة المغربية وزارة التربية الوطنية والتعليم الأولي والرياضة المركز الوطني للتقويم والامتحانات
+3h مدة الإنجاز الفيزياء والكيمياء المادة
+7 المعامل شعبة العلوم التجريبية: مسلك العلوم الفيزيائية - خيار فرنسية الشعبة أو المسلك
 
 Www.AdrarPhysic.Fr
 
@@ -66,15 +65,13 @@ l'électrode en graphite et un dépôt uniforme de chrome sur la plaque d'acier.
 0.5 2. Recopier le numero de la question et choisir, parmi les reponses proposées, celle qui est juste.
 2.1. L'équation de la réaction au niveau de l'électrode de graphite s'écrit ainsi :
 
-|  A | 2H2O(t) ⇌ O2(g) + 4H(aq)+4e- | B | Cr(aq)3+ + 3e- ⇌ Cr(s)  |
-| --- | --- | --- | --- |
-|  C | 2O2(aq)2+ ⇌ O2(g) + 4e- | D | 2H2O(t) ⇌ O2(g) + 2H2(g)  |
+A 2H2O(t) ⇌ O2(g) + 4H(aq)+4e- B Cr(aq)3+ + 3e- ⇌ Cr(s)
+C 2O2(aq)2+ ⇌ O2(g) + 4e- D 2H2O(t) ⇌ O2(g) + 2H2(g)
 
 0,5 2.2. L'équation de la réaction au niveau de la plaque d'acier s'écrit ainsi :
 
-|  A | 2H2O(t) ⇌ O2(g) + 4H(aq)+4e- | B | Cr(aq)3+ + 3e- ⇌ Cr(s)  |
-| --- | --- | --- | --- |
-|  C | Cr(aq)2+ + 2e- ⇌ Cr(s) | D | 2H2O(t) ⇌ O2(g) + 2H2(g)  |
+A 2H2O(t) ⇌ O2(g) + 4H(aq)+4e- B Cr(aq)3+ + 3e- ⇌ Cr(s)
+C Cr(aq)2+ + 2e- ⇌ Cr(s) D 2H2O(t) ⇌ O2(g) + 2H2(g)
 
 0,75 3. L'électrolyse a duré Δt = 2h. Déterminer la masse m(Cr) de chrome déposé sur la plaque d'acier.
 
@@ -158,9 +155,8 @@ On se propose, dans cette partie, d'étudier la désintégration de l'iode 131.
 
 Données :
 
-|  Élément | Tellure |   | Xénon |   | Césium  |   |
-| --- | --- | --- | --- | --- | --- | --- |
-|  Quelques isotopes de l'élément | $^{131}_{52}\text{Te}$ | $^{132}_{52}\text{Te}$ | $^{130}_{54}\text{Xe}$ | $^{131}_{54}\text{Xe}$ | $^{127}_{55}\text{Cs}$ | $^{132}_{55}\text{Cs}$  |
+Élément Tellure Xénon Césium
+Quelques isotopes de l'élément $^{131}_{52}\text{Te}$ $^{132}_{52}\text{Te}$ $^{130}_{54}\text{Xe}$ $^{131}_{54}\text{Xe}$ $^{127}_{55}\text{Cs}$ $^{132}_{55}\text{Cs}$
 
 - Masse du noyau d'iode 131 : m(131) = 130,906125 u;
 - Masse du noyau $\mathbf{\Sigma}_{\mathbf{Z}}^{\Delta}\mathbf{X}:\mathbf{m}(\mathbf{\Sigma}_{\mathbf{Z}}^{\Delta}\mathbf{X}) = 130,905082\mathbf{u}$
@@ -374,8 +370,7 @@ Rayon de la Terre: $\mathbf{R}_{\mathrm{T}} = 6380\mathrm{km}$
 
 Figure 3
 
-|  A | $F_{T/S} = G \frac{M_T.m_s}{h_1^2}$ | B | $F_{T/S} = G \frac{M_T.m_s}{(R_T + h_1)^2}$ | C | $F_{T/S} = G \frac{M_T.m_s}{R_T^2}$ | D | $F_{T/S} = G \frac{(M_T.m_s)^2}{(R_T + h_1)^2}$  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+A $F_{T/S} = G \frac{M_T.m_s}{h_1^2}$ B $F_{T/S} = G \frac{M_T.m_s}{(R_T + h_1)^2}$ C $F_{T/S} = G \frac{M_T.m_s}{R_T^2}$ D $F_{T/S} = G \frac{(M_T.m_s)^2}{(R_T + h_1)^2}$
 
 0,5
 

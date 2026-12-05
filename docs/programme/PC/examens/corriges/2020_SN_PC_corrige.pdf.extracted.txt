@@ -1,86 +1,78 @@
-|  الصفحة 1 4 *1 | **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة العادية 2020** **- عناصر الإجابة -** |   | الصفحة المغربية وزارة التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المركز الوطني للتقويم والامتحانات  |
-| --- | --- | --- | --- |
-|   | SSSSSSSSSSSSSSSSSS | NR 30E |   |
-|  4 | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-|  7 | المعامل | شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية) | الشعبة أو المسلك  |
+الصفحة 1 4 *1 **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة العادية 2020** **- عناصر الإجابة -** الصفحة المغربية وزارة التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المركز الوطني للتقويم والامتحانات
+SSSSSSSSSSSSSSSSSS NR 30E
+4 مدة الإنجاز الفيزياء والكيمياء المادة
+7 المعامل شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية) الشعبة أو المسلك
 
 Exercice 1 : Chimie ( 6,5 points)
-|  Question | Éléments de réponse | Barème | Référence de la question dans le cadre de référence  |
-| --- | --- | --- | --- |
-|  **Partie 1** **1-1** | Method ; $$pH = -\log K_e + \log C_B$$ | **0,25+0,25** | -Determine the pH for an aqueous solution. -Write and use the expression of the acid dissociation constant $$K_A$$ associated with the reaction of an acid with water. -Draw the progress table of a reaction and exploit it. -Know that the ionic product of water $$K_W$$, is the equilibrium constant associated with the equation of the reaction of water autoprotolysis (self-ionization of water). -Know the relationship $$pK_W = -\log K_W$$ -Determine the pH value of aqueous solution based on the molar concentration of ions $$H_3O^+$$ or $$HO^-$$. -Write the equation of titration reaction (use only one arrow) -Exploit the curve or the results of the titration. -Determine and exploit the point of equivalence.  |
-|  **1-2** | Verification. | **0,25**  |   |
-|  **2-1** | Equation of titration reaction. | **0,5**  |   |
-|  **2-2** | Establishing the requested relationship | **0,5**  |   |
-|  **2-3** | Establishing the requested relationship | **0,75**  |   |
-|  **2-4-1** | $$V_{BE} = 12,4 \text{ mL}$$ Deduce that $$C_A = 2,48 \cdot 10^{-2} \text{ mol.L}^{-1}$$ | **0,25** **0,25**  |   |
-|  **2-4-2** | Method ; $$pK_A = 3,90$$. | **0,25+0,25**  |   |
-|  **2-5** | The milk is not fresh + justification ($$22,3^\circ D$$). | **0,25+0,5**  |   |
+Question Éléments de réponse Barème Référence de la question dans le cadre de référence
+**
+Partie 1** **1-1** Method ; $$pH = -\log K_e + \log C_B$$ **0,25+0,25** -Determine the pH for an aqueous solution. -Write and use the expression of the acid dissociation constant $$K_A$$ associated with the reaction of an acid with water. -Draw the progress table of a reaction and exploit it. -Know that the ionic product of water $$K_W$$, is the equilibrium constant associated with the equation of the reaction of water autoprotolysis (self-ionization of water). -Know the relationship $$pK_W = -\log K_W$$ -Determine the pH value of aqueous solution based on the molar concentration of ions $$H_3O^+$$ or $$HO^-$$. -Write the equation of titration reaction (use only one arrow) -Exploit the curve or the results of the titration. -Determine and exploit the point of equivalence.
+**1-2** Verification. **0,25**
+**2-1** Equation of titration reaction. **0,5**
+**2-2** Establishing the requested relationship **0,5**
+**2-3** Establishing the requested relationship **0,75**
+**2-4-1** $$V_{BE} = 12,4 \text{ mL}$$ Deduce that $$C_A = 2,48 \cdot 10^{-2} \text{ mol.L}^{-1}$$ **0,25** **0,25**
+**2-4-2** Method ; $$pK_A = 3,90$$. **0,25+0,25**
+**2-5** The milk is not fresh + justification ($$22,3^\circ D$$). **0,25+0,5**
 
-|  Question | Éléments de réponse | Barème | Référence de la question dans le cadre de référence  |
-| --- | --- | --- | --- |
-|  **Partie II** **1** | $$Cr_{(s)} + 3Ag_{(aq)}^+ \longrightarrow 3Ag_{(s)} + Cr_{(aq)}^{3+}$$ | **0,5** | -Draw the progress table of a reaction and exploit it. -Determine the direction flow of the charge carriers in a cell using the criterion of spontaneous evolution. -Interpret the functioning of a battery based on: the direction of electric current flow, the electromotive force (emf), the electrode reactions, the polarity of electrodes or the movement of charge carriers. -Write the half-equation that occurred in each electrode (use double arrows) and write the overall equation of the reaction during the battery functioning (use one arrow). -Establish the relationship between the amount of substance of chemical species produced or consumed, the current intensity and the operating duration of a battery. Use this relationship to determine other quantities (quantity of charge, progress of the reaction, change of the mass...). -  |
-|  **2** | $$x_1 = \frac{\|\Delta m(Cr)\|}{M(Cr)} ; x_1 = 1 \text{ mmol}$$ | **0,5**  |   |
-|  **3** | $$[Cr_{(aq)}^{3+}] = C_1 + \frac{x_1}{V} ; [Cr_{(aq)}^{3+}] = 0,110 \text{ mol.L}^{-1}$$ | **0,25** **0,25**  |   |
-|  **4** | $$t_1 = \frac{3F \cdot x_1}{I_0} ; t_1 = 5,79 \cdot 10^3 \text{ s}$$ | **0,5** **0,25**  |   |
+Question Éléments de réponse Barème Référence de la question dans le cadre de référence
+**Partie II** **1** $$Cr_{(s)} + 3Ag_{(aq)}^+ \longrightarrow 3Ag_{(s)} + Cr_{(aq)}^{3+}$$ **0,5** -Draw the progress table of a reaction and exploit it. -Determine the direction flow of the charge carriers in a cell using the criterion of spontaneous evolution. -Interpret the functioning of a battery based on: the direction of electric current flow, the electromotive force (emf), the electrode reactions, the polarity of electrodes or the movement of charge carriers. -Write the half-equation that occurred in each electrode (use double arrows) and write the overall equation of the reaction during the battery functioning (use one arrow). -Establish the relationship between the amount of substance of chemical species produced or consumed, the current intensity and the operating duration of a battery. Use this relationship to determine other quantities (quantity of charge, progress of the reaction, change of the mass...). -
+**2** $$x_1 = \frac{\ \Delta m(Cr)\ }{M(Cr)} ; x_1 = 1 \text{ mmol}$$ **0,5**
+**3** $$[Cr_{(aq)}^{3+}] = C_1 + \frac{x_1}{V} ; [Cr_{(aq)}^{3+}] = 0,110 \text{ mol.L}^{-1}$$ **0,25** **0,25**
+**4** $$t_1 = \frac{3F \cdot x_1}{I_0} ; t_1 = 5,79 \cdot 10^3 \text{ s}$$ **0,5** **0,25**
 
 -- 1 of 4 --
 
-|  الصفحة | 2 | NR 30E | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - عناصر الإجابة - مادة: الفيزياء والكيمياء- شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية)  |
-| --- | --- | --- | --- |
+الصفحة 2 NR 30E الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - عناصر الإجابة - مادة: الفيزياء والكيمياء- شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية)
 
 Exercice2 : Ondes (2,5 points) - Transformations nucléaires (2,25 points)
-|  Question | Éléments de réponse | Barème | Référence de la question dans le cadre de référence  |
-| --- | --- | --- | --- |
-|  **I-1** | 4. | **0,5** | - Know that light has a wave aspect, based on the diffraction phenomenon.  |
-|  **2-1** | $$\theta = \frac{X}{2D}$$ . | **0,25** | - Exploit a document or a diffraction pattern in the case of light waves.  |
-|  **2-2** | $$\frac{\lambda}{X} = \frac{a}{2D} = \text{cte}$$ $$\lambda_2 = \frac{X_2}{X_1} \cdot \lambda_1 ; \lambda_2 = 569,5 \text{ nm}$$ . | **0,25** **0,5** | - Know(Recall) and exploit the relationship: $$\lambda = \frac{c}{v}$$. - Define a monochromatic and a polychromatic light. - Know the boundaries of wavelengths and their colours for the visible spectrum in the vacuum. - Know the frequency of a monochromatic radiation does not change as it passes from one transparent medium to another.  |
-|  **3** | Interpretation. | **0,5** | - Know that the transparent media are more or less dispersive.  |
-|  **4** | $$\lambda_n = 421,9 \text{ nm} ; v_n = 2.10^8 \text{ m.s}^{-1}$$ . | **0,5** | - Know (Recall) and exploit the relationship: $$n = \frac{c}{v}$$ - Know (Recall) and exploit the relationship $$\theta = \lambda/a$$ ; and know the units and the meaning of $$\theta$$ and $$\lambda$$. - Exploit experimental measurements to verify the relationship $$\theta = \lambda/a$$.  |
-|  **II-1** | The equation of the reaction. | **0,5** | - Know the meaning (significance) of the symbol $$\frac{A}{Z}X$$ and give the corresponding composition of the nucleus.  |
-|  **2** | $$\|\Delta E\| = \|\Delta m\| \cdot c^2 ; \|\Delta E\| = 2,243 \text{ MeV}$$ | **2x0,25** | - Know and exploit the two laws of conservation.  |
-|  **3** | $$\frac{N_0}{N} = \frac{M(H_2O) \cdot a_0 \cdot t_{1/2}}{\rho \cdot V \cdot N_A \cdot \ln 2} ; \frac{N_0}{N} = 3,9 \cdot 10^{-14}$$ | **0,5+0,25** | - Define the radioactivity: $$\alpha$$, $$\beta^+$$ & $$\beta^-$$ and the $$\gamma$$ - radiation.  |
-|  **4** | $$a(t_1) = a_0 \cdot e^{-\lambda t_1} = 0,15\% \cdot a_0$$ . $$t_1 = 19 \text{ min}$$ . | **0,5** | - Write the equation of a nuclear reaction by applying the two conservation laws. - Recognise the type of radioactivity using the equation of a nuclear reaction. - Know that 1Bq is equal to one decay per second. - Define the time constant $$\tau$$ and the half-life $$t_{1/2}$$. - Exploit the relationships between $$\tau$$, $$t_{1/2}$$ and $$\lambda$$ (decay constant). - Calculate the energy released (produced) by a nuclear reaction: $$E_{pro} = \|\Delta E\|$$.  |
+Question Éléments de réponse Barème Référence de la question dans le cadre de référence
+**I-1** 4. **0,5** - Know that light has a wave aspect, based on the diffraction phenomenon.
+**2-1** $$\theta = \frac{X}{2D}$$ . **0,25** - Exploit a document or a diffraction pattern in the case of light waves.
+**2-2** $$\frac{\lambda}{X} = \frac{a}{2D} = \text{cte}$$ $$\lambda_2 = \frac{X_2}{X_1} \cdot \lambda_1 ; \lambda_2 = 569,5 \text{ nm}$$ . **0,25** **0,5** - Know(Recall) and exploit the relationship: $$\lambda = \frac{c}{v}$$. - Define a monochromatic and a polychromatic light. - Know the boundaries of wavelengths and their colours for the visible spectrum in the vacuum. - Know the frequency of a monochromatic radiation does not change as it passes from one transparent medium to another.
+**3** Interpretation. **0,5** - Know that the transparent media are more or less dispersive.
+**4** $$\lambda_n = 421,9 \text{ nm} ; v_n = 2.10^8 \text{ m.s}^{-1}$$ . **0,5** - Know (Recall) and exploit the relationship: $$n = \frac{c}{v}$$ - Know (Recall) and exploit the relationship $$\theta = \lambda/a$$ ; and know the units and the meaning of $$\theta$$ and $$\lambda$$. - Exploit experimental measurements to verify the relationship $$\theta = \lambda/a$$.
+**II-1** The equation of the reaction. **0,5** - Know the meaning (significance) of the symbol $$\frac{A}{Z}X$$ and give the corresponding composition of the nucleus.
+**2** $$\ \Delta E\ = \ \Delta m\ \cdot c^2 ; \ \Delta E\ = 2,243 \text{ MeV}$$ **2x0,25** - Know and exploit the two laws of conservation.
+**3** $$\frac{N_0}{N} = \frac{M(H_2O) \cdot a_0 \cdot t_{1/2}}{\rho \cdot V \cdot N_A \cdot \ln 2} ; \frac{N_0}{N} = 3,9 \cdot 10^{-14}$$ **0,5+0,25** - Define the radioactivity: $$\alpha$$, $$\beta^+$$ & $$\beta^-$$ and the $$\gamma$$ - radiation.
+**4** $$a(t_1) = a_0 \cdot e^{-\lambda t_1} = 0,15\% \cdot a_0$$ . $$t_1 = 19 \text{ min}$$ . **0,5** - Write the equation of a nuclear reaction by applying the two conservation laws. - Recognise the type of radioactivity using the equation of a nuclear reaction. - Know that 1Bq is equal to one decay per second. - Define the time constant $$\tau$$ and the half-life $$t_{1/2}$$. - Exploit the relationships between $$\tau$$, $$t_{1/2}$$ and $$\lambda$$ (decay constant). - Calculate the energy released (produced) by a nuclear reaction: $$E_{pro} = \ \Delta E\ $$.
 
 -- 2 of 4 --
 
-|  الصفحة | NR 30E | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - عناصر الإجابة - مادة: الفيزياء والكيمياء- شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية)  |
-| --- | --- | --- |
-|  3 4  |   |   |
+الصفحة NR 30E الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - عناصر الإجابة - مادة: الفيزياء والكيمياء- شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية)
+3 4
 
 Exercice 3 : Electricité(5 ,5points)
 
-|  Question | Éléments de réponse | Barème | Référence de la question dans le cadre de référence  |
-| --- | --- | --- | --- |
-|  1-1 | Differential equation | 0,5 | - Know and exploit the relationship $i = \frac{dq}{dt}$ for a capacitor in receiver convention. - Know and exploit the relationship $q = C.u$. Find out the differential equation and verify its solution when the RC dipole is submitted to a step voltage. - Recognise and represent the variation curves of $u_C(t)$ between the capacitor terminals and different physical quantities associated to it, and exploit them. - Know and exploit the time-constant expression.  |
-|  1-2-1 | $E=10\text{ V}$ . | 0,25  |   |
-|  1-2-2 | $\tau=0,1\text{ ms}$ . | 0,5  |   |
-|  1-3 | Verification of the value of C. | 0,25  |   |
-|  2-1-1 | Demonstration. | 0,5 | - Represent the voltages (Electric Potential Difference) $u_R$ and $u_L$ using the receiver convention. - Know and exploit the voltage expression $u = r.i + L.\frac{di}{dt}$ between the inductor(coil) terminals using the receiver convention. - Know that the inductor delays the appearance and the disappearance of the current, and that the current intensity is a continuous function but the voltage between their terminals is a discontinuous function at $t=0$ - Define and Recognise the undamped (periodic), the underdamped (pseudo-periodic) and the overdamped (non-periodic) states. - Find out the differential equation for the voltage between the capacitor terminals or for its charge $q(t)$ in the negligible damping case and verify its solution. - Know and exploit the natural period expression. - Know and exploit the expression of the total energy in the circuit. - Know and exploit the expression of the electric energy stored in a capacitor. - Use the dimensional analysis (dimensional equations). - Recognise that the voltage between capacitor terminals is a continuous function of time at $t=0$, and the current intensity is a discontinuous function at $t=0$.  |
-|  2-1-2 | $u_b = -E = -10\text{ V}$ | 0,25  |   |
-|  2-1-3 | Verification. | 0,25  |   |
-|  2-1-4 | $\Delta E_j = \frac{1}{2C}(q^2(t_1) - q^2(0))$; $\Delta E_j = -80\text{ }\mu\text{J}$ . | 0,25 0,25  |   |
-|  2-2 | Verification ; $R = 1253\ \Omega$ . | 0,25 0,5 | - Know the role of the driver and the resonating system. - Know and exploit the expression $\|\phi\| = \frac{2.\pi.\tau}{T}$ of the phase of physical quantity relative to another. - Know and exploit the impedance expression $Z = \frac{U}{I}$ of a circuit. - Know the unit of the impedance ($\Omega$) - Know the mathematical expression of the sinusoidal voltage.  |
-|  3-1 | $I_e = \frac{U_m}{Z\sqrt{2}}$ ; $I_e = 5,43\text{ mA}$ | 0,25+0,25  |   |
-|  3-2 | $R_2 = 260\Omega$ . | 0,5  |   |
-|  3-3 | $u(t) = 3.\cos(250\pi t + \frac{\pi}{4})(\text{V})$ | 3x0,25 |   |
+Question Éléments de réponse Barème Référence de la question dans le cadre de référence
+1-1 Differential equation 0,5 - Know and exploit the relationship $i = \frac{dq}{dt}$ for a capacitor in receiver convention. - Know and exploit the relationship $q = C.u$. Find out the differential equation and verify its solution when the RC dipole is submitted to a step voltage. - Recognise and represent the variation curves of $u_C(t)$ between the capacitor terminals and different physical quantities associated to it, and exploit them. - Know and exploit the time-constant expression.
+1-2-1 $E=10\text{ V}$ . 0,25
+1-2-2 $\tau=0,1\text{ ms}$ . 0,5
+1-3 Verification of the value of C. 0,25
+2-1-1 Demonstration. 0,5 - Represent the voltages (Electric Potential Difference) $u_R$ and $u_L$ using the receiver convention. - Know and exploit the voltage expression $u = r.i + L.\frac{di}{dt}$ between the inductor(coil) terminals using the receiver convention. - Know that the inductor delays the appearance and the disappearance of the current, and that the current intensity is a continuous function but the voltage between their terminals is a discontinuous function at $t=0$ - Define and Recognise the undamped (periodic), the underdamped (pseudo-periodic) and the overdamped (non-periodic) states. - Find out the differential equation for the voltage between the capacitor terminals or for its charge $q(t)$ in the negligible damping case and verify its solution. - Know and exploit the natural period expression. - Know and exploit the expression of the total energy in the circuit. - Know and exploit the expression of the electric energy stored in a capacitor. - Use the dimensional analysis (dimensional equations). - Recognise that the voltage between capacitor terminals is a continuous function of time at $t=0$, and the current intensity is a discontinuous function at $t=0$.
+2-1-2 $u_b = -E = -10\text{ V}$ 0,25
+2-1-3 Verification. 0,25
+2-1-4 $\Delta E_j = \frac{1}{2C}(q^2(t_1) - q^2(0))$; $\Delta E_j = -80\text{ }\mu\text{J}$ . 0,25 0,25
+2-2 Verification ; $R = 1253\ \Omega$ . 0,25 0,5 - Know the role of the driver and the resonating system. - Know and exploit the expression $\ \phi\ = \frac{2.\pi.\tau}{T}$ of the phase of physical quantity relative to another. - Know and exploit the impedance expression $Z = \frac{U}{I}$ of a circuit. - Know the unit of the impedance ($\Omega$) - Know the mathematical expression of the sinusoidal voltage.
+3-1 $I_e = \frac{U_m}{Z\sqrt{2}}$ ; $I_e = 5,43\text{ mA}$ 0,25+0,25
+3-2 $R_2 = 260\Omega$ . 0,5
+3-3 $u(t) = 3.\cos(250\pi t + \frac{\pi}{4})(\text{V})$ 3x0,25
 
 -- 3 of 4 --
 
-|  الصفحة | NR 30E | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - عناصر الإجابة - مادة: الفيزياء والكيمياء - شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية)  |
-| --- | --- | --- |
-|  4  |   |   |
+الصفحة NR 30E الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2020 - عناصر الإجابة - مادة: الفيزياء والكيمياء - شعبة العلوم الرياضية (أ) و (ب) (خيار إنجليزية)
+4
 
-|  Exercice4 |   | Question | Eléments de réponse | Barème | Référence de la question dans le cadre de référence  |
-| --- | --- | --- | --- | --- | --- |
-|  Mécanique (3,25 points) | Partie I | 1-1 | a = g(sin α - k cos α) | 0,5 | -Apply Newton's second law to determine the kinetic quantities $\vec{v}_G$ and $\vec{a}_G$ and dynamic quantities and exploit them. - Apply Newton's second law to find out the differential equation of a system's centre of inertia motion in horizontal or inclined plane and determine the characteristics of kinetic and dynamic quantities of motion. -Exploit the velocity-time graph: $v_G = f(t)$.  |
-|   |   |  1-2 | a = 0,7 ms⁻². | 0,25  |   |
-|   |   |  1-3 | Verify the value of k. | 0,25  |   |
-|   |   |  2-1 | Demonstration | 0,5 | -Know and exploit the two models of frictional fluids (viscous forces): $\vec{F} = -k.v.\vec{i}$ and $\vec{F} = -k.v^2.\vec{i}$ -Know and apply the Euler's method to solve approximately differential equation - Apply Newton's second law to find out the differential equation of a system's centre of inertia motion in horizontal or inclined plane and determine the characteristics of kinetic and dynamic quantities of motion.  |
-|   |   |  2-2 | $v_f = 10,6$ m.s⁻¹. | 0,25  |   |
-|   |   |  2-3 | Method ; $v_2 = 6,70$ m.s⁻¹. | 0,25 0,25  |   |
-|   |  Partie II | 1 | x(t) = 1,25.10⁻⁵ U₀t² + 2.10⁻² y(t) = -5t² + 1. | 0,5 | -Know and exploit the relationships $\vec{F} = q\vec{E}$ and $E = \frac{U}{d}$ -Apply Newton's second law in the case of charged particle to: * find out the differential equation of motion; * establish the parametric equations of motion and exploit them. * find the equation of the path and exploit it to calculate the electric deflection.  |
-|   |   |  2 | $y = -\frac{4.10^5}{U_0}x + \frac{8.10^3}{U_0} + 1$ | 0,25  |   |
-|   |   |  3 | Demonstration. | 0,25  |   |
+Exercice4 Question Eléments de réponse Barème Référence de la question dans le cadre de référence
+Mécanique (3,25 points) Partie I 1-1 a = g(sin α - k cos α) 0,5 -Apply Newton's second law to determine the kinetic quantities $\vec{v}_G$ and $\vec{a}_G$ and dynamic quantities and exploit them. - Apply Newton's second law to find out the differential equation of a system's centre of inertia motion in horizontal or inclined plane and determine the characteristics of kinetic and dynamic quantities of motion. -Exploit the velocity-time graph: $v_G = f(t)$.
+1-2 a = 0,7 ms⁻². 0,25
+1-3 Verify the value of k. 0,25
+2-1 Demonstration 0,5 -Know and exploit the two models of frictional fluids (viscous forces): $\vec{F} = -k.v.\vec{i}$ and $\vec{F} = -k.v^2.\vec{i}$ -Know and apply the Euler's method to solve approximately differential equation - Apply Newton's second law to find out the differential equation of a system's centre of inertia motion in horizontal or inclined plane and determine the characteristics of kinetic and dynamic quantities of motion.
+2-2 $v_f = 10,6$ m.s⁻¹. 0,25
+2-3 Method ; $v_2 = 6,70$ m.s⁻¹. 0,25 0,25
+Partie II 1 x(t) = 1,25.10⁻⁵ U₀t² + 2.10⁻² y(t) = -5t² + 1. 0,5 -Know and exploit the relationships $\vec{F} = q\vec{E}$ and $E = \frac{U}{d}$ -Apply Newton's second law in the case of charged particle to: * find out the differential equation of motion; * establish the parametric equations of motion and exploit them. * find the equation of the path and exploit it to calculate the electric deflection.
+2 $y = -\frac{4.10^5}{U_0}x + \frac{8.10^3}{U_0} + 1$ 0,25
+3 Demonstration. 0,25
 
 f
 

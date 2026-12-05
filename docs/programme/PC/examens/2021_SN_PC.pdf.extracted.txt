@@ -1,8 +1,7 @@
-|  الصفحة 1 8 *1 | **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة العادية 2021** **- الموضوع -** |   | الصفحة 1 8 *1  |
-| --- | --- | --- | --- |
-|  SSSSSSSSSSSSSSSSSS |   | NS 28F | الصفحة العربية وزارة التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المركز الوطني للتقويم والامتحانات  |
-|  3h | مدة الإنجاز | الفيزياء والكيمياء | المادة  |
-|  7 | المعامل | شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) | الشعبة أو المسلك  |
+الصفحة 1 8 *1 **الامتحان الوطني الموحد للبكالوريا** **المسالك الدولية** **الدورة العادية 2021** **- الموضوع -** الصفحة 1 8 *1
+SSSSSSSSSSSSSSSSSS NS 28F الصفحة العربية وزارة التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المركز الوطني للتقويم والامتحانات
+3h مدة الإنجاز الفيزياء والكيمياء المادة
+7 المعامل شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) الشعبة أو المسلك
 
 L'usage de la calculatrice scientifique non programmable est autorisé.
 
@@ -30,8 +29,7 @@ Exercice V (2,75 points) :
 
 -- 1 of 8 --
 
-|  الصفحة 2 8 | NS 28F | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2021 - الموضوع - مادة: الفيزياء والكيمياء - شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) |   |
-| --- | --- | --- | --- |
+الصفحة 2 8 NS 28F الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2021 - الموضوع - مادة: الفيزياء والكيمياء - شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
 
 Barème
 
@@ -96,9 +94,8 @@ Un flacon, dont l'étiquette est illisible, contient une solution aqueuse Sₐ d
 
 -- 2 of 8 --
 
-|  الصفحة3 | NS 28F | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2021 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) |   |
-| --- | --- | --- | --- |
-|  8  |   |   |   |
+الصفحة3 NS 28F الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2021 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+8
 
 On notera AH pour désigner l'acide carboxylique et A$ ^{-} $ pour désigner sa base conjuguée.
 
@@ -130,12 +127,11 @@ La solution  $ S_{a} $  est préparée par dissolution de l'acide AH dans l'eau.
 
 0,5 2.4) Identifier l'acide carboxylique AH étudié en vous aidant du tableau des valeurs de pK$ _{A} $ des couples acide/base ci-dessous. Justifier votre réponse.
 
-|  Couple acide/base | Valeur de pKA  |
-| --- | --- |
-|  $ HCOOH/HCOO^{-} $ | 3,75  |
-|  $ C_6H_5-COOH/C_6H_5-COO^{-} $ | 4,2  |
-|  $ CH_3COOH/CH_3COO^{-} $ | 4,75  |
-|  $ CH_3-CH_2-COOH/CH_3-CH_2-COO^{-} $ | 4,9  |
+Couple acide/base Valeur de pKA
+$ HCOOH/HCOO^{-} $ 3,75
+$ C_6H_5-COOH/C_6H_5-COO^{-} $ 4,2
+$ CH_3COOH/CH_3COO^{-} $ 4,75
+$ CH_3-CH_2-COOH/CH_3-CH_2-COO^{-} $ 4,9
 
 0,75 3) Déterminer le volume  $ V_{b1} $  de la solution  $ S_{b} $  versée, au cours du dosage, pour que:  $ \frac{\left[\mathrm{AH}_{(\mathrm{aq})}\right]}{\left[\mathrm{A}_{(\mathrm{aq})}^{-}\right]}=2,24 $
 
@@ -151,9 +147,8 @@ Figure 1
 
 -- 3 of 8 --
 
-|  الصفحة4 | NS 28F | الامتحان الوطني الموحد للبيكالوريا - الدورة العادية 2021 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) |   |
-| --- | --- | --- | --- |
-|  8  |   |   |   |
+الصفحة4 NS 28F الامتحان الوطني الموحد للبيكالوريا - الدورة العادية 2021 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+8
 
 0,25
 
@@ -161,8 +156,7 @@ Figure 1
 
 L'expérience précédente montre que la lumière blanche :
 
-|  A | est monochromatique | B | n'est formée que de deux radiations différentes | C | est polychromatique  |
-| --- | --- | --- | --- | --- | --- |
+A est monochromatique B n'est formée que de deux radiations différentes C est polychromatique
 
 2) On éclaire le prisme (P) successivement par deux radiations lumineuses : l'une est rouge et l'autre est jaune.
 
@@ -223,15 +217,13 @@ Cet exercice se propose d'étudier un stimulateur cardiaque au plutonium 238.
 
 -- 4 of 8 --
 
-|  الصفحة5 | NS 28F | الامتحان الوطني الموحد للبيكالوريا - الدورة العادية 2021 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) |   |
-| --- | --- | --- | --- |
-|  8  |   |   |   |
+الصفحة5 NS 28F الامتحان الوطني الموحد للبيكالوريا - الدورة العادية 2021 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+8
 
 Données :
 
-|  noyau | Protactinium238 | Uranium234 | Uranium238 | Neptunium238 | Plutonium238  |
-| --- | --- | --- | --- | --- | --- |
-|  symbole | $ ^{238}_{91} $Pa | $ ^{234}_{92} $U | $ ^{238}_{92} $U | $ ^{238}_{93} $Np | $ ^{238}_{94} $Pu  |
+noyau Protactinium238 Uranium234 Uranium238 Neptunium238 Plutonium238
+symbole $ ^{238}_{91} $Pa $ ^{234}_{92} $U $ ^{238}_{92} $U $ ^{238}_{93} $Np $ ^{238}_{94} $Pu
 
 0,5
 
@@ -288,8 +280,7 @@ Figure 2
 
 -- 5 of 8 --
 
-|  الصفحة 6 8 | NS 28F | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2021 - الموضوع - مادة: الفيزياء والكيمياء- شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)  |
-| --- | --- | --- |
+الصفحة 6 8 NS 28F الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2021 - الموضوع - مادة: الفيزياء والكيمياء- شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
 
 0,5 1) Montrer que l'équation différentielle vérifiée par la tension u_c(t) s'écrit sous la forme :
 
@@ -353,9 +344,8 @@ Figure 6
 
 -- 6 of 8 --
 
-|  الصفحة7 | NS 28F | الامتحان الوطني الموحد للبيكالوريا - الدورة العادية 2021 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية) |   |
-| --- | --- | --- | --- |
-|  8  |   |   |   |
+الصفحة7 NS 28F الامتحان الوطني الموحد للبيكالوريا - الدورة العادية 2021 - الموضوع- مادة: الفيزياء والكيمياء- شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+8
 
 0,25
 
@@ -421,13 +411,12 @@ Figure 3
 
 -- 7 of 8 --
 
-|  الصفحة 8 8 | NS 28F | الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2021-الموضوع - مادة: الفيزياء والكيمياء-شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)  |
-| --- | --- | --- |
-|  vitesse v s'écrit : $$\frac{dv}{dt} + \frac{\alpha}{m} \cdot v^2 = g$$ .  |   |   |
-|  0,25 | 2.2) Trouver l'expression de la vitesse limite $$V_\ell$$ du mouvement en fonction de m, g et $$\alpha$$ .  |   |
-|  0,25 | 2.3) Déterminer graphiquement $$V_\ell$$ .  |   |
-|  0,25 | 2.4) En déduire la valeur de $$\alpha$$ .  |   |
-|  0,5 | 3) Sachant que la durée totale du mouvement de G depuis le début de la chute jusqu'à l'arrivée au sol est $$\Delta t = 70 \text{ s}$$, trouver la distance d parcourue par G durant le régime initial de la phase 2.  |   |
+الصفحة 8 8 NS 28F الامتحان الوطني الموحد للبكالوريا - الدورة العادية 2021-الموضوع - مادة: الفيزياء والكيمياء-شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+vitesse v s'écrit : $$\frac{dv}{dt} + \frac{\alpha}{m} \cdot v^2 = g$$ .
+0,25 2.2) Trouver l'expression de la vitesse limite $$V_\ell$$ du mouvement en fonction de m, g et $$\alpha$$ .
+0,25 2.3) Déterminer graphiquement $$V_\ell$$ .
+0,25 2.4) En déduire la valeur de $$\alpha$$ .
+0,5 3) Sachant que la durée totale du mouvement de G depuis le début de la chute jusqu'à l'arrivée au sol est $$\Delta t = 70 \text{ s}$$, trouver la distance d parcourue par G durant le régime initial de la phase 2.
 
 -- 8 of 8 --
 

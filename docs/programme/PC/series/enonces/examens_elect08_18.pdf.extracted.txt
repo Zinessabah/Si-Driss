@@ -1574,7 +1574,7 @@ Après fermeture du circuit, on visualise, à l'aide d'un système d’acquisiti
 
 AK
 
-|                 ١
+١
 
 i                   |
 
