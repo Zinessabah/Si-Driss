@@ -1,0 +1,53 @@
+{
+  "id": "2010_SR_PC",
+  "branche": "PC",
+  "categorie": "examens",
+  "annee": 2010,
+  "session": "SR",
+  "titre": "Examen 2010_SR_PC",
+  "pdf": "2010_SR_PC.pdf",
+  "pages": 7,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice 1 : CHIMIE",
+      "pages": [
+        2,
+        3
+      ],
+      "figures": 2
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercice 2 : Les ondes - Étude de la propagation d'une onde dans une fibre optique",
+      "pages": [
+        3,
+        4
+      ],
+      "figures": 6
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice 3 : Electricité - Étude d'un circuit électrique RLC",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "figures": 6
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercice 4 : Mécanique - Détermination de quelques paramètres physiques caractérisant la planète Mars",
+      "pages": [
+        6,
+        7
+      ],
+      "figures": 0
+    }
+  ]
+}

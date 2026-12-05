@@ -1,0 +1,52 @@
+{
+  "id": "2008_SN_PC",
+  "branche": "PC",
+  "categorie": "examens",
+  "annee": 2008,
+  "session": "SN",
+  "titre": "Examen 2008_SN_PC",
+  "pdf": "2008_SN_PC.pdf",
+  "pages": 6,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice 1 : CHIMIE",
+      "pages": [
+        2,
+        3
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercice 2 : Les transformations nucléaires - Applications dans le domaine médical",
+      "pages": [
+        3,
+        4
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice 3 : Electricité - Les utilisations du condensateur",
+      "pages": [
+        4,
+        5
+      ],
+      "figures": 3
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercice 4 : Mécanique - Étude de la chute d'un corps solide dans un champ de pesanteur uniforme",
+      "pages": [
+        5,
+        6
+      ],
+      "figures": 1
+    }
+  ]
+}

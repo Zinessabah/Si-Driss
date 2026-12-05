@@ -1,0 +1,56 @@
+{
+  "id": "2009_SR_PC",
+  "branche": "PC",
+  "categorie": "examens",
+  "annee": 2009,
+  "session": "SR",
+  "titre": "Examen 2009_SR_PC",
+  "pdf": "2009_SR_PC.pdf",
+  "pages": 6,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice 1 : Chimie : (07 points)",
+      "pages": [
+        2,
+        3
+      ],
+      "points": 7,
+      "figures": 2
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercice 2 : Les ondes (03 points)",
+      "pages": [
+        3,
+        4
+      ],
+      "points": 3,
+      "figures": 5
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice 3 : Electricité (04,5 points)",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "points": 4.5,
+      "figures": 1
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercice 4 : Mécanique (05,5 points)",
+      "pages": [
+        6
+      ],
+      "points": 5.5,
+      "figures": 1
+    }
+  ]
+}

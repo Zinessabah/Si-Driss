@@ -1,0 +1,57 @@
+{
+  "id": "2018_SR_PC",
+  "branche": "PC",
+  "categorie": "examens",
+  "annee": 2018,
+  "session": "SR",
+  "titre": "Examen 2018_SR_PC",
+  "pdf": "2018_SR_PC.pdf",
+  "pages": 7,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "EXERCICE I (7 points)",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "points": 7,
+      "figures": 2
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "EXERCICE II (2,5 points)",
+      "pages": [
+        4
+      ],
+      "points": 2.5,
+      "figures": 0
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "EXERCICE III ( 4,5 points)",
+      "pages": [
+        4,
+        5
+      ],
+      "points": 4.5,
+      "figures": 3
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "EXERCICE IV (6 points).",
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "points": 6,
+      "figures": 2
+    }
+  ]
+}

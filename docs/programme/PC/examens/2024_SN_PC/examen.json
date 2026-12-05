@@ -1,0 +1,66 @@
+{
+  "id": "2024_SN_PC",
+  "branche": "PC",
+  "categorie": "examens",
+  "annee": 2024,
+  "session": "SN",
+  "titre": "Examen 2024_SN_PC",
+  "pdf": "2024_SN_PC.pdf",
+  "pages": 6,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "EXERCICE 1 (7 points) : Chimie",
+      "pages": [
+        2,
+        3
+      ],
+      "points": 7,
+      "figures": 0
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "EXERCICE 2 (2,5 points) : Propagation d'un signal à la surface de l'eau",
+      "pages": [
+        3,
+        4
+      ],
+      "points": 2.5,
+      "figures": 0
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "EXERCICE 3 (2 points) : Désintégration de l'iridium 192",
+      "pages": [
+        4
+      ],
+      "points": 2,
+      "figures": 0
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "EXERCICE 4 (3,5 points): Electricité",
+      "pages": [
+        4,
+        5
+      ],
+      "points": 3.5,
+      "figures": 4
+    },
+    {
+      "numero": 5,
+      "fichier": "exercice-05.md",
+      "titre": "EXERCICE 5 (5 points): Mécanique",
+      "pages": [
+        5,
+        6
+      ],
+      "points": 5,
+      "figures": 3
+    }
+  ]
+}

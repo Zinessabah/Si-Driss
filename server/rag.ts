@@ -325,7 +325,7 @@ function offsetToPage(offset: number, markers: PageMarker[], bodyContent = ''): 
   return markers[markers.length - 1].page;
 }
 
-function computeExamPageRange(
+export function computeExamPageRange(
   bodyContent: string,
   rawStart: number,
   rawEnd: number,
@@ -444,14 +444,17 @@ function findSectionByExerciseNumber(normBody: string, exerciseNumber: number): 
   const arPattern = arOrd ? `(?:${arOrd}|${exerciseNumber})` : String(exerciseNumber);
 
   const targetRe = new RegExp(
-    `(?:^[\\s>*#]*(?:EXERCICE|EXERCISE)\\s*${numPattern}\\b|^[\\s>*#]*(?:التمرين\\s*${arPattern}|${arPattern}\\s*التمرين)(?:\\s|\\(|$))`,
+    `(?:^[\\s>*#]*(?:BAR[ÈE]ME[ \\t]+)?(?:EXERCICE|EXERCISE)\\s*${numPattern}\\b|^[\\s>*#]*(?:التمرين\\s*${arPattern}|${arPattern}\\s*التمرين)(?:\\s|\\(|$))`,
     'gim'
   );
 
   const summaryBoundary = computeSummaryBoundary(normBody);
   const arOrdAll = '(?:الاول|الثاني|الثالث|الرابع|الخامس|[1-5])';
+  // Le titre peut être préfixé (« **PHYSIQUE** *Exercice 2…* », « Barème Exercice 2 »).
+  // On accepte donc ces préfixes connus avant « Exercice N » pour ne pas avaler
+  // l'exercice suivant dans la section courante.
   const nextRe = new RegExp(
-    `^[\\s>*#|]*(?:EXERCICE|EXERCISE)\\s*(?:[1-5]|[I]{1,3}|IV|V)\\b|^[\\s>*#|]*(?:التمرين\\s*${arOrdAll}|${arOrdAll}\\s*التمرين)(?:\\s|\\(|$)|===+\\s*TRANSCRIPTION\\s*VISUELLE`,
+    `^[\\s>*#|]*(?:(?:BAR[ÈE]ME|PHYSIQUE|CHIMIE|PHYSICS|CHEMISTRY|MATI[EÈ]RE)\\b[\\s>*#|]*)?(?:EXERCICE|EXERCISE)\\s*(?:N[°º]\\s*)?(?:[1-5]|[I]{1,3}|IV|V)\\b|^[\\s>*#|]*(?:التمرين\\s*${arOrdAll}|${arOrdAll}\\s*التمرين)(?:\\s|\\(|$)|===+\\s*TRANSCRIPTION\\s*VISUELLE`,
     'im'
   );
 

@@ -1,0 +1,55 @@
+{
+  "id": "2019_SN_SM_EN",
+  "branche": "SM",
+  "categorie": "examens",
+  "annee": 2019,
+  "session": "SN",
+  "titre": "Examen 2019_SN_SM_EN",
+  "pdf": "2019_SN_SM_EN.pdf",
+  "pages": 4,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercise 1: Chemistry (7 points)",
+      "pages": [
+        1,
+        2
+      ],
+      "points": 7,
+      "figures": 3
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercise 2: Nuclear transformations (2,5 points)",
+      "pages": [
+        2,
+        3
+      ],
+      "points": 2.5,
+      "figures": 1
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercise 3: Electricity (5 points)",
+      "pages": [
+        3,
+        4
+      ],
+      "points": 5,
+      "figures": 4
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercise 4: Mechanics (5,5 points)",
+      "pages": [
+        4
+      ],
+      "points": 5.5,
+      "figures": 2
+    }
+  ]
+}

@@ -114,6 +114,29 @@ function validateStructuredExams(issues: Issue[]): number {
         if (content.trim().length < 300) {
           issues.push({ file: `${rel}/${ex.fichier}`, message: 'contenu trop court' });
         }
+        const bodyStart = content.replace(/^---[\s\S]*?\n---\n/, '').trimStart().split('\n')[0] || '';
+        if (typeof ex.numero === 'number') {
+          const roman = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'][ex.numero] || '';
+          const numberPattern = roman ? `(?:${ex.numero}|${roman})` : String(ex.numero);
+          const headingOk = new RegExp(
+            `^(?:Barème\\s+)?(?:Exercice|Exercise|EXERCICE|EXERCISE)\\s*(?:N[°º]\\s*)?${numberPattern}\\b`,
+            'i'
+          ).test(bodyStart);
+          if (!headingOk) {
+            issues.push({
+              file: `${rel}/${ex.fichier}`,
+              message: `l’exercice ${ex.numero} ne commence pas par son en-tête : « ${bodyStart.slice(0, 60)} »`,
+            });
+          }
+        }
+        if (Array.isArray(ex.pages) && ex.pages.length > 0) {
+          const maxPage = typeof manifest.pages === 'number' ? manifest.pages : 0;
+          const invalid = ex.pages.some((p) => !Number.isInteger(p) || p < 1 || (maxPage > 0 && p > maxPage));
+          const sorted = ex.pages.every((p, i) => i === 0 || p >= ex.pages![i - 1]);
+          if (invalid || !sorted) {
+            issues.push({ file: `${rel}/examen.json`, message: `pages invalides pour l’exercice ${ex.numero}` });
+          }
+        }
       }
     } catch (err: any) {
       issues.push({ file: `${rel}/examen.json`, message: `manifeste illisible : ${err?.message || err}` });

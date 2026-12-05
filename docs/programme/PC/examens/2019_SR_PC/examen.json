@@ -1,0 +1,57 @@
+{
+  "id": "2019_SR_PC",
+  "branche": "PC",
+  "categorie": "examens",
+  "annee": 2019,
+  "session": "SR",
+  "titre": "Examen 2019_SR_PC",
+  "pdf": "2019_SR_PC.pdf",
+  "pages": 7,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "EXERCICE I (7 points)",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "points": 7,
+      "figures": 1
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "EXERCICE II (2,5 points)",
+      "pages": [
+        4
+      ],
+      "points": 2.5,
+      "figures": 1
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "EXERCICE III (5 points)",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "points": 5,
+      "figures": 3
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "EXERCICE IV (5,5 points)",
+      "pages": [
+        6,
+        7
+      ],
+      "points": 5.5,
+      "figures": 3
+    }
+  ]
+}

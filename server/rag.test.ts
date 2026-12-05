@@ -98,6 +98,39 @@ test('extractExamExercise gère un en-tête enfermé dans une ligne de tableau',
   assert.doesNotMatch(result.exerciseText, /exercice III/);
 });
 
+test('extractExamExercise gère un barème sur la même ligne que l’en-tête', () => {
+  const raw = [
+    'Exercice 1 : Chimie',
+    'Question de chimie',
+    'Barème Exercice 2 : (03 points)',
+    'Question de l’exercice 2',
+    'Exercice 3 : Mécanique',
+    'Question de mécanique',
+  ].join('\n');
+
+  const result = extractExamExercise(raw, null, 2);
+  assert.equal(result.matchedSection, true);
+  assert.match(result.exerciseText, /Question de l’exercice 2/);
+  assert.doesNotMatch(result.exerciseText, /Question de mécanique/);
+});
+
+test('extractExamExercise démarre à l’en-tête, pas au mot Barème isolé', () => {
+  const raw = [
+    'Barème',
+    '',
+    'EXERCICE I (7 points)',
+    'Question de l’exercice I',
+    'EXERCICE II (3 points)',
+    'Question de l’exercice II',
+  ].join('\n');
+
+  const result = extractExamExercise(raw, null, 1);
+  assert.equal(result.matchedSection, true);
+  assert.match(result.exerciseText, /^EXERCICE I/);
+  assert.doesNotMatch(result.exerciseText, /Barème/);
+  assert.doesNotMatch(result.exerciseText, /exercice II/);
+});
+
 test('assertSafeRemoteBaseUrl refuse loopback, privé, link-local et HTTP', async () => {
   const refused = [
     'http://example.com/v1',

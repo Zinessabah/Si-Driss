@@ -1,0 +1,53 @@
+{
+  "id": "2008_SR_PC",
+  "branche": "PC",
+  "categorie": "examens",
+  "annee": 2008,
+  "session": "SR",
+  "titre": "Examen 2008_SR_PC",
+  "pdf": "2008_SR_PC.pdf",
+  "pages": 7,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice 1 : CHIMIE Etude du vinaigre commercial",
+      "pages": [
+        2,
+        3
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercise 2 : Les ondes - Mesure du diamètre d’un fil fin",
+      "pages": [
+        3,
+        4
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice 3 : Electricité - Principe du lancement d'une étincelle dans le moteur d'une voiture",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "figures": 1
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercice 4 : Mécanique - Étude du mouvement d'un satellite dans le champ de pesanteur",
+      "pages": [
+        6,
+        7
+      ],
+      "figures": 2
+    }
+  ]
+}
