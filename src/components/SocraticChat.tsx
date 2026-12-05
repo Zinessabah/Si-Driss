@@ -5,6 +5,7 @@ import {
   BookOpen,
   RefreshCw,
   Volume2,
+  VolumeX,
   Lightbulb,
   MessageSquare,
   Zap,
@@ -130,6 +131,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
   const [currentSessionTitle, setCurrentSessionTitle] = useState<string>('Nouvelle discussion');
   const [saveToast, setSaveToast] = useState<string | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [speakingMessageId, setSpeakingMessageId] = useState<string | null>(null);
 
   // API Key management
   const { apiKey, hasApiKey, getAuthHeaders } = useApiKey();
@@ -1168,22 +1170,32 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
     } catch {}
   };
 
-  const speakText = (text: string) => {
-    if ('speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
-      const clean = text
-        .replace(/\$+/g, '')
-        .replace(/\*+/g, '')
-        .replace(/#/g, '')
-        .replace(/\\frac\{([^}]+)\}\{([^}]+)\}/g, '$1 sur $2')
-        .replace(/\\tau/g, 'tau')
-        .replace(/\\lambda/g, 'lambda');
+  const speakText = (text: string, messageId: string) => {
+    if (!('speechSynthesis' in window)) return;
 
-      const utterance = new SpeechSynthesisUtterance(clean);
-      utterance.lang = 'fr-FR';
-      utterance.rate = 1.0;
-      window.speechSynthesis.speak(utterance);
+    // Deuxième clic sur le même message = arrêt immédiat (bouton muet).
+    if (speakingMessageId === messageId) {
+      window.speechSynthesis.cancel();
+      setSpeakingMessageId(null);
+      return;
     }
+
+    window.speechSynthesis.cancel();
+    const clean = text
+      .replace(/\$+/g, '')
+      .replace(/\*+/g, '')
+      .replace(/#/g, '')
+      .replace(/\\frac\{([^}]+)\}\{([^}]+)\}/g, '$1 sur $2')
+      .replace(/\\tau/g, 'tau')
+      .replace(/\\lambda/g, 'lambda');
+
+    const utterance = new SpeechSynthesisUtterance(clean);
+    utterance.lang = 'fr-FR';
+    utterance.rate = 1.0;
+    utterance.onend = () => setSpeakingMessageId((current) => (current === messageId ? null : current));
+    utterance.onerror = () => setSpeakingMessageId((current) => (current === messageId ? null : current));
+    setSpeakingMessageId(messageId);
+    window.speechSynthesis.speak(utterance);
   };
 
   const hasUserMessages = messages.some((m) => m.role === 'user');
@@ -1464,12 +1476,25 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
 
                     <button
                       type="button"
-                      onClick={() => speakText(msg.content)}
-                      className="p-1.5 rounded-lg hover:bg-[#1e1f20] hover:text-[#e3e3e3] transition flex items-center gap-1 text-[11px]"
-                      title="Écouter l'explication (lecture vocale)"
+                      onClick={() => speakText(msg.content, msg.id)}
+                      aria-pressed={speakingMessageId === msg.id}
+                      className={`p-1.5 rounded-lg transition flex items-center gap-1 text-[11px] ${
+                        speakingMessageId === msg.id
+                          ? 'bg-rose-500/10 text-rose-400 hover:bg-rose-500/20'
+                          : 'hover:bg-[#1e1f20] hover:text-[#e3e3e3]'
+                      }`}
+                      title={
+                        speakingMessageId === msg.id
+                          ? 'Couper la lecture vocale'
+                          : "Écouter l'explication (lecture vocale)"
+                      }
                     >
-                      <Volume2 className="w-3.5 h-3.5" />
-                      <span>Écouter</span>
+                      {speakingMessageId === msg.id ? (
+                        <VolumeX className="w-3.5 h-3.5" />
+                      ) : (
+                        <Volume2 className="w-3.5 h-3.5" />
+                      )}
+                      <span>{speakingMessageId === msg.id ? 'Couper' : 'Écouter'}</span>
                     </button>
 
                     <div className="h-3 w-px bg-[#3c4043] mx-1" />
