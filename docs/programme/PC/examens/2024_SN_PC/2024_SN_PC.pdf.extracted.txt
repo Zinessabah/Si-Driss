@@ -1,0 +1,385 @@
+الصفحة االمتحان الوطني الموحد للبكالوريا
+الدورة العادية	0202
+-	الموضوع	-
+المركز الوطني للتقويم واالمتحانات
+1
+6
+*I
+ SSSSSSSSSSSSSSSSSSSS-SSSS NS 28F
+مدة
+اإلنجاز الفيزياء والكيمياء
+ا	لمعامل شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+3h
+7
+المادة
+الشعبة	المسلك
+ L’usage de la calculatrice scientifique non programmable est autorisé.
+ On donnera les expressions littérales avant de passer aux applications
+numériques.
+ Les exercices peuvent être traités selon l’ordre choisi par le candidat.
+Le sujet comporte cinq exercices : un exercice de chimie et quatre exercices de physique.
+Exercice 1 : ( 7 points )
+- Suivi temporel d’une transformation chimique
+- Dosage d’une solution aqueuse
+Exercice 2 : ( 2,5 points )
+- Propagation d’un signal mécanique
+Exercice 3 : ( 2 points )
+- Désintégration d’un radioélément
+Exercice 4 :( 3,5 points )
+- Décharge d’un condensateur dans un dipôle RL
+- Réponse d’un dipôle RL à un échelon de tension
+Exercice 5 : ( 5 points )
+- Chute verticale d’une bille dans un liquide
+- Mouvement d’un système mécanique
+Www.AdrarPhysic.Fr
+
+-- 1 of 6 --
+
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2024	–	الموضوع
+-	ماد	ة:	الفيزياء والكيمياء	-
+شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+NS 28F	2
+6
+الصفحة
+2
+0
+10	5
+4
+Figure 2
+EXERCICE 1 (7 points) : Chimie
+L'acide ascorbique, de formule brute	6 8 6	C H O	 appelé vitamine C, est un antioxydant présent dans de
+nombreux fruits et légumes. La vitamine C possède des propriétés rédox et
+acido-basiques. Cette vitamine se dégrade à la chaleur, à l’air ;...
+On se propose d’étudier dans cet exercice :
+- le suivi temporel de la dégradation de la vitamine C dans un jus d'orange,
+- le dosage d’une solution aqueuse contenant de la vitamine C.
+Partie 1 : Suivi temporel de la dégradation de la vitamine C dans un jus d'orange
+On dispose d’une solution (S) de jus d'orange de volumeV 200mL		 à une température	 . Si on expose ce
+jus à l’air, la vitamine C qu’il contient se dégrade par oxydation avec le dioxygène.
+On suit, par dosage, l’évolution temporelle de la dégradation de cette vitamine. Le graphe de la figure1
+représente l’évolution temporelle de l’avancement x de la réaction d’oxydation de la vitamine C. La droite
+(T)
+dans la figure 1 représente la tangente à la courbe au point d’abscisse	1	t t 60h	 	 .
+1- Répondre par vrai ou faux (sans justification) aux
+affirmations suivantes : (0,75 pt)
+a- La concentration initiale des réactifs est un facteur cinétique.
+b- L’évolution d’un système chimique est toujours considérée
+comme terminée au bout d’une durée égale à deux fois le temps
+de demi-réaction.
+c-Plus les chocs entre les espèces réactives sont nombreux et
+efficaces, plus la réaction chimique est rapide.
+2- Déterminer graphiquement1/2	t le temps de
+demi-réaction. (0,5pt)
+3- Déterminer, en unité1 1
+mmol.L .h  , la vitesse volumique de
+la réaction à l’instant1	t . (1pt)
+Partie 2 : Dosage d’une solution aqueuse de la vitamine C
+Un comprimé de vitamine C contient250mg	 d'acide ascorbique. Ce comprimé a été laissé plusieurs jours à
+l'air libre. La vitamine C qu'il contient a réagi avec le
+dioxygène de l'air. On souhaite déterminer la masse
+d'acide ascorbique restant dans le comprimé à l’aide
+d'un titrage pH-métrique.
+Données :
+- Toutes les mesures sont effectuées à25 C		 ;
+- Produit ionique de l’eau :14
+e	K 10
+	 ;
+- L’acide ascorbique	6 8 6	C H O	 est notéAH	 et le couple
+acide/base associé est	(aq) (aq)	AH / A ;
+- Masse molaire :1
+M(AH) 176g.mol
+	 .
+On écrase le comprimé laissé à l’air libre et on le
+dissout dans l’eau, ainsi on obtient une solution
+aqueuse	A	S	 d’acide ascorbiqueAH	 de concentration
+molaire	A	C	 et de volume	SA	V 50,0mL		 .
+40
+0,2
+0,1
+0 80 Figure 1
+
+-- 2 of 6 --
+
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2024	–	الموضوع
+-	ماد	ة:	الفيزياء والكيمياء	-
+شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+NS 28F	3
+6
+الصفحة
+On prend le volume	A	V 15,0mL		 de	A	S	 auquel on ajoute progressivement un volume	B	V	 d’une solution
+aqueuse	B	S	 d’hydroxyde de sodium	(aq) (aq)	Na HO 
+	 de concentration2 1
+B	C 1,50.10 mol.L 
+	 .
+Seule la réaction acido-basique entre l’acide ascorbiqueAH	 et l’hydroxyde de sodium sera prise en compte.
+La courbe	1	(C )	 de la figure 2 (page 2/6) représente les variations depH	 du mélange réactionnel en fonction de
+B	V
+et la courbe	2	(C )	 représente les variations deB
+dpH
+dV en fonction de	B	V	 .
+1- Ecrire l’équation modélisant la réaction qui a lieu lors de ce dosage. (0,5pt)
+2- Déterminer graphiquement le volume	BE	V	 versé à l’équivalence. (0,5pt)
+3- Déterminer la valeur de	A	C	 . (0,5pt)
+4- En déduire la masse m restante de vitamine C dans le comprimé laissé à l'air libre. (0,75pt)
+5/5-1- A partir de l’expression de la constante d’acidité	A	K	 du couple	(aq) (aq)	AH / A , établir l’expression de
+son	A	pK	 en fonction depH	 du mélange réactionnel et des concentrations molaires	(aq) éq
+AH	  	 et	(aq) éq
+A
+  	 à
+l’équilibre. (0,5pt)
+5-2- Pour un volume	B	V	 versé de	B	S	 tel que	B BE	0 V V	 	 montrer, en s’aidant du tableau d’avancement de la
+réaction de dosage, que :(aq) eq BE
+B	(aq) eq
+AH V 1
+V	A
+    
+  
+ . (0,75pt)
+5-3- On choisit	B	V 8,5mL		 . Déduire de ce qui précède la valeur du	A	pK	 du couple	(aq) (aq)	AH / A . (0,75pt)
+5-4- Déterminer la valeur de la constante d’équilibreK	 associée à l’équation de la réaction de dosage. (0,5pt)
+EXERCICE 2 (2,5 points) : Propagation d’un signal à la surface de l’eau
+On se propose dans cet exercice d’étudier la propagation d'un signal mécanique à la surface de l’eau.
+Un caillou jeté, en un point O, dans une cuve contenant de l'eau de profondeur h, provoque la formation d'une
+onde circulaire qui se propage à la surface de l’eau. (Figure ci-dessous)
+1- Choisir la proposition juste parmi les propositions suivantes :(0,5pt)
+A Une onde progressive périodique est caractérisée par sa célérité.
+B Un milieu est dispersif si la célérité de l’onde dépend de sa période T.
+C Lors de la diffraction dans un même milieu, la célérité de l’onde est modifiée.
+D Les ondes mécaniques progressives peuvent se propager dans le vide.
+2- La figure suivante donne l’aspect de la surface de l’eau à deux instants t1 et t2.
+Le tableau suivant donne les valeurs des rayons du front d’onde à
+des instants donnés :
+2-1- Déterminer la valeur de la célérité v de l'onde. (0,5pt)
+2-2- En déduire la valeur de l’instant t2. (0,5pt)
+3- On peut estimer la célérité v de l’onde qui se propage à la
+surface d’eau par la relation :v = g.h	 avec g = 9,8 m.s-2 étant
+l’intensité de la pesanteur et h la profondeur de l’eau.
+t(s) 0	1t	2 1	t t 1,5	 
+r(cm) 0	1r 14		2r 56	
+L’aspect à
+l’instant
+L’aspect à
+l’instant
+Caillou
+
+-- 3 of 6 --
+
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2024	–	الموضوع
+-	ماد	ة:	الفيزياء والكيمياء	-
+شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+NS 28F	4
+6
+الصفحة
+-2
+0
+2
+Figure 2
+Figure 1
+K
+(L,r)
+C
+R
+uC
+3-1- En utilisant les équations aux dimensions, vérifier l’homogénéité de cette relation. (0,5pt)
+3-2- Calculer h. (0,5pt)
+EXERCICE 3 (2 points) : Désintégration de l’iridium 192
+La curiethérapie est une technique qui consiste à traiter des tumeurs cancéreuses par insertion d’une source
+radioactive à proximité de ces tumeurs. L’un des éléments radioactifs utilisés pour cette technique est
+l’iridium 192 :192
+77 Ir	 . La source radioactive émet des rayonnements qui détruisent les cellules tumorales qu'ils
+traversent.
+Lors du traitement d’une tumeur, l’iridium 192 donne, essentiellement par désintégration, un noyau de
+platine192
+78 Pt	 et une particule chargée avec émission d’un rayonnement	 (gamma).
+Donnée : La demi-vie de l’iridium 192 :6
+1/2	t 74 jours 6,3936.10 s	 	 .
+1- Déterminer la composition du noyau de l’iridium192
+77 Ir	 . (0,5pt)
+2- Écrire l'équation de désintégration de l'iridium 192 en précisant le type de cette désintégration. (0,5pt)
+3-On suppose que le corps humain ne contient pas initialement de l’iridium. A la datet 0		 , on implante à un
+patient un fil métallique contenant une source d’iridium192. L’activité de cette source à cette date est :2
+0	a 1,08.10 Bq
+	
+.
+3-1- Calculer	0	N	 le nombre de noyaux d’iridium 192 se trouvant dans cette source àt 0		 . (0,5pt)
+3-2- Déterminer Nd le nombre de noyaux d’iridium 192 désintégrés au bout de deux ans( t 730 jours)	 	 .
+Commenter le résultat obtenu. (0,5pt)
+EXERCICE 4 (3,5 points): Electricité
+Dans les circuits électriques, une bobine peut se comporter comme un conducteur ohmique ou différemment
+selon le type du courant électrique utilisé et les condensateurs peuvent stocker de l’énergie et la restituer en
+cas de besoin.
+On se propose dans cet exercice d’étudier :
+- la décharge d’un condensateur dans un dipôleRL	 ,
+- la réponse d’un dipôleRL	 à un échelon de tension.
+1-Décharge d’un condensateur dans un dipôle RL
+Le circuit électrique de la figure 1 comporte :
+- un condensateur de capacitéC 0, 22nF		 ,
+- une bobine(b)	 d’inductance L et de résistancer ,
+- un conducteur ohmique de résistance R
+ajustable,
+- un interrupteurK	 .
+Le condensateur est initialement chargé
+totalement par un générateur de tension idéale de
+force électromotriceE	 .
+On ajuste la résistanceR	 à une valeur	0	R R		 .
+On ferme l’interrupteur K à l’instantt 0		 .
+La courbe de la figure 2 représente l’évolution
+temporelle de la tension	C	u (t)	 aux bornes du
+condensateur. Www.AdrarPhysic.Fr
+
+-- 4 of 6 --
+
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2024	–	الموضوع
+-	ماد	ة:	الفيزياء والكيمياء	-
+شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+NS 28F	5
+6
+الصفحة
+2	1
+0
+2
+1
+Figure 4
+-
+Figure 1
+1-1- Expliquer de point de vue énergétique l’amortissement observé des oscillations dans le circuit. (0,25pt)
+1-2- Etablir l’équation différentielle vérifiée par la tension	C	u (t)	 aux bornes du condensateur. (0,5pt)
+1-3- Indiquer, en justifiant, dans quel dipôle est principalement emmagasinée l’énergie totale de l’oscillateur à
+l’instant1t puis à l’instant2t (figure 2). (0,5pt)
+1-4- Calculer	j t	E = ΔE	 l’énergie dissipée par effet joule dans le circuit entre les instantst 0		 et	2	t t		 . (0,75pt)
+2-Réponse d’un dipôle RL à un échelon de tension
+On réalise le circuit schématisé dans la figure 3 en utilisant le
+générateur de tension de force électromotriceE 6 V		 ; la bobine(b)	 et
+le conducteur ohmique de résistanceR	 ajustable et l’interrupteurK	 ,
+précédemment utilisés.
+On ajuste la valeur de la résistanceR	 à une valeur	1	R	 et on ferme
+l’interrupteur K à l’instant0	t 0		 .
+2-1- En appliquant la loi d’additivité des tensions, montrer
+que :	1	R r	di E
+i
+dt L L
+	 
+  	 
+  . (0,5pt)
+2-2- La courbe de la figure 4 représente les variations dedi
+dt
+en fonction de l’intensitéi .
+En s’aidant du graphe de la figure 4 :
+2-2-1- Vérifier que la valeur deL	 est :L 2mH		 . (0,5pt)
+2-2-2- Déterminer la valeur de la constante de temps du circuit. (0,5pt)
+EXERCICE 5 (5 points): Mécanique
+Les parties 1 et 2 sont indépendantes
+Partie 1 : Chute verticale d’une bille dans un liquide
+On étudie le mouvement, dans un liquide(L)	 , d’une bille(S)	 de centre d’inertieG	 , homogène, de masse
+B	m
+, de volume	B	V	 et de masse volumique	B		 .
+On étudie le mouvement de G dans un repère(O, k)	 lié à un référentiel terrestre supposé
+galiléen.
+On repère la position deG	 à chaque instant t par la cotez	 sur l’axe vertical(O, k)	 dirigé
+vers le bas.
+A l’instant de date0	t , prise comme origine des dates	0	(t 0)		 , on lâche la bille dans le
+liquide(L)	 sans vitesse initiale d’une position où la cote deG	 est nulle(z 0)		 (figure 1).
+Au cours de la chute dans le liquide, la bille(S)	 est soumise, en plus de son poids, à :
+- la force de frottement fluide :f .v	 	 où	z	v v .k		 et	 le coefficient de frottement
+fluide ;
+- la poussée d’Archimède:	L B	F .V . g	 	 oùg	 est l’intensité de la pesanteur
+et	L		 la masse volumique du liquide(L)	 .
+Données : - Intensité de la pesanteur :2
+g 10 m.s
+	 ;	B	m 5,0g		 ;3 3
+B 5,526.10 kg.m
+ 
+Figure 3
+Figure 1
+K
+K
+(L,r)
+R
+R (b)
+i
+E
+
+-- 5 of 6 --
+
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورة العادية	2024	–	الموضوع
+-	ماد	ة:	الفيزياء والكيمياء	-
+شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+NS 28F	6
+6
+الصفحة
+0,2
+0,4
+0,1 0,2
+0
+Figure 2
+vz (m.s-1)
+t ( s)
+(T)
+Figure 3
+(S)
+câble
+y
+x
+(S) α
++
+1- En appliquant la deuxième loi de Newton, montrer que la vitesse	z	v (t)	 de G obéit à l’équation
+différentielle:	z L
+z
+B
+dv 1 v g 1
+dt
+ 	
+  	 
+ 	  avec	 le temps caractéristique du mouvement de(S)	 . (0,75 pt)
+2- L’exploitation d’un enregistrement vidéo du mouvement
+deG	 à l’aide d’un logiciel adéquat, a permis d’obtenir la
+courbe de la figure 2 représentant l’évolution temporelle de
+la vitesse	z	v (t)	 deG	 .
+Dans la figure 2,(T)	 représente la tangente à la courbe au
+point d’abscisse	0	t 0		 .
+Par exploitation de la courbe de la figure 2, déterminer la
+valeur de:
+2-1- la vitesse limitev	 du mouvement de G. (0,25 pt)
+2-2-	 le temps caractéristique du mouvement deG	 . (0,25 pt)
+2-3- l’accélération	0	a	 du mouvement deG	 à l’instant0	t 0		 . (0,5 pt)
+3- Déduire la valeur de	 et celle de	L		 . (1 pt)
+Partie 2 : Mouvement d’un système mécanique
+On se propose d’étudier le mouvement d’un système mécanique et de déterminer quelques paramètres de ce
+mouvement. Ce système mécanique représenté sur la figure 3 est constitué :
+- d’une charge(C)	 de masse m et de centre d’inertie G susceptible de glisser sans frottement sur un plan
+incliné d’un angle	 par rapport au plan horizontal ;
+- d’un cylindre( )	C	 de rayon r et de moment d’inertieJ	 par rapport à son axe de
+rotation( )		 .Le cylindre est susceptible de tourner sans frottement autour de
+l’axe( )		 sous l’effet d’un couple moteur de momentM	 constant ;
+- d’un câble inextensible de masse négligeable qui s’enroule sans
+glissement sur( )	C	 et attaché à la charge(C)	 .
+Données : Intensité de la pesanteur :2
+g 10m.s
+	 ;	r 10cm		 ;
+m 100kg		
+;	45
+ 	 ;2 2
+J 2.10 kg.m
+ 	 .
+On étudie le mouvement du système mécanique 		(C); ( )	C	 dans un repère
+lié à un référentiel terrestre supposé galiléen.
+On repère la position d’un point du cylindre à chaque instant t par son abscisse angulaire	 et la position du
+centre d’inertieG	 de(C)	 par son abscisse x suivant l’axe(O,i)	 .
+1-L’équation horaire du mouvement d’un point du cylindre( )	C	 s’écrit :2
+(t) 20t	 	 avec	 enrad	 et t en s.
+1-1- Vérifier que l’accélération du mouvement deG	 est :2
+G	a 4m.s
+	 . (0,5 pt)
+1-2- Déterminer la distance d parcourue parG	 pendant les deux premières secondes. (0,75 pt)
+2- En appliquant la deuxième loi de Newton et la relation fondamentale de la dynamique dans le cas de la
+rotation au système mécanique 		(C); ( )	C	 , montrer que2	G	a ( J m.r ) mgr sin
+r    	M =	 .
+Calculer la valeur deM	 . (1 pt) Www.AdrarPhysic.Fr
+
+-- 6 of 6 --
+

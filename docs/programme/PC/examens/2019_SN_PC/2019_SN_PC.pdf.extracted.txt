@@ -1,0 +1,431 @@
+الصفحة
+1
+7
+
+المادة	الفيزياء والكيمياء	مدة االنجاز	3
+الشعبة	أو	المسلك	شعبة العلوم التجريبية	:	مسلك العلوم الفيزيائية	–	خيار فرنسية	المعامل	7
+المركز الوطني للتقويم واالمتحانات والتوجيه
+الامتحان الوطين املوحد للباكلوراي
+املساكل	ادلولية	–	ية خيار فرنس
+الدورة العادية	9112
+-	املوضوع	-
+NS28F	
+L’usage de la calculatrice scientifique non programmable est autorisé.
+On donnera les expressions littérales avant de passer aux applications numériques.
+Le sujet comporte 4 exercices
+Exercice I (7 points) :
+- Electrolyse d’une solution aqueuse d’iodure de zinc.
+- Etude conductimétrique d’une solution aqueuse d’acide benzoïque.
+Exercice II (3,5 points) :
+- Propagation d’une onde mécanique.
+- Désintégration du radon 222.
+Exercice III (4,5 points) :
+- Charge et décharge d’un condensateur.
+Exercice IV (5 points) :
+- Mouvement du centre d’inertie d’un système mécanique.
+
+-- 1 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	العادية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+NS28F
+الصفحة
+9
+7
+Exercice I ( 7 points)
+Les parties 1 et 2 sont indépendantes
+Partie 1 - Electrolyse d’une solution aqueuse d’iodure de zinc
+On réalise l’électrolyse d’une solution aqueuse d’iodure de zinc2+
+(aq) (aq)	Zn + 2I , en utilisant deux
+électrodes A et B en graphite. On observe un
+dégagement du gaz diiode au niveau d’une électrode et
+la formation d’un dépôt de zinc au niveau de l’autre
+électrode.
+La figure ci-contre représente le schéma du dispositif
+expérimental utilisé pour réaliser cette électrolyse.
+Données :
+4 -1
+1F =9,65.10 C.mol	 ;
+ Les deux couples mis en jeu sont :2+
+(aq) (s)	Zn / Zn	 et
+2(g) (aq)	I / I
+;
+ La masse molaire du zinc :-1
+M(Zn) = 65,4g.mol	 .
+1. Parmi les deux électrodes A et B, préciser l’anode.
+Justifier la réponse.
+2. Ecrire l’équation de la réaction à chaque électrode et l’équation bilan lors de l’électrolyse.
+3. Pendant la durée	t		 de l’électrolyse, un courant électrique d’intensité constanteI = 0,5A	 circule
+dans le circuit; il se forme alors un dépôt de zinc de massem =1,6g	 . Déterminer	t		 en minutes.
+Partie 2 - Etude conductimétrique d’une solution aqueuse d’acide benzoïque
+L’acide benzoïque de formule	6 5	C H COOH	 est connu comme conservateur alimentaire présent dans les
+boissons gazeuses. Il a également des propriétés antiseptiques, ce qui explique aussi
+son utilisation comme médicament.
+Cet exercice se propose de déterminer le	A	pK	 du couple	6 5 (aq) 6 5 (aq)	C H COOH / C H COO par une étude
+conductimétrique.
+Données:
+- les conductivités molaires ioniques à 25°C :3 2 1
+1 3	(H O ) 35.10 S.m .mol  
+   	 et
+3 2 1
+2 6 5	(C H COO ) 3, 23.10 S.m .mol  
+   	
+;
+- On rappelle l’expression de la conductivité	 d’une solution aqueuse en fonction des
+concentrations molaires effectives des espèces ioniques	i	X	 présentes en solution et les conductivités
+molaires ioniques :	 	i i	X	  		 .
+On prépare, à 25°C, une solution aqueuseS	 d’acide benzoïque de concentration3 1
+C 10 mol.L 
+	 et de
+volume V = 1L.
+1. Ecrire l’équation de la réaction entre l’acide benzoïque et l’eau.
+2. Dresser le tableau d’avancement de la réaction.
+3. La mesure de la conductivité de la solutionS	 donne3 1
+8,6.10 S.m 
+	 .
+Barème
+5,0
+5,,0
+5,,0
+5,0
+5,,0
+Electrode A	Electrode B
+Solution d’iodure
+de zinc
+-	+
+G
+
+-- 2 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	العادية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+NS28F
+الصفحة
+3
+7
+3.1. En négligeant la participation des ions hydroxydeHO à la conductivité de la solution, exprimer
+
+en fonction de	1		 ,	2		 et	3	H O
+   la concentration molaire effective des ions oxonium à
+l’équilibre.
+3.2. Montrer que le taux d’avancement final	 de la réaction s’écrit ainsi:1 2	C( )
+
+     . Calculer
+sa valeur.
+4. Trouver l’expression de la constante d’équilibre K associée à la réaction entre l’acide benzoïque
+et l’eau en fonction de C etτ	 .
+5. Que représente la constante d’équilibre K associée à cette réaction chimique?
+6. En déduire la valeur du	A	pK	 du couple	6 5 (aq) 6 5 (aq)	C H COOH / C H COO .
+7. Déterminer, parmi les deux espèces	6 5	C H COOH	 et	6 5	C H COO , l’espèce chimique prédominante
+dans la solutionS	 .
+Exercice II ( 3,5 points)
+Les parties 1 et 2 sont indépendantes
+Partie 1 - Propagation d’une onde mécanique
+Pour étudier la propagation des ondes mécaniques à la surface de l’eau, on utilise une cuve à ondes. Le
+but de cette partie de l’exercice est de déterminer quelques grandeurs caractéristiques d’une onde
+mécanique.
+A l’aide d’un vibreur d’une cuve à ondes, on crée en un point S de la surface libre de l’eau une onde
+progressive sinusoïdale de fréquenceN = 20 Hz	 . Cette onde se propage à t=0 à partir du point S, sans
+amortissement et sans réflexion.
+La figure ci-contre représente une coupe, dans un plan
+vertical, d’une partie de la surface de l’eau à l’instant de
+date	1t	 .
+1. L’onde qui se propage à la surface de l’eau est-elle
+transversale ou longitudinale? Justifier.
+2. Déterminer la longueur d’ondeλ	 de l’onde étudiée.
+3. Déduire la célérité V de l’onde à la surface de l’eau.
+4. Le point M, situé à la distance d=SM du point S, est le front de l’onde à l’instant de date t1.
+Exprimer le retard temporelτ	 du mouvement de M par rapport au mouvement de S, en fonction de
+la période T de l’onde. Calculerτ	 .
+Partie 2 - Etude de la désintégration du radon 222
+Le radon de symbole Rn est un gaz rare naturellement présent dans l’atmosphère. Il est issu par
+décompositions successives de l’uranium présent dans les roches granitiques.
+L’isotope 222 du radon est radioactif. On se propose d’étudier dans cette partie la désintégration
+nucléaire de cet isotope.
+5,,0
+5,,0
+5,,0
+5,,0
+5,,0
+5,0
+0,5
+0,5
+0,5
+S M
+1,5 cm
+0,25
+
+-- 3 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	العادية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+NS28F
+الصفحة
+4
+7
+Données :
+- La demi-vie du radon 222 est:	1/2	t 3,8 jours		 .
+- Tableau des énergies de liaison par nucléon:
+Noyau Hélium Radon Polonium
+Symbole4
+2 He222
+86 Rn218
+84 Po
+Energie de liaison par nucléon (MeV / nucléon) 7,07 7,69 7,73
+1.Parmi les deux noyaux,222
+86 Rn	 et218
+84 Po	 , lequel est le plus stable ? justifier la réponse.
+2.Montrer que l’énergie de liaison d’un noyau d’hélium4
+2 He	 est :E (He) = 28,28MeV	 .
+3.L’équation de désintégration du radon 222 s’écrit :222 218 4
+86 84 2	Rn Po He	 
+Choisir la réponse juste parmi les propositions suivantes:
+L’énergie libérée lors de la désintégration d’un noyau du radon 222 est :
+■	lib	E 7,11 MeV		 ■	lib	E 22,56 MeV		 ■	lib	E 6, 24 MeV		 ■	lib	E 3420,6MeV	
+4.On considère un échantillon de noyaux du radon 222 ayant, à l’instant t = 0, une activité	0	a	 .
+Trouver, en jours, l’instant de date t1 à laquelle cet échantillon a une activité0
+1
+a
+a 4
+	 .
+Exercice III ( 4,5 points)
+Charge et décharge d’un condensateur
+Les condensateurs et les bobines sont des composants essentiels de nombreux appareils électriques tels
+ceux utilisés pour l’émission et la réception des ondes électromagnétiques.
+Cet exercice se propose d’étudier la charge d’un condensateur et sa décharge dans une bobine.
+On réalise le montage électrique schématisé sur la figure 1,
+constitué des éléments suivants:
+- un générateur idéal de tension de force électromotrice E =10V ;
+- un condensateur de capacité C initialement déchargé ;
+- un conducteur ohmique de résistance R ;
+- une bobine d’inductance L et de résistance négligeable ;
+- un interrupteur K à double position.
+I -Etude de la charge du condensateur
+On met l’interrupteur K sur la position (1) à un instant choisi comme origine des dates (t = 0). Un
+système d’acquisition informatisé adéquat permet de
+tracer la courbe d’évolution de la charge q(t) du
+condensateur.
+La droite (T) représente la tangente à la courbe à la
+date t = 0 (figure 2).
+1. Etablir l’équation différentielle vérifiée par q(t) au
+cours de la charge du condensateur.
+2. Trouver, en fonction des paramètres du circuit, les
+expressions des constantes A et	 pour que la
+solution de cette équation différentielle s’écrive sous la
+forme :t
+q(t) A(1 e )
+ 
+3. Déterminer graphiquement :
+0,5
+0,5
+0,5
+E
+Figure 1
+uc
+R
+C
+K
+(1) (2)
+L
+Figure 2
+(T)
+0 1 2 3 4 t (ms)
+25
+50
+75
+100
+q (μC)
+0,25
+0,5
+0,5
+
+-- 4 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	العادية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+NS28F
+الصفحة
+5
+7
+3.1. la valeur de la chargeQ	 du condensateur quand le régime permanent est établi.
+3.2. la valeur de la constante de temps	 .
+4. Montrer que la capacité du condensateur est:C 10 F	 	 .
+5. Trouver la valeur de la résistance R .
+II-Etude des oscillations électriques dans le circuit LC
+Une fois que le régime permanent est établi, on bascule l’interrupteur K en position (2) à un instant
+choisi comme nouvelle origine des dates( t=0) .On visualise, à l’aide d’un dispositif adéquat, les
+variations de la tension uc aux bornes du condensateur en fonction du temps.
+1. Montrer que l’équation différentielle vérifiée par la tension uc(t) aux bornes du condensateur
+s’écrit :
+2
+c c	2
+d u 1 u 0
+LC	dt  
+2. L’une des trois courbes (a),(b) ou (c) de la figure 3 représente, pour cette expérience, l’évolution
+de la tension uc(t) .
+2.1. Indiquer la courbe qui représente l’évolution de la tension uc(t) lors de cette expérience.
+Justifier votre réponse.
+2.2. Trouver la période propre	0	T	 de l’oscillateur LC.
+3. Déterminer l’inductance L de la bobine.(On prend2
+π =10	 ).
+4. A l’aide de la courbe représentant l’évolution de la tension uc(t) pour cette expérience :
+4.1. Trouver l’énergie totale Et du circuit.
+4.2. En déduire l’énergie magnétique Em1 emmagasinée dans la bobine à l’instant	1	t 12 ms		 .
+Exercice IV ( 5 points)
+Etude du mouvement du centre d’inertie d’un système mécanique
+Le saut en longueur à moto est une épreuve sportive de performance où il y a un véritable défi de sauter le
+plus loin à partir d’un espace défini.
+Cet exercice se propose d’étudier le mouvement du centre d’inertie G d’un système (S) formé d’un motard
+et d’une moto se déplaçant sur une piste de compétition.
+Figure 3	(a)
+uc(V)
+10 20 t(ms)
+-10
+-5
+0
+5
+10
+(b)
+uc(V)
+10 20 t(ms)
+-10
+-5
+0
+5
+10
+(c)
+uc(V)
+10 20 t(ms)
+-10
+-5
+0
+5
+10
+0,25
+0,25
+0,25
+0,25
+0,5
+0,25
+0,5
+0,5
+0,5
+0,25
+
+-- 5 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	العادية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+NS28F
+الصفحة
+6
+7
+Cette piste est formée :
+- d’une partie rectiligne A'B' inclinée d’un angle	 par rapport à l’horizontale ;
+- d’un tremplinB'C'	 circulaire ;
+- d'une zone d’atterrissage( )		 plane et horizontale. (figure 1).
+Dans tout l’exercice, les frottements sont négligés et l’étude du mouvement du centre d’inertie G est
+réalisée dans le référentiel terrestre considéré comme galiléen.
+Données :
+- L’angle	10	  	 ;
+- Intensité de la pesanteur :2
+g 10 m.s
+	 ;
+- Masse du système (S) : m =190 kg.
+I- Etude du mouvement sur la partie A'B'
+A un instant choisi comme origine des dates (t = 0), le système (S) s’élance sans vitesse initiale,
+d’une position où le centre d’inertie G est confondu avec le point A.
+Le système est soumis, au cours de son mouvement sur la partie A'B', à la réaction du plan incliné,
+à son poids et à une force motriceF	 constante, dont la ligne
+d’action est parallèle à la trajectoire de G et le sens est celui du
+mouvement. Pour étudier le mouvement de G au cours de cette
+phase, on choisit un repère d’espace(A , i )	 parallèle à A'B'
+(figure 1) et on repère la position de G par son abscisse x.
+1. En appliquant la deuxième loi de Newton, montrer que
+l’expression de l’accélération	G	a	 du mouvement de G est :
+G
+F
+a = + g.sinβ
+m
+2. La courbe de la figure 2 représente les variations de la vitesse
+instantanée	G	V	 du centre d’inertie G en fonction du temps.
+En exploitant cette courbe, trouver la valeur de l’accélération	G	a	 .
+3. Déduire l’intensité F de la force motrice.
+4. Ecrire l’expression numérique de l’équation horaire x= f(t) du mouvement de G.
+5. Sachant que AB = 36 m, déterminer l’instant tB de passage de G par le point B.
+6. Calculer la vitesse	B	V	 de passage de G par le point B.
+Figure 2
+3
+6
+1,5	1 2	0,5 t (s)
+9
+VG(m.s-1)
+0
+0,5
+0,5
+0,5
+0,5
+0,5
+0,5
+( )	
+Figure 1
+1i
+
+1j
+
+GA
+C
+B
+A'
+B'
+C'
+C	V
+i
+x
+y
+P
+	
+x
+
+-- 6 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	العادية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+NS28F
+الصفحة
+7
+7
+II- Etude du mouvement de G lors de la phase du saut
+A un instant choisi comme nouvelle origine des dates (t = 0), le système (S) quitte le tremplin lors
+du passage de G par le point C avec une vitesse	C	V	 formant un angle	18	  	 avec l’horizontale.
+(S) retombe en une position où le point G se confond avec le point P. On suppose que le système
+n'est soumis qu'à son poids au cours de cette phase. L’étude du mouvement est effectuée dans le
+repère orthonormé	1 1	(C,i , j )
+ 
+ indiqué sur la figure 1.
+1. En appliquant la deuxième loi de Newton, montrer que les équations différentielles vérifiées par
+les coordonnées	G	x (t)	 et	G	y (t)	 du centre d’inertie G dans le repère	1 1	(C,i , j )
+ 
+ s’écrivent ainsi:
+G G
+C C
+dx dy
+= V .cosα et = -g.t + V .sinα
+dt dt
+2. Les expressions numériques des équations horaires	G	x (t)	 et	G	y (t)	 du mouvement de G s’écrivent
+ainsi :	G	x (t) =19,02.t	 et2
+G	y (t)= -5.t +6,18.t	 (xG et yG exprimées en mètre et t en seconde).
+Vérifier que la vitesse de G au point C est :	1
+C	V 20 m.s
+	 .
+3. On considère qu’un saut est réussi si la conditionCP 30m		 est vérifiée.
+3.1. Montrer que le saut effectué dans ce cas n’est pas réussi.
+3.2. Déterminer la vitesse minimale Vmin avec laquelle doit passer G par le point C pour que le saut
+soit réussi.
+0,5
+0,5
+0,5
+0,5
+
+-- 7 of 7 --
+

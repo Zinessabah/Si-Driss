@@ -1,0 +1,480 @@
+الصفحة
+1
+7
+
+المادة	الفيزياء والكيمياء	مدة االنجاز	3
+الشعبة	أو	المسلك	شعبة العلوم التجريبية	:	مسلك العلوم الفيزيائية	–	خيار فرنسية	المعامل	7
+المركز الوطني للتقويم واالمتحانات والتوجيه
+الامتحان الوطين املوحد للباكلوراي
+املساكل	ادلولية	–	ية خيار فرنس
+الدورة	االستدراكية	9112
+-	املوضوع	-
+RS28F	
+L’usage de la calculatrice scientifique non programmable est autorisé.
+Le sujet comporte quatre exercices
+Exercice I ( 7 points ):
+- Etude de la pile nickel-cadmium
+- Etude de quelques réactions de l’acide acétylsalicylique
+Exercice II ( 2,5 points ):
+- Diffraction de la lumière
+Exercice III ( 5 points ):
+- Dipôle RL et circuit RLC série
+- Modulation d’amplitude
+Exercice IV( 5,5 points ) :
+- Mouvement d’un solide dans le champ de pesanteur
+- Etude énergétique d’un pendule de torsion
+On donnera les expressions littérales avant de passer aux applications numériques.
+
+-- 1 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	االستدراكية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+RS28F
+الصفحة
+9
+7
+EXERCICE I (7 points)
+Les parties 1 et 2 sont indépendantes
+Partie 1 : Etude de la pile nickel-cadmium.
+Lors de leur fonctionnement, les piles électrochimiques convertissent une partie de l’énergie
+chimique en énergie électrique. On étudie dans cette partie de l’exercice le principe de
+fonctionnement de la pile nickel-cadmium.
+On réalise la pile nickel-cadmium en utilisant le matériel et les produits suivants :
+- un bécher contenant une solution aqueuse de sulfate de nickel2 2
+(aq) 4(aq)	Ni SO 
+	 de concentration
+initiale1
+C 1mol.L
+	 ;
+- un bécher contenant une solution aqueuse de sulfate de cadmium2 2
+(aq) 4(aq)	Cd SO 
+	 de concentration
+initiale1
+C 1mol.L
+	 ;
+- une lame de nickel et une lame de cadmium;
+- un pont salin.
+On relie les électrodes de la pile à un conducteur ohmique en série avec un ampèremètre. En fermant
+le circuit, l’ampèremètre indique le passage d’un courant électrique d’intensité constante I 0,3 A.
+Données :
+1 F 9,65.104 C.mol-1;
+Masse molaire atomique du nickel: M(Ni) = 58,7 g.mol-1;
+La constante d'équilibre associée à l'équation(1)	2 2
+(aq) (s) (s) (aq)	(2)
+Ni Cd Ni Cd 		 		 est: K 4,5.105
+1. Calculer la valeur du quotient de réaction Qr,i dans l’état initial du système chimique. En déduire le
+sens d'évolution spontanée de ce système.
+2. Donner le schéma conventionnel de cette pile.
+3. Ecrire l’équation de la réaction à chaque électrode.
+4. La pile fonctionne pendant une durée t 5h. Calculer la variation	m		 de la masse du nickel
+pendant t.
+Partie 2 :Etude de quelques réactions de l’acide acétylsalicylique
+L’acide acétylsalicylique de formule	9 8 4	C H O	 est l’un des médicaments les plus utilisés, pour ses
+effets calmants et curatifs sur de multiples pathologies.
+On se propose dans une première étape de déterminer, par dosage, la masse de l’acide
+acétylsalicylique contenue dans un comprimé de médicament d’aspirine, puis d’étudier, dans une
+seconde étape, l’évolution temporelle de la réaction entre les ions hydrogénocarbonate	3( )	aq	HCO et
+cet acide.
+Donnée :
+- La masse molaire de l’acide acétylsalicylique :-1
+9 8 4	M(C H O ) =180 g.mol	 .
+I- Dosage d’une solution d’acide acétylsalicylique
+On dissout un comprimé d’aspirine dans l’eau distillée. On obtient ainsi une solution aqueuse S
+d’acide acétylsalicylique de concentration CA , de volume V = 278 mL et contenant une quantité de
+masse m de cet acide .
+Barème
+0.5
+0.5
+0.5
+0.5
+
+-- 2 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	االستدراكية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+RS28F
+الصفحة
+3
+7
+On prélève un volume VA = 10 mL de la solution S et on le dose par une solution aqueuse SB
+d’hydroxyde de sodium+
+(aq) (aq)	Na + HO de concentration CB = 10-2 mol.L-1, en utilisant un indicateur
+coloré convenable.
+1. Ecrire l’équation de la réaction de dosage. (On notera AH pour désigner l’acide acétylsalicylique et
+A- pour désigner sa base conjuguée).
+2. Pour obtenir l’équivalence, on doit verser le volume VBE = 10 mL de la solution SB.
+2.1. Déterminer la concentration CA de la solution S.
+2.2. Montrer que m = 0,5 g.
+3. Choisir, parmi les indicateurs colorés dans le tableau ci-dessous, l’indicateur convenable à ce
+dosage. Justifier la réponse.
+Indicateur coloré Jaune de méthyle Hélianthine Rouge de crésol
+Zone de virage 2,9 – 4 3,1 – 4,4 7,2 – 8,8
+II- Etude de la réaction entre les ions hydrogénocarbonate et l’acide acétylsalicylique
+L’équation de la réaction chimique entre les ions hydrogénocarbonate-
+3(aq)	HCO	 et l’acide
+acétylsalicylique s’écrit :
+9 8 4(aq) 3(aq) 9 7 4(aq) 2(g) 2 ( )	C H O + HCO C H O + CO + H O 
+
+Afin de suivre l’évolution de cette réaction, on introduit dans un ballon, un volumeV = 10 mL	 d’une
+solution aqueuse d’hydrogénocarbonate de sodium+ -
+(aq) 3(aq)	Na + HCO	 dont la concentration initiale
+effective des ions hydrogénocarbonate est :-1
+3 0 .	HCO = C= 0,5mol L
+   puis à un instant choisi comme
+origine des dates(t = 0)	 , on ajoute à la solution une quantité d’acide acétylsalicylique de masse
+m = 0,5 g .(On considère que le volume du mélange réactionnel reste constantV = 10 mL	 ).
+La courbe de la figure ci-dessous représente l’évolution temporelle de l’avancement de la réaction x.
+1. Montrer que les quantités
+de matière initiales des
+réactifs sont :
+0 9 8 4	n (C H O ) 2,8 mmol		
+et
+0 3	n (HCO ) = 5mmol
+.
+2. Dresser le tableau
+descriptif d’avancement de la
+réaction.
+3. Trouver la valeur de
+l’avancement maximal	max	x	 .
+4. Calculer la vitesse
+volumique de la réaction, en-1 -1
+mol.L .s	
+, à l’instant
+t = 100 s
+.
+(T) représente la tangente à la courbe à l’instantt = 100 s	 .
+5. Déterminer graphiquement le temps de demi réaction	1/2	t	 .
+5,0
+5,0
+5,70
+5,0
+5,0
+5,0
+5,0
+5,0
+5,70
+0 055 055
+t(s)
+1
+2
+x (mmol)
+(T)
+
+-- 3 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	االستدراكية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+RS28F
+الصفحة
+4
+7
+EXERCICE II (2,5 points)
+Etude de la diffraction de la lumière :
+La diffraction de la lumière met en évidence l’aspect ondulatoire de la lumière. De nombreuses
+applications dans des domaines tels que l’industrie, les nouvelles technologies… sont basées
+sur ce phénomène.
+Cet exercice se propose de déterminer la longueur d’onde d’une radiation émise par une source laser.
+Une source laser émet une radiation rouge, de longueur d’onde	R	λ	 , vers une fente horizontale de
+largeura = 0,3mm	 . On observe, sur un écran situé à une distanceD = 2 m	 de la fente, des taches
+lumineuses réparties sur une ligne verticale.
+La tache centrale a une largeur	R	L =8,5mm	 ( figure ci-dessous) .
+1. On propose quatre expressions pour la longueur d’onde	 d’une onde lumineuse diffractée.
+Choisir, en se basant sur une analyse dimensionnelle, l’expression juste :
+■a.L.D
+λ = 2 ■a.L
+λ = 2.D ■a
+λ = L.D ■2.L
+λ = a.D
+2. Recopier le numéro de la question et répondre par vrai ou faux.
+Les facteurs, intervenant dans la diffraction d’une radiation, varient ainsi :
+2.1. l’écart angulaire θ augmente si la longueur d’onde	 de la radiation émise augmente.
+2.2. la largeur L de la tache centrale est proportionnelle à la largeur a de la fente.
+3. Déterminer la longueur d’onde λR de la radiation émise par cette source laser.
+4. On remplace la source de radiation rouge par une source de radiation bleue ayant une longueur
+d’onde λB = 450 nm. Comparer les largeurs LR et LB des deux taches centrales obtenues
+successivement avec les radiations rouge et bleue.
+EXERCICE III (5 points)
+Les parties 1 et 2 sont indépendantes
+Les condensateurs et les bobines jouent des rôles fondamentaux dans la plupart des appareils utilisés
+dans la vie courante tels que les systèmes d’alarme, les dispositifs de diagnostic médical et les sondes
+thermiques…
+Cet exercice se propose de déterminer, dans sa première partie, les grandeurs caractéristiques d’une
+bobine et d’un condensateur et d’étudier la modulation d’amplitude dans sa deuxième partie.
+Partie 1- Etude du dipôle RL et du circuit RLC série
+I – Etude du dipôle RL
+On réalise le montage schématisé sur la figure 1 (page 5/7), constitué des éléments suivants :
+- un générateur idéal de tension de force électromotriceE 10V		 ;
+- un conducteur ohmique de résistanceR 40	 	 ;
+- une bobine d’inductance L et de résistance r ;
+Ecran
+D
+L
+Laser
+Fente
+θ
+5,0
+5,0
+5,0
+5,0
+5,0
+
+-- 4 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	االستدراكية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+RS28F
+الصفحة
+5
+7
+- un interrupteur K.
+On ferme l’interrupteur K à un instant choisi comme origine des dates
+(t=0). A l’aide d’un système d’acquisition informatisé adéquat, on obtient
+les deux courbes de la figure 2 représentant l’évolution de la tension	R	u (t)
+aux bornes du conducteur ohmique ainsi que celle de la tension	 	B	u t	 aux
+bornes de la bobine.
+(T) représente la tangente à la courbe (2) à l’instant t = 0 .
+1. Choisir, parmi les courbes (1) et (2), celle qui représente
+l’évolution de la tension	R	u (t)	 .Justifier votre réponse.
+2. Montrer que l’équation différentielle vérifiée par la tension
+R	u (t)
+s’écrit ainsi:
+R
+R
+du R+r R.E
++ u =
+dt L L
+ 
+ 
+ 
+3. En déduire, qu’en régime permanent, la tension aux bornes
+du conducteur ohmique a pour expression :	R
+R.E
+U (R r)
+ 
+4. Calculer la valeur de r.
+5. Déterminer graphiquement la valeur de la constante de
+temps .
+6. Vérifier queL 0,5H		 .
+II- Etude du circuit RLC série
+On charge totalement un condensateur de capacité C, puis on le monte en série,
+à un instant choisi comme origine des dates (t=0), avec la bobine et le
+conducteur ohmique précédents (figure 3).
+Les courbes de la figure 4 représentent l’évolution de la tension	C	u (t)	 aux
+bornes du condensateur et celle de l’intensité i(t) du courant qui circule dans le
+circuit.
+5,0
+5,0
+5,00
+5,00
+5,00
+5,0
+Figure 2
+(T)
+0,01 0,02 0,03 t (s)
+0
+2
+4
+6
+8
+10
+uB(V) ; uR (V)
+(1)
+(2)
+Figure1
+i
+R
+K
+(L,r)
+E
+uB
+uR
+Figure 4
+2,5 7,5 12,5 t (ms)
+- 22,5
+- 15
+- 7,5
+0
+7,5
+15
+22,5
+i (mA)
+5 10 15
+-8
+-4
+0
+4
+8
+uc (V)
+t (ms)
+Figure 3
+R
+i (L,r)
+C	uC
+
+-- 5 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	االستدراكية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+RS28F
+الصفحة
+6
+7
+1. Quel régime correspond aux courbes de la figure 4 ?
+2. Sachant que la pseudo-période est approximativement égale à la période propre	0	T	 de l’oscillateur
+électrique, déterminer la valeur de la capacité C. (On prend2
+π = 10	 ).
+3. A l’aide des deux courbes de la figure 4, calculer l’énergie totale Et1 du circuit à l’instant1t 9 ms		 .
+Partie 2 - modulation d’amplitude
+Pour obtenir un signal sinusoïdal modulé en amplitude, on réalise le montage schématisé sur la
+figure 5, où X représente un circuit intégré multiplieur, ayant
+deux entrées	1	E	 et	2	E	 et une sortie S. On applique :
+- à l’entrée	1	E	 la tension	1	u (t)	 d’expression
+1 0 1 1	u (t) = U + U cos(2πf .t)
+avec	0	U	 la composante continue de
+la tension.
+- à l’entrée	2	E	 la tension	2	u (t)	 d’expression
+2 2 2	u (t) = U cos(2πf .t)
+.
+La tension, modulée en amplitude, obtenue à la sortie S du
+multiplieur est	3	u (t)	 . Son expression est :4 5
+3	u (t) = 0,1 0,6cos(2π10 .t) +0,8 cos(6π10 .t)	  
+1. Déterminer la fréquence	p	F	 de l’onde porteuse et la fréquencem	f de l’onde modulante.
+2. Calculer le taux de modulation m.
+3. La modulation est-elle bonne? Justifier votre réponse.
+EXERCICE IV (5,5 points)
+Les parties 1 et 2 sont indépendantes
+Partie 1 - Mouvement d’un solide dans le champ de pesanteur
+L’étude des mouvements des solides dans le champ de pesanteur uniforme permet de déterminer les
+grandeurs caractéristiques de ces mouvements.
+L’objectif de cette partie de l’exercice est d’étudier le mouvement d’une balle dans le champ de
+pesanteur uniforme.
+On lance verticalement vers le haut avec une vitesse initiale	0	V	 , à un
+instant choisi comme origine des dates (t=0) , une balle de masse m d’un
+point A situé à une hauteur h = 1,2 m du sol.
+On étudie le mouvement du centre d’inertie G de la balle dans un
+référentiel terrestre considéré galiléen. On repère la position de G,
+à un instant t, dans le repère 		O , k	 par la cote z ( Figure 1).
+On considère que les forces de frottement et la poussée d’Archimède sont
+négligeables.
+1. Définir la chute libre.
+2. En appliquant la deuxième loi de Newton, établir l’équation
+différentielle vérifiée par la vitesse Vz du centre d’inertie G.
+3. Monter que l’équation horaire du mouvement de G s’écrit :
+2
+0
+1
+z = - g t + V t + h
+2
+Figure 5
+E1
+E2	u1
+u2 u3
+S
+X
+5,00
+5,0
+5,00
+5,0
+5,0
+5,0
+5,0
+5,70
+5,0
+zA
+Figure 1
+k
+O
+z
+h
+D
+G
+(z = 0)
+A
+B
+0	V
+
+-- 6 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	(	المسالك الدولية	)	-	الدورة	االستدراكية	9112	–	الموضوع
+-	مادة	:	الفيزياء والكيمياء	–	شعبة العلوم التجريبية مسلك	العلوم الفيزيائية	–	خيار فرنسية
+RS28F
+الصفحة
+7
+7
+4. La courbe de la figure 2 représente les variations de
+la vitesse Vz en fonction du temps.
+En exploitant le graphe de la figure 2, écrire
+l’expression numérique de la vitesse	 	z	v f t		 .
+5. Le centre d’inertie G passe, au cours de la montée,
+par le point B situé à une hauteurD	 du sol, avec une
+vitesse-1
+B	V =3m.s	 (figure1). Montrer queD=5,75m	 .
+6. On lance de nouveau, à un instant choisi comme
+nouvelle origine des dates (t=0) , verticalement vers le
+haut, la balle du même point A avec une vitesse
+initiale-1
+0
+'V =8m.s	 . Le centre d’inertie G de la balle
+atteint-il le point B? Justifier votre réponse.
+Partie 2 - Etude énergétique d’un pendule de
+torsion
+Cette partie de l’exercice se propose de déterminer la constante de
+torsion d’un fil métallique à l’aide d’une étude énergétique d’un
+pendule de torsion.
+Un pendule de torsion est constitué d'un disque homogène S suspendu
+en son centre d’inertie par un fil métallique vertical de constante de
+torsion C (figure 3).
+On fait tourner le disque horizontalement, de sa position d’équilibre,
+dans le sens positif d'un angle	m = 0,5rad	θ	 , autour de l’axe( )	
+matérialisé par le fil métallique, puis on l'abandonne sans vitesse
+initiale à un instant choisi comme origine des dates (t = 0). Il effectue
+alors, un mouvement de rotation sinusoïdal.
+On étudie le mouvement du pendule dans un référentiel terrestre considéré galiléen.
+A la date t, l’angle de rotation du disque est 
+On prend le plan horizontal confondu avec le
+plan du disque comme référence de l'énergie
+potentielle de pesanteur, et la position
+d’équilibre du disque ( comme référence
+de l’énergie potentielle de torsion.
+Le graphe de la figure 4 représente les
+variations de l’énergie potentielle de torsion
+Ept en fonction du temps.
+En exploitant la courbe de la figure 4 :
+1. Déterminer l’énergie potentielle de torsion
+maximale	pt max	E	 et déduire la constante de
+torsion C.
+2. sachant que l’énergie mécanique	m	E	 du
+pendule étudié se conserve, montrer que	m	E 0,05J		 .
+3. Trouver la valeur de l’énergie cinétique	c1	E	 du pendule à l’instant1	t = 0,3s	 .
+5,70
+5,0
+5,0
+5,70
+0,75
+fil métallique
+support
+disque S
++
+3	Figure
+()
+θ
+5,70
+Figure 2
+- 2
+0,2 0,4 0,6 0,8 t(s)
+0
+2
+4
+6
+8
+VZ(m.s-1)
+Figure 4
+0 0,1 0,2 0,3 0,4 0,5 0,6 t (s)
+0,01
+0,02
+0,03
+0,04
+Ept(J)
+
+-- 7 of 7 --
+

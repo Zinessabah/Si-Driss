@@ -1,0 +1,424 @@
+7 1 ا	ﻟﺻﻔﺣﺔ
+
+			 
+ﺍ	ﻟﺪﻭﺭﺓ	ﺍﻻﺳﺘﺪﺭﺍﻛﻴﺔ		2017
+-	ﺍملﻮﺿﻮﻉ	- RS 28F
+	 
+		–		
+اﻟﻣﺎدة
+اﻟﺷﻌﺑﺔ	أو	ا	ﻟﻣﺳﻠك
+اﻹﻧﺟﺎز ﻣدة
+اﻟﻣﻌﺎﻣل
+3
+7
+واﻟﺘﻮﺟﻴﻪ واﻻﻣﺘﺤﺎﻧﺎت ﻟﻠﺘﻘﻮﻳﻢ اﻟﻮﻃﻨﻲ اﻟﻤﺮﻛﺰ
+L’usage de la calculatrice scientifique non programmable est autorisé
+Le sujet comporte 4 exercices
+Exercice I (7 points) :
+-L’argenture par électrolyse.
+-Réaction d’estérification.
+Exercice II (3 points) :
+-Diffraction d’une onde lumineuse.
+- Le noyau du cobalt 60.
+Exercice III (4,5 points) :
+-Etude de la réponse d’un dipôle RC à un échelon de tension.
+-Etude du circuit RLC dans le cas d'un amortissement négligeable.
+Exercice IV (5,5 points) :
+-Etude du mouvement d’une exoplanète autour de son astre.
+- Etude énergétique d’un oscillateur mécanique.
+
+-- 1 of 7 --
+
+7 2
+اﻟﺻﻔﺣﺔ
+7
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮﺭﻳﺎ ﺍملﻮﺣﺪ ﺍﻟﻮﻃين ﺍﻻﻣﺘﺤﺎﻥ	-	ﺍﻟﺪﻭﺭﺓ	ﺍﻻﺳﺘﺪﺭﺍﻛﻴﺔ	2017	–	ﺍملﻮﺿﻮﻉ
+-	ﻣﺎﺩﺓ	:	ﻭﺍﻟﻜﻴﻤﻴﺎﺀ ﺍﻟﻔﻴﺰﻳﺎﺀ	–	ﻣﺴﻠﻚ	ﺍﻟﻔﻴﺰﻳﺎﺋﻴﺔ ﺍﻟﻌﻠﻮﻡ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎﺭ
+RS 28F
+G
+K
+Graphite
+Cuivre
+Solution de
+nitrate
+d’argent
+Barème
+0,5
+0,5
+0,75
+Exercice I (7 points )
+Les deux parties sont indépendantes
+Première partie : Argenture par électrolyse
+Parmi les applications de l’électrolyse, on trouve la couverture des métaux par une fine couche
+d’un métal afin de les protéger de la corrosion ou de les embellir.
+L’objectif de cette partie de l’exercice est d’étudier l’argenture d’une plaque de cuivre par
+électrolyse.
+Données :
+- Les couples mis en jeu: (aq) (s)	Ag / Ag+ et 2(g ) 2 ( )	O / H O  ;
+- 1
+1F 96500 C.mol-
+= ;
+- Masse molaire atomique de l’argent: 1
+M(Ag) 108 g.mol-
+= .
+On plonge totalement une plaque de cuivre dans une solution
+de nitrate d’argent (aq) 3(aq)	Ag NO+ -
++ et on la relie par un fil
+conducteur à l’une des deux bornes d’un générateur G . L’autre
+borne est reliée à une électrode de graphite comme l’indique la
+figure ci-contre.
+Lors de la fermeture de l’interrupteur K, le générateur G délivre au circuit un courant électrique,
+d’intensité constante I 0, 4 A	= , pendant une durée t 70 min	D = . Le gaz dioxygène 2	O se dégage au
+niveau de l’électrode de graphite et le métal argent se dépose uniformément sur la plaque de
+cuivre.
+On considère que les ions nitrate ne réagissent pas au cours de l’électrolyse.
+Recopier, sur la feuille de rédaction, le numéro de la question et écrire à coté, parmi les
+réponses proposées, la réponse juste sans aucune explication ni justification.
+1- Au cours de l’argenture par électrolyse :
+■ La plaque de cuivre représente l’anode, elle est reliée à la borne négative du générateur G.
+■ La plaque de cuivre représente l’anode, elle est reliée à la borne positive du générateur G.
+■ La plaque de cuivre représente la cathode, elle est reliée à la borne négative du générateur G.
+■ La plaque de cuivre représente la cathode, elle est reliée à la borne positive du générateur G.
+2- L’équation chimique de la réaction à l’électrode de graphite s’écrit sous la forme :
+■ ( aq ) ( s)	Ag e Ag+ - ææ	Æ	+ ¨æ	æ
+■ 2
+(aq ) 2(g )	2O O 4e- -	ææ	Æ +	¨æ	æ
+■ 2 ( ) 2( g ) 3 ( aq )	6H O O 4H O 4e+ -	ææ	Æ + +	¨æ	æ	
+■ 2
+(s ) ( aq )	Cu Cu 2e+ -	ææ	Æ +	¨æ	æ
+3- La masse m(Ag) de l’argent déposé sur la plaque de cuivre pendant la durée t	D est :
+■ m(Ag) 30 mg	
+■ m(Ag) 1,9 g	
+■ m(Ag) 0, 5g	
+■ m(Ag) 1,9 mg	
+
+-- 2 of 7 --
+
+7 3
+اﻟﺻﻔﺣﺔ
+7
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮﺭﻳﺎ ﺍملﻮﺣﺪ ﺍﻟﻮﻃين ﺍﻻﻣﺘﺤﺎﻥ	-	ﺍﻟﺪﻭﺭﺓ	ﺍﻻﺳﺘﺪﺭﺍﻛﻴﺔ	2017	–	ﺍملﻮﺿﻮﻉ
+-	ﻣﺎﺩﺓ	:	ﻭﺍﻟﻜﻴﻤﻴﺎﺀ ﺍﻟﻔﻴﺰﻳﺎﺀ	–	ﻣﺴﻠﻚ	ﺍﻟﻔﻴﺰﻳﺎﺋﻴﺔ ﺍﻟﻌﻠﻮﻡ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎﺭ
+RS 28F
+0,25
+0,75
+0,5
+0,5
+1
+0,5
+1
+Deuxième partie : Réaction d’estérification
+Pour synthétiser l’éthanoate d’éthyle, un technicien de laboratoire a préparé une série de tubes à
+essai contenant chacun un volume V 34,5 mL	= d’éthanol pur et 0,6 mol de l’acide éthanoïque.
+Après avoir scellé ces tubes, il les a placés simultanément dans un bain-marie régulé à 100 C	∞ .
+Pour suivre l’évolution du système chimique aux divers instants t, le technicien sort un tube du
+bain- marie et le place dans de l’eau glacée, puis il dose la quantité d’acide restante dans ce tube
+par une solution d’hydroxyde de sodium de concentration connue.
+La courbe de la figure ci-dessous représente l’évolution de la quantité de matière n de l’acide
+éthanoïque restante dans le tube en fonction du temps.
+Données :
+- La masse molaire de l’éthanol:
+1
+2 5	M (C H OH) 46 g.mol-
+= ;
+- La masse volumique de
+l’éthanol : -3
+ρ = 0,8 g.cm .
+1- Quel est l’objectif de l’utilisation de l’eau glacée avant la réalisation du dosage ?
+2- La figure ci-dessous représente le montage expérimental utilisé pour effectuer un dosage acide-
+base. Nommer les éléments numérotés sur cette figure.
+3- Montrer que le mélange réactionnel dans chaque tube est équimolaire à l’état initial.
+4- Ecrire, en utilisant les formules semi développées, l’équation de la réaction produite dans chaque
+tube.
+5- Déterminer, à l’équilibre, la composition du mélange réactionnel dans chaque tube.
+6- Montrer que la valeur de la constante d’équilibre est K 4	= .
+7- Le technicien a réalisé de nouveau la même expérience à la même température, en mélangeant
+cette fois dans chaque tube 0, 4 mol d’éthanol et 0,1 mol d’acide éthanoïque.
+Trouver, dans ce cas, le rendement r de la réaction .
+t (h)
+0,2
+n (mol)
+0,4
+4.74	pH-mètre
+(2)
+(1)
+(3)
+
+-- 3 of 7 --
+
+7 4
+اﻟﺻﻔﺣﺔ
+7
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮﺭﻳﺎ ﺍملﻮﺣﺪ ﺍﻟﻮﻃين ﺍﻻﻣﺘﺤﺎﻥ	-	ﺍﻟﺪﻭﺭﺓ	ﺍﻻﺳﺘﺪﺭﺍﻛﻴﺔ	2017	–	ﺍملﻮﺿﻮﻉ
+-	ﻣﺎﺩﺓ	:	ﻭﺍﻟﻜﻴﻤﻴﺎﺀ ﺍﻟﻔﻴﺰﻳﺎﺀ	–	ﻣﺴﻠﻚ	ﺍﻟﻔﻴﺰﻳﺎﺋﻴﺔ ﺍﻟﻌﻠﻮﻡ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎﺭ
+RS 28F
+Figure 1
+K
+L
+(2)
+i
+E
+R
+C
+(1)
+0,75
+1
+0,5
+0,5
+0,5
+0,5
+8- Pour obtenir 100% comme rendement de la synthèse d’éthanoate d’éthyle, le technicien utilise
+l’anhydride éthanoïque au lieu de l’acide éthanoïque.
+Ecrire, en utilisant les formules semi développées, l’équation de la réaction produite.
+Exercice II ( 3 points )
+Les deux parties sont indépendantes
+Première partie : Diffraction d’une onde lumineuse
+On réalise une expérience de diffraction de la lumière, en utilisant un fil fin de diamètre
+d = 0,1mm et une source de lumière monochromatique de longueur d’onde l .
+On visualise le phénomène de diffraction sur un écran qui se trouve à une distance D 3,5 m	= du
+fil. La mesure de la largeur de la tache centrale donne L = 56 mm .
+On suppose que l’écart angulaire θ est petit et on prend tan(θ) θ	ª .
+1- Trouver la longueur d’onde l de la source lumineuse utilisée.
+2- On remplace uniquement la source précédente par une autre source monochromatique de couleur
+violette.
+Comment varie la largeur de la tache centrale ? Justifier la réponse.
+Deuxième partie : Noyau du cobalt 60
+La désintégration du noyau de cobalt 60
+27 Co donne un noyau de nickel 60
+28 Ni et une particule X.
+Données :
+- La masse du noyau 60
+27 Co : 59,91901 u ;
+- La masse du noyau 60
+28 Ni : 59,91543 u ;
+- La masse de l’électron : 0,00055 u ;
+- La masse du proton : 1,00728 u ;
+- La masse du neutron : 1,00866 u ;
+- l’énergie de liaison par nucléon du noyau 56
+28 Ni : 8,64 MeV/nucléon ;
+- 1u = 931,5 MeV.c-2 .
+1- Identifier la particule X, puis déterminer le type de désintégration du cobalt 60.
+2- Calculer, en MeV, l’énergie libérée ib	E au cours de cette désintégration.
+3- Déterminer, en MeV/nucléon, l’énergie de liaison par nucléon E du noyau 60
+28 Ni , puis déduire
+parmi les deux noyaux 60
+28 Ni et 56
+28 Ni , lequel est le plus stable.
+Exercice III ( 4,5 points )
+Un professeur de physique se propose dans un premier
+temps, d’étudier l’influence de la résistance d’un conducteur
+ohmique sur la constante de temps au cours de la charge d’un
+condensateur, et d’étudier dans un deuxième temps, le circuit
+RLC dans le cas d’un amortissement négligeable.
+Pour cela, il demande à ses élèves de réaliser le montage
+schématisé sur la figure 1 constitué de :
+- Un générateur idéal de tension de force électromotrice E ;
+- Un conducteur ohmique de résistance R réglable;
+- Un condensateur de capacité C ;
+- Une bobine d’inductance L et de résistance négligeable ;
+- Un interrupteur K à double position.
+
+-- 4 of 7 --
+
+7 5
+اﻟﺻﻔﺣﺔ
+7
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮﺭﻳﺎ ﺍملﻮﺣﺪ ﺍﻟﻮﻃين ﺍﻻﻣﺘﺤﺎﻥ	-	ﺍﻟﺪﻭﺭﺓ	ﺍﻻﺳﺘﺪﺭﺍﻛﻴﺔ	2017	–	ﺍملﻮﺿﻮﻉ
+-	ﻣﺎﺩﺓ	:	ﻭﺍﻟﻜﻴﻤﻴﺎﺀ ﺍﻟﻔﻴﺰﻳﺎﺀ	–	ﻣﺴﻠﻚ	ﺍﻟﻔﻴﺰﻳﺎﺋﻴﺔ ﺍﻟﻌﻠﻮﻡ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎﺭ
+RS 28F
+Figure 2
+T1
+T2
+(2)
+(1)
+4 8 12 t (ms)
+0
+2
+4
+6
+uC(V)
+Figure 3
+30 60 90 t (ms)
+-600
+-300
+0
+300
+600 q (μC)
+0,25
+0,5
+0,5
+0,5
+0,5
+0,5
+0,5
+0,5
+0,75
+1- Etude de la réponse d’un dipôle RC à un échelon de tension.
+Un élève a mis l’interrupteur K sur la position 1 à un instant t=0 considéré comme origine des
+dates.
+Les deux courbes (1) et (2) de la figure 2 représentent
+respectivement les évolutions temporelles de la tension
+C	u (t) aux bornes du condensateur pour 1	R = 20 W et 2	R .
+T1 et T2 sont les tangentes aux courbes (1) et (2) à t=0.
+1.1- Reproduire le schéma de la figure 1 et indiquer
+comment est branché un système d’acquisition informatisé
+pour visualiser la tension C	u (t) .
+1.2-Etablir l’équation différentielle vérifiée par C	u (t) .
+1.3- La solution de cette équation différentielle est
+t
+- τ
+C	u (t) = A (1- e ) . Trouver en fonction des paramètres du circuit,
+les expressions de A et de t .
+1.4- En exploitant les courbes (1) et (2), déterminer la valeur de la capacité C du condensateur et
+celle de la résistance 2	R .
+1.5- Déduire comment influe la résistance sur la constante de temps.
+2- Etude du circuit RLC dans le cas d’un amortissement négligeable
+Après avoir chargé totalement le condensateur de capacité C =100μF , un élève bascule
+l’interrupteur K sur la position 2 ( voir Figure 1).
+La courbe de la figure 3 représente l’évolution temporelle de la charge q t	( )du condensateur.
+2.1- Etablir l’équation différentielle vérifiée par la charge q t	( ).
+2.2- La solution de cette équation différentielle est : m
+0
+2π
+q(t) = Q cos( t)
+T . Trouver en fonction de L
+et de C l’expression de la période propre 0	T de l’oscillateur électrique.
+2.3- Vérifier que la valeur approximative de l’inductance de la bobine étudiée est : L 0, 91H	ª .
+2.4- Calculer l’énergie totale du circuit aux instants 1	t 0	= et 0
+2
+T
+t 4
+= . Justifier le résultat obtenu.
+
+-- 5 of 7 --
+
+7 6
+اﻟﺻﻔﺣﺔ
+7
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮﺭﻳﺎ ﺍملﻮﺣﺪ ﺍﻟﻮﻃين ﺍﻻﻣﺘﺤﺎﻥ	-	ﺍﻟﺪﻭﺭﺓ	ﺍﻻﺳﺘﺪﺭﺍﻛﻴﺔ	2017	–	ﺍملﻮﺿﻮﻉ
+-	ﻣﺎﺩﺓ	:	ﻭﺍﻟﻜﻴﻤﻴﺎﺀ ﺍﻟﻔﻴﺰﻳﺎﺀ	–	ﻣﺴﻠﻚ	ﺍﻟﻔﻴﺰﻳﺎﺋﻴﺔ ﺍﻟﻌﻠﻮﻡ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎﺭ
+RS 28F
+S
+O	Figure1 i
+ x
+G
+0,5
+0,75
+0,75
+0,5
+EXERCICE IV (5,5 point)
+Les deux parties sont indépendantes
+Partie I : Etude du mouvement d’une exoplanète autour de son astre
+Une " exoplanète " est une planète qui tourne autour d’une étoile autre que le soleil.
+Ces dernières années, les astronomes ont découvert quelques milliers d’exoplanètes en utilisant des
+instruments scientifiques sophistiqués.
+"Mu Arae" est une étoile qui est loin de notre système solaire de 50 années-lumière, quatre
+exoplanètes gravitent autour d’elle selon des trajectoires supposées circulaires. On symbolise cette
+étoile par la lettre S.
+On se propose dans cet exercice de déterminer la masse de l’étoile "Mu Arae" par application de
+la deuxième loi de Newton et les lois de Kepler sur l’une des exoplanètes symbolisée par la lettre b.
+On considère que S a une distribution sphérique de masse et que l’exoplanète b a des dimensions
+négligeables devant les distances la séparant de son étoile S.
+On néglige l’action des autres exoplanètes sur l’exoplanète b .
+La seule force à prendre en considération est la force de gravitation universelle entre l’exoplanète b
+et l’étoile S.
+On étudie le mouvement de b dans un référentiel supposé galiléen, lié au centre de S.
+Données :
+- La constante de gravitation universelle : ( )11
+G 6, 67.10 S.I-
+= ;
+- Le rayon de la trajectoire de b autour de S : 1
+b
+1
+2, 24.10	r m	= ;
+- la période de révolution de b autour de l’étoile S : 7
+b	T 5, 56.10 s	= .
+1- Ecrire l’expression de l’intensité S/b	F de la force de gravitation universelle, exercée par l’étoile S,
+de masse S	M , sur l’exoplanète b, de masse b	m .
+2- En appliquant la deuxième loi de Newton :
+2.1- Montrer que le mouvement circulaire de l’exoplanète b autour de son étoile S, est uniforme.
+2.2- Etablir la troisième loi de Kepler :
+2
+3
+T = K
+r . K étant une constante.
+2.3- Déterminer la masse S	M de l’étoile S.
+Partie II : Etude énergétique d’un oscillateur mécanique (solide-ressort)
+Un système oscillant est constitué d’un solide (S), de centre d’inertie G et de masse m, et d’un
+ressort horizontal, à spires non jointives, de masse négligeable et de raideur 1
+20 .	K N m-
+= .
+Le solide (S) est accroché à l’une des deux extrémités du ressort, l’autre extrémité est fixée à un
+support immobile.
+On écarte le solide (S) de sa position d’équilibre d’une distance m	X puis on le lâche sans vitesse
+initiale. Le solide (S) oscille sans frottements sur un plan horizontal. (figure1)
+On étudie le mouvement du centre d’inertie G dans un
+repère ( , )
+
+O i lié à un référentiel terrestre considéré comme
+galiléen. L’origine O de l’axe coïncide avec la position de
+G lorsque le solide (S) est à l’équilibre.
+On repère ,dans le repère ( , )
+
+O i , la position de G à un
+instant t par l’abscisse x
+
+-- 6 of 7 --
+
+7 7
+اﻟﺻﻔﺣﺔ
+7
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮﺭﻳﺎ ﺍملﻮﺣﺪ ﺍﻟﻮﻃين ﺍﻻﻣﺘﺤﺎﻥ	-	ﺍﻟﺪﻭﺭﺓ	ﺍﻻﺳﺘﺪﺭﺍﻛﻴﺔ	2017	–	ﺍملﻮﺿﻮﻉ
+-	ﻣﺎﺩﺓ	:	ﻭﺍﻟﻜﻴﻤﻴﺎﺀ ﺍﻟﻔﻴﺰﻳﺎﺀ	–	ﻣﺴﻠﻚ	ﺍﻟﻔﻴﺰﻳﺎﺋﻴﺔ ﺍﻟﻌﻠﻮﻡ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎﺭ
+RS 28F
+0 0,2 0,4 0,6 0,8
+t(s)
+-6
+-3
+3
+6
+x(cm)
+Figure2
+0,75
+0,75
+0,75
+0,75
+On choisit le plan horizontal passant par G comme référence de l’énergie potentielle de pesanteur et
+l’état où G est à la position d’équilibre (x=0) comme référence de l’énergie potentielle élastique.
+L’équation horaire du mouvement de G s’écrit sous forme
+0
+2
+( ) .cos( )	m
+t
+x t X T
+p j	= + .
+La courbe de la figure 2 représente le diagramme des espaces ( )	x t .
+1- Déterminer les valeurs de m	X , 0	T et de j .
+2- Déterminer la valeur de l’énergie mécanique m	E
+de l’oscillateur étudié.
+3- Trouver la valeur de l’énergie cinétique C1	E de
+l’oscillateur mécanique à l’instant 1	t 0, 3s	= .
+4- Calculer le travail ( )	AB	W F
+ de la force de rappel
+lorsque le centre d’inertie G se déplace de la
+position A d’abscisse 0	A	x = à la position B
+d’abscisse 2
+= m
+B
+X
+x .
+
+-- 7 of 7 --
+

@@ -1,0 +1,484 @@
+االمتحان الوطني الموحد للبكالوريا
+المسالك	الدولية
+الدورةالعادية	0202 -	الموضوع	–
+شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+ا	لصفحة
+1
+7
+الفيزياء	والكيمياء المادة
+الشعبة	أو	ا	لمسلك
+مدة اإلنجاز
+المعامل
+3
+7
+*I
+SSSSSSSSSSSSSSSSSSSS NS 28F
+L’usage de la calculatrice scientifique non programmable est autorisé.
+On donnera les expressions littérales avant de passer aux applications numériques.
+Le sujet comporte 5 exercices
+Exercice I (7 points) :
+- Etude d’une solution aqueuse d’ammoniac
+- Etude de la pile argent-chrome
+Exercice II (3 points) :
+- Propagation des ondes
+Exercice III (2,5 points) :
+- Désintégration du polonium 210
+Exercice IV (5 points) :
+- Réponse d’un dipôle RL à un échelon de tension
+- Etude de l’amortissement et de l’entretien des oscillations dans un circuit RLC série
+Exercice V (2,5 points) :
+- Etude du mouvement de chute verticale d’une bille dans un liquide visqueux
+
+-- 1 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+2
+7
+EXERCICE I ( 7 points)
+Les parties 1 et 2 sont indépendantes
+Partie 1 : Etude d’une solution aqueuse d’ammoniac
+L'ammoniac NH3 est un gaz qui, dissous dans l’eau, donne une solution basique d'ammoniac. Des
+solutions commerciales d'ammoniac sont utilisées, après dilution, comme produits de nettoyage.
+Cette partie de l’exercice se propose d’étudier une solution aqueuse d’ammoniac.
+On prépare une solution aqueuse Sb, de volume V, en diluant 100 fois une solution commerciale
+d’ammoniac S0 de concentration C0.
+Données :
+ toutes les mesures sont effectuées à
+25°C ;
+ le produit ionique de l’eau : .
+1. Dosage de la solution Sb
+On réalise un dosage pH-métrique d’un
+volume Vb = 15 mL de la solution Sb de
+concentration Cb par une solution aqueuse
+Sa d'acide chlorhydrique
+de concentration .
+La courbe de la figure1 représente les
+variations du pH du mélange en fonction
+du volume Va versé de la solution Sa:
+ 	a	pH f V		
+.
+1.1. Ecrire l’équation de la réaction de dosage.
+1.2. Ecrire, à l'équivalence, la relation entre Cb, Ca, Vb et VaE le volume versé de la solution Sa à
+l'équivalence.
+1.3. Montrer que la concentration de la solution Sb est:2 1
+b	C 10 mol.L 
+	 . En déduire C0.
+1.4. Choisir, parmi les indicateurs colorés suivants, l’indicateur adéquat pour réaliser ce dosage.
+Justifier votre réponse.
+Indicateur coloré hélianthine rouge de méthyle phénolphtaléine
+Zone de virage 3,1 – 4,4 4,2 – 6,2 8,2 – 10
+2. Etude de la solution Sb
+La mesure du pH de la solution aqueuse Sb donne: pH = 10,6.
+2.1. Ecrire l’équation de la réaction de l’ammoniac avec l’eau.
+2.2. Calculer la concentration molaire effective des ions hydroxyde dans la solution Sb.
+2.3. Calculer le taux d’avancement final de cette réaction.
+2.4. Vérifier que le quotient de la réaction à l’équilibre est: .
+2.5. En déduire la valeur du pKA du couple NH4+/ NH3.
+14
+e	K 10
+
+–
+aq( ) ( )	aq	3	H O Cl 
+2 1
+a	C 10 mol.L 
+
+HO
+-5
+r,éq	Q =1,65.10
+Barème
+0,5
+0,5
+0,5
+0,5
+0,75
+0,5
+0,5
+0,5
+0,5
+Figure 1
+3 6 9 12 15 18 21 Va(mL)
+0
+2
+4
+6
+8
+10
+12
+pH
+
+-- 2 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+3
+7
+Partie 2 : Etude de la pile argent-chrome
+Cette partie se propose d’étudier une pile électrochimique.
+Cette pile est constituée :
+- d’une électrode en chrome (Cr) plongée dans
+une solution aqueuse de nitrate de chrome (III)3
+(aq) 3(aq)	Cr + 3NO 
+;
+- d’une électrode en argent (Ag) plongée dans
+une solution aqueuse de nitrate d’argent
+(aq) 3(aq)	Ag + NO 
+;
+- d’un pont salin qui relie les deux solutions.
+On branche un conducteur ohmique en série avec
+un ampèremètre, et on place le dipôle, ainsi constitué, entre les pôles de la pile (figure 2).
+L’ampèremètre indique le passage d’un courant électrique, d’intensité constante, dans le circuit.
+Après une durée	t		 de fonctionnement de la pile, on observe un dépôt sur l’électrode d’argent et une
+diminution de la masse de l’électrode de chrome.
+Données :
+ Masse molaire du chrome : M(Cr) = 52 g.mol-1 ;
+ 1F= 96500 C.mol-1.
+1. Préciser l’anode de la pile. Justifier.
+2. Représenter le schéma conventionnel de la pile.
+3. Ecrire les équations aux électrodes ainsi que l’équation bilan lors du fonctionnement de la pile.
+4. Sachant que la quantité d'électricité débitée par la pile pendant la durée	t		 est :Q 5,79C		 ,
+déterminer la variation	m		 de la masse de l’électrode de chrome.
+EXERCICE II ( 3 points)
+Propagation des ondes
+I - Recopier le numéro de la question et écrire, parmi les affirmations proposées, la lettre qui
+correspond à la réponse juste.
+1. Lors de la propagation d'une onde:
+A il y a transport de la matière et il
+n’y a pas transport de l’énergie C il n’y a ni transport de la matière ni transport
+de l’énergie
+B il y a transport de l’énergie et il
+n’y a pas transport de la matière D il y a transport de la matière et de l’énergie
+2. Une onde est dite transversale si:
+A la perturbation se fait dans la même
+direction que celle de la propagation C la perturbation se fait perpendiculairement
+à la direction de la propagation
+B elle se propage dans le vide D la propagation se fait sans amortissement
+3. Le son est une onde :
+A électromagnétique C mécanique longitudinale
+B mécanique transversale D qui se propage dans le vide
+4. Lors de la diffraction d’une onde:
+A il y a modification de la
+fréquence C il y a modification de la célérité
+B il y a modification de la longueur
+d’onde D la fréquence, la longueur d’onde et la
+célérité ne sont pas modifiées
+0,25
+0,25
+0,25
+0,5
+0,75
+0,5
+0,5
+0,25
+Figure 2
+Cr
++
+(aq) 3(aq)	
+Ag + NO
+Ag
+3+
+(aq) 3(aq)	Cr +3NO
+A
+
+-- 3 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+4
+7
+5. On considère un point M de la surface de l’eau où se propage une onde progressive. Ce point M
+reprend le même mouvement que celui de la source S avec un retard temporel τ .
+La relation entre l'élongation du point M et celle de la source est:
+A	M s	y (t) y (t )	  	 C	M s	y (t) y (t 2 )	  
+B	M s	y (t) y (t 2 )	  	 D	M s	y (t) y (t )	  
+II - La pointe S d’un vibreur crée une onde progressive sinusoïdale de fréquence N à la surface libre
+de l’eau d’une cuve à ondes.
+L’onde, ainsi créée, se propage sans amortissement ni réflexion avec une
+célérité v = 0,25 m.s-1.
+La figure ci-contre reproduit l’aspect de la surface de l’eau à un instant t1.
+Les lignes circulaires représentent les crêtes.
+1. En exploitant la figure ci-contre, déterminer la longueur d’ondeλ	 .
+2. Trouver la fréquence N de l’onde.
+3. On considère un point M de la surface de l’eau situé à une distance
+d = 5cm
+de la source S. Calculer le retard temporelτ	 du mouvement de M
+par rapport à celui de la source S.
+EXERCICE III ( 2,5 points)
+Désintégration du polonium210
+Le polonium est un métal radioactif rare découvert en 1898 par Pierre Curie. Ce métal de symbole
+Po et de numéro atomique 84 est radioactif. Le polonium 210 est le seul isotope que l'on trouve
+dans la nature. La désintégration d’un noyau de polonium 210 produit un noyau de plomb avec
+émission d’une particule .
+Données :
+ La demi-vie du polonium 210 : t1/2 = 138 jours ;
+ 1u = 931,41 MeV/c2 ; 1 u = 1,66.10-27 kg.
+1. Ecrire l'équation de désintégration du polonium 210 en déterminant A et Z.
+2. A l’aide du diagramme d’énergie représenté ci-contre,
+calculer :
+2.1. l’énergie libérée lors de la désintégration d’un noyau
+de polonium 210.
+2.2. le défaut de masse du noyau de polonium 210 exprimé
+en kilogramme (kg).
+3. Calculer, en s-1, la constante radioactive du polonium 210.
+4. Un échantillon de noyaux de polonium 210 a une activité
+à un instant de date t = 0.
+Déterminer, en jours, l’instant de date t1 où l’activité de cet échantillon est: a1 = 3,7.104 Bq.
+EXERCICE IV ( 5 points)
+Les condensateurs et les bobines constituent les éléments principaux de la plupart des appareils
+électriques et électroniques.
+Cet exercice se propose d’étudier :
+ la réponse d’un dipôle RL à un échelon de tension.
+ la décharge d’un condensateur dans un dipôle RL.
+ l’entretien des oscillations dans un circuit RLC série.
+A
+Z Pb
+E ib
+m	
+λ
+11
+0	a 3,5.10 Bq	
+E(MeV)
+1,955318.105
+1,971820.105
+1,955372.105
+126n + 84p
+210
+84 Po
+E(10
+5Me
+V)
+A 4
+Z 2	Pb + He
+E(105MeV)
+0,5
+0,5
+0,5
+0,5
+0,5
+0,75
+0,5
+S
+1cm
+0,5
+0,25
+
+-- 4 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+5
+7
+I - Réponse d’un dipôle RL à un échelon de tension
+On réalise le montage schématisé sur la figure1.
+Ce montage comporte :
+- une bobine d’inductance L et de résistance r ;
+- un conducteur ohmique de résistance 
+- un générateur de force électromotrice E et de résistance
+interne négligeable ;
+- un interrupteur K.
+On ferme l’interrupteur à un instant de date t = 0.
+Un système d’acquisition informatisé permet de tracer les courbes (C1) et (C2) représentant
+successivement l’évolution de l’intensité du courant i(t) traversant le circuit et l’évolution de
+la tension uL (t) aux bornes de la bobine.
+La droite (T) représente la tangente à la courbe (C1) à t = 0. (figure 2).
+1. Montrer que l’équation différentielle vérifiée par l’intensité du courant i(t) s’écrit ainsi:
+2. En exploitant les deux courbes (C1) et (C2) , lorsque le régime permanent est atteint, déterminer
+la valeur de r.
+3. Vérifier que L = 1H.
+II - Décharge d’un condensateur dans un dipôle RL
+On monte en série, à un instant choisi comme nouvelle origine des dates t =0, un condensateur
+de capacité C, totalement chargé, avec la bobine précédente
+et un conducteur ohmique de
+résistance .(figure 3).
+R = 90Ω
+di R+r E
++ .i =
+dt L L
+R = 90 Ω
+0,5
+0,5
+0,5
+Figure 1
+(L,r)
+R
+K
+E uL
+i
+Figure 3
+R
+C (L,r)
+i
+Figure 2
+0,01 0,02 0,03 0,04 t(s)
+0
+2
+4
+6
+8
+uL(V)
+(C2)
+(T)
+(C1)
+0,01 0 ,02 0,03 0,04 0,05 t (s)
+0
+20
+40
+60
+80
+100
+i(mA)
+
+-- 5 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+6
+7
+La courbe de la figure 4 représente l’évolution de la tension uC(t) aux bornes du condensateur.
+1. Quel est le régime d’oscillation mis en évidence par la courbe de la figure 4?
+2. Etablir l’équation différentielle vérifiée par la tension uC(t).
+3. Sachant que la pseudopériode est égale à la période propre, trouver la capacité C du
+condensateur. ( On prend:2 10	 	 ).
+III - Entretien des oscillations dans un circuit RLC série
+Pour entretenir les oscillations électriques dans le circuit précédent représenté sur la figure 3,
+on insère dans ce circuit un générateur G délivrant une tension proportionnelle à l’intensité du
+courant: . (Figure 5).
+La courbe de la figure 6 représente l’évolution de l’intensité i(t) dans le circuit dans le cas où k = k0.
+1. Trouver, dans le système international d’unités, la valeur de k0.
+2 . Sachant que l’expression de l’intensité i(t) dans le circuit s’écrit ainsi:	m
+0
+2π
+i(t) = I cos ( .t + φ)
+T ,
+déterminer les valeurs de Im , T0 et	 .
+3. Déterminer l’énergie totale Et du circuit.
+4. Trouver l’énergie électrique emmagasinée dans le condensateur à l’instant .
+  	 	G	u t k.i t	
+e1	E	1	t 16 ms	
+Figure 4
+5 10 15 20 25 t(ms)
+0
+uC(V)
+Figure 6
+0
+5 10 15 20 25 t(ms)
+-8
+-4
+4
+8
+i(mA)
+0,5
+0,75
+0,5
+0,5
+0,25
+0,5
+0,5
+i
+(L,r)
+R
+C
+G
+Figure 5
+
+-- 6 of 7 --
+
+االمتحان الوطني الموحد للبكالوريا	-	الدورةالعادية	0202	–	الموضوع
+-	مادة	:	الفيزياء	والكيمياء	-	شعبة	العلوم	التجريبية	مسلك	العلوم	الفيزيائية	(	خيارفرنسية	)
+NS 28F
+الصفحة
+7
+7
+j
+
+Liquide
+visqueux
+O
+y
+G
+Figure 1
+EXERCICE V ( 2,5 points)
+Etude du mouvement de chute verticale d’une bille dans un liquide visqueux
+On se propose d’étudier le mouvement de la chute verticale, avec frottement fluide, dans un
+liquide visqueux d’une bille homogène de masse m.
+A l’aide d’une caméra numérique et d’un logiciel adéquat, on suit
+l’évolution de la vitesse du centre d’inertie G de la bille lors de sa chute
+verticale dans un liquide visqueux.
+On étudie le mouvement de G dans un référentiel terrestre supposé
+galiléen.
+On repère la position de G, à chaque instant t, par son ordonnée y sur
+l’axe vertical orienté vers le bas (figure 1).
+Les forces de frottement fluide exercées sur la bille sont modélisées par
+la force : ; avec v la vitesse instantanée de G et k une
+constante positive.
+On néglige la poussée d’Archimède par rapport aux autres forces
+exercées sur la bille.
+Données :
+ accélération de la pesanteur :2
+g 10m.s
+	 ;
+-2
+m = 2,5.10 kg .
+1. En appliquant la deuxième loi de Newton sur la
+bille, montrer que l’équation différentielle du
+mouvement du centre d’inertie G s’écrit :
+dv k v g
+dt m
+ 	
+.
+2. Trouver l’expression de la vitesse limitev	 de G en
+fonction de g , m et k .
+3. La courbe de la figure 2 représente l’évolution de la
+vitesse v du centre d’inertie G de la bille.
+Déterminer graphiquement la valeur dev	 .
+4. Vérifier que, dans le système international d’unités,
+l’équation différentielle du mouvement de G s’écrit
+ainsi: .
+5. A l’aide des données du tableau ci-contre et de
+la méthode d’Euler, calculer :
+5.1. l’accélération à l’instant t1.
+5.2. la vitesse	3	v	 à l’instant t3 sachant que le pas
+de calcul est:	t 0,015s	 	 ../.
+(O, j )
+
+f k.v. j
+ 
+ 
+dv 10 6,67 v
+dt  
+1	a
+a (m.s-2)	v (m.s-1)	t
+/	/	/
+0,150	
+t1
+8,10	
+0,285	t2
+/	3	v = ...	t3
+1	a ....	
+0,5
+0,25
+0,25
+0,5 Figure 2
+0,15 0,3 0,45 0,6 t (s)
+0
+0,3
+0,6
+0,9
+1,2
+1,5
+v(m.s-1)
+0,5
+0,5
+
+-- 7 of 7 --
+

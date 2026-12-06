@@ -1,0 +1,436 @@
+7 1 ا	ﻟﺻﻔﺣﺔ
+واﻻﻣﺘﺤﺎﻧﺎت ﻟﻠﺘﻘﻮﻳﻢ اﻟﻮﻃﻨﻲ اﻟﻤﺮﻛﺰ
+واﻟﺘﻮﺟﻴﻪ
+ﻟﻠﺒﻜﺎﻟﻮرﻳﺎ اﻟﻤﻮﺣﺪ اﻟﻮﻃﻨﻲ اﻻﻣﺘﺤﺎن
+اﻟﺪوﻟﻴﺔ اﻟﻤﺴﺎﻟﻚ	–	ﺧﻴﺎر	ﻓﺮﻧﺴﻴﺔ
+			2018
+-		-
+RS28F
+واﻟﻛﯾﻣﯾﺎء اﻟﻔﯾزﯾﺎء
+اﻟﺗﺟرﯾﺑﯾﺔ اﻟﻌﻠوم ﺷﻌﺑﺔ	:	ﻣﺳﻠك	اﻟﻔﯾزﯾﺎﺋﯾﺔ اﻟﻌﻠوم	–	ﻓرﻧﺳﯾﺔ ﺧﯾﺎر
+اﻟﻣﺎدة
+اﻟﺷﻌﺑﺔ	أو	ا	ﻟﻣﺳﻠك
+اﻹﻧﺟﺎز ﻣدة
+اﻟﻣﻌﺎﻣل
+7
+3
+La calculatrice scientifique non programmable est autorisée
+Le sujet comporte quatre exercices
+On donnera les expressions littérales avant de passer aux applications numériques
+Exercice I (7 points):
+- Etude de la pile zinc-cuivre.
+- Etude de l’hydrolyse d’un ester.
+Exercice II (2,5 points):
+- Etude de la désintégration du plutonium 241.
+Exercice III (4,5 points):
+- Réponse du dipôle RL à un échelon de tension ascendant.
+- Réception d’une onde modulée en amplitude.
+Exercice IV (6 points):
+- Etude du mouvement d’une particule chargée dans un champ
+magnétique uniforme.
+- Etude énergétique d’un pendule simple.
+
+-- 1 of 7 --
+
+7 2
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮرﻳﺎ اﻟﻤﻮﺣﺪ اﻟﻮﻃﻨﻲ اﻻﻣﺘﺤﺎن	-	اﻟﺪورة	اﻻﺳﺘﺪراﻛﻴﺔ	2018	–	اﻟﻤﻮﺿﻮع
+-	ﻣﺎدة	:	واﻟﻜﻴﻤﻴﺎء اﻟﻔﻴﺰﻳﺎء	–	اﻟﺘﺠﺮﻳﺒﻴﺔ اﻟﻌﻠﻮم ﺷﻌﺒﺔ	ﻣﺴﻠ	اﻟﻔﻴﺰﻳﺎﺋﻴﺔ اﻟﻌﻠﻮم ﻚ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎر
+RS28F
+Barème
+0,5
+0,5
+0,5
+0,75
+0,5
+0,5
+0,5
+EXERCICE I (7 points)
+Les parties I et II sont indépendantes
+Partie I- Etude de la pile zinc-cuivre
+Lors de leur fonctionnement, les piles électrochimiques convertissent une partie de l’énergie
+chimique en énergie électrique. On étudie dans cette partie de l’exercice le principe de
+fonctionnement de la pile zinc-cuivre.
+On réalise la pile zinc-cuivre en utilisant le matériel et les produits suivants :
+- un bécher contenant une solution aqueuse de sulfate de zinc 2+ 2-
+(aq) 4(aq)	Zn +SO de concentration
+molaire 1
+1 1 .	C mol L-
+= ;
+- un bécher contenant une solution aqueuse de sulfate de cuivre 2+ 2-
+(aq) 4(aq)	Cu +SO de concentration
+molaire 1
+2 1 .	C mol L-
+= ;
+- une lame de zinc et une lame de cuivre;
+- un pont salin.
+On relie les électrodes de la pile à un conducteur ohmique en série avec un ampèremètre qui
+indique le passage d’un courant électrique d’intensité constante 0,3	I A	= dans le circuit.
+Données :
+- La constante de Faraday : 4 1
+1 9, 65.10 .	F C mol-
+= ;
+- Masse molaire atomique du cuivre : -1
+M(Cu)=63,5 g.mol ;
+- La constante d'équilibre associée à l'équation 1	2+ 2+
+(aq) (S) (aq) (S)	2
+Cu +Zn Zn + Cu	ææ	Æ¨æ	æ est 37
+1,7.10	K = .
+1- Calculer la valeur du quotient de réaction r ,i	Q à l’état initial du système chimique.
+2- En déduire le sens d'évolution spontanée du système chimique.
+3- Ecrire l’équation de la réaction chimique à la cathode.
+4- La pile fonctionne pendant une durée 5	t h	D = . Calculer la masse ( )	m Cu du cuivre déposé
+pendant la durée t	D .
+Partie II- Etude de l’hydrolyse d’un ester
+Les produits et les caractéristiques de la réaction d’hydrolyse d’un ester varient selon la nature
+du milieu réactionnel.
+Cette partie de l’exercice a pour but d’étudier l’hydrolyse d’un ester en milieu acidulé et
+l’hydrolyse basique de cet ester.
+1. Hydrolyse de l’éthanoate de méthyle
+On mélange dans un erlenmeyer 0,6mol d’éthanoate de méthyle pur 3 2 3	CH CO CH	- - avec
+0,6mol d’eau distillée. On ajoute quelques gouttes d’acide sulfurique concentré et on chauffe à
+reflux le mélange réactionnel pendant un certain temps. Une réaction chimique se produit.
+A l’équilibre, il reste 0,4mol d’éthanoate de méthyle.
+1.1. Quel est le rôle de l’acide sulfurique ajouté ?
+1.2. Citer deux caractéristiques de cette réaction.
+1.3. Choisir parmi les montages expérimentaux (a), (b) ou (c) , le montage utilisé pour le chauffage
+à reflux.
+
+-- 2 of 7 --
+
+7 3
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮرﻳﺎ اﻟﻤﻮﺣﺪ اﻟﻮﻃﻨﻲ اﻻﻣﺘﺤﺎن	-	اﻟﺪورة	اﻻﺳﺘﺪراﻛﻴﺔ	2018	–	اﻟﻤﻮﺿﻮع
+-	ﻣﺎدة	:	واﻟﻜﻴﻤﻴﺎء اﻟﻔﻴﺰﻳﺎء	–	اﻟﺘﺠﺮﻳﺒﻴﺔ اﻟﻌﻠﻮم ﺷﻌﺒﺔ	ﻣﺴﻠ	اﻟﻔﻴﺰﻳﺎﺋﻴﺔ اﻟﻌﻠﻮم ﻚ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎر
+RS28F
+0,75
+0,75
+0,5
+0,75
+0,5
+(a) (b) (c)
+1.4. Ecrire l’équation de la réaction chimique étudiée en utilisant les formules semi-développées.
+1.5. Calculer la constante d’équilibre K associée à l’équation de cette réaction chimique.
+2. Hydrolyse basique de l’éthanoate de méthyle
+On introduit, à la date t = 0, la quantité de matière n0 de l’éthanoate de méthyle dans un bécher
+contenant la même quantité de matière n0 d’hydroxyde de sodium + -
+(aq) (aq)	Na + HO de concentration
+2 -1
+0	c =10 mol.L- et de volume 0	V .
+On obtient un mélange réactionnel équimolaire de volume -1
+0	V V =10 L	ª .
+L’équation de la réaction chimique produite s’écrit : 3 2 3( ) (aq) ( ) (aq)	CH CO CH HO A B- -
+- - + ææ	Æ +	  .
+2.1. Ecrire les formules semi-développées des espèces chimiques ( )	A  et -
+(aq)	B .
+2.2. On suit l’évolution temporelle de cette transformation en mesurant la conductance G du
+mélange réactionnel à des instants différents.
+Le graphe ci-dessous représente la courbe G(t) .
+A chaque instant t, l’avancement x(t) peut être calculé par l’expression :
+-2 -3
+x(t) = -6,3.10 .G(t) +1,57.10 , avec G(t) la conductance du mélange réactionnel exprimée en
+siemens S et x(t) en mol.
+2.2.1. Déterminer 1/2	G , la conductance du mélange réactionnel quand max	x
+x = 2 , max	x étant
+l’avancement maximal de réaction.
+2.2.2. Trouver, en minutes, la valeur du temps de demi-réaction 1/2	t .
+25
+10
+5
+20
+15
+0 15 30
+t (min)
+G (mS)
+
+-- 3 of 7 --
+
+7 4
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮرﻳﺎ اﻟﻤﻮﺣﺪ اﻟﻮﻃﻨﻲ اﻻﻣﺘﺤﺎن	-	اﻟﺪورة	اﻻﺳﺘﺪراﻛﻴﺔ	2018	–	اﻟﻤﻮﺿﻮع
+-	ﻣﺎدة	:	واﻟﻜﻴﻤﻴﺎء اﻟﻔﻴﺰﻳﺎء	–	اﻟﺘﺠﺮﻳﺒﻴﺔ اﻟﻌﻠﻮم ﺷﻌﺒﺔ	ﻣﺴﻠ	اﻟﻔﻴﺰﻳﺎﺋﻴﺔ اﻟﻌﻠﻮم ﻚ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎر
+RS28F
+1 2 3 4 t(ms)
+0
+3
+6
+9
+uL(V)
+Figure 2
+i
+Figure 1
+E
+L
+R
+K
+0,75
+0,75
+1
+0,25
+0,5
+EXERCICE II (2,5 points)
+Etude de la désintégration du noyau de plutonium 241
+Le plutonium 241 est un élément radioactif qui n’existe pas dans la nature, il résulte des
+transformations nucléaires de l’uranium 238.
+Le noyau de plutonium 241 Pu	94 se désintègre en un noyau d’américium 241
+95 Am avec production
+d’une particule X.
+Données:
+- Masse du noyau 241
+95 Am : 241
+95	( ) 241, 00471u	m Am = ;
+- Masse du noyau 241 Pu	94 : 241
+94	( Pu) 241, 00529 u	m = ;
+- Masse de la particule X : m(X) 0, 00055u	= ;
+- -2
+1u=931,5 MeV.c ;
+- demi-vie du plutonium 241 : 1/ 2 14, 35	t ans	= .
+1. Ecrire l’équation de cette désintégration et préciser le type de radioactivité du plutonium 241.
+2. Calculer, en MeV, l’énergie libérée Elib lorsqu’un seul noyau 241 Pu	94 se désintègre.
+3. L’activité initiale d’un échantillon radioactif du plutonium 241 est 6
+0 3.10	a Bq	= . Trouver
+l’activité 1	a de cet échantillon à la date 1 28, 70	t ans	= .
+EXERCICE III ( 4,5 points)
+Les bobines sont des composantes principales de plusieurs appareils électroménagers.
+Cet exercice a pour but de déterminer expérimentalement l’inductance d’une bobine d’un mixeur
+électrique ménager par l’étude de la réponse du dipôle RL à un échelon de tension, et d’étudier les
+étapes principales pour la réception d’une onde modulée en amplitude.
+Les parties I et II sont indépendantes
+Partie I- Réponse du dipôle RL à un échelon de tension ascendant
+Pour déterminer l’inductance d’une bobine, on réalise le montage
+expérimental de la figure 1 qui comporte :
+- Un générateur de tension idéal de force électromotrice E ;
+- Une bobine d’inductance L de résistance négligeable ;
+- Un conducteur ohmique de résistance R = 10 W ;
+- Un interrupteur K.
+A l’instant t = 0, on ferme l’interrupteur K et on suit,
+à l’aide d’un système d’acquisition informatisé,
+l’évolution de la tension L	u aux bornes de la bobine
+en fonction du temps.
+Le graphe de la figure 2 représente la courbe L	u (t)
+obtenue.
+1. Reproduire le schéma de la figure 1 et indiquer
+comment brancher le système d’acquisition
+informatisé pour visualiser la tension L	u (t) .
+2. Etablir l’équation différentielle vérifiée par
+
+-- 4 of 7 --
+
+7 5
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮرﻳﺎ اﻟﻤﻮﺣﺪ اﻟﻮﻃﻨﻲ اﻻﻣﺘﺤﺎن	-	اﻟﺪورة	اﻻﺳﺘﺪراﻛﻴﺔ	2018	–	اﻟﻤﻮﺿﻮع
+-	ﻣﺎدة	:	واﻟﻜﻴﻤﻴﺎء اﻟﻔﻴﺰﻳﺎء	–	اﻟﺘﺠﺮﻳﺒﻴﺔ اﻟﻌﻠﻮم ﺷﻌﺒﺔ	ﻣﺴﻠ	اﻟﻔﻴﺰﻳﺎﺋﻴﺔ اﻟﻌﻠﻮم ﻚ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎر
+RS28F
+Partie2
+antenne
+C
+L
+C2
+C1
+M
+D
+Partie3
+Figure 3
+Partie1
+R1 R2
+0,5
+0,5
+0,75
+0,75
+0,5
+0,5
+0,25
+l’intensité du courant électrique i(t) traversant le circuit.
+3. Sachant que l’expression de l’intensité du courant électrique traversant le circuit est :
+R.t
+L	
+E
+i(t) = (1-e )
+R
+-
+. Trouver l’expression de la tension L	u en fonction de t, E, R et L.
+4. Calculer la valeur de la tension entre les bornes de la bobine à l’instant t	
+t	= . (
+t étant la
+constante de temps).
+5. Déterminer graphiquement la valeur de
+t et déduire la valeur de L l’inductance de la bobine
+étudiée.
+6. Calculer l’énergie magnétique emmagasinée dans la bobine à l’instant t	
+t	= .
+Partie II- Réception d’une onde modulée en amplitude
+le schéma de la figure 3 représente un dispositif simplifié (radio AM) qui permet de recevoir une
+onde radio modulée en amplitude.
+Recopier le numéro de la question et la lettre correspondante à la réponse juste
+1. Le circuit bouchon (partie 1 du dispositif ) comporte une antenne et une bobine d’inductance
+L 10 mH	= et de résistance négligeable qui est montée en parallèle avec un condensateur de
+capacité C variable.
+Pour sélectionner une onde radio AM de fréquence 0	f 530 kHz	= , la capacité C doit être fixée sur
+la valeur:
+A 9μF B 9 nF C 9 pF D 9 mF
+2. Sachant que la moyenne des fréquences des ondes sonores est 1 kHz et que la valeur de la
+résistance 1	R qui permet d’avoir une bonne démodulation de l’onde radio étudiée est 1 35	R = W ,
+la valeur de la capacité du condensateur 1	C utilisé dans la partie 2 doit être :
+A 50 F	m B 20 F	m C 50 mF D 20 F	n
+3. La partie 3 du dispositif sert à :
+A Moduler
+l’amplitude.
+B Sélectionner la
+fréquence de
+l’onde.
+C Eliminer la
+composante
+continue.
+D Détecter
+l’enveloppe.
+EXERCICE IV (6 points).
+Les parties I et II sont indépendantes
+Partie I- Etude du mouvement d’une particule chargée dans un champ magnétique uniforme
+Parmi les applications de la force de Lorentz, le spectroscope de masse. C’est un appareil utilisé
+pour séparer des particules chargées de masses ou de charges différentes.
+
+-- 5 of 7 --
+
+7 6
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮرﻳﺎ اﻟﻤﻮﺣﺪ اﻟﻮﻃﻨﻲ اﻻﻣﺘﺤﺎن	-	اﻟﺪورة	اﻻﺳﺘﺪراﻛﻴﺔ	2018	–	اﻟﻤﻮﺿﻮع
+-	ﻣﺎدة	:	واﻟﻜﻴﻤﻴﺎء اﻟﻔﻴﺰﻳﺎء	–	اﻟﺘﺠﺮﻳﺒﻴﺔ اﻟﻌﻠﻮم ﺷﻌﺒﺔ	ﻣﺴﻠ	اﻟﻔﻴﺰﻳﺎﺋﻴﺔ اﻟﻌﻠﻮم ﻚ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎر
+RS28F
+0,5
+1
+0,5
+1
+Le but de cette partie de l’exercice est de déterminer la masse d’une particule chargée en étudiant
+son mouvement dans un champ magnétique uniforme.
+Deux particules chargées 2+
+He et 2-
+O sont introduites en un point A, avec la même vitesse initiale
+V
+ , dans un espace où règne un champ magnétique uniforme B
+ , perpendiculaire au vecteur V
+ .
+On considère que les deux particules 2+
+He et 2-
+O ne sont soumises qu’à la force de Lorentz.
+Données :
+- on rappelle l’expression de la force de Lorentz : F = q V B	Ÿ
+   ;
+- La masse de la particule 2+
+He : 2 27
+He	m( ) = 6,68.10 kg+ - ;
+- La figure1 représente l’enregistrement des deux trajectoires des particules 2+
+He et 2-
+O dans le
+champ magnétique uniforme B
+ .
+1. Identifier la trajectoire correspondante à chaque particule.
+2. En appliquant la deuxième loi de Newton dans un référentiel galiléen, montrer que le
+mouvement de l’ion 2+
+He est uniforme et de trajectoire circulaire de rayon
+2
+2+	
+He
+He	m( ).V
+R = 2.e.B
++
+.
+3. En exploitant la figure 1, déterminer le rapport 2-
+2+
+O
+He
+R
+R . ( 2-	
+O
+R étant le rayon de la trajectoire de la
+particule 2-
+O ).
+4. Montrer que la masse de la particule 2-
+O est : 2- -26
+O	m( ) = 2,67.10 kg .
+Partie II- Etude énergétique d’un pendule simple
+Une petite fille joue sur une balançoire attachée à un support fixe.
+On modélise le système mécanique (fille - balançoire) par un pendule
+simple constitué d’un fil inextensible de longueur L et de masse
+négligeable, et d’un solide (S) de masse m et de dimensions
+négligeables devant la longueur L.
+On rappelle qu’un pendule simple est un cas particulier du pendule
+pesant.
+Le pendule se trouve au repos à sa position d’équilibre stable.
+A la date 0	t = , On lance le pendule avec une vitesse initiale dans le
+sens positif de telle façon qu’il acquiert une énergie cinétique
+C0	E =13,33 J ; le pendule effectue alors un mouvement oscillatoire
+sinusoïdal d’élongation maximale max	θ = 0,20 rad .
+La position du pendule à un instant t est repérée par l’abscisse angulaire q . (voir figure 2)
+Figure1
+C D
+V
+
+A
+(2)
+(1)	
+B	ƒ
+Z
+0
++
+Figure 2
+θ
+
+-- 6 of 7 --
+
+7 7
+اﻟﺻﻔﺣﺔ
+7
+ﻟﻠﺒﻜﺎﻟﻮرﻳﺎ اﻟﻤﻮﺣﺪ اﻟﻮﻃﻨﻲ اﻻﻣﺘﺤﺎن	-	اﻟﺪورة	اﻻﺳﺘﺪراﻛﻴﺔ	2018	–	اﻟﻤﻮﺿﻮع
+-	ﻣﺎدة	:	واﻟﻜﻴﻤﻴﺎء اﻟﻔﻴﺰﻳﺎء	–	اﻟﺘﺠﺮﻳﺒﻴﺔ اﻟﻌﻠﻮم ﺷﻌﺒﺔ	ﻣﺴﻠ	اﻟﻔﻴﺰﻳﺎﺋﻴﺔ اﻟﻌﻠﻮم ﻚ	–	ﻓﺮﻧﺴﻴﺔ ﺧﻴﺎر
+RS28F
+0,5
+0,75
+0,5
+0,75
+0,5
+Le plan horizontal passant par la position d’équilibre stable (θ=0) est pris comme origine de
+l’énergie potentielle de pesanteur( 	)	Epp=0 .
+L’étude se limite au cas de faibles oscillations et se fait dans un référentiel galiléen lié à la terre.
+On néglige tout frottement.
+Données :
+-Longueur du pendule simple : L= 2m ;
+-L’intensité de pesanteur : -2
+g = 9,8 m.s ;
+-Dans le cas de faibles oscillations:
+2
+θ
+cosθ 1- 2
+ª , avec θ en radian ;
+-On rappelle la relation trigonométrique : 2 2
+cos θ+sin θ =1 .
+1. Par analyse dimensionnelle, montrer que l’expression 0 2 . L
+T g
+p	= est homogène.
+2. L’équation horaire du mouvement de ce pendule est : max
+0
+2π
+θ(t) = θ .cos( t+φ)
+T .
+Déterminer, dans le système international des unités, les valeurs de 0	T et de φ .
+3. Montrer que l’expression de l’énergie potentielle de pesanteur du pendule est de la forme :
+2 2
+pp max
+0
+1 2π
+E (t) = m.g.L.θ .cos ( t+φ)
+2 T .
+4. Montrer que l’expression de l’énergie mécanique du pendule est de la forme: 2
+max
+1
+E = m.g.L.θ
+2
+m .
+5. En exploitant la conservation de l’énergie mécanique, calculer la masse m du solide (S).
+
+-- 7 of 7 --
+
