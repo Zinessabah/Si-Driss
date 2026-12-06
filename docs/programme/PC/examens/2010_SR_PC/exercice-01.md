@@ -20,7 +20,7 @@ Données :
 
 Nom Anhydride éthanoïque Acide éthanoïque Acide acétylsalicylique Acide salicylique
 Formule brute C_{4}H_{6}O_{3} C_{2}H_{4}O_{2} C_{9}H_{8}O_{4} C_{7}H_{6}O_{3}
-Formule semi-développées CH_{3}-COOH
+Formule semi-développées CH_{3}-C(=O)-O-C(=O)-CH_{3} CH_{3}-COOH Cycle benzénique avec -COOH et -OCOCH_{3} en positions ortho Cycle benzénique avec -COOH et -OH en positions ortho
 Masse molaire (g.mol^{-1}) 102 60 180 138
 Masse volumique (g.mL^{-1}) 1,08 - - -
 
@@ -48,7 +48,7 @@ Le premier groupe a réalisé le chauffage à reflux d'un volume V constant, con
 
 Pour préparer une masse m(AH) = 15,3 g d'aspirine, le deuxième groupe a réalisé un mélange constitué d'une masse m1=13,8 g d'acide salicylique et d'un volume V=19,0 ml d'anhydride éthanoïque avec l'ajout de quelques gouttes d'acide sulfurique concentré, il se produit une réaction chimique qu'on modélise par l'équation chimique suivante :
 
-[FIGURE NON TRANSCRITE : img-1.jpeg — consulter la page PDF]
+$$\text{Acide salicylique} + \text{Anhydride éthanoïque} \longrightarrow \text{Acide acétylsalicylique} + \text{Acide éthanoïque}$$
 
 Trouver le rendement $$r_2$$ de cette transformation en se basant sur le tableau descriptif. (0,75 pts)
 
@@ -68,46 +68,46 @@ $$\mathrm{AH}_{(\mathrm{aq})} + \mathrm{H}_2\mathrm{O}_{(\mathrm{l})} \rightleft
 
 ## Figures
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Physique - Exercice 1 : Les ondes)] ---
-- **Contexte de l'exercice** : Ondes — Propagation d'une onde lumineuse dans une fibre optique.
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau : Caractéristiques des réactifs et des produits (Chimie - Données)] ---
+- **Contexte de l'exercice** : Chimie — Synthèse de l'aspirine (acide acétylsalicylique) et réaction avec l'eau.
 - **Description du dispositif ou montage** :
-  * Composants & notations :
-    - Source `Laser` à gauche.
-    - Capteur photoélectrique `R_1` placé à l'entrée de la fibre optique, relié à `Entrée 1` d'un oscilloscope.
-    - `Fibre optique` de longueur $L = 200\text{ m}$ reliant `R_1` à `R_2`.
-    - Capteur photoélectrique `R_2` placé à la sortie de la fibre optique, relié à `Entrée 2` de l'oscilloscope.
-  * Branchements & appareils : Les deux capteurs sont référencés à la masse commune de l'oscilloscope.
+  * Composants & notations : Tableau à 5 lignes et 5 colonnes présentant le nom, la formule brute, la formule semi-développée, la masse molaire ($\text{g}\cdot\text{mol}^{-1}$) et la masse volumique ($\text{g}\cdot\text{mL}^{-1}$) de quatre espèces chimiques.
+  * Branchements & appareils : Sans objet.
 - **Analyse détaillée du graphe / de la courbe / du tableau** :
-  * Grandeur en ordonnée (axe Y) : Sans objet (schéma expérimental).
+  * Grandeur en ordonnée (axe Y) : Sans objet.
   * Grandeur en abscisse (axe X) : Sans objet.
-  * Allure : Sans objet.
+  * Allure : Tableau de valeurs :
+    - **Anhydride éthanoïque** : $\text{C}_4\text{H}_6\text{O}_3$ ; formule $\text{CH}_3-\text{C}(=\text{O})-\text{O}-\text{C}(=\text{O})-\text{CH}_3$ ; $M = 102\text{ g}\cdot\text{mol}^{-1}$ ; $\rho = 1{,}08\text{ g}\cdot\text{mL}^{-1}$.
+    - **Acide éthanoïque** : $\text{C}_2\text{H}_4\text{O}_2$ ; formule $\text{CH}_3-\text{COOH}$ ; $M = 60\text{ g}\cdot\text{mol}^{-1}$ ; masse volumique non renseignée (`-`).
+    - **Acide acétylsalicylique** : $\text{C}_9\text{H}_8\text{O}_4$ ; cycle benzénique portant $-\text{COOH}$ et $-\text{OCOCH}_3$ en positions ortho ; $M = 180\text{ g}\cdot\text{mol}^{-1}$ ; masse volumique non renseignée (`-`).
+    - **Acide salicylique** : $\text{C}_7\text{H}_6\text{O}_3$ ; cycle benzénique portant $-\text{COOH}$ et $-\text{OH}$ en positions ortho ; $M = 138\text{ g}\cdot\text{mol}^{-1}$ ; masse volumique non renseignée (`-`).
   * Valeurs remarquables :
-    - Longueur de la fibre : $L = 200\text{ m}$.
+    - Valeur initiale ($t = 0$) : Sans objet.
     - Asymptote / régime permanent : Sans objet.
     - Tangente à l'origine : Sans objet.
     - Période / pseudo-période : Sans objet.
     - Point d'équivalence ou extremum : Sans objet.
 - **Formules et équations exploitables déduites de la figure** :
-  * $v = \frac{L}{\tau}$ et $n = \frac{c}{v} = \frac{c \cdot \tau}{L}$
+  * Calcul des quantités de matière initiales : $n_1 = \frac{m_1}{M(\text{acide salicylique})}$ et $n_2 = \frac{\rho \cdot V}{M(\text{anhydride éthanoïque})}$.
 --------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Physique - Exercice 1 : Les ondes)] ---
-- **Contexte de l'exercice** : Ondes — Oscillogramme des signaux lumineux captés par `R_1` et `R_2`.
+--- [FIGURE / SCHÉMA DÉCODÉ : Équation chimique schématisée (Chimie - 1-2. Deuxième expérience)] ---
+- **Contexte de l'exercice** : Chimie — Synthèse de l'aspirine à partir de l'acide salicylique et de l'anhydride éthanoïque.
 - **Description du dispositif ou montage** :
-  * Composants & notations : Écran d'oscilloscope quadrillé ($10$ divisions horizontales, $8$ divisions verticales, subdivisées en $0{,}2\text{ div}$) affichant deux impulsions sur deux voies superposées.
-  * Branchements & appareils : Sensibilité horizontale $S_H = 0{,}2\ \mu\text{s}\cdot\text{div}^{-1}$.
+  * Composants & notations : Équation bilan représentée en formules semi-développées/topologiques :
+    - Réactifs : acide salicylique (cycle benzénique avec $-\text{COOH}$ et $-\text{OH}$) $+$ anhydride éthanoïque ($\text{O}=\text{C}(\text{CH}_3)-\text{O}-\text{C}(=\text{O})-\text{CH}_3$).
+    - Produits (flèche simple $\longrightarrow$) : acide acétylsalicylique (cycle benzénique avec $-\text{COOH}$ et $-\text{OCOCH}_3$) $+$ acide éthanoïque ($\text{CH}_3-\text{COOH}$).
+  * Branchements & appareils : Sans objet.
 - **Analyse détaillée du graphe / de la courbe / du tableau** :
-  * Grandeur en ordonnée (axe Y) : Tension électrique (sensibilité verticale non précisée).
-  * Grandeur en abscisse (axe X) : Temps $t$, échelle $S_H = 0{,}2\ \mu\text{s}\cdot\text{div}^{-1}$.
-  * Allure : Deux impulsions identiques (front montant vertical suivi d'une décroissance linéaire) décalées horizontalement.
+  * Grandeur en ordonnée (axe Y) : Sans objet.
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Réaction totale (flèche simple $\longrightarrow$).
   * Valeurs remarquables :
-    - Impulsion supérieure (`Entrée 1`) : débute à $x_1 = 1\text{ div}$ depuis le bord gauche (durée $\approx 2{,}5\text{ div}$).
-    - Impulsion inférieure (`Entrée 2`) : débute à $x_2 = 6\text{ div}$ depuis le bord gauche (1 division à droite de l'axe vertical central).
+    - Valeur initiale ($t = 0$) : Sans objet.
     - Asymptote / régime permanent : Sans objet.
     - Tangente à l'origine : Sans objet.
     - Période / pseudo-période : Sans objet.
-    - Point d'équivalence ou extremum : Décalage horizontal entre les deux fronts montants : $\Delta x = 6 - 1 = 5\text{ div}$.
+    - Point d'équivalence ou extremum : Sans objet.
 - **Formules et équations exploitables déduites de la figure** :
-  * $\tau = \Delta x \cdot S_H = 5 \times 0{,}2\ \mu\text{s} = 1{,}0\ \mu\text{s} = 1{,}0 \cdot 10^{-6}\text{ s}$
-  * $v = \frac{L}{\tau} = \frac{200}{1{,}0 \cdot 10^{-6}} = 2{,}0 \cdot 10^8\text{ m}\cdot\text{s}^{-1}$ et $n = \frac{c}{v} = 1{,}5$
+  * Stœchiométrie $1:1$ entre tous les réactifs et produits : $n_{\max}(\text{aspirine}) = \min(n_1, n_2)$.
 --------------------------------------------------------------------------------

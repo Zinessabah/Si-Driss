@@ -46,9 +46,7 @@ $\theta$ (rad)
 
 ## Figures
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 page 4] ---
-- **Contexte de l'exercice** : Exercice 2, Électricité, Principe du lancement d'une étincelle.
-- **Description du dispositif ou montage** : Schéma électrique comprenant deux circuits couplés par induction.
-  - Circuit primaire : Source de tension E, interrupteur K, bobine (b).
-  - Circuit secondaire : Bobine, bougie d'allumage aux bornes de laquelle apparaît la tension U.
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma).
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphique page 4] ---
+- **Contexte de l'exercice** : Optique (Diffraction), Exercice 2, Question 1.4.
+- **Description du dispositif ou montage** : Graphique cartésien. Axe des ordonnées : $\theta$ (rad). Axe des abscisses : $1/a$ ($10^5.m^{-1}$). Une droite passe par l'origine.
+- **Analyse détaillée du graphe / courbe / tableau** : La droite passe par l'origine (0,0). Elle passe approximativement par le point (6, 0,4). L'échelle des abscisses est marquée tous les 2 unités. L'échelle des ordonnées est marquée 0,2 et 0,4.

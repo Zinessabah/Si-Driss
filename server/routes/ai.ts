@@ -150,7 +150,7 @@ function buildPersistentSearchTerms(enrichedMessages: ClientMessage[]): string {
       .find(
         (content) =>
           content.length <= 600 &&
-          /(20[012]\d|exercice\s*[1-5]|examen\s+national|annale)/i.test(content)
+          /(20[012]\d|exercices?\s*(?:n[°o]?\s*)?\d{1,2}|examen\s+national|annale)/i.test(content)
       );
     if (priorExamMessage && !searchTerms.includes(priorExamMessage)) {
       searchTerms = `${priorExamMessage} ${searchTerms}`.trim();

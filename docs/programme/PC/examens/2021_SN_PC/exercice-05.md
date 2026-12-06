@@ -85,5 +85,3 @@ vitesse v s'écrit : $$\frac{dv}{dt} + \frac{\alpha}{m} \cdot v^2 = g$$ .
 - **Contexte de l'exercice** : Physique - Mécanique (Phase 2 : parachute ouvert)
 - **Description du dispositif ou montage** : Graphe de la vitesse v en fonction du temps t.
 - **Analyse détaillée du graphe / courbe / tableau** : Axe des ordonnées : v (m.s⁻¹), échelle de 0 à 40+. Axe des abscisses : t (s), échelle de 0 à 50. Courbe : décroissante rapide puis tendant vers une asymptote horizontale. Zones annotées : "Régime initial" et "Régime permanent". Valeur initiale élevée (environ 40 m.s⁻¹), valeur limite permanente faible (environ 5-10 m.s⁻¹).
-
-Aucune figure, schéma, circuit, tableau de mesures ou courbe n'est présent sur ces pages (pages 10, 11 et 12). Ces pages contiennent exclusivement des tableaux de correction (barèmes) pour les exercices II, III, IV et V.

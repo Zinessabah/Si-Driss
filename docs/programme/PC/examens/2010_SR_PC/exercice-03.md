@@ -73,7 +73,7 @@ Figure 6
 
 ## Figures
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Physique - Exercice 2 : Électricité, I)] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Physique - Exercice 3 : Électricité, I)] ---
 - **Contexte de l'exercice** : Électricité — Oscillations libres dans un circuit idéal $LC$.
 - **Description du dispositif ou montage** :
   * Composants & notations :
@@ -95,7 +95,7 @@ Figure 6
   * $u_C + u_L = 0 \implies \frac{\mathrm{d}^2 u_C}{\mathrm{d}t^2} + \frac{1}{LC} u_C = 0$
 --------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Physique - Exercice 2 : Électricité, I)] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Physique - Exercice 3 : Électricité, I)] ---
 - **Contexte de l'exercice** : Électricité — Évolution temporelle de la tension $u_C(t)$ dans un circuit idéal $LC$.
 - **Description du dispositif ou montage** :
   * Composants & notations : Courbe $u_C(t)$ tracée sur un quadrillage.
@@ -115,7 +115,7 @@ Figure 6
   * $T_0 = 2\pi\sqrt{LC} = 1{,}4 \cdot 10^{-3}\text{ s}$
 --------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Physique - Exercice 2 : Électricité, I, 1-4-)] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Physique - Exercice 3 : Électricité, I, 1-4-)] ---
 - **Contexte de l'exercice** : Électricité — Évolution temporelle de l'énergie magnétique $E_m(t)$ emmagasinée dans la bobine d'un circuit $LC$.
 - **Description du dispositif ou montage** :
   * Composants & notations : Courbe $E_m(t)$ tracée sur un quadrillage.
@@ -135,7 +135,7 @@ Figure 6
   * $L = \frac{T_0^2}{4\pi^2 C}$
 --------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Physique - Exercice 2 : Électricité, II)] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Physique - Exercice 3 : Électricité, II)] ---
 - **Contexte de l'exercice** : Électricité / Télécommunications — Modulation d'amplitude à l'aide d'un circuit multiplieur.
 - **Description du dispositif ou montage** :
   * Composants & notations : Circuit multiplieur représenté par un rectangle portant le symbole $\times$, muni de deux entrées $E_1$, $E_2$ et d'une sortie $S$.
@@ -157,7 +157,7 @@ Figure 6
   * $u_S(t) = k \cdot p(t) \cdot (s(t) + U_0)$
 --------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Physique - Exercice 2 : Électricité, II)] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Physique - Exercice 3 : Électricité, II)] ---
 - **Contexte de l'exercice** : Électricité / Télécommunications — Oscillogrammes de la porteuse et du signal modulant avec composante continue.
 - **Description du dispositif ou montage** :
   * Composants & notations : Écran d'oscilloscope quadrillé ($10$ divisions horizontales, $8$ divisions verticales, subdivisées en $0{,}2\text{ div}$) affichant deux courbes étiquetées `(A)` et `(B)`.
@@ -179,7 +179,7 @@ Figure 6
   * Courbe `(A)` $\leftrightarrow p(t)$ (onde porteuse) ; Courbe `(B)` $\leftrightarrow s(t) + U_0$ (signal modulant + composante continue).
 --------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 6 (Physique - Exercice 2 : Électricité, II)] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 6 (Physique - Exercice 3 : Électricité, II)] ---
 - **Contexte de l'exercice** : Électricité / Télécommunications — Oscillogramme de la tension modulée en amplitude $u_S(t)$.
 - **Description du dispositif ou montage** :
   * Composants & notations : Écran d'oscilloscope quadrillé ($10$ divisions horizontales, $8$ divisions verticales, subdivisées en $0{,}2\text{ div}$).

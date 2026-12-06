@@ -47,130 +47,46 @@ On remplace la source lumineuse par une autre source monochromatique de longueur
 
 ## Figures
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Physique - Exercice 2 : Électricité, I)] ---
-- **Contexte de l'exercice** : Électricité — Oscillations libres dans un circuit idéal $LC$.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Physique - Exercice 2 : Les ondes)] ---
+- **Contexte de l'exercice** : Ondes — Propagation d'une onde lumineuse dans une fibre optique.
 - **Description du dispositif ou montage** :
   * Composants & notations :
-    - Condensateur de capacité $C$ initialement chargé sous la tension $U$, sur la branche supérieure.
-    - Bobine d'inductance $L$ et de résistance interne négligeable, sur la branche inférieure.
-  * Branchements & appareils : Circuit fermé à une maille $(C, L)$ ; sens positif du courant $i$ fléché vers la droite sur la branche supérieure (entrant dans l'armature gauche du condensateur).
+    - Source `Laser` à gauche.
+    - Capteur photoélectrique `R_1` placé à l'entrée de la fibre optique, relié à `Entrée 1` d'un oscilloscope.
+    - `Fibre optique` de longueur $L = 200\text{ m}$ reliant `R_1` à `R_2`.
+    - Capteur photoélectrique `R_2` placé à la sortie de la fibre optique, relié à `Entrée 2` de l'oscilloscope.
+  * Branchements & appareils : Les deux capteurs sont référencés à la masse commune de l'oscilloscope.
 - **Analyse détaillée du graphe / de la courbe / du tableau** :
-  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électrique).
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma expérimental).
   * Grandeur en abscisse (axe X) : Sans objet.
   * Allure : Sans objet.
   * Valeurs remarquables :
-    - Valeur initiale ($t = 0$) : Sans objet.
+    - Longueur de la fibre : $L = 200\text{ m}$.
     - Asymptote / régime permanent : Sans objet.
     - Tangente à l'origine : Sans objet.
     - Période / pseudo-période : Sans objet.
     - Point d'équivalence ou extremum : Sans objet.
 - **Formules et équations exploitables déduites de la figure** :
-  * En convention récepteur : $u_C$ est fléchée de droite à gauche (opposée à $i$) et $u_L$ de gauche à droite.
-  * $u_C + u_L = 0 \implies \frac{\mathrm{d}^2 u_C}{\mathrm{d}t^2} + \frac{1}{LC} u_C = 0$
+  * $v = \frac{L}{\tau}$ et $n = \frac{c}{v} = \frac{c \cdot \tau}{L}$
 --------------------------------------------------------------------------------
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Physique - Exercice 2 : Électricité, I)] ---
-- **Contexte de l'exercice** : Électricité — Évolution temporelle de la tension $u_C(t)$ dans un circuit idéal $LC$.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Physique - Exercice 2 : Les ondes)] ---
+- **Contexte de l'exercice** : Ondes — Oscillogramme des signaux lumineux captés par `R_1` et `R_2`.
 - **Description du dispositif ou montage** :
-  * Composants & notations : Courbe $u_C(t)$ tracée sur un quadrillage.
-  * Branchements & appareils : Sans objet.
+  * Composants & notations : Écran d'oscilloscope quadrillé ($10$ divisions horizontales, $8$ divisions verticales, subdivisées en $0{,}2\text{ div}$) affichant deux impulsions sur deux voies superposées.
+  * Branchements & appareils : Sensibilité horizontale $S_H = 0{,}2\ \mu\text{s}\cdot\text{div}^{-1}$.
 - **Analyse détaillée du graphe / de la courbe / du tableau** :
-  * Grandeur en ordonnée (axe Y) : $u_C$ en $\text{V}$ ; gradué $-4, -2, 0, 2, 4$, échelle de $2\text{ V}$ par division (carreau).
-  * Grandeur en abscisse (axe X) : $t$ en $\text{ms}$ ; gradué $0 ; 0{,}7 ; 1{,}4 ; 2{,}1$, échelle de $0{,}7\text{ ms}$ par division (carreau).
-  * Allure : Sinusoïde pure non amortie (oscillations harmoniques).
+  * Grandeur en ordonnée (axe Y) : Tension électrique (sensibilité verticale non précisée).
+  * Grandeur en abscisse (axe X) : Temps $t$, échelle $S_H = 0{,}2\ \mu\text{s}\cdot\text{div}^{-1}$.
+  * Allure : Deux impulsions identiques (front montant vertical suivi d'une décroissance linéaire) décalées horizontalement.
   * Valeurs remarquables :
-    - Valeur initiale ($t = 0\text{ ms}$) : $u_C(0) = +4\text{ V}$ (amplitude $U = 4\text{ V}$, phase $\varphi = 0\text{ rad}$).
-    - Asymptote / régime permanent : Régime périodique non amorti.
-    - Tangente à l'origine : Horizontale en $t = 0$.
-    - Période / pseudo-période : $T_0 = 1{,}4\text{ ms} = 1{,}4 \cdot 10^{-3}\text{ s}$ (2 carreaux horizontaux).
-    - Point d'équivalence ou extremum : Maxima à $+4\text{ V}$ ($t = 0\text{ ms}, 1{,}4\text{ ms}$) ; minima à $-4\text{ V}$ ($t = 0{,}7\text{ ms}, 2{,}1\text{ ms}$).
-- **Formules et équations exploitables déduites de la figure** :
-  * $u_C(t) = 4\cos\left(\frac{2\pi}{1{,}4 \cdot 10^{-3}}t\right)$ (en $\text{V}$)
-  * $T_0 = 2\pi\sqrt{LC} = 1{,}4 \cdot 10^{-3}\text{ s}$
---------------------------------------------------------------------------------
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Physique - Exercice 2 : Électricité, I, 1-4-)] ---
-- **Contexte de l'exercice** : Électricité — Évolution temporelle de l'énergie magnétique $E_m(t)$ emmagasinée dans la bobine d'un circuit $LC$.
-- **Description du dispositif ou montage** :
-  * Composants & notations : Courbe $E_m(t)$ tracée sur un quadrillage.
-  * Branchements & appareils : Sans objet.
-- **Analyse détaillée du graphe / de la courbe / du tableau** :
-  * Grandeur en ordonnée (axe Y) : $E_m$ en $\text{mJ}$ ; gradué $0 ; 0{,}1 ; 0{,}2 ; 0{,}3 ; 0{,}4$, échelle de $0{,}1\text{ mJ}$ par division (carreau).
-  * Grandeur en abscisse (axe X) : $t$ (graduations non chiffrées).
-  * Allure : Courbe périodique positive non amortie (de forme $\sin^2$) oscillant entre $0$ et son maximum.
-  * Valeurs remarquables :
-    - Valeur initiale ($t = 0$) : $E_m(0) = 0\text{ mJ}$.
-    - Asymptote / régime permanent : Régime périodique non amorti.
-    - Tangente à l'origine : Horizontale en $t = 0$.
-    - Période / pseudo-période : Période énergétique égale à $\frac{T_0}{2} = 0{,}7\text{ ms}$.
-    - Point d'équivalence ou extremum : Maxima à $E_{m,\max} = 0{,}4\text{ mJ} = 4 \cdot 10^{-4}\text{ J}$ ; minima à $0\text{ mJ}$.
-- **Formules et équations exploitables déduites de la figure** :
-  * $E_{m,\max} = \frac{1}{2} C U^2 = 0{,}4 \cdot 10^{-3}\text{ J} \implies C = \frac{2 E_{m,\max}}{U^2} = \frac{2 \times 0{,}4 \cdot 10^{-3}}{4^2} = 5 \cdot 10^{-5}\text{ F} = 50\ \mu\text{F}$
-  * $L = \frac{T_0^2}{4\pi^2 C}$
---------------------------------------------------------------------------------
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Physique - Exercice 2 : Électricité, II)] ---
-- **Contexte de l'exercice** : Électricité / Télécommunications — Modulation d'amplitude à l'aide d'un circuit multiplieur.
-- **Description du dispositif ou montage** :
-  * Composants & notations : Circuit multiplieur représenté par un rectangle portant le symbole $\times$, muni de deux entrées $E_1$, $E_2$ et d'une sortie $S$.
-  * Branchements & appareils :
-    - Entrée $E_1$ : tension porteuse $p(t) = P_m\cos(2\pi F_p t)$ (flèche vers le haut).
-    - Entrée $E_2$ : tension modulante décalée $s(t) + U_0 = S_m\cos(2\pi f_s t) + U_0$ (flèche vers le haut).
-    - Sortie $S$ : tension modulée en amplitude $u_S(t)$ (flèche vers le haut).
-- **Analyse détaillée du graphe / de la courbe / du tableau** :
-  * Grandeur en ordonnée (axe Y) : Sans objet (schéma fonctionnel).
-  * Grandeur en abscisse (axe X) : Sans objet.
-  * Allure : Sans objet.
-  * Valeurs remarquables :
-    - Valeur initiale ($t = 0$) : Sans objet.
+    - Impulsion supérieure (`Entrée 1`) : débute à $x_1 = 1\text{ div}$ depuis le bord gauche (durée $\approx 2{,}5\text{ div}$).
+    - Impulsion inférieure (`Entrée 2`) : débute à $x_2 = 6\text{ div}$ depuis le bord gauche (1 division à droite de l'axe vertical central).
     - Asymptote / régime permanent : Sans objet.
     - Tangente à l'origine : Sans objet.
     - Période / pseudo-période : Sans objet.
-    - Point d'équivalence ou extremum : Sans objet.
+    - Point d'équivalence ou extremum : Décalage horizontal entre les deux fronts montants : $\Delta x = 6 - 1 = 5\text{ div}$.
 - **Formules et équations exploitables déduites de la figure** :
-  * $u_S(t) = k \cdot p(t) \cdot (s(t) + U_0)$
---------------------------------------------------------------------------------
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Physique - Exercice 2 : Électricité, II)] ---
-- **Contexte de l'exercice** : Électricité / Télécommunications — Oscillogrammes de la porteuse et du signal modulant avec composante continue.
-- **Description du dispositif ou montage** :
-  * Composants & notations : Écran d'oscilloscope quadrillé ($10$ divisions horizontales, $8$ divisions verticales, subdivisées en $0{,}2\text{ div}$) affichant deux courbes étiquetées `(A)` et `(B)`.
-  * Branchements & appareils : Sensibilité verticale $1\text{ V}\cdot\text{div}^{-1}$.
-- **Analyse détaillée du graphe / de la courbe / du tableau** :
-  * Grandeur en ordonnée (axe Y) : Tension électrique, échelle $1\text{ V}\cdot\text{div}^{-1}$.
-  * Grandeur en abscisse (axe X) : Temps $t$ (sensibilité horizontale non précisée).
-  * Allure :
-    - Courbe `(B)` (en haut) : sinusoïde basse fréquence décalée vers le haut par une composante continue positive.
-    - Courbe `(A)` (en bas) : sinusoïde haute fréquence d'amplitude constante centrée sur l'axe horizontal médian ($0\text{ V}$).
-  * Valeurs remarquables :
-    - Courbe `(B)` : oscille entre $+1{,}5\text{ div}$ ($+1{,}5\text{ V}$) et $+2{,}5\text{ div}$ ($+2{,}5\text{ V}$) autour d'une valeur moyenne $U_0 = 2{,}0\text{ V}$ (amplitude $S_m = 0{,}5\text{ V}$, période $4\text{ div}$).
-    - Courbe `(A)` : oscille entre $-1{,}0\text{ div}$ ($-1{,}0\text{ V}$) et $+1{,}0\text{ div}$ ($+1{,}0\text{ V}$) (amplitude $P_m = 1{,}0\text{ V}$).
-    - Asymptote / régime permanent : Sans objet.
-    - Tangente à l'origine : Sans objet.
-    - Période / pseudo-période : Période de `(B)` égale à $4\text{ div}$.
-    - Point d'équivalence ou extremum : Sans objet.
-- **Formules et équations exploitables déduites de la figure** :
-  * Courbe `(A)` $\leftrightarrow p(t)$ (onde porteuse) ; Courbe `(B)` $\leftrightarrow s(t) + U_0$ (signal modulant + composante continue).
---------------------------------------------------------------------------------
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 6 (Physique - Exercice 2 : Électricité, II)] ---
-- **Contexte de l'exercice** : Électricité / Télécommunications — Oscillogramme de la tension modulée en amplitude $u_S(t)$.
-- **Description du dispositif ou montage** :
-  * Composants & notations : Écran d'oscilloscope quadrillé ($10$ divisions horizontales, $8$ divisions verticales, subdivisées en $0{,}2\text{ div}$).
-  * Branchements & appareils : Sensibilité verticale $1\text{ V}\cdot\text{div}^{-1}$.
-- **Analyse détaillée du graphe / de la courbe / du tableau** :
-  * Grandeur en ordonnée (axe Y) : Tension $u_S(t)$, échelle $1\text{ V}\cdot\text{div}^{-1}$.
-  * Grandeur en abscisse (axe X) : Temps $t$ (sensibilité horizontale non précisée).
-  * Allure : Signal haute fréquence modulé en amplitude, symétrique par rapport à l'axe horizontal médian ($0\text{ V}$).
-  * Valeurs remarquables :
-    - Valeur initiale ($t = 0$) : Sans objet.
-    - Asymptote / régime permanent : Sans objet.
-    - Tangente à l'origine : Sans objet.
-    - Période / pseudo-période : Période de l'enveloppe égale à $4\text{ div}$.
-    - Point d'équivalence ou extremum :
-      * Amplitude maximale de l'enveloppe : $U_{S,\max} = 2{,}0\text{ div} \times 1\text{ V/div} = 2{,}0\text{ V}$.
-      * Amplitude minimale de l'enveloppe : $U_{S,\min} = 1{,}0\text{ div} \times 1\text{ V/div} = 1{,}0\text{ V}$.
-- **Formules et équations exploitables déduites de la figure** :
-  * Figure 6 $\leftrightarrow u_S(t)$ (tension modulée en amplitude).
-  * $m = \frac{U_{S,\max} - U_{S,\min}}{U_{S,\max} + U_{S,\min}} = \frac{2{,}0 - 1{,}0}{2{,}0 + 1{,}0} = \frac{1}{3} \approx 0{,}33 < 1$ (bonne modulation).
+  * $\tau = \Delta x \cdot S_H = 5 \times 0{,}2\ \mu\text{s} = 1{,}0\ \mu\text{s} = 1{,}0 \cdot 10^{-6}\text{ s}$
+  * $v = \frac{L}{\tau} = \frac{200}{1{,}0 \cdot 10^{-6}} = 2{,}0 \cdot 10^8\text{ m}\cdot\text{s}^{-1}$ et $n = \frac{c}{v} = 1{,}5$
 --------------------------------------------------------------------------------

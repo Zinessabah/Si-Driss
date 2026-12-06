@@ -40,6 +40,14 @@ $$x = 41.2 \cdot V(\text{CO}_2) \quad \text{(0.5 pt)}$$
 
 #### **II- Titration of an aqueous solution of ammonia by an aqueous solution of hydrochloric acid**
 
+In this second part of the exercise, we propose to study the titration of an aqueous solution of the ammonia $\text{NH}_{3}$ contained in a detergent, by an aqueous solution of the hydrochloric acid.
+
+The detergent is concentrated to be titrated. For that, we take a volume of this detergent and we dilute it 100 times, we thus obtain a solution denoted $(S_1)$.
+
+Given:
+- All measurements are performed at $25^\circ\text{C}$;
+- The ionic product of water: $K_e = 10^{-14}$.
+
 We titrate a volume $V_B = 20\text{ mL}$ of the solution $(S_1)$, by following the variations of the pH of the reaction mixture in function of the volume $V_A$ poured of an aqueous solution of the hydrochloric acid $\text{H}_3\text{O}^+_{(\text{aq})} + \text{Cl}^-_{(\text{aq})}$ of molar concentration $C_A = 2 \cdot 10^{-2}\text{ mol}\cdot\text{L}^{-1}$.
 
 The pH-metric monitoring of the transformation allowed obtaining curve (1) of figure 2. Otherwise, an adapted software allowed obtaining curves (2) and (3) which show the variations of the concentration of the acid species and that of the base species of the pair $\text{NH}_{4(\text{aq})}^+ / \text{NH}_{3(\text{aq})}$ in function of the volume $V_A$ poured (figure 3).

@@ -4,7 +4,7 @@ branche: PC
 categorie: examens
 exercice: 1
 titre: "EXERCISE 1 (7 points)"
-pages: [1,2]
+pages: [2,3]
 points: 7
 source_pdf: 2017_SN_PC.pdf
 ---

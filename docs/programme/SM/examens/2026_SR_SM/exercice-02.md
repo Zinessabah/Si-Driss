@@ -4,7 +4,7 @@ branche: SM
 categorie: examens
 exercice: 2
 titre: "Exercice 2 : La datation de l'âge de la Terre (2,75 points)"
-pages: [4,5,6]
+pages: [4,5]
 points: 2.75
 source_pdf: 2026_SR_SM.pdf
 ---

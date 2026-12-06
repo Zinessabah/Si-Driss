@@ -73,7 +73,7 @@ En se basant sur cette courbe, déterminer :
 ## Figures
 
 --- [FIGURE / SCHÉMA DÉCODÉ : Graphique de l'évolution de l'avancement x en fonction du temps t] ---
-- **Contexte de l'exercice** : Chimie - Etude de la réaction de l'acide butanoïque avec le méthanol (Exercice 2, question 2.4).
+- **Contexte de l'exercice** : Chimie - Etude de la réaction de l'acide butanoïque avec le méthanol (Exercice 1, question 2.4).
 - **Description du dispositif ou montage** : Graphique cartésien à deux axes.
   - Axe des abscisses : temps $t$ en minutes ($\text{min}$), gradué de 0 à 60 avec des intervalles de 10.
   - Axe des ordonnées : avancement $x$ en $10^{-2} \text{ mol}$, gradué de 1 à 7 (et au-delà).

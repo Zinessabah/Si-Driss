@@ -103,29 +103,3 @@ l’aide de la courbe, le diamètre d du cheveu.
   * $\lambda = \frac{k}{2D} = \frac{7 \cdot 10^{-6}}{2 \times 5{,}54} \approx 6{,}32 \cdot 10^{-7}\text{ m} = 632\text{ nm}$
   * Diamètre du cheveu ($L' = 42\text{ mm}$) : $\frac{1}{d} = 6\text{ mm}^{-1} \implies d = \frac{1}{6}\text{ mm} \approx 0{,}167\text{ mm}$
 --------------------------------------------------------------------------------
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Électricité - 3.)] ---
-- **Contexte de l'exercice** : Électricité / Télécommunications — Chaîne de réception d'une onde modulée en amplitude (AM).
-- **Description du dispositif ou montage** :
-  * Composants & notations :
-    - `Partie 1` : `Antenne` reliée à un circuit d'accord parallèle composé d'une bobine $L_1$ et d'un condensateur $C$, relié à la masse.
-    - Étage intermédiaire : `Amplification`.
-    - `Partie 2` : diode $D$ en série, suivie d'un condensateur $C_2$ en parallèle avec un résistor $R_2$, reliés à la masse.
-    - `Partie 3` : condensateur $C_3$ en série, suivi d'un résistor $R_3$ relié à la masse.
-    - Sortie : `Vers amplificateur puis Haut-parleur`.
-  * Branchements & appareils : Les trois parties sont reliées en cascade et partagent la même masse inférieure.
-- **Analyse détaillée du graphe / de la courbe / du tableau** :
-  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électronique).
-  * Grandeur en abscisse (axe X) : Sans objet.
-  * Allure : Sans objet.
-  * Valeurs remarquables :
-    - Valeur initiale ($t = 0$) : Sans objet.
-    - Asymptote / régime permanent : Sans objet.
-    - Tangente à l'origine : Sans objet.
-    - Période / pseudo-période : Sans objet.
-    - Point d'équivalence ou extremum : Sans objet.
-- **Formules et équations exploitables déduites de la figure** :
-  * Fréquence captée par la Partie 1 : $f_0 = \frac{1}{2\pi\sqrt{L_1 C}}$.
-  * Condition de bonne détection de crêtes (Partie 2) : $T_0 \ll R_2 C_2 < T_S$ avec $T_S = \frac{1}{f_S}$.
-  * Rôle de la Partie 3 : filtre passe-haut éliminant la composante continue du signal démodulé.
---------------------------------------------------------------------------------

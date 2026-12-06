@@ -45,7 +45,7 @@ Le but de cette partie de l’exercice est l’étude d’une solution aqueuse d
 et son dosage par pH métrie.
 Données :
  Toutes les mesures ont été faites à 25°C ;
- Le produit ionique de l’eau : $K_e = 10^{14}$ ;
+ Le produit ionique de l’eau : $K_e = 10^{-14}$ ;
  La constante pKA du couple	4(aq) 3(aq)	(NH / NH ) :	A 4(aq) 3(aq)	pK (NH / NH ) 9, 2 
  Les zones de virage de quelques indicateurs colorés :
 Indicateur

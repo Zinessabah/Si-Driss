@@ -4,7 +4,7 @@ branche: PC
 categorie: examens
 exercice: 3
 titre: "EXERCISE III (5 points)"
-pages: [3,4,5]
+pages: [4,5]
 points: 5
 source_pdf: 2017_SN_PC.pdf
 ---

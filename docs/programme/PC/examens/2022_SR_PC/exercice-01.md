@@ -124,3 +124,10 @@ En déduire l’espèce chimique prédominante.
 === TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
 
 En tant que professeur agrégé et inspecteur national de Physique-Chimie (2BAC BIOF), voici l'analyse minutieuse et exhaustive de tous les schémas, graphes et dispositifs expérimentaux de l'épreuve de Physique-Chimie du Baccalauréat Marocain (Session Rattrapage 2022 - SPC option française).
+
+## Figures
+
+--- [FIGURE NON TRANSCRITE : Courbe de dosage pH = f(V_A) — page 3] ---
+- **Contexte de l'exercice** : Dosage pH-métrique d'une solution aqueuse de méthylamine par une solution d'acide chlorhydrique.
+- **Description du dispositif ou montage** : Courbe pH = f(V_A) tracée sur une grille. Axe des ordonnées : pH de 0 à 12. Axe des abscisses : volume V_A versé, de 0 à 24 mL. La courbe présente un saut de pH caractéristique du point d'équivalence.
+- **Analyse détaillée** : Lire graphiquement les coordonnées (V_AE, pH_E) au niveau du saut de pH, puis en déduire C_b.

@@ -37,39 +37,3 @@ La mesure de la radioactivité, à un instant t, d'un échantillon d'eaux de sur
 On Suppose que le chlore 36 est l'unique responsable de la radioactivité dans les eaux, et que sa radioactivité dans les eaux de surface est la même que celle dans les eaux souterraines stagnantes au moment de la formation de la nappe phréatique, considéré comme origine des dates.
 
 Déterminer, en années, l'âge de la nappe phréatique étudiée (0,75pts)
-
-## Figures
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphique de l'évolution de l'avancement x en fonction du temps t] ---
-- **Contexte de l'exercice** : Chimie - Etude de la réaction de l'acide butanoïque avec le méthanol (Exercice 2, question 2.4).
-- **Description du dispositif ou montage** : Graphique cartésien à deux axes.
-  - Axe des abscisses : temps $t$ en minutes ($\text{min}$), gradué de 0 à 60 avec des intervalles de 10.
-  - Axe des ordonnées : avancement $x$ en $10^{-2} \text{ mol}$, gradué de 1 à 7 (et au-delà).
-  - Une courbe représentant l'évolution de $x$ en fonction de $t$.
-  - Une droite tangente notée $(T)$ issue de l'origine.
-- **Analyse détaillée du graphe / courbe / tableau** :
-  - La courbe commence à l'origine $(0,0)$.
-  - Elle est croissante et concave (vitesse décroissante).
-  - Elle tend vers une asymptote horizontale située autour de $x \approx 7 \times 10^{-2} \text{ mol}$.
-  - La droite $(T)$ est la tangente en $t=0$, permettant de déterminer la vitesse initiale.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
-- **Contexte de l'exercice** : Physique - Électricité - Étude d'une bobine (Exercice 2, Question 1)
-- **Description du dispositif ou montage** : Circuit électrique en série fermé. Composants : un interrupteur K, un générateur G (cercle avec lettre G, borne + à gauche, borne - à droite), une résistance ohmique notée (D) (rectangle), et une bobine notée (b) (symbole self). Le générateur est en bas du circuit, l'interrupteur à gauche, la résistance et la bobine en haut.
-- **Analyse détaillée du graphe / courbe / tableau** : N/A (Montage électrique)
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
-- **Contexte de l'exercice** : Physique - Électricité - Étude d'une bobine (Exercice 2, Questions 1.3, 1.4)
-- **Description du dispositif ou montage** : Graphe cartésien.
-- **Analyse détaillée du graphe / courbe / tableau** : 
-  - Axe des abscisses : temps t en ms, graduations de 0 à 70 par pas de 10.
-  - Axe des ordonnées : intensité i en mA, graduations de 0 à 60 (et au-delà), pas de 20.
-  - Courbe : commence à l'origine (0,0), croît de façon concave, tend vers une asymptote horizontale située à i = 60 mA. Une tangente est tracée à l'origine.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 3] ---
-- **Contexte de l'exercice** : Physique - Électricité - Étude d'une bobine (Exercice 2, Question 2)
-- **Description du dispositif ou montage** : Graphe cartésien.
-- **Analyse détaillée du graphe / courbe / tableau** :
-  - Axe des abscisses : temps t en ms, graduations de 0 à 90 par pas de 10.
-  - Axe des ordonnées : tension u$_C$ en V, graduations de -6 à 6 par pas de 1.
-  - Courbe : oscillation amortie. Valeur initiale u$_C$ = 6 V à t = 0. Premier minimum vers t = 10 ms (u$_C$ ≈ -3,5 V). Premier maximum vers t = 20 ms (u$_C$ ≈ 2,5 V). Les amplitudes décroissent rapidement vers 0.

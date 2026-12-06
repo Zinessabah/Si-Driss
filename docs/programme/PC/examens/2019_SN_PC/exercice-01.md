@@ -4,7 +4,7 @@ branche: PC
 categorie: examens
 exercice: 1
 titre: "Exercice I — Électrolyse et acide benzoïque"
-pages: [1, 2]
+pages: [2,3]
 points: 7
 source_pdf: 2019_SN_PC.pdf
 ---

@@ -44,12 +44,12 @@ capacité C=10μF à l'aide d'un générateur G de force électromotrice E=6V, p
 ## Figures
 
 --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
-- **Contexte de l'exercice** : Physique - Électricité - Étude d'une bobine (Exercice 2, Question 1)
+- **Contexte de l'exercice** : Physique - Électricité - Étude d'une bobine (Exercice 3, Question 1)
 - **Description du dispositif ou montage** : Circuit électrique en série fermé. Composants : un interrupteur K, un générateur G (cercle avec lettre G, borne + à gauche, borne - à droite), une résistance ohmique notée (D) (rectangle), et une bobine notée (b) (symbole self). Le générateur est en bas du circuit, l'interrupteur à gauche, la résistance et la bobine en haut.
 - **Analyse détaillée du graphe / courbe / tableau** : N/A (Montage électrique)
 
 --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2] ---
-- **Contexte de l'exercice** : Physique - Électricité - Étude d'une bobine (Exercice 2, Questions 1.3, 1.4)
+- **Contexte de l'exercice** : Physique - Électricité - Étude d'une bobine (Exercice 3, Questions 1.3, 1.4)
 - **Description du dispositif ou montage** : Graphe cartésien.
 - **Analyse détaillée du graphe / courbe / tableau** : 
   - Axe des abscisses : temps t en ms, graduations de 0 à 70 par pas de 10.
@@ -57,7 +57,7 @@ capacité C=10μF à l'aide d'un générateur G de force électromotrice E=6V, p
   - Courbe : commence à l'origine (0,0), croît de façon concave, tend vers une asymptote horizontale située à i = 60 mA. Une tangente est tracée à l'origine.
 
 --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3] ---
-- **Contexte de l'exercice** : Physique - Électricité - Étude d'une bobine (Exercice 2, Question 2)
+- **Contexte de l'exercice** : Physique - Électricité - Étude d'une bobine (Exercice 3, Question 2)
 - **Description du dispositif ou montage** : Graphe cartésien.
 - **Analyse détaillée du graphe / courbe / tableau** :
   - Axe des abscisses : temps t en ms, graduations de 0 à 90 par pas de 10.

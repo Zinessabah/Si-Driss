@@ -79,7 +79,9 @@ i
 
 ## Figures
 
---- [FIGURE / SCHÉMA DÉCODÉ : Texte Exercice 3 page 6] ---
-- **Contexte de l'exercice** : Exercice 3, Mécanique, Satellite Zarkae Al Yamama.
-- **Description du dispositif ou montage** : Texte descriptif encadré. Pas de schéma visuel associé sur cette page, mais description d'un satellite en orbite circulaire.
-- **Analyse détaillée du graphe / courbe / tableau** : Données textuelles : hauteur h, date de placement (10/12/2001), fréquence (14 tours/jour). Hypothèses : trajectoire circulaire, référentiel géocentrique, Terre symétrique sphérique, dimensions du satellite négligeables.
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 page 4] ---
+- **Contexte de l'exercice** : Exercice 3, Électricité, Principe du lancement d'une étincelle.
+- **Description du dispositif ou montage** : Schéma électrique comprenant deux circuits couplés par induction.
+  - Circuit primaire : Source de tension E, interrupteur K, bobine (b).
+  - Circuit secondaire : Bobine, bougie d'allumage aux bornes de laquelle apparaît la tension U.
+- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (schéma).

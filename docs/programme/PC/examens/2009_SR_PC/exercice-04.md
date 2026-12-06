@@ -55,7 +55,7 @@ l’abscisse angulaire.
 
 ## Figures
 
---- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Pendule simple (Physique - Exercice 3 : Mécanique)] ---
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure sans numéro : Pendule simple (Physique - Exercice 4 : Mécanique)] ---
 - **Contexte de l'exercice** : Mécanique — Étude dynamique et énergétique d'un pendule simple (modélisation d'une balançoire).
 - **Description du dispositif ou montage** :
   * Composants & notations :

@@ -4,7 +4,7 @@ branche: PC
 categorie: examens
 exercice: 4
 titre: "EXERCISE IV (5,5 points)"
-pages: [5,6,7]
+pages: [6,7]
 points: 5.5
 source_pdf: 2017_SN_PC.pdf
 ---
@@ -91,10 +91,6 @@ $$\dot{\theta}_{\max} = 2,31 \text{ rad.s}^{-1}$$
 [FIGURE NON TRANSCRITE : img-9.jpeg — consulter la page PDF]
 
 [FIGURE NON TRANSCRITE : img-10.jpeg — consulter la page PDF]
-
-0,5 1- Write the expression of the mechanical energy $E_m$ of the pendulum in terms of $C, J_\Delta, \theta$ and $\dot{\theta}$ the angular velocity.
-0,75 2- Determine the value of the torsion constant C of the steel wire.
-0,75 3- Find out the value of $J_\Delta$, knowing that the value of the maximum angular velocity of the pendulum is $\dot{\theta}_{\max} = 2,31 \text{ rad.s}^{-1}$.
 
 [FIGURE NON TRANSCRITE : img-11.jpeg — consulter la page PDF]
 

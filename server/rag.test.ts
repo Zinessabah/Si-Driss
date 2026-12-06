@@ -9,6 +9,7 @@ import {
   isScannedPdfContent,
   discoverProgrammeFiles,
   resolveDocumentCategory,
+  searchLocalDocumentsDetailed,
 } from './rag';
 import { reorderVisionTrailingPages } from './pdfPaging';
 import { assertSafeRemoteBaseUrl } from './ai/providers';
@@ -143,6 +144,39 @@ test('extractExamExercise démarre à l’en-tête, pas au mot Barème isolé', 
 test('parseExamQuery reconnaît un numéro d’exercice au-delà de 5', () => {
   const parsed = parseExamQuery('exercice 12 de la série nucléaire');
   assert.equal(parsed.exerciseNumber, 12);
+});
+
+test('parseExamQuery extrait plusieurs numéros d’exercices', () => {
+  assert.deepEqual(parseExamQuery('exercices 1, 2 et 3 du sujet 2019').exerciseNumbers, [1, 2, 3]);
+  assert.deepEqual(parseExamQuery('exercices II et III 2019').exerciseNumbers, [2, 3]);
+  assert.deepEqual(parseExamQuery('exercices 1 à 3 2019').exerciseNumbers, [1, 2, 3]);
+  assert.deepEqual(parseExamQuery('exercice 2 de 2015').exerciseNumbers, [2]);
+  assert.deepEqual(parseExamQuery('sujet 2019').exerciseNumbers, []);
+});
+
+test('la recherche multi-exercices renvoie tous les énoncés demandés', async () => {
+  const query = 'résous les exercices 1, 2 et 3 du sujet 2019_SN_PC.pdf';
+  const result = await searchLocalDocumentsDetailed(query, 'PC', {
+    latestUserText: query,
+    explicitOfficialRequested: true,
+    explicitExamRequested: true,
+  });
+  assert.equal(result.officialSource?.name, '2019_SN_PC.pdf');
+  assert.match(result.contextText, /--- EXERCICE I ---/);
+  assert.match(result.contextText, /--- EXERCICE II ---/);
+  assert.match(result.contextText, /--- EXERCICE III ---/);
+  assert.deepEqual(result.officialSource?.pages, [2, 3, 4, 5]);
+});
+
+test('une demande large du sujet contient le sommaire de tous les exercices', async () => {
+  const query = 'sujet 2019_SN_PC.pdf';
+  const result = await searchLocalDocumentsDetailed(query, 'PC', {
+    latestUserText: query,
+    explicitOfficialRequested: true,
+    explicitExamRequested: true,
+  });
+  assert.match(result.contextText, /Sommaire du sujet \(4 exercices\)/);
+  assert.match(result.contextText, /--- EXERCICE IV ---/);
 });
 
 test('resolveDocumentCategory ne classe pas un cours nommé « serie » comme une série', () => {

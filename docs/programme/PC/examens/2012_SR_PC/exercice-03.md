@@ -162,3 +162,25 @@ Associer chacune des courbes (a), (b) et (c), à la tension corréspondante. Jus
     - Courbe `(c)` $\leftrightarrow u_{GM}$ (enveloppe positive avec composante continue issue du détecteur de crêtes de la Partie 2).
     - Courbe `(a)` $\leftrightarrow u_{HM}$ (signal modulant centré, débarrassé de sa composante continue par le filtre passe-haut de la Partie 3).
 --------------------------------------------------------------------------------
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Électricité - Deuxième partie)] ---
+- **Contexte de l'exercice** : Électricité / Télécommunications — Dispositif simplifié de réception et de démodulation d'une onde modulée en amplitude (AM).
+- **Description du dispositif ou montage** :
+  * Composants & notations :
+    - `Partie 1` : Antenne reliée à un circuit d'accord parallèle constitué d'une bobine d'inductance ajustable $L$ et d'un condensateur $C_1$, entre le point $E$ et la masse $M$.
+    - `Partie 2` : Diode $D$ en série, suivie d'un condensateur $C_2$ en parallèle avec un résistor $R_2$, entre les points $F$, $G$ et la masse $M$.
+    - `Partie 3` : Condensateur $C_3$ en série entre $G$ et $H$, suivi d'un résistor $R_3$ entre $H$ et la masse.
+  * Branchements & appareils : Les trois parties sont montées en cascade par rapport à la masse commune $M$. Les tensions visualisées à l'oscilloscope sont $u_{EM}$ (sortie de la Partie 1), $u_{GM}$ (sortie de la Partie 2) et $u_{HM}$ (sortie de la Partie 3).
+- **Analyse détaillée du graphe / de la courbe / du tableau** :
+  * Grandeur en ordonnée (axe Y) : Sans objet (schéma électronique).
+  * Grandeur en abscisse (axe X) : Sans objet.
+  * Allure : Sans objet.
+  * Valeurs remarquables :
+    - Valeur initiale ($t = 0$) : Sans objet.
+    - Asymptote / régime permanent : Sans objet.
+    - Tangente à l'origine : Sans objet.
+    - Période / pseudo-période : Sans objet.
+    - Point d'équivalence ou extremum : Sans objet.
+- **Formules et équations exploitables déduites de la figure** :
+  * Fréquence propre de la Partie 1 : $f = \frac{1}{2\pi\sqrt{L_1 C_1}} \implies L_1 = \frac{1}{4\pi^2 f^2 C_1}$.
+--------------------------------------------------------------------------------

@@ -160,6 +160,60 @@ export interface ParsedExamQuery {
   session: 'SN' | 'SR' | null;
   topic: ExamTopic | null;
   exerciseNumber: number | null;
+  exerciseNumbers: number[];
+}
+
+const ROMAN_TO_NUMBER: Record<string, number> = {
+  i: 1, ii: 2, iii: 3, iv: 4, v: 5,
+  vi: 6, vii: 7, viii: 8, ix: 9, x: 10, xi: 11, xii: 12,
+};
+
+/**
+ * Extrait tous les numéros d'exercices demandés :
+ * « exercices 1, 2 et 3 », « exercices II et III », « exercices 1 à 3 ».
+ */
+function parseRequestedExerciseNumbers(q: string): number[] {
+  const numbers: number[] = [];
+  const add = (value: number) => {
+    if (value >= 1 && value <= 20 && !numbers.includes(value)) numbers.push(value);
+  };
+  const tokenValue = (token: string): number => {
+    const lower = token.toLowerCase();
+    return /^\d+$/.test(lower) ? Number(lower) : ROMAN_TO_NUMBER[lower] || 0;
+  };
+
+  const tokenSource = String.raw`\d{1,2}|xii|xi|ix|viii|vii|vi|iv|iii|ii|i|v|x`;
+  const listRe = new RegExp(
+    String.raw`^\s*(?:n[°o]\s*)?((?:${tokenSource})(?:\s*(?:,|et|ou|&|au|a|-|–|—)\s*(?:${tokenSource}))*)`,
+    'i'
+  );
+  const rangeRe = new RegExp(String.raw`\b(${tokenSource})\s*(?:au|a|-|–|—)\s*(${tokenSource})\b`, 'gi');
+  const singleRe = new RegExp(String.raw`\b(${tokenSource})\b`, 'gi');
+
+  for (const match of q.matchAll(/\b(?:exercices?|exercise?s?|ex)\b([\s\S]{0,60})/gi)) {
+    const tail = (match[1] || '').trim();
+    // On ne garde que la liste contiguë après « exercice(s) » : cela évite de
+    // confondre « exercice 2 (3 points) » ou « exercice 2 : 3 questions »
+    // avec une demande des exercices 2 et 3.
+    const listMatch = tail.match(listRe);
+    if (!listMatch) continue;
+    let list = listMatch[1];
+
+    // Plage « 1 à 3 » / « 1-3 » (les accents ont été retirés de q).
+    list = list.replace(rangeRe, (_full, from: string, to: string) => {
+      const start = tokenValue(from);
+      const end = tokenValue(to);
+      if (start && end && end >= start && end - start <= 20) {
+        for (let n = start; n <= end; n++) add(n);
+      }
+      return ' ';
+    });
+
+    for (const token of list.matchAll(singleRe)) {
+      add(tokenValue(token[1]));
+    }
+  }
+  return numbers;
 }
 
 /**
@@ -201,20 +255,9 @@ export function parseExamQuery(query: string): ParsedExamQuery {
     topic = 'chimie';
   }
 
-  // 4. Détection éventuelle du numéro d'exercice (ex: "exercice 2", "ex II")
-  let exerciseNumber: number | null = null;
-  const exNumMatch = q.match(
-    /\b(?:exercice|exercise|ex)\s*(?:n[°o]?\s*)?(\d{1,2}|xii|xi|ix|viii|vii|vi|iv|iii|ii|i|v|x)\b/i
-  );
-  if (exNumMatch) {
-    const token = exNumMatch[1].toLowerCase();
-    const romanMap: Record<string, number> = {
-      i: 1, ii: 2, iii: 3, iv: 4, v: 5,
-      vi: 6, vii: 7, viii: 8, ix: 9, x: 10, xi: 11, xii: 12,
-    };
-    const parsedNumber = romanMap[token] || parseInt(token, 10) || null;
-    exerciseNumber = parsedNumber && parsedNumber <= 20 ? parsedNumber : null;
-  }
+  // 4. Détection des numéros d'exercices (ex: « exercice 2 », « exercices II et III »)
+  const exerciseNumbers = parseRequestedExerciseNumbers(q);
+  const exerciseNumber = exerciseNumbers[0] ?? null;
 
   // 5. Détection de requêtes de cours, définitions, formules, pièges ou cadre de référence
   const isTheoryOrDefinitionOrTrap = /\b(definition|definir|cadre\s*(?:de)?\s*reference|cours|formule|resume|piege|pieges|c'est\s*quoi|qu'est[- ]ce\s*que|que\s*signifie|sens\s*physique|enonce\s*(?:de\s*la)?\s*loi)\b/i.test(q);
@@ -236,7 +279,7 @@ export function parseExamQuery(query: string): ParsedExamQuery {
   const hasExplicitExamYear = Boolean(year && (hasNationalOrExamQualifier || session || /\b(bac|session)\b/i.test(q)));
   const isExamQuery = !isTheoryOrDefinitionOrTrap && (hasExplicitExamYear || isExplicitExamPaperRequest);
 
-  return { isExamQuery, year, session, topic, exerciseNumber };
+  return { isExamQuery, year, session, topic, exerciseNumber, exerciseNumbers };
 }
 
 const EXERCISE_HEADING_RE =
@@ -273,6 +316,31 @@ const TOPIC_VISION_PATTERNS: Record<ExamTopic, RegExp[]> = {
   electricite: [/\brc\b/i, /\brl\b/i, /\brlc\b/i, /[eé]lectricit[eé]/i, /[eé]lectri/i, /modulation/i, /condensateur/i, /bobine/i, /electric/i, /circuit/i, /resistor/i, /capacitor/i, /inductor/i, /\bcoil\b/i],
   mecanique: [/m[eé]canique/i, /mouvement/i, /golf/i, /satellite/i, /oscillateur/i, /chute/i, /pendule/i, /mechanic/i, /\bmotion\b/i, /skier/i, /projectile/i, /pendulum/i, /oscillat/i, /newton/i],
 };
+
+/**
+ * Conserve la numérotation officielle du document : « Exercice IV » reste IV,
+ * même si le manifeste utilise l'entier 4 pour l'indexation.
+ */
+function officialExerciseLabel(exercise: {
+  numero: number;
+  titre?: string;
+  content?: string;
+}): string {
+  const sample = `${(exercise.content || '').slice(0, 240)}\n${exercise.titre || ''}`;
+  const match = sample.match(/\b(?:exercice|exercise)\s*(?:n[°o]\s*)?([IVXLCDM]+|\d{1,2})\b/i);
+  if (match) {
+    const token = match[1];
+    return `Exercice ${/^\d+$/.test(token) ? token : token.toUpperCase()}`;
+  }
+  return `Exercice ${exercise.numero}`;
+}
+
+/** Retire « Exercice IV — » du titre pour éviter « Exercice IV — Exercice IV… ». */
+function exerciseDisplayTitle(exercise: { titre?: string }): string {
+  return (exercise.titre || '')
+    .replace(/^(?:exercice|exercise)\s*(?:n[°o]\s*)?(?:[IVXLCDM]+|\d{1,2})\s*(?:[—–-]|:)\s*/i, '')
+    .trim();
+}
 
 export interface OfficialSourceRef {
   name: string;
@@ -1818,31 +1886,36 @@ function buildStructuredSeriesResponse(
   doc: CachedDoc,
   branchUpper: 'PC' | 'SM',
   exerciseNumber: number | null,
-  topic: ExamTopic | null
+  topic: ExamTopic | null,
+  exerciseNumbers: number[] = []
 ): { contextText: string; officialSource: OfficialSourceRef; isScannedPdf: boolean } | null {
   const structured = doc.structured;
   if (!structured || structured.exercises.length === 0) return null;
   const manifest = structured.manifest;
   const totalPages = manifest.pages || 1;
 
-  let exercise = exerciseNumber
-    ? structured.exercises.find((ex) => ex.numero === exerciseNumber)
-    : undefined;
+  const requested =
+    exerciseNumbers.length > 0 ? exerciseNumbers : exerciseNumber ? [exerciseNumber] : [];
+  let selected: typeof structured.exercises = [];
 
-  if (!exercise && topic) {
-    let bestScore = 0;
-    for (const ex of structured.exercises) {
-      const text = `${ex.titre || ''}\n${ex.content}`;
-      const score = TOPIC_VISION_PATTERNS[topic].filter((re) => re.test(text)).length;
-      if (score > bestScore) {
-        bestScore = score;
-        exercise = ex;
-      }
-    }
+  if (requested.length > 0) {
+    selected = requested
+      .map((numero) => structured.exercises.find((ex) => ex.numero === numero))
+      .filter((ex): ex is (typeof structured.exercises)[number] => Boolean(ex));
+  } else if (topic) {
+    selected = structured.exercises
+      .map((ex) => {
+        const text = `${ex.titre || ''}\n${ex.content}`;
+        const score = TOPIC_VISION_PATTERNS[topic].filter((re) => re.test(text)).length;
+        return { ex, score };
+      })
+      .filter((item) => item.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .map((item) => item.ex);
   }
 
-  if (!exercise && structured.exercises.length === 1) {
-    exercise = structured.exercises[0];
+  if (selected.length === 0 && structured.exercises.length === 1) {
+    selected = [structured.exercises[0]];
   }
 
   const baseSource: OfficialSourceRef = {
@@ -1856,9 +1929,9 @@ function buildStructuredSeriesResponse(
     isPdf: true,
   };
 
-  if (!exercise) {
+  if (selected.length === 0) {
     const list = structured.exercises
-      .map((ex) => `- Exercice ${ex.numero} : ${ex.titre || 'sans titre'}`)
+      .map((ex) => `- ${officialExerciseLabel(ex)} : ${exerciseDisplayTitle(ex) || 'sans titre'}`)
       .join('\n');
     const contextText =
       `[Cadre Officiel 2BAC ${branchUpper} - Série d'Exercices Officielle]\n` +
@@ -1869,23 +1942,38 @@ function buildStructuredSeriesResponse(
     return { contextText, officialSource: baseSource, isScannedPdf: false };
   }
 
-  const pages = exercise.pages?.length ? exercise.pages : [1];
-  const source: OfficialSourceRef = { ...baseSource, pages };
-  const content = exercise.content.trim().slice(0, MAX_GENERIC_BODY_CHARS);
-  const truncated = exercise.content.trim().length > MAX_GENERIC_BODY_CHARS;
-  const isSingle = manifest.mode === 'single';
+  const pages = [...new Set(selected.flatMap((ex) => ex.pages || []))].sort((a, b) => a - b);
+  const source: OfficialSourceRef = { ...baseSource, pages: pages.length ? pages : [1] };
+  const isSingle = manifest.mode === 'single' || selected.length === 1;
+  const labels = selected.map((ex) => officialExerciseLabel(ex));
   const documentLabel = isSingle
-    ? `${manifest.titre || 'Série'} — document entier`
-    : `Exercice ${exercise.numero} — ${exercise.titre || ''}`;
+    ? `${exerciseDisplayTitle(selected[0]) || manifest.titre || 'Série'}`
+    : `Exercices ${labels.map((label) => label.replace(/^Exercice\s+/i, '')).join(', ')}`;
   const sectionTitle = isSingle
     ? '--- CONTENU DE LA SÉRIE ---'
-    : `--- ÉNONCÉ DE L'EXERCICE ${exercise.numero} ---`;
+    : '--- ÉNONCÉS DES EXERCICES DEMANDÉS ---';
+  const body = selected
+    .map((ex, index) => {
+      const title = exerciseDisplayTitle(ex);
+      return (
+        `--- ${labels[index].toUpperCase()}${title ? ` — ${title}` : ''} ---\n` +
+        ex.content.trim().slice(0, MAX_GENERIC_BODY_CHARS)
+      );
+    })
+    .join('\n\n');
+  const truncated = selected.some((ex) => ex.content.trim().length > MAX_GENERIC_BODY_CHARS);
+  const missing = requested.filter((numero) => !selected.some((ex) => ex.numero === numero));
+
   const contextText =
     `[Cadre Officiel 2BAC ${branchUpper} - Série d'Exercices Officielle]\n` +
     `Document officiel : ${doc.name} | ${documentLabel} | ` +
-    `Page(s) PDF ciblée(s) : ${pages.join(', ')}/${totalPages}\n` +
+    `Page(s) PDF ciblée(s) : ${source.pages.join(', ')}/${totalPages}\n` +
     (topic ? `Discipline / Thème : ${topic.toUpperCase()}\n` : '') +
-    `\n${sectionTitle}\n${content}\n` +
+    (missing.length > 0
+      ? `[Attention : exercice(s) ${missing.join(', ')} non trouvé(s). ` +
+        `Exercices disponibles : ${structured.exercises.map((ex) => ex.numero).join(', ')}.]\n`
+      : '') +
+    `\n${sectionTitle}\n${body}\n` +
     (truncated ? `\n[Extrait tronqué — consulter les pages PDF pour la suite.]\n` : '');
 
   return { contextText, officialSource: source, isScannedPdf: false };
@@ -1897,10 +1985,17 @@ function buildOfficialCourseResponse(
   tokens: string[],
   topic: ExamTopic | null,
   exerciseNumber: number | null = null,
-  userQuery = ''
+  userQuery = '',
+  exerciseNumbers: number[] = []
 ): { contextText: string; officialSource: OfficialSourceRef; isScannedPdf: boolean } {
   if (doc.structured && doc.category === 'series') {
-    const structuredResponse = buildStructuredSeriesResponse(doc, branchUpper, exerciseNumber, topic);
+    const structuredResponse = buildStructuredSeriesResponse(
+      doc,
+      branchUpper,
+      exerciseNumber,
+      topic,
+      exerciseNumbers
+    );
     if (structuredResponse) return structuredResponse;
   }
 
@@ -2021,26 +2116,39 @@ function buildStructuredExamResponse(
   if (!structured || structured.exercises.length === 0) return null;
   const manifest = structured.manifest;
 
-  let exercise = parsed.exerciseNumber
-    ? structured.exercises.find((ex) => ex.numero === parsed.exerciseNumber)
-    : undefined;
+  const requested =
+    parsed.exerciseNumbers.length > 0
+      ? parsed.exerciseNumbers
+      : parsed.exerciseNumber
+      ? [parsed.exerciseNumber]
+      : [];
 
-  if (!exercise && parsed.topic) {
-    let bestScore = 0;
-    for (const ex of structured.exercises) {
-      const text = `${ex.titre || ''}\n${ex.content}`;
-      const score = TOPIC_VISION_PATTERNS[parsed.topic].filter((re) => re.test(text)).length;
-      if (score > bestScore) {
-        bestScore = score;
-        exercise = ex;
-      }
-    }
+  let selected: typeof structured.exercises = [];
+
+  if (requested.length > 0) {
+    selected = requested
+      .map((numero) => structured.exercises.find((ex) => ex.numero === numero))
+      .filter((ex): ex is (typeof structured.exercises)[number] => Boolean(ex));
+  } else if (parsed.topic) {
+    const scored = structured.exercises
+      .map((ex) => {
+        const text = `${ex.titre || ''}\n${ex.content}`;
+        const score = TOPIC_VISION_PATTERNS[parsed.topic!].filter((re) => re.test(text)).length;
+        return { ex, score };
+      })
+      .filter((item) => item.score > 0)
+      .sort((a, b) => b.score - a.score);
+    selected = scored.map((item) => item.ex);
   }
 
-  if (!exercise) exercise = structured.exercises[0];
+  // Requête large (« le sujet 2019 ») : fournir tout le sujet, pas seulement
+  // l'exercice I, afin que le modèle ne conclue pas que les autres manquent.
+  if (selected.length === 0) selected = structured.exercises;
 
-  const pages = exercise.pages?.length ? exercise.pages : [1];
-  const totalPages = manifest.pages || pages[pages.length - 1] || 1;
+  const missing = requested.filter((numero) => !selected.some((ex) => ex.numero === numero));
+  const pages = [...new Set(selected.flatMap((ex) => ex.pages || []))].sort((a, b) => a - b);
+  const effectivePages = pages.length ? pages : [1];
+  const totalPages = manifest.pages || effectivePages[effectivePages.length - 1] || 1;
   const sessionLabel =
     manifest.session === 'SN'
       ? 'Session Normale'
@@ -2056,17 +2164,42 @@ function buildStructuredExamResponse(
     year: manifest.annee ?? parsed.year,
     session: manifest.session ?? parsed.session,
     topic: parsed.topic,
-    pages,
+    pages: effectivePages,
     totalPages,
     isPdf: true,
   };
 
+  const overview =
+    `Sommaire du sujet (${structured.exercises.length} exercices) :\n` +
+    structured.exercises
+      .map(
+        (ex) =>
+          `- ${officialExerciseLabel(ex)}${
+            exerciseDisplayTitle(ex) ? ` — ${exerciseDisplayTitle(ex)}` : ''
+          }` +
+          (ex.pages?.length ? ` (p. ${ex.pages.join(', ')})` : '')
+      )
+      .join('\n');
+
+  const requestedLabels = selected.map((ex) => officialExerciseLabel(ex));
+  const requestedLabel =
+    requestedLabels.length === 1
+      ? requestedLabels[0]
+      : `Exercices ${requestedLabels.map((label) => label.replace(/^Exercice\s+/i, '')).join(', ')}`;
+  const body = selected
+    .map((ex) => `--- ${officialExerciseLabel(ex).toUpperCase()} ---\n${ex.content}`)
+    .join('\n\n');
+
   const contextText =
     `[Cadre Officiel 2BAC ${branchUpper} - Épreuve Nationale du Baccalauréat marocain]\n` +
     `Document officiel : ${doc.name} | ${sessionLabel} ${manifest.annee || ''} | ` +
-    `Exercice ${exercise.numero} | Page(s) PDF ciblée(s) : ${pages.join(', ')}/${totalPages}\n` +
+    `${requestedLabel} | Page(s) PDF ciblée(s) : ${effectivePages.join(', ')}/${totalPages}\n` +
     (parsed.topic ? `Discipline / Thème : ${parsed.topic.toUpperCase()}\n` : '') +
-    `\n--- ÉNONCÉ OFFICIEL EXTRAIT DU SUJET NATIONAL ---\n${exercise.content}\n`;
+    (missing.length > 0
+      ? `[Attention : exercice(s) ${missing.join(', ')} non trouvé(s) dans ce document. ` +
+        `Exercices disponibles : ${structured.exercises.map((ex) => ex.numero).join(', ')}.]\n`
+      : '') +
+    `\n${overview}\n\n--- ÉNONCÉ(S) OFFICIEL(S) EXTRAIT(S) DU SUJET NATIONAL ---\n${body}\n`;
 
   return { contextText, officialSource, isScannedPdf: false };
 }
@@ -2096,7 +2229,10 @@ function findExplicitOfficialPdfByName(
     const normFull = normalizeCourseText(doc.name);
     const stemNorm = normalizeCourseText(path.basename(doc.name, path.extname(doc.name)));
 
-    const exactMatch = qLower.includes(nameLower) || (normFull.length >= 6 && qNorm.includes(normFull));
+    const exactMatch =
+      qLower.includes(nameLower) ||
+      (normFull.length >= 6 && qNorm.includes(normFull)) ||
+      (stemNorm.length >= 4 && qNorm.includes(stemNorm));
     const quotedStemMatch =
       stemNorm.length >= 4 &&
       (qLower.includes(`"${path.basename(doc.name, path.extname(doc.name)).toLowerCase()}"`) ||
@@ -2246,7 +2382,10 @@ export async function searchLocalDocumentsDetailed(
         findExplicitOfficialPdfByName(query, branchUpper, forcedCmd);
 
       if (explicitDoc) {
-        const requestedExNum = parsedFromLatest.exerciseNumber ?? parsed.exerciseNumber;
+        const requestedExNums = parsedFromLatest.exerciseNumbers.length
+          ? parsedFromLatest.exerciseNumbers
+          : parsed.exerciseNumbers;
+        const requestedExNum = requestedExNums[0] ?? null;
         if (explicitDoc.category === 'cours' || explicitDoc.category === 'series') {
           return buildOfficialCourseResponse(
             explicitDoc,
@@ -2254,7 +2393,8 @@ export async function searchLocalDocumentsDetailed(
             courseParsed.tokens,
             courseParsed.topic || parsed.topic,
             requestedExNum,
-            options?.latestUserText || ''
+            options?.latestUserText || '',
+            requestedExNums
           );
         }
 
@@ -2310,7 +2450,10 @@ export async function searchLocalDocumentsDetailed(
     }
 
     if (!shouldSkipOfficialSource && forcedCmd === 'exercice') {
-      const requestedExNum = parsedFromLatest.exerciseNumber ?? parsed.exerciseNumber;
+      const requestedExNums = parsedFromLatest.exerciseNumbers.length
+        ? parsedFromLatest.exerciseNumbers
+        : parsed.exerciseNumbers;
+      const requestedExNum = requestedExNums[0] ?? null;
       const matchedSeries = findBestPdfByCategory(
         'series',
         branchUpper,
@@ -2323,7 +2466,9 @@ export async function searchLocalDocumentsDetailed(
           branchUpper,
           courseParsed.tokens,
           courseParsed.topic || parsed.topic,
-          requestedExNum
+          requestedExNum,
+          options?.latestUserText || '',
+          requestedExNums
         );
       }
       // Repli vers la route des examens si aucune série dédiée ne correspond
@@ -2531,19 +2676,27 @@ export async function searchLocalDocumentsDetailed(
       parsed.exerciseNumber &&
       /\b(?:s[ée]ries?|contr[oô]les?|devoirs?)\b/i.test(query)
     ) {
-      const matchedSeries = findBestPdfByCategory(
-        'series',
-        branchUpper,
-        courseParsed.tokens,
-        courseParsed.topic || parsed.topic
-      );
+      // Nom de série cité explicitement (« série onde1 ») : priorité au nom,
+      // sinon les numéros d'exercices (1, 2…) faussent le score des fichiers.
+      const explicitSeries = findExplicitOfficialPdfByName(query, branchUpper, 'exercice');
+      const matchedSeries =
+        explicitSeries?.category === 'series'
+          ? { doc: explicitSeries, score: 100 }
+          : findBestPdfByCategory(
+              'series',
+              branchUpper,
+              courseParsed.tokens,
+              courseParsed.topic || parsed.topic
+            );
       if (matchedSeries) {
         return buildOfficialCourseResponse(
           matchedSeries.doc,
           branchUpper,
           courseParsed.tokens,
           courseParsed.topic || parsed.topic,
-          parsed.exerciseNumber
+          parsed.exerciseNumber,
+          options?.latestUserText || '',
+          parsed.exerciseNumbers
         );
       }
     }

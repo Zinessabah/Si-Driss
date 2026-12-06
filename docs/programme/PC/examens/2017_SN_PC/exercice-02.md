@@ -4,7 +4,7 @@ branche: PC
 categorie: examens
 exercice: 2
 titre: "EXERCISE II (2,5 points)"
-pages: [2,3]
+pages: [3,4]
 points: 2.5
 source_pdf: 2017_SN_PC.pdf
 ---

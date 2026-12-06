@@ -4,7 +4,7 @@ branche: SM
 categorie: examens
 exercice: 3
 titre: "Exercise 3: Electricity (5 points)"
-pages: [3,4]
+pages: [3]
 points: 5
 source_pdf: 2019_SN_SM_EN.pdf
 ---

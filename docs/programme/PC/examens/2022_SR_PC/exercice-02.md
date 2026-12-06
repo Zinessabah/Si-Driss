@@ -105,3 +105,10 @@ Déterminer, en ans, l’âge approximatif du morceau de bois ancien.	1t
 5
 8
 الصفحة
+
+## Figures
+
+--- [FIGURE NON TRANSCRITE : Courbe y_M(t) — page 3] ---
+- **Contexte de l'exercice** : Propagation d'une onde mécanique sinusoïdale à la surface de l'eau.
+- **Description du dispositif ou montage** : Courbe de l'élongation y_M d'un point M en fonction du temps. Axe des ordonnées : y_M en mm, de -6 à 3 mm. Axe des abscisses : temps t en ms, avec des graduations à 10, 25, 35 et 45 ms.
+- **Analyse détaillée** : Lire la période T sur la courbe, puis calculer la fréquence N = 1/T. La distance L = 2,5 cm entre S et M permet de déterminer la célérité.

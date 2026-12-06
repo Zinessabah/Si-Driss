@@ -63,12 +63,7 @@ Matière : Physique et Chimie - Filière Sciences Physiques - Filières scientif
 
 ## Figures
 
---- [FIGURE / SCHÉMA DÉCODÉ : Texte Exercice 3 page 6] ---
-- **Contexte de l'exercice** : Exercice 3, Mécanique, Satellite Zarkae Al Yamama.
+--- [FIGURE / SCHÉMA DÉCODÉ : Texte Exercice 4 page 6] ---
+- **Contexte de l'exercice** : Exercice 4, Mécanique, Satellite Zarkae Al Yamama.
 - **Description du dispositif ou montage** : Texte descriptif encadré. Pas de schéma visuel associé sur cette page, mais description d'un satellite en orbite circulaire.
 - **Analyse détaillée du graphe / courbe / tableau** : Données textuelles : hauteur h, date de placement (10/12/2001), fréquence (14 tours/jour). Hypothèses : trajectoire circulaire, référentiel géocentrique, Terre symétrique sphérique, dimensions du satellite négligeables.
-
---- [FIGURE / SCHÉMA DÉCODÉ : Figure 1] ---
-- **Contexte de l'exercice** : Physique - Mécanique (Mouvement circulaire, Gravitation universelle).
-- **Description du dispositif ou montage** : Le schéma représente la Terre sous forme d'un cercle gris centré en O. Une orbite est tracée par une ligne pointillée autour de la Terre. Un point (S) représente la position du satellite sur cette orbite. Un segment radial relie la surface terrestre au satellite, noté $h$ (hauteur). Un vecteur unitaire $\vec{u}_{TS}$ est représenté, dirigé du centre O vers le point (S). En haut à gauche du schéma, un signe "+" accompagné d'une flèche courbée indique le sens de rotation du satellite (sens trigonométrique / anti-horaire).
-- **Analyse détaillée du graphe / courbe / tableau** : Non applicable (il s'agit d'un schéma cinématique et non d'un graphe de fonction ou d'un tableau de mesures).

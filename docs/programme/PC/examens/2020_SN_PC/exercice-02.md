@@ -73,3 +73,10 @@ Les lignes circulaires représentent les crêtes.
 d = 5cm
 de la source S. Calculer le retard temporelτ	 du mouvement de M
 par rapport à celui de la source S.
+
+## Figures
+
+--- [FIGURE NON TRANSCRITE : Aspect de la surface de l'eau dans la cuve à ondes — page 4] ---
+- **Contexte de l'exercice** : Ondes mécaniques progressives à la surface de l'eau.
+- **Description du dispositif ou montage** : Vue de dessus d'une cuve à ondes. La source S est au centre ; les lignes circulaires concentriques représentent les crêtes de l'onde. Une échelle graphique de 1 cm est indiquée sur la figure.
+- **Analyse détaillée** : La distance entre deux crêtes consécutives correspond à la longueur d'onde $\lambda$. Le point M est situé à la distance $d = 5\text{ cm}$ de la source S ; le retard temporel se calcule par $\tau = d / v$ avec $v = 0{,}25\text{ m}\cdot\text{s}^{-1}$.

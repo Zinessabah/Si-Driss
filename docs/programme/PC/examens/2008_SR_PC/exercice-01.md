@@ -54,10 +54,3 @@ On obtient l’équivalence après avoir versé un volume $V_{\text{BE}} = 15,7 
 **2.2.** Calculer $C_s$. **(0,75pts)**
 
 **2.3.** Déterminer le degré d’acidité du vinaigre étudié, ce résultat est-il en accord avec la valeur marquée sur le vinaigre commercial. **(1,5pts)**
-
-## Figures
-
---- [FIGURE / SCHÉMA DÉCODÉ : Graphique page 4] ---
-- **Contexte de l'exercice** : Optique (Diffraction), Exercice 1, Question 1.4.
-- **Description du dispositif ou montage** : Graphique cartésien. Axe des ordonnées : $\theta$ (rad). Axe des abscisses : $1/a$ ($10^5.m^{-1}$). Une droite passe par l'origine.
-- **Analyse détaillée du graphe / courbe / tableau** : La droite passe par l'origine (0,0). Elle passe approximativement par le point (6, 0,4). L'échelle des abscisses est marquée tous les 2 unités. L'échelle des ordonnées est marquée 0,2 et 0,4.
