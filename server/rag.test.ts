@@ -10,6 +10,7 @@ import {
   discoverProgrammeFiles,
   resolveDocumentCategory,
   searchLocalDocumentsDetailed,
+  parseSlashCommand,
 } from './rag';
 import { reorderVisionTrailingPages } from './pdfPaging';
 import { assertSafeRemoteBaseUrl } from './ai/providers';
@@ -177,6 +178,13 @@ test('une demande large du sujet contient le sommaire de tous les exercices', as
   });
   assert.match(result.contextText, /Sommaire du sujet \(4 exercices\)/);
   assert.match(result.contextText, /--- EXERCICE IV ---/);
+});
+
+test('la commande /série est acceptée avec un thème', () => {
+  const parsed = parseSlashCommand('/série RC');
+  assert.equal(parsed?.command, 'exercice');
+  assert.equal(parsed?.arg, 'RC');
+  assert.match(parsed?.effectivePrompt || '', /série d'exercices officielle/i);
 });
 
 test('resolveDocumentCategory ne classe pas un cours nommé « serie » comme une série', () => {

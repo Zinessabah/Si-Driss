@@ -60,12 +60,20 @@ export const SLASH_COMMANDS: SlashCommandDef[] = [
   },
   {
     id: 'exercice',
-    command: '/exercice',
-    usage: '/exercice <série ou thème>',
-    description: "Afficher une série d'exercices officielle ou un sujet du National",
-    aliases: ['/affiche exercice', '/serie'],
+    command: '/série',
+    usage: '/série <thème>',
+    description: "Afficher une série d'exercices officielle sur un thème",
+    aliases: ['/serie', '/exercice', '/affiche exercice'],
     badgeColor: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30',
     docCategories: ['series', 'examens'],
+    topicSuggestions: [
+      { label: 'Série ondes 1', value: 'onde1' },
+      { label: 'Série ondes 2', value: 'onde2' },
+      { label: 'Série RC', value: 'RC' },
+      { label: 'Série nucléaire', value: 'nucléaire' },
+      { label: 'Série ondes lumineuses', value: 'ondes lumineuses' },
+      { label: 'Contrôle ondes', value: 'contrôle ondes' },
+    ],
   },
   {
     id: 'courbe',
@@ -194,7 +202,10 @@ export function parseClientSlashCommand(rawText: string): ParsedClientSlashComma
   // Tester d'abord les alias multi-mots les plus longs, puis les commandes courtes
   const candidates: { def: SlashCommandDef; prefix: string }[] = [];
   for (const def of SLASH_COMMANDS) {
-    candidates.push({ def, prefix: def.command });
+    candidates.push({
+      def,
+      prefix: def.command.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(),
+    });
     for (const alias of def.aliases) {
       candidates.push({
         def,
@@ -232,6 +243,7 @@ ${lines}
 **Exemples pratiques :**
 - \`/cours Dipole RC\` ou \`/affiche cours 'onde1'\`
 - \`/examen 2024 SR\` ou \`/affiche exercice ondes\`
+- \`/série RC\`, \`/série onde1\` ou \`/série nucléaire\`
 - \`/courbe charge du condensateur RC\`
 - \`/piege dipôles RC RL\`
 

@@ -1902,16 +1902,6 @@ function buildStructuredSeriesResponse(
     selected = requested
       .map((numero) => structured.exercises.find((ex) => ex.numero === numero))
       .filter((ex): ex is (typeof structured.exercises)[number] => Boolean(ex));
-  } else if (topic) {
-    selected = structured.exercises
-      .map((ex) => {
-        const text = `${ex.titre || ''}\n${ex.content}`;
-        const score = TOPIC_VISION_PATTERNS[topic].filter((re) => re.test(text)).length;
-        return { ex, score };
-      })
-      .filter((item) => item.score > 0)
-      .sort((a, b) => b.score - a.score)
-      .map((item) => item.ex);
   }
 
   if (selected.length === 0 && structured.exercises.length === 1) {
@@ -2249,6 +2239,37 @@ function findExplicitOfficialPdfByName(
   return best;
 }
 
+/** Sélection d'une série par son identifiant ou son titre (« onde1 », « RC », « contrôle ondes »). */
+function findSeriesByTheme(theme: string, branchUpper: 'PC' | 'SM'): CachedDoc | null {
+  const qNorm = normalizeCourseText(theme);
+  if (!qNorm) return null;
+  const tokens = qNorm.split(/\s+/).filter((t) => t && !COURSE_STOP_WORDS.has(t));
+  let best: CachedDoc | null = null;
+  let bestScore = 0;
+
+  for (const doc of documentsCache) {
+    if (doc.branch !== 'ALL' && doc.branch !== branchUpper) continue;
+    if (doc.category !== 'series') continue;
+    const manifestTitle = doc.structured?.manifest.titre || '';
+    const hay = `${normalizeCourseText(path.basename(doc.name, path.extname(doc.name)))} ${normalizeCourseText(
+      manifestTitle
+    )}`;
+    let score = 0;
+    if (hay.includes(qNorm)) score += 100;
+    for (const token of tokens) {
+      if (tokenMatchesText(token, hay)) score += 10;
+    }
+    if (
+      score > bestScore ||
+      (score === bestScore && score > 0 && best && doc.name.length < best.name.length)
+    ) {
+      best = doc;
+      bestScore = score;
+    }
+  }
+  return bestScore >= 10 ? best : null;
+}
+
 function findBestPdfByCategory(
   category: 'cours' | 'series' | 'cadres',
   branchUpper: 'PC' | 'SM',
@@ -2454,12 +2475,15 @@ export async function searchLocalDocumentsDetailed(
         ? parsedFromLatest.exerciseNumbers
         : parsed.exerciseNumbers;
       const requestedExNum = requestedExNums[0] ?? null;
-      const matchedSeries = findBestPdfByCategory(
-        'series',
-        branchUpper,
-        courseParsed.tokens,
-        courseParsed.topic || parsed.topic
-      );
+      const themedSeries = findSeriesByTheme(cmdArg || intentSource, branchUpper);
+      const matchedSeries = themedSeries
+        ? { doc: themedSeries, score: 100 }
+        : findBestPdfByCategory(
+            'series',
+            branchUpper,
+            courseParsed.tokens,
+            courseParsed.topic || parsed.topic
+          );
       if (matchedSeries && matchedSeries.score >= 25) {
         return buildOfficialCourseResponse(
           matchedSeries.doc,

@@ -1884,7 +1884,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
                       ? 'bg-[#282a2c] text-sky-300'
                       : 'text-[#8e918f] hover:text-sky-300'
                   }`}
-                  title="Commandes rapides (/cours, /examen, /exercice, /courbe...)"
+                  title="Commandes rapides (/cours, /examen, /série, /courbe...)"
                 >
                   <span>/</span>
                   <span className="hidden sm:inline font-sans font-semibold">Commandes</span>
