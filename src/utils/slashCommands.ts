@@ -72,6 +72,7 @@ export const SLASH_COMMANDS: SlashCommandDef[] = [
       { label: 'Série RC', value: 'RC' },
       { label: 'Série nucléaire', value: 'nucléaire' },
       { label: 'Série ondes lumineuses', value: 'ondes lumineuses' },
+      { label: 'Série transformations chimiques', value: 'transformations chimiques' },
       { label: 'Contrôle ondes', value: 'contrôle ondes' },
     ],
   },

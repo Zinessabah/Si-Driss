@@ -1,0 +1,48 @@
+{
+  "id": "Serie_transformations_chimiques",
+  "branche": "ALL",
+  "categorie": "series",
+  "mode": "segments",
+  "titre": "Transformations chimiques en deux sens — Série d’exercices",
+  "pdf": "Serie_transformations_chimiques.pdf",
+  "pages": 4,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice 1 — Synthèse de l’ammoniac ($N{H}_{3}$)",
+      "pages": [
+        3
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercice 2 — Acide propanoïque et effet de la dilution",
+      "pages": [
+        3
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice 3 — Acide lactique (${C}_{3}{H}_{6}{O}_{3}$) à partir d’une solution commerciale",
+      "pages": [
+        3,
+        4
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercice 4 — Étude de l’aspirine (${C}_{9}{H}_{8}{O}_{4}$)",
+      "pages": [
+        4
+      ],
+      "figures": 0
+    }
+  ]
+}

@@ -162,6 +162,15 @@ function main(): void {
   for (const sidecar of walk(DOCS)) {
     const rel = path.relative(DOCS, sidecar).replace(/\\/g, '/');
     if (!rel.includes('/examens/') && !rel.includes('/series/')) continue;
+    // Les dossiers structurés sont validés exercice par exercice. Un sidecar
+    // laissé à côté du PDF ne doit pas être interprété comme un document plat.
+    const parent = path.dirname(sidecar);
+    if (
+      fs.existsSync(path.join(parent, 'examen.json')) ||
+      fs.existsSync(path.join(parent, 'serie.json'))
+    ) {
+      continue;
+    }
 
     checked++;
     const text = fs.readFileSync(sidecar, 'utf-8');

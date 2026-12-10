@@ -1934,13 +1934,17 @@ function buildStructuredSeriesResponse(
 
   const pages = [...new Set(selected.flatMap((ex) => ex.pages || []))].sort((a, b) => a - b);
   const source: OfficialSourceRef = { ...baseSource, pages: pages.length ? pages : [1] };
-  const isSingle = manifest.mode === 'single' || selected.length === 1;
   const labels = selected.map((ex) => officialExerciseLabel(ex));
-  const documentLabel = isSingle
+  const documentWhole = manifest.mode === 'single' || structured.exercises.length === 1;
+  const documentLabel = documentWhole
     ? `${exerciseDisplayTitle(selected[0]) || manifest.titre || 'Série'}`
+    : labels.length === 1
+    ? labels[0]
     : `Exercices ${labels.map((label) => label.replace(/^Exercice\s+/i, '')).join(', ')}`;
-  const sectionTitle = isSingle
+  const sectionTitle = documentWhole
     ? '--- CONTENU DE LA SÉRIE ---'
+    : labels.length === 1
+    ? `--- ${labels[0].toUpperCase()} ---`
     : '--- ÉNONCÉS DES EXERCICES DEMANDÉS ---';
   const body = selected
     .map((ex, index) => {
@@ -2256,8 +2260,10 @@ function findSeriesByTheme(theme: string, branchUpper: 'PC' | 'SM'): CachedDoc |
     )}`;
     let score = 0;
     if (hay.includes(qNorm)) score += 100;
+    const words = hay.split(/\s+/);
     for (const token of tokens) {
-      if (tokenMatchesText(token, hay)) score += 10;
+      // Les jetons courts (« rc ») ne doivent pas matcher « exercices ».
+      if (token.length <= 3 ? words.includes(token) : tokenMatchesText(token, hay)) score += 10;
     }
     if (
       score > bestScore ||
@@ -2475,7 +2481,10 @@ export async function searchLocalDocumentsDetailed(
         ? parsedFromLatest.exerciseNumbers
         : parsed.exerciseNumbers;
       const requestedExNum = requestedExNums[0] ?? null;
-      const themedSeries = findSeriesByTheme(cmdArg || intentSource, branchUpper);
+      const seriesTheme = (cmdArg || intentSource)
+        .replace(/\b(?:exercices?|exercise|ex)\s*(?:n[°o]?\s*)?(?:\d{1,2}|[ivx]+)\b/gi, ' ')
+        .trim();
+      const themedSeries = findSeriesByTheme(seriesTheme, branchUpper);
       const matchedSeries = themedSeries
         ? { doc: themedSeries, score: 100 }
         : findBestPdfByCategory(
