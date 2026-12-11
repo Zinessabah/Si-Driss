@@ -21,7 +21,9 @@ import {
   MathSuperScript,
   MathSubSuperScript,
   ShadingType,
+  BorderStyle,
 } from 'docx';
+import { findMarkdownTables, type MarkdownTableBlock } from './markdownTables';
 
 export interface ExportOptions {
   title?: string;
@@ -760,6 +762,85 @@ function parseDocxParagraphChildren(rawText: string): (TextRun | DocxMath)[] {
 }
 
 /**
+ * Convertit un tableau Markdown en véritable tableau Word (vectoriel et éditable).
+ */
+function buildDocxTable(block: MarkdownTableBlock): Table {
+  const border = { style: BorderStyle.SINGLE, size: 4, color: 'CBD5E1' };
+  const alignmentFor = (index: number) => {
+    const alignment = block.align[index] || 'left';
+    return alignment === 'center'
+      ? AlignmentType.CENTER
+      : alignment === 'right'
+      ? AlignmentType.RIGHT
+      : AlignmentType.LEFT;
+  };
+  const columnWidth = Math.max(1, Math.floor(100 / Math.max(1, block.header.length)));
+
+  const headerRow = new TableRow({
+    tableHeader: true,
+    children: block.header.map(
+      (cell, index) =>
+        new TableCell({
+          width: { size: columnWidth, type: WidthType.PERCENTAGE },
+          shading: { fill: '1E3A8A', type: ShadingType.CLEAR, color: 'auto' },
+          margins: { top: 80, bottom: 80, left: 100, right: 100 },
+          children: [
+            new Paragraph({
+              alignment: alignmentFor(index),
+              children: [
+                new TextRun({
+                  text: latexToReadableMath(cell),
+                  bold: true,
+                  size: 20,
+                  color: 'FFFFFF',
+                  font: 'Calibri',
+                }),
+              ],
+            }),
+          ],
+        })
+    ),
+  });
+
+  const bodyRows = block.rows.map(
+    (row, rowIndex) =>
+      new TableRow({
+        children: row.map(
+          (cell, cellIndex) =>
+            new TableCell({
+              width: { size: columnWidth, type: WidthType.PERCENTAGE },
+              shading: {
+                fill: rowIndex % 2 === 0 ? 'F8FAFC' : 'FFFFFF',
+                type: ShadingType.CLEAR,
+                color: 'auto',
+              },
+              margins: { top: 70, bottom: 70, left: 100, right: 100 },
+              children: [
+                new Paragraph({
+                  alignment: alignmentFor(cellIndex),
+                  children: parseDocxParagraphChildren(cell),
+                }),
+              ],
+            })
+        ),
+      })
+  );
+
+  return new Table({
+    width: { size: 100, type: WidthType.PERCENTAGE },
+    borders: {
+      top: border,
+      bottom: border,
+      left: border,
+      right: border,
+      insideHorizontal: border,
+      insideVertical: border,
+    },
+    rows: [headerRow, ...bodyRows],
+  });
+}
+
+/**
  * Génère un document Word (.docx) structuré avec de véritables équations Word (OMML)
  */
 export async function exportToDocx(options: ExportOptions): Promise<void> {
@@ -875,11 +956,22 @@ export async function exportToDocx(options: ExportOptions): Promise<void> {
   // Normalisation préalable des blocs mathématiques multi-lignes
   const normalizedContent = normalizeMathInMarkdown(options.content);
   const rawLines = normalizedContent.split('\n');
+  const docxTables = new Map(
+    findMarkdownTables(normalizedContent).map((table) => [table.startLine, table] as const)
+  );
 
   for (let i = 0; i < rawLines.length; i++) {
     const line = rawLines[i].trim();
     if (!line || line === '---' || line === '***') {
       paragraphs.push(new Paragraph({ spacing: { after: 100 }, children: [] }));
+      continue;
+    }
+
+    const markdownTable = docxTables.get(i);
+    if (markdownTable) {
+      paragraphs.push(buildDocxTable(markdownTable));
+      paragraphs.push(new Paragraph({ spacing: { after: 140 }, children: [] }));
+      i = markdownTable.endLine;
       continue;
     }
 
@@ -1062,6 +1154,134 @@ function renderInlineMarkdownAndMathToHtml(rawText: string): string {
 }
 
 /**
+ * Tableau Markdown -> tableau HTML vectoriel (bordures, texte et KaTeX).
+ * Utilisé dans l'iframe d'impression PDF avant la capture haute définition.
+ */
+function renderMarkdownTableToHtml(block: MarkdownTableBlock): string {
+  const alignStyle = (index: number) => {
+    const alignment = block.align[index] || 'left';
+    return `text-align:${alignment};`;
+  };
+  const header = block.header
+    .map(
+      (cell, index) =>
+        `<th style="${alignStyle(index)}">${renderInlineMarkdownAndMathToHtml(cell)}</th>`
+    )
+    .join('');
+  const body = block.rows
+    .map(
+      (row, rowIndex) =>
+        `<tr class="${rowIndex % 2 === 0 ? 'even' : 'odd'}">${row
+          .map(
+            (cell, index) =>
+              `<td style="${alignStyle(index)}">${renderInlineMarkdownAndMathToHtml(cell)}</td>`
+          )
+          .join('')}</tr>`
+    )
+    .join('');
+  return `<table class="pdf-vector-table"><thead><tr>${header}</tr></thead><tbody>${body}</tbody></table>`;
+}
+
+/**
+ * Dessine un tableau en vectoriel dans le PDF (texte + traits, sans raster).
+ * Les formules sont converties en notation lisible ; le rendu Word conserve
+ * quant à lui les équations natives.
+ */
+export function drawVectorTable(
+  pdf: jsPDF,
+  block: MarkdownTableBlock,
+  xMm: number,
+  yMm: number,
+  widthMm: number,
+  maxHeightMm: number
+): void {
+  const columns = Math.max(1, block.header.length);
+  const columnWidth = widthMm / columns;
+  const padding = 1.4;
+  const fontSize = 8.2;
+  const lineHeight = 3.5;
+  const headerFill: [number, number, number] = [30, 58, 138];
+  const evenFill: [number, number, number] = [248, 250, 252];
+  const border: [number, number, number] = [203, 213, 225];
+  const textColor: [number, number, number] = [30, 41, 59];
+
+  const cleanCell = (cell: string) =>
+    latexToReadableMath(cell)
+      .replace(/\*\*/g, '')
+      .replace(/`/g, '')
+      .replace(/\$/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+  pdf.setFont('helvetica', 'normal');
+  pdf.setFontSize(fontSize);
+
+  const rows = [{ cells: block.header, header: true }, ...block.rows.map((cells) => ({ cells, header: false }))];
+  const rowHeights = rows.map((row) => {
+    let lines = 1;
+    for (const cell of row.cells) {
+      pdf.setFont('helvetica', row.header ? 'bold' : 'normal');
+      const wrapped = pdf.splitTextToSize(cleanCell(cell), Math.max(6, columnWidth - padding * 2));
+      lines = Math.max(lines, Array.isArray(wrapped) ? wrapped.length : 1);
+    }
+    return Math.max(7, lines * lineHeight + padding * 2);
+  });
+
+  const rawTotalHeight = rowHeights.reduce((sum, h) => sum + h, 0);
+  const scale =
+    rawTotalHeight > maxHeightMm && rawTotalHeight > 0
+      ? Math.max(0.65, maxHeightMm / rawTotalHeight)
+      : 1;
+  const effectiveFontSize = fontSize * scale;
+  const effectiveLineHeight = lineHeight * scale;
+  const effectivePadding = padding * scale;
+
+  let y = yMm;
+  rows.forEach((row, rowIndex) => {
+    const rowHeight = rowHeights[rowIndex] * scale;
+    pdf.setFont('helvetica', row.header ? 'bold' : 'normal');
+    pdf.setFontSize(effectiveFontSize);
+    if (row.header) {
+      pdf.setFillColor(...headerFill);
+      pdf.rect(xMm, y, widthMm, rowHeight, 'F');
+    } else if (rowIndex % 2 === 0) {
+      pdf.setFillColor(...evenFill);
+      pdf.rect(xMm, y, widthMm, rowHeight, 'F');
+    }
+
+    pdf.setDrawColor(...border);
+    pdf.setLineWidth(0.2);
+    pdf.rect(xMm, y, widthMm, rowHeight, 'S');
+
+    row.cells.forEach((cell, columnIndex) => {
+      const cellX = xMm + columnIndex * columnWidth;
+      if (columnIndex > 0) pdf.line(cellX, y, cellX, y + rowHeight);
+
+      const wrapped = pdf.splitTextToSize(
+        cleanCell(cell),
+        Math.max(6, columnWidth - padding * 2)
+      ) as string[];
+      const alignment = block.align[columnIndex] || 'left';
+      const textX =
+        alignment === 'center'
+          ? cellX + columnWidth / 2
+          : alignment === 'right'
+          ? cellX + columnWidth - padding
+          : cellX + padding;
+      const cellColor: [number, number, number] = row.header ? [255, 255, 255] : textColor;
+      pdf.setTextColor(cellColor[0], cellColor[1], cellColor[2]);
+      wrapped.slice(0, 6).forEach((line, lineIndex) => {
+        pdf.text(line, textX, y + effectivePadding + 2.6 * scale + lineIndex * effectiveLineHeight, {
+          align: alignment === 'center' ? 'center' : alignment === 'right' ? 'right' : 'left',
+        });
+      });
+    });
+
+    y += rowHeight;
+  });
+}
+
+/**
  * Génère un PDF A4 haute résolution où chaque formule mathématique est rendue avec KaTeX
  * dans un conteneur isolé (sans conflit CSS oklch) et découpé intelligemment bloc par bloc.
  */
@@ -1083,6 +1303,9 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
 
   const normalizedContent = normalizeMathInMarkdown(options.content);
   const rawLines = normalizedContent.split('\n');
+  const pdfTables = new Map(
+    findMarkdownTables(normalizedContent).map((table) => [table.startLine, table] as const)
+  );
 
   // Construction des blocs HTML individuels (.pdf-block) pour éviter toute coupure d'équation entre 2 pages
   const htmlBlocks: string[] = [];
@@ -1108,6 +1331,15 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
 
     if (rawLine === '---' || rawLine === '***') {
       htmlBlocks.push(`<div class="pdf-block divider"></div>`);
+      continue;
+    }
+
+    const markdownTable = pdfTables.get(i);
+    if (markdownTable) {
+      htmlBlocks.push(
+        `<div class="pdf-block table-block" data-table-key="${markdownTable.startLine}">${renderMarkdownTableToHtml(markdownTable)}</div>`
+      );
+      i = markdownTable.endLine;
       continue;
     }
 
@@ -1356,6 +1588,36 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
             border-radius: 4px;
             font-size: 0.92em;
           }
+          .table-block {
+            width: 100%;
+            margin: 10px 0 14px;
+          }
+          .pdf-vector-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12.5px;
+            color: #1e293b;
+          }
+          .pdf-vector-table th,
+          .pdf-vector-table td {
+            border: 1px solid #cbd5e1;
+            padding: 6px 8px;
+            vertical-align: top;
+          }
+          .pdf-vector-table th {
+            background: #1e3a8a;
+            color: #ffffff;
+            font-weight: 700;
+          }
+          .pdf-vector-table tr.even td {
+            background: #f8fafc;
+          }
+          .pdf-vector-table tr.odd td {
+            background: #ffffff;
+          }
+          .pdf-vector-table .katex {
+            font-size: 1em !important;
+          }
           .signature-block {
             margin-top: 22px;
             padding-top: 10px;
@@ -1488,9 +1750,18 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
       pageContainer.style.width = '714px';
       pageContainer.style.backgroundColor = '#ffffff';
       pageContainer.style.padding = '4px 0';
+      pageContainer.style.position = 'relative';
 
       for (const b of pagesBlocks[pageIdx]) {
         pageContainer.appendChild(b.cloneNode(true));
+      }
+
+      const vectorTableEls = Array.from(
+        pageContainer.querySelectorAll<HTMLElement>('[data-table-key]')
+      );
+      // Le tableau est masqué dans la capture raster puis redessiné en vectoriel.
+      for (const tableEl of vectorTableEls) {
+        tableEl.style.visibility = 'hidden';
       }
 
       stageEl.innerHTML = '';
@@ -1514,6 +1785,22 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
       );
 
       pdf.addImage(imgData, 'JPEG', marginX, headerHeightMm, renderedWidthMm, renderedHeightMm);
+
+      // Redessine les tableaux en vectoriel par-dessus la zone laissée blanche.
+      const pxToMm = renderedWidthMm / containerWidthPx;
+      for (const tableEl of vectorTableEls) {
+        const key = Number(tableEl.dataset.tableKey);
+        const tableBlock = pdfTables.get(key);
+        if (!tableBlock) continue;
+        drawVectorTable(
+          pdf,
+          tableBlock,
+          marginX,
+          headerHeightMm + tableEl.offsetTop * pxToMm,
+          usableWidthMm,
+          tableEl.offsetHeight * pxToMm
+        );
+      }
 
       // (M16) Progression visible + rend la main au thread principal entre chaque
       // page pour ne pas geler l'interface pendant l'export.

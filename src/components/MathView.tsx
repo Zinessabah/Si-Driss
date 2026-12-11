@@ -8,6 +8,12 @@ import {
   MindMapNode,
 } from './ScientificGraphicsRenderer';
 import { enforceMoroccanVectorNotation, sanitizeKatexHtml } from '../utils/vectorNotation';
+import {
+  findMarkdownTables,
+  splitMarkdownTableRow,
+  type MarkdownTableBlock,
+  type TableAlignment,
+} from '../utils/markdownTables';
 
 interface MathViewProps {
   content: string;
@@ -363,7 +369,7 @@ function stableHash(s: string): string {
 /**
  * Rend une chaîne contenant des formules ($...$ et $$...$$) ainsi que du texte enrichi
  */
-function renderMathAndTextNodes(
+function renderMathAndTextNodesCore(
   input: string,
   forceBlock: boolean,
   keyPrefix: string,
@@ -467,6 +473,113 @@ function renderMathAndTextNodes(
   });
 
   return finalNodes;
+}
+
+const MarkdownTable: React.FC<{
+  block: MarkdownTableBlock;
+  keyPrefix: string;
+  preserveRawNotation: boolean;
+}> = ({ block, keyPrefix, preserveRawNotation }) => {
+  const alignClass = (alignment: TableAlignment) =>
+    alignment === 'center' ? 'text-center' : alignment === 'right' ? 'text-right' : 'text-left';
+
+  return (
+    <div className="my-3 w-full overflow-x-auto rounded-xl border border-slate-700/80 bg-slate-900/40">
+      <table className="min-w-full border-collapse text-sm text-slate-200">
+        <thead>
+          <tr className="bg-slate-800/90">
+            {block.header.map((cell, index) => (
+              <th
+                key={`${keyPrefix}-h-${index}`}
+                className={`border-b border-slate-700 px-3 py-2 font-semibold text-white ${alignClass(
+                  block.align[index] || 'left'
+                )}`}
+              >
+                {renderMathAndTextNodesCore(cell, false, `${keyPrefix}-hc-${index}`, preserveRawNotation)}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {block.rows.map((row, rowIndex) => (
+            <tr
+              key={`${keyPrefix}-r-${rowIndex}`}
+              className={rowIndex % 2 === 0 ? 'bg-slate-900/20' : 'bg-slate-900/50'}
+            >
+              {row.map((cell, cellIndex) => (
+                <td
+                  key={`${keyPrefix}-c-${rowIndex}-${cellIndex}`}
+                  className={`border-b border-slate-800 px-3 py-2 align-top ${alignClass(
+                    block.align[cellIndex] || 'left'
+                  )}`}
+                >
+                  {renderMathAndTextNodesCore(
+                    cell,
+                    false,
+                    `${keyPrefix}-cc-${rowIndex}-${cellIndex}`,
+                    preserveRawNotation
+                  )}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+};
+
+/**
+ * Rend le texte et les formules, en détectant d'abord les tableaux Markdown
+ * pour éviter leur affichage brut en « | colonne | colonne | ».
+ */
+function renderMathAndTextNodes(
+  input: string,
+  forceBlock: boolean,
+  keyPrefix: string,
+  preserveRawNotation: boolean = false
+): React.ReactNode[] {
+  const tables = findMarkdownTables(input);
+  if (tables.length === 0) {
+    return renderMathAndTextNodesCore(input, forceBlock, keyPrefix, preserveRawNotation);
+  }
+
+  const nodes: React.ReactNode[] = [];
+  let cursor = 0;
+  tables.forEach((table, index) => {
+    if (table.start > cursor) {
+      nodes.push(
+        ...renderMathAndTextNodesCore(
+          input.slice(cursor, table.start),
+          forceBlock,
+          `${keyPrefix}-tb-pre-${index}`,
+          preserveRawNotation
+        )
+      );
+    }
+    nodes.push(
+      <MarkdownTable
+        key={`${keyPrefix}-table-${index}-${stableHash(input.slice(table.start, table.end))}`}
+        block={table}
+        keyPrefix={`${keyPrefix}-t-${index}`}
+        preserveRawNotation={preserveRawNotation}
+      />
+    );
+    cursor = table.end;
+  });
+
+  if (cursor < input.length) {
+    nodes.push(
+      ...renderMathAndTextNodesCore(
+        input.slice(cursor),
+        forceBlock,
+        `${keyPrefix}-tb-end`,
+        preserveRawNotation
+      )
+    );
+  }
+
+  return nodes;
 }
 
 /**
