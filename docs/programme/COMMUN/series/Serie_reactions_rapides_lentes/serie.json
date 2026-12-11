@@ -1,0 +1,38 @@
+{
+  "id": "Serie_reactions_rapides_lentes",
+  "branche": "ALL",
+  "categorie": "series",
+  "mode": "segments",
+  "titre": "Série 1 — Réactions rapides et réactions lentes",
+  "pdf": "Serie_reactions_rapides_lentes.pdf",
+  "pages": 1,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice 1 : Réaction en milieu basique (eau de Javel)",
+      "pages": [
+        1
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercice 2 : Réaction entre l'aluminium et le dibrome",
+      "pages": [
+        1
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice 3 : Étude d'une transformation lente",
+      "pages": [
+        1
+      ],
+      "figures": 0
+    }
+  ]
+}

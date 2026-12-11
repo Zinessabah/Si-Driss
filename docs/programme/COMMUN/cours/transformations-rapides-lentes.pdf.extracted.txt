@@ -1,0 +1,191 @@
+-- 1 of 5 --
+Les transformations rapides et
+  les transformations lentes.
+               COURS 2PC/SVT
+
+
+        D. Zinessabah | Eco Plus | 2019/2020
+
+-- 2 of 5 --
+I. Rappel : L’oxydo-réduction.
+ 1. Activité
+     ➢ On immerge une lame de cuivre dans une solution de nitrate d’argent.
+       Après un certain moment on constate :
+
+
+
+
+     ➢ En ajoutant quelques gouttes de la solution d’hydroxyde de sodium à la
+       solution finale, on observe la formation d’un précipité bleu foncé
+       affirmant la présence des ions Cu2+.
+     ➢ Equation de la précipitation : Cu2+ + 2OH-                Cu(OH)2
+     ➢ Les demi-équations et l'équation bilan d'oxydo-réduction:
+       Demi-équation de la réduction: (𝐴𝑔+ + 1𝑒 − ⇌ 𝐴𝑔).2
+       Demi-équation de l'oxydation: 𝐶𝑢 ⇌ 𝐶𝑢2+ + 2𝑒 −
+       Equation bilan d'oxydoréduction: 2𝐴𝑔+ + 𝐶𝑢 → 2𝐴𝑔 + 𝐶𝑢2+
+ 2. Définitions
+     ➢ Un oxydant est une espèce chimique capable de capter un ou plusieurs
+       électrons au cours d'une transformation chimique.
+     ➢ Un réducteur est une espèce chimique capable de céder un ou plusieurs
+       électrons au cours d'une transformation chimique.
+     ➢ L'oxydation est une perte d'un ou plusieurs électrons par une espèce
+       chimique.
+     ➢ La réduction est un gain d'un ou plusieurs électrons par une espèce
+       chimique.
+
+
+                                                                        PAGE 1
+
+-- 3 of 5 --
+      ➢ Le couple oxydant réducteur Ox/Red est constitué par un oxydant et son
+        réducteur conjugué reliés par une écriture formelle appelée demi-
+        équation d'oxydoréduction:
+                                    Ox + n e− ⇌ Red
+      ➢ Exemples: Cu /Cu ; Ag /Ag ; Fe3+/Fe2+ ; MnO4-/Mn2+ ; Cr2O72-/Cr3+
+                     2+         +
+
+
+
+
+  3. Les réactions d'oxydoréductions
+      ➢ Une réaction d'oxydoréduction est un transfert d'électron(s) entre
+        l'oxydant fort d'un couple Ox1/Red1 et le réducteur fort d'un autre couple
+        Ox2/Red2.
+      ➢ Exemple: Ox1 est l'oxydant fort : ( Ox1 + n1 e− ⇌ Red1 )x n2
+
+           Red2 est le réducteur fort :       ( Red2 ⇌ Ox2 + n2 e− )x n1
+
+                                             n2 Ox1 + n1 Red2 → n2 Red1 + n1 Ox2
+
+      ➢ Au cours d'une réaction d'oxydoréduction le nombre d'électrons cédés
+        par le réducteur est égale au nombre d'électrons reçus par l'oxydant.
+      ➢ Exercice: Etablir l'équation de la réaction d'oxydoréduction qui se produit
+        en milieu acide entre les ions permanganates MnO-4 et les ions ferreux
+        Fe2+
+
+         On donne: MnO-4/Mn2+ ;           Fe3+/Fe2+
+
+
+
+
+II. Les réactions rapides et lentes.
+    1. Les réactions rapides
+           ➢ Les réactions rapides se produisent si vite qu'on ne peut pas suivre
+             leurs évolutions à l’œil nu ou avec les instruments de mesures
+             usuels disponibles au laboratoire (chronomètre par exemple).
+           ➢ Exemples :
+                 • Combustion du butane dans l'air.
+                 • Réactions de précipitations : Cu2+ + 2OH-             Cu(OH)2
+                     Vidéo: Précipité d'hydroxyde de cuivre II
+                 • Réaction entre les ions MnO-4 et Fe2+ en milieu acide.
+                       Vidéo : oxydation des ions ferreux en ions ferriques
+
+    2. Les réactions lentes
+           ➢ Les réactions lentes sont des réactions dont on peut suivre leurs
+             évolutions à l'œil nu : elles durent de quelques secondes à quelques
+             heures.
+           ➢ Exemple 1 : Oxydation des ions iodures par l’eau oxygénée.
+
+               On mélange une solution d’iodure de potassium et une solution
+               acidifiée de l’eau oxygénée dans un bécher.
+
+
+
+
+                                                                               PAGE 2
+
+-- 4 of 5 --
+              L'apparition du diiode est progressive comme en témoigne la
+              coloration progressive de la solution:
+
+
+
+
+                      Vidéo : Oxydation des ions iodures par l'eau oxygénée
+
+          ➢ Application :
+            a. Indiquer les deux couples oxydants réducteurs qui participent à
+               cette transformation.
+            b. Ecrire les deux demi-équations relative à ces couples.
+            c. En déduire l'équation bilan de la réaction d'oxydoréduction.
+               On donne les couples suivants : H2O2/H2O et I2/I-
+
+          ➢ Exemple 2 : Dismutation des ions thiosulfate S2O32- en milieu acide.
+                Lorsqu'on verse de l'acide chlorhydrique dans une solution de
+            thiosulfate de sodium on observe la lente apparition d'un précipité
+            blanc jaunâtre de soufre. Cette transformation est modélisée par
+            l'équation : S2O32- + 2H+       S + SO2 + H2O
+                Les deux couples d'oxydoréduction qui agissent dans cette
+            réaction sont S2O32-/S et SO2/S2O32- Vidéo : Dismutation des ions
+            Thiosulfate
+                Ecrire les demi-équations correspondantes à chaque couple et
+            en déduire l'équation bilan ci-dessus.
+
+
+
+
+III. Les facteurs cinétiques.
+    1. Définition
+      On appelle facteur cinétique tout paramètre capable d'influer sur la vitesse
+      d'une transformation chimique.
+    2. Influence de la température : Vidéo : température basse ; Vidéo :
+                                                      Température élevée ;
+                                                      Vidéo :
+                                                      Multivitamine ;
+                                                      Vidéo : facteur
+                                                      cinétique-
+                                                      température
+
+
+
+                                                                            PAGE 3
+
+-- 5 of 5 --
+          ➢ On remarque que la vitesse de disparition de la couleur violète
+            augmente avec l'élévation de la température du mélange
+            réactionnelle.
+          ➢ L'augmentation de la température tend à augmenter la vitesse de la
+            réaction chimique.
+          ➢ Une diminution de la température tend à diminuer la vitesse de la
+            réaction chimique.
+          ➢ Donc la température est un facteur cinétique capable d'influer sur la
+            vitesse de la transformation.
+          ➢ Application : Ecrire les deux demi-équations et l'équation bilan de
+            cette réaction d'oxydoréduction.
+            On donne les couples Ox/Red participants : MnO-4/Mn2+ et
+            CO2/C2O4H2
+    3. Influence de la concentration : Vidéo : facteur cinétique
+      concentration exp1 ; Vidéo : facteur cinétique concentration exp2
+          ➢ Une augmentation de la concentration des réactifs se traduit par
+              une augmentation de la vitesse de la réaction chimique.
+          ➢ Une diminution de la concentration des réactifs se traduit par une
+              diminution de la vitesse de la réaction chimique.
+          ➢ Donc la concentration est un facteur cinétique capable d'influer sur
+              la vitesse de la transformation.
+    4. Influence du catalyseur
+          ➢ Un catalyseur est une espèce chimique qui augmente la vitesse
+            d'une réaction chimique sans apparaitre dans l'équation de la
+            réaction et qui reste inchangé à la fin de la transformation
+            chimique.
+          ➢ Le catalyseur est un facteur cinétique.
+
+
+
+
+IV. Quelques applications des facteurs
+    cinétiques.
+          ➢ La synthèse de l'ammoniaque NH3 en industrie nécessite
+            l'utilisation d'un catalyseur le Fer, une température élevée 500℃ et
+            une pression de l'ordre 300 Bar selon l'équation de la réaction
+            suivante: 𝑁2 + 3𝐻2 → 2𝑁𝐻3
+          ➢ La réaction d'estérification en chimie organique est une réaction
+            lente. Pour augmenter la vitesse de la réaction on chauffe le milieu
+            réactionnel et on ajoute l'acide sulfurique comme catalyseur.
+          ➢ La conservation des aliments nécessite la diminution de la
+            température dans les réfrigérateurs.
+
+
+
+
+                                                                         PAGE 4
+

@@ -39,6 +39,7 @@ export const SLASH_COMMANDS: SlashCommandDef[] = [
       { label: 'Dipôle RL (Manuel S1)', value: 'dipôle RL' },
       { label: 'Circuit RLC libre (Manuel S1)', value: 'RLC libre' },
       { label: 'Titrage acido-basique (Manuel S1)', value: 'réactions acido-basiques' },
+      { label: 'Transformations rapides et lentes', value: 'transformations rapides et lentes' },
     ],
   },
   {
@@ -73,6 +74,7 @@ export const SLASH_COMMANDS: SlashCommandDef[] = [
       { label: 'Série nucléaire', value: 'nucléaire' },
       { label: 'Série ondes lumineuses', value: 'ondes lumineuses' },
       { label: 'Série transformations chimiques', value: 'transformations chimiques' },
+      { label: 'Série réactions rapides et lentes', value: 'réactions rapides lentes' },
       { label: 'Contrôle ondes', value: 'contrôle ondes' },
     ],
   },

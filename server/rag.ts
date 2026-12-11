@@ -1855,7 +1855,7 @@ function buildCourseExcerptAndPages(
 
   // Pour un cours dédié court (<= 15 pages) demandé globalement sans sous-sujet précis, ouvrir à la page 1
   const startPage =
-    totalPages <= 15 && subtopicTokens.length === 0
+    totalPages <= 8 || (totalPages <= 15 && subtopicTokens.length === 0)
       ? 1
       : bestPageScore > 0
       ? bestPage
@@ -1916,7 +1916,7 @@ function buildStructuredSeriesResponse(
     topic,
     pages: [1],
     totalPages,
-    isPdf: true,
+    isPdf: doc.name.toLowerCase().endsWith('.pdf'),
   };
 
   if (selected.length === 0) {
@@ -1973,6 +1973,30 @@ function buildStructuredSeriesResponse(
   return { contextText, officialSource: source, isScannedPdf: false };
 }
 
+function buildCorrigeResponse(
+  doc: CachedDoc,
+  branchUpper: 'PC' | 'SM',
+  topic: ExamTopic | null = null
+): { contextText: string; officialSource: OfficialSourceRef; isScannedPdf: boolean } {
+  const content = readDocumentFullText(doc).trim().slice(0, 24000);
+  const officialSource: OfficialSourceRef = {
+    name: doc.name,
+    relativePath: doc.relativePath,
+    branch: doc.branch,
+    category: 'corriges',
+    topic,
+    pages: [1],
+    totalPages: 1,
+    isPdf: doc.name.toLowerCase().endsWith('.pdf'),
+  };
+  const contextText =
+    `[CORRIGÉ / SOLUTION OFFICIELLE - 2BAC ${branchUpper}]\n` +
+    `Document : ${doc.name}\n` +
+    (topic ? `Thème : ${topic.toUpperCase()}\n` : '') +
+    `\n--- SOLUTION DÉTAILLÉE ---\n${content}\n`;
+  return { contextText, officialSource, isScannedPdf: false };
+}
+
 function buildOfficialCourseResponse(
   doc: CachedDoc,
   branchUpper: 'PC' | 'SM',
@@ -2015,7 +2039,7 @@ function buildOfficialCourseResponse(
         topic,
         pages,
         totalPages,
-        isPdf: true,
+        isPdf: doc.name.toLowerCase().endsWith('.pdf'),
       };
       const contextText =
         `[Cadre Officiel 2BAC ${branchUpper} - Série d'Exercices Officielle]\n` +
@@ -2041,7 +2065,7 @@ function buildOfficialCourseResponse(
     topic,
     pages,
     totalPages,
-    isPdf: true,
+    isPdf: doc.name.toLowerCase().endsWith('.pdf'),
   };
 
   const scannedNotice = isScannedPdf
@@ -2160,7 +2184,7 @@ function buildStructuredExamResponse(
     topic: parsed.topic,
     pages: effectivePages,
     totalPages,
-    isPdf: true,
+    isPdf: doc.name.toLowerCase().endsWith('.pdf'),
   };
 
   const overview =
@@ -2211,7 +2235,9 @@ function findExplicitOfficialPdfByName(
 
   for (const doc of documentsCache) {
     if (doc.branch !== 'ALL' && doc.branch !== branchUpper) continue;
-    if (!doc.name.toLowerCase().endsWith('.pdf')) continue;
+    const isPdfDoc = doc.name.toLowerCase().endsWith('.pdf');
+    const isTextDoc = /\.md$/i.test(doc.name) && (doc.category === 'cours' || doc.category === 'series');
+    if (!isPdfDoc && !isTextDoc) continue;
     // Protéger les corrigés confidentiels en mode socratique
     if (doc.category === 'corriges') continue;
     if (forcedCmd === 'cours' && doc.category !== 'cours') continue;
@@ -2241,6 +2267,39 @@ function findExplicitOfficialPdfByName(
   }
 
   return best;
+}
+
+/** Corrigé correspondant à une demande explicite de solution. */
+function findCorrigeByTheme(query: string, branchUpper: 'PC' | 'SM'): CachedDoc | null {
+  const qNorm = normalizeCourseText(query);
+  const tokens = qNorm
+    .split(/\s+/)
+    .filter(
+      (t) =>
+        t &&
+        !COURSE_STOP_WORDS.has(t) &&
+        !/^(?:solution|solutions|corrige|corriges|correction|exercice|exercices|question|reponse)$/.test(t)
+    );
+  if (tokens.length === 0) return null;
+
+  let best: CachedDoc | null = null;
+  let bestScore = 0;
+  for (const doc of documentsCache) {
+    if (doc.branch !== 'ALL' && doc.branch !== branchUpper) continue;
+    if (doc.category !== 'corriges') continue;
+    const hay = `${normalizeCourseText(path.basename(doc.name, path.extname(doc.name)))} ${normalizeCourseText(
+      doc.sections[0]?.raw?.slice(0, 600) || ''
+    )}`;
+    let score = 0;
+    for (const token of tokens) {
+      if (token.length <= 3 ? hay.split(/\s+/).includes(token) : tokenMatchesText(token, hay)) score += 10;
+    }
+    if (score > bestScore) {
+      best = doc;
+      bestScore = score;
+    }
+  }
+  return bestScore >= 20 ? best : null;
 }
 
 /** Sélection d'une série par son identifiant ou son titre (« onde1 », « RC », « contrôle ondes »). */
@@ -2289,7 +2348,9 @@ function findBestPdfByCategory(
   for (const doc of documentsCache) {
     if (doc.branch !== 'ALL' && doc.branch !== branchUpper) continue;
     if (doc.category !== category) continue;
-    if (!doc.name.toLowerCase().endsWith('.pdf')) continue;
+    const isPdfDoc = doc.name.toLowerCase().endsWith('.pdf');
+    const isTextDoc = /\.md$/i.test(doc.name) && (category === 'cours' || category === 'series');
+    if (!isPdfDoc && !isTextDoc) continue;
 
     const normFileName = normalizeCourseText(path.basename(doc.name, path.extname(doc.name)));
     const fileTokens = normFileName
@@ -2393,6 +2454,15 @@ export async function searchLocalDocumentsDetailed(
         options?.hasUserAttachments && !options?.explicitExamRequested && !options?.explicitOfficialRequested
       );
 
+    // 0. ROUTE PRIORITAIRE : SOLUTION / CORRIGÉ EXPLICITEMENT DEMANDÉ
+    if (
+      !shouldSkipOfficialSource &&
+      /(?:solutions?|corrig|correction)/i.test(intentSource || query)
+    ) {
+      const corrige = findCorrigeByTheme(intentSource || query, branchUpper);
+      if (corrige) return buildCorrigeResponse(corrige, branchUpper, parsed.topic);
+    }
+
     // 0. ROUTE PRIORITAIRE : EXAMEN STRUCTURÉ (dossier + examen.json + un .md par exercice)
     if (!shouldSkipOfficialSource && parsed.isExamQuery) {
       const structuredDoc = findStructuredExam(intentSource || query, branchUpper, parsed);
@@ -2445,7 +2515,7 @@ export async function searchLocalDocumentsDetailed(
             topic: parsed.topic,
             pages,
             totalPages,
-            isPdf: true,
+            isPdf: explicitDoc.name.toLowerCase().endsWith('.pdf'),
           };
 
           const contextText =
