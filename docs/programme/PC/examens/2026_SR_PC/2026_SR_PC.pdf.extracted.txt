@@ -371,3 +371,155 @@ Www.AdrarPhysic.Fr
 
 -- 8 of 8 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici la déconnexion et l'analyse exhaustive de tous les schémas, circuits et graphiques de ce sujet d'examen national.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 2) - Montage d'électrolyse] ---
+- **Contexte de l'exercice** : Chimie (Électrolyse - Nickelage d'une lame d'aluminium).
+- **Description du dispositif ou montage** :
+  * **Générateur (G)** : Générateur de courant continu avec polarités indiquées : borne **(+) à gauche** et borne **(–) à droite**.
+  * **Électrode de gauche** : Électrode en nickel massif ($\text{Ni}_{(s)}$), reliée à la borne positive ($+$) du générateur (Anode).
+  * **Électrode de droite** : Lame en aluminium à recouvrir, reliée en série à un ampèremètre $\text{A}$, un interrupteur $\text{K}$, et raccordée à la borne négative (–) du générateur (Cathode).
+  * **Électrolyte** : Solution aqueuse de sulfate de nickel ($\text{Ni}^{2+}_{(\text{aq})} + \text{SO}_4^{2-}_{(\text{aq})}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * À la cathode (lame d'aluminium, pôle $-$) : Réduction des ions nickel : $\text{Ni}^{2+}_{(\text{aq})} + 2\text{e}^- \rightarrow \text{Ni}_{(s)}$.
+  * À l'anode (électrode de nickel, pôle $+$) : Oxydation du nickel : $\text{Ni}_{(s)} \rightarrow \text{Ni}^{2+}_{(\text{aq})} + 2\text{e}^-$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 3) - Courbe $\text{pH} = f(-\log C_A)$] ---
+- **Contexte de l'exercice** : Chimie (Étude des réactions d'un acide AH avec l'eau / Effet de la dilution).
+- **Analyse détaillée du graphe** :
+  * **Axe vertical (Ordonnée Y)** : $\text{pH}$ (sans unité).
+    - Échelle : $1\text{ grande division} = 0,5\text{ unité pH}$ (entre 2 et 2,5 ; entre 2,5 et 3).
+    - Subdivisions : $1\text{ carreau du quadrillage} = 0,1\text{ unité pH}$.
+  * **Axe horizontal (Abscisse X)** : $-\log C_A$ (sans unité).
+    - Échelle : Marques principales situées à $1$, $1,25$, et $1,5$.
+    - Subdivisions : $2\text{ carreaux} = 0,25 \implies 1\text{ carreau} = 0,125$.
+  * **Allure de la courbe** : Droite affine croissante.
+  * **Valeurs remarquables & points clés** :
+    - Pour $-\log C_A = 1,0$ (soit $C_A = 10^{-1}\text{ mol}\cdot\text{L}^{-1}$ ou ici le point explicité $C_A = 10^{-2}\text{ mol}\cdot\text{L}^{-1}$ correspondant à $-\log C_A = 2$) :
+    - Sur le graphe tracé :
+      * Au point d'abscisse $-\log C_A = 1,0$, la valeur lue directement est $\text{pH}_1 = 2,9$.
+      * Au point d'abscisse $-\log C_A = 1,5$, la valeur lue est $\text{pH}_2 = 3,15$.
+    - Ordonnée à l'origine théorique (intersection avec l'axe $X = 0$) : $b = \frac{1}{2}\text{pK}_A = 2,4$.
+    - Pente de la droite : $a = \frac{\Delta \text{pH}}{\Delta(-\log C_A)} = \frac{3,15 - 2,9}{1,5 - 1,0} = \frac{0,25}{0,5} = 0,5$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation de la droite : $\text{pH} = 0,5 \cdot (-\log C_A) + 2,4 = -\frac{1}{2}\log C_A + \frac{1}{2}\text{pK}_A$.
+  * Déduction immédiate de $\text{pK}_A$ : $\frac{1}{2}\text{pK}_A = 2,4 \implies \text{pK}_A = 4,8$ (correspond au couple $\text{CH}_3\text{COOH}/\text{CH}_3\text{COO}^-$).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 4) - Circuit de charge du condensateur] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC en échelon de tension continu).
+- **Description du dispositif ou montage** :
+  * **Générateur idéal de tension** : Tension $E$ orientée vers le haut sur la branche gauche.
+  * **Interrupteur K** : Placé sur la branche supérieure.
+  * **Condensateur de capacité $C_0$** : Branche verticale droite, tension $u_C(t)$ orientée vers le haut (convention récepteur).
+  * **Conducteur ohmique de résistance $R_0 = 100\text{ k}\Omega$** : Branche inférieure, tension $u_R(t)$ orientée vers la gauche.
+  * **Sens du courant $i(t)$** : Orienté dans le sens horaire lors de la fermeture de $K$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi d'additivité des tensions : $E = u_C(t) + u_R(t)$.
+  * Équation différentielle : $u_C(t) + R_0 C_0 \frac{\text{d}u_C}{\text{d}t} = E$ avec $\tau = R_0 C_0$.
+  * Tension $u_R(t) = R_0 \cdot i(t) = E \cdot \text{e}^{-t/\tau}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 5) - Graphique $\ln(u_R) = f(t)$] ---
+- **Contexte de l'exercice** : Électricité (Exploitation expérimentale de la charge du condensateur).
+- **Analyse détaillée du graphe** :
+  * **Axe vertical (Ordonnée Y)** : $\ln(u_R)$ (sans unité).
+    - Échelle : $2\text{ carreaux} = 0,5 \implies 1\text{ carreau} = 0,25$.
+  * **Axe horizontal (Abscisse X)** : Temps $t$ exprimé en $10^{-5}\text{ s}$.
+    - Échelle : $2\text{ carreaux} = 25 \times 10^{-5}\text{ s} \implies 1\text{ carreau} = 12,5 \times 10^{-5}\text{ s}$.
+  * **Allure de la courbe** : Droite affine décroissante.
+  * **Valeurs remarquables & points clés** :
+    - **Ordonnée à l'origine ($t = 0$)** : La droite coupe l'axe vertical à $8\text{ carreaux}$ au-dessus de $0$, soit $\ln(u_R(0)) = 2,0$.
+      * D'où $\ln(E) = 2,0 \implies E = \text{e}^2 \approx 7,39\text{ V}$.
+    - **Intersection avec l'axe des abscisses ($\ln(u_R) = 0$)** : Obtenue exactement à $t = 50 \times 10^{-5}\text{ s}$ ($4\text{ carreaux}$).
+    - **Coefficient directeur (pente $a$)** :
+      $$a = \frac{0 - 2,0}{50 \times 10^{-5} - 0} = -4000\text{ s}^{-1}$$
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation théorique : $\ln(u_R(t)) = \ln(E) - \frac{1}{\tau} \cdot t$.
+  * Constante de temps : $-\frac{1}{\tau} = -4000\text{ s}^{-1} \implies \tau = 2,5 \times 10^{-4}\text{ s} = 25 \times 10^{-5}\text{ s}$.
+  * Calcul de $C_0$ : $C_0 = \frac{\tau}{R_0} = \frac{2,5 \times 10^{-4}}{100 \times 10^3} = 2,5 \times 10^{-9}\text{ F} = 2,5\text{ nF}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 5) - Dispositif de réception et démodulation AM] ---
+- **Contexte de l'exercice** : Électricité / Télécommunication (Sélection, détection d'enveloppe et élimination de la composante continue).
+- **Description du dispositif ou montage** :
+  * **Bloc 1 : Antenne + Circuit d'accord / Filtre résonant en parallèle ($L_0, C_0$)** :
+    - Reçoit le signal radio et sélectionne la fréquence porteuse $F = f_p$ via la fréquence propre $F_0 = \frac{1}{2\pi \sqrt{L_0 C_0}}$.
+    - Tension aux bornes du circuit bouchon : $u_1(t)$ (Tension modulée en amplitude).
+  * **Bloc 2 : Détecteur d'enveloppe (Diode D + Filtre $RC$ parallèle)** :
+    - Redressement simple alternance par la diode $D$, suivi du filtrage passe-bas par le dipôle $RC$.
+    - Tension aux bornes du dipôle $RC$ : $u_2(t)$ (Enveloppe du signal avec composante continue).
+  * **Bloc 3 (Encadré en pointillés) : Filtre passe-haut ($C_1, R_2$)** :
+    - Élimine la composante continue (tension décalage $U_0$).
+    - Tension de sortie : $u_3(t)$ (Tension démodulée/modulante $u_s(t)$ rétablie).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Page 6) - Oscillogramme de la tension $u_3(t)$] ---
+- **Contexte de l me modélisation/signal** : Signal démodulé $u_3(t)$.
+- **Analyse détaillée du graphe** :
+  * **Axe vertical (Ordonnée Y)** : Tension $u_3(t)$ (sinusoïdale pure, centrée sur 0 V).
+  * **Axe horizontal (Abscisse X)** : Temps $t$.
+  * **Échelle graphique indiquée** :
+    - La double flèche horizontale repère une durée de $0,4\text{ ms}$.
+    - Cette longueur correspond exactement à **une période complète $T_s$** du signal sinusoïdal (2 carreaux du réseau horizontal).
+- **Formules et équations exploitables déduites de la figure** :
+  * Période du signal modulant : $T_s = 0,4\text{ ms} = 4 \times 10^{-4}\text{ s}$.
+  * Fréquence du signal modulant : $f_s = \frac{1}{T_s} = \frac{1}{0,4 \times 10^{-3}} = 2500\text{ Hz} = 2,5\text{ kHz}$.
+  * Condition de bonne détection d'enveloppe : $T_p \ll \tau = RC < T_s$ (avec $T_p = \frac{1}{F} = 2\pi \sqrt{L_0 C_0}$).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 6) - Chute verticale d'une balle] ---
+- **Contexte de l'exercice** : Mécanique (Mouvement d'un projectile / Chute verticale avec frottement fluide en $v^2$).
+- **Description du dispositif** :
+  * **Axe d'étude** : Axe vertical $Oz$ orienté vers le bas avec vecteur unitaire $\vec{k}$.
+  * **Point d'origine $O$** : Position de départ de la balle à $t=0$ sans vitesse initiale.
+  * **Balle de tennis de table (S)** : Centre d'inertie $G$, masse $m = 2,45\text{ g}$.
+  * **Bilan des forces représentées** :
+    - Poids $\vec{P} = m g \vec{k}$ (orienté vers le bas).
+    - Force de frottement fluide $\vec{f} = -\mu v_z^2 \vec{k}$ (orientée vers le haut, de norme $f = \mu v^2$).
+    - Poussée d'Archimède négligée.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 7) - Pendule élastique horizontal] ---
+- **Contexte de l'exercice** : Mécanique (Oscillateur mécanique horizontal solide-ressort).
+- **Description du dispositif** :
+  * **Solide (S)** : Masse $m = 0,25\text{ kg}$, centre d'inertie $G$.
+  * **Ressort** : À spires non jointives, masse négligeable, raideur $k$, axe horizontal.
+  * **Repère d'espace** : Axe horizontal $x'Ox$ doté du vecteur unitaire $\vec{i}$, origine $O$ correspondant à la position du centre $G$ à l'équilibre ($x=0$).
+  * **Conditions initiales** : Écarté de sa position d'équilibre de $X_m = 2\text{ cm} = 0,02\text{ m}$ puis lâché sans vitesse initiale à $t_0=0$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 7) - Graphique $E_{pe} = f(x^2)$] ---
+- **Contexte de l'exercice** : Mécanique (Énergie potentielle élastique d'un oscillateur).
+- **Analyse détaillée du graphe** :
+  * **Axe vertical (Ordonnée Y)** : Énergie potentielle élastique $E_{pe}$ exprimée en millijoules ($\text{mJ}$).
+    - Échelle : $2\text{ carreaux} = 2\text{ mJ} \implies 1\text{ carreau} = 1\text{ mJ} = 10^{-3}\text{ J}$.
+  * **Axe horizontal (Abscisse X)** : Carré de la position $x^2$ exprimé en $\text{cm}^2$.
+    - Échelle : $2\text{ carreaux} = 1\text{ cm}^2 \implies 1\text{ carreau} = 0,5\text{ cm}^2 = 0,5 \times 10^{-4}\text{ m}^2$.
+  * **Allure de la courbe** : Droite linéaire passant par l'origine $(0,0)$.
+  * **Valeurs remarquables & points clés** :
+    - Pour $x^2 = 1\text{ cm}^2 = 10^{-4}\text{ m}^2$, $E_{pe} = 2\text{ mJ} = 2 \times 10^{-3}\text{ J}$.
+    - Pour $x^2 = 2\text{ cm}^2 = 2 \times 10^{-4}\text{ m}^2$, $E_{pe} = 4\text{ mJ} = 4 \times 10^{-3}\text{ J}$.
+    - Pente de la droite :
+      $$\text{Pente} = \frac{\Delta E_{pe}}{\Delta (x^2)} = \frac{2 \times 10^{-3}\text{ J}}{10^{-4}\text{ m}^2} = 20\text{ J}\cdot\text{m}^{-2}$$
+- **Formules et équations exploitables déduites de la figure** :
+  * Expression théorique : $E_{pe} = \frac{1}{2} k \cdot x^2$.
+  * Déduction de la raideur $k$ : $\frac{1}{2} k = \text{Pente} = 20 \implies k = 40\text{ N}\cdot\text{m}^{-1}$.
+  * Période propre du système : $T_0 = 2\pi \sqrt{\frac{m}{k}} = 2\pi \sqrt{\frac{0,25}{40}} = \frac{2\pi}{12,65} \approx 0,496\text{ s} \approx 0,50\text{ s}$.

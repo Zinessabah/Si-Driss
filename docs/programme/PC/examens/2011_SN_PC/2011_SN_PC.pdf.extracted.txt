@@ -277,3 +277,137 @@ que les coordonnées de G à l’arrivée en P sont : xG = 15 m et yG = - 5 m.
 
 -- 7 of 7 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici l'analyse décodée et exhaustive de l'ensemble des schémas, graphiques et dispositifs expérimentaux du sujet d'Examen National (Session Ordinaire 2011 - 2BAC BIOF).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Page 3 (Chimie Partie I)] ---
+- **Contexte de l'exercice** : Chimie - Suivi cinétique d'une transformation chimique par mesure de la pression $\Delta P(t)$ (Réaction du zinc avec l'acide sulfurique).
+- **Description du dispositif ou montage** :
+  * Courbe expérimentale traduisant la variation de la surpression $\Delta P = P - P_0$ à l'intérieur d'un ballon de volume fixe $V = 1\text{ L}$ en fonction du temps $t$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Surpression $\Delta P$ exprimée en hectopascals ($\text{hPa}$).
+    - Échelle/Graduation : Les graduations principales sont repérées tous les $200\text{ hPa}$.
+    - Une grande division ($200\text{ hPa}$) contient **4 carreaux**, soit **$1\text{ petit carreau} = 50\text{ hPa}$**.
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ exprimé en minutes ($\text{min}$).
+    - Échelle/Graduation : Les graduations sont indiquées toutes les $50\text{ min}$.
+    - Un intervalle de $50\text{ min}$ contient **5 petits carreaux**, soit **$1\text{ petit carreau} = 10\text{ min}$**.
+  * **Allure de la courbe** :
+    - Exponentielle croissante tendant vers un plateau horizontal (régime permanent/état final).
+  * **Valeurs remarquables & points clés** :
+    - **Valeur initiale à $t = 0$** : $\Delta P(0) = 0\text{ hPa}$.
+    - **Asymptote / Valeur maximale ($\Delta P_{\max}$)** : La courbe plafonne exactement à **15 petits carreaux** au-dessus de 0, soit à 3 carreaux au-dessus de $600\text{ hPa}$ :
+      $$\Delta P_{\max} = 600 + (3 \times 50) = 750\text{ hPa}$$
+    - **Temps de demi-réaction ($t_{1/2}$)** :
+      - Par définition : $\Delta P(t_{1/2}) = \dfrac{\Delta P_{\max}}{2} = \dfrac{750}{2} = 375\text{ hPa}$.
+      - Sur l'axe Y, $375\text{ hPa}$ correspond à **7,5 carreaux** ($375 / 50 = 7,5$).
+      - La projection horizontale de $375\text{ hPa}$ sur la courbe puis sur l'axe des abscisses donne exactement la verticalité de $50\text{ min}$ (5 carreaux).
+      - **Valeur lue graphiquement** : $t_{1/2} = 50\text{ min}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Page 3 (Chimie Partie II)] ---
+- **Contexte de l'exercice** : Chimie - Étude quantitative d'une électrolyse (Argenture d'une plaque de cuivre).
+- **Description du dispositif ou montage** :
+  * **Électrolyte** : Solution aqueuse de nitrate d'argent $(\text{Ag}^+_{(\text{aq})} + \text{NO}_{3(\text{aq})}^-)$ dans un bécher.
+  * **Électrode de gauche** : Plaque de cuivre (support à argenter).
+  * **Électrode de droite** : Électrode inerte en graphite.
+  * **Circuit extérieur** : Un générateur continu $G$ délivrant un courant d'intensité constante $I = 0,5\text{ A}$, branché en série avec un interrupteur $K$.
+  * **Observations aux électrodes** :
+    - Dégagement gazeux de dioxygène $\text{O}_{2(\text{g})}$ à l'électrode de graphite $\Rightarrow$ **Anode** (Oxydation de l'eau $2\text{H}_2\text{O} \rightleftharpoons \text{O}_2 + 4\text{H}^+ + 4e^-$). L'électrode est reliée au **pôle positif (+)** du générateur.
+    - Dépôt de métal argent $\text{Ag}_{(\text{s})}$ sur la plaque de cuivre $\Rightarrow$ **Cathode** (Réduction des ions argent $\text{Ag}^+ + e^- \rightleftharpoons \text{Ag}_{(\text{s})}$). L'électrode est reliée au **pôle négatif (-)** du générateur.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Page 4 & 5 (Électricité)] ---
+- **Contexte de l'exercice** : Électricité - Circuit $RC$ appliqué au principe d'une minuterie d'escalier.
+- **Description du dispositif ou montage** :
+  * **Générateur** : Générateur idéal de tension de force électromotrice $E$ (branche verticale de gauche).
+  * **Commande d'amorçage** :
+    - Interrupteur principal $K$ en haut du circuit.
+    - Bouton-poussoir $P$ monté en parallèle avec le condensateur $C$.
+  * **Dipôle $RC$** :
+    - Conducteur ohmique de résistance $R$ placé entre les nœuds $A$ et $B$.
+    - Condensateur de capacité $C = 220\,\mu\text{F}$ placé entre les nœuds $B$ et $D$.
+  * **Partie électronique de contrôle** :
+    - Un bloc "Composant électronique" branché aux bornes du condensateur (nœuds $B$ et $D$), commandant l'allumage d'une lampe $L$.
+    - Courant d'entrée dans le composant supposé strictement nul ($I_e = 0$).
+  * **Convention orientée** :
+    - La tension $u_C(t)$ est représentée par une flèche pointant vers le nœud $B$ (convention récepteur aux bornes du condensateur entre $B$ et $D$).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Page 5 (Électricité)] ---
+- **Contexte de l'exercice** : Électricité - Réponse d'un dipôle $RC$ à un échelon de tension (Charge du condensateur).
+- **Description du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Tension $u_C(t)$ aux bornes du condensateur en Volts ($\text{V}$).
+    - Graduation principale : Tous les $5\text{ V}$.
+    - Échelle : **2 petits carreaux = $5\text{ V}$**, soit **$1\text{ petit carreau} = 2,5\text{ V}$**.
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en secondes ($\text{s}$).
+    - Graduation principale : Tous les $20\text{ s}$.
+    - Échelle : **2 petits carreaux = $20\text{ s}$**, soit **$1\text{ petit carreau} = 10\text{ s}$**.
+  * **Allure de la courbe** :
+    - Courbe exponentielle croissante typique de la charge d'un condensateur.
+    - Presésence de la **tangente à l'origine $(t = 0)$** tracée en pointillés.
+  * **Valeurs remarquables & exploitations directes** :
+    - **Valeur initiale** : $u_C(0) = 0\text{ V}$ (condensateur déchargé).
+    - **Asymptote horizontale ($t \to \infty$)** : Atteinte à $u_C = 25\text{ V}$.
+      $$\Rightarrow A = E = 25\text{ V}$$
+    - **Constante de temps ($\tau$)** :
+      - Intersection de la tangente à l'origine avec l'asymptote $u_C = 25\text{ V}$ : elle se produit exactement à $t = 30\text{ s}$ (3 carreaux horizontaux).
+      - Vérification par la méthode des $63\%$ : $u_C(\tau) = 0,63 \times 25 = 15,75\text{ V}$. À $t = 30\text{ s}$, le point sur la courbe se situe à environ $15,8\text{ V}$ (soit 6,3 carreaux verticaux).
+      $$\Rightarrow \tau = 30\text{ s}$$
+    - **Déduction de $R$** :
+      $$R = \dfrac{\tau}{C} = \dfrac{30}{220 \times 10^{-6}} \approx 1,36 \times 10^5\,\Omega = 136\text{ k}\Omega$$
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Schéma Mécanique - Page 6 & 7 (Mécanique)] ---
+- **Contexte de l'exercice** : Mécanique - Mouvement d'un skieur (solide $S$, $m = 65\text{ kg}$) sur différents parcours (plan incliné, plan horizontal, puis mouvement dans le champ de pesanteur uniforme).
+- **Description de la trajectoire et des repères d'étude** :
+
+```
+          [A] (t=0, vA=0)
+           \
+            \  Plan incliné (angle α = 14°)
+             \  Longueur A'B' = AB = 82,7 m
+              \
+               [B] ---------------------- [C] --------------- [D] (Lancement)
+                     Plan horizontal          Partie           \
+                     Longueur BC = 100 m     circulaire         \ Trajectoire
+                     Frottement f                           θ=45° \ parabolique
+                                                                   \
+                                                                    [P] (Atterrissage)
+```
+
+  * **1. Partie $A'B'$ (Plan incliné)** :
+    - Inclinaison : Angle $\alpha = 14^\circ$ par rapport à l'horizontale.
+    - Longueur : $A'B' = AB = 82,7\text{ m}$.
+    - Conditions initiales : À $t = 0$, départ de $A$ sans vitesse initiale ($v_A = 0$).
+    - Frottements : Négligés sur cette partie.
+    - Repère : Axe $(A, \vec{i})$ orienté vers le bas le long du plan incliné ($x_G = 0$ à $t=0$).
+
+  * **2. Partie $B'C'$ (Plan horizontal)** :
+    - Configuration : Rectiligne et horizontale de longueur $L = B'C' = BC = 100\text{ m}$.
+    - Frottements : Présence d'une force de frottement $\vec{f}$ constante, de sens opposé au vecteur vitesse.
+    - Vitesse d'entrée : $v_B$ (identique à la vitesse de sortie du plan incliné).
+    - Vitesse de sortie imposée à $C$ : $v_C = 12\text{ m}\cdot\text{s}^{-1}$.
+
+  * **3. Partie $C'D'$ puis Chute libre à partir de $D$ (Champ de pesanteur)** :
+    - Origine du mouvement du projectile : Point $D$.
+    - Repère galiléen choisi : $(D, \vec{i}', \vec{j}')$
+      * $\vec{i}'$ : Axe horizontal $X'$ orienté vers la droite.
+      * $\vec{j}'$ : Axe vertical $Y'$ orienté **vers le haut**.
+    - Vecteur vitesse initiale $\vec{v}_D$ :
+      * Module : $v_D$.
+      * Direction : Inclinée d'un angle $\theta = 45^\circ$ **au-dessus de l'horizontale**.
+      * Composantes : $v_{Dx} = v_D \cos\theta$ et $v_{Dy} = v_D \sin\theta$.
+    - Point d'arrivée $P$ (Atterrissage du skieur) :
+      * Le point $P$ est situé sous le niveau horizontal du point $D$.
+      * Coordonnées données : $x_P = x_G = 15\text{ m}$ et $y_P = y_G = -5\text{ m}$.

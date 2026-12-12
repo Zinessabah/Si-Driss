@@ -316,3 +316,170 @@ les instant t0 = 0 et t1. Figure 2
 
 -- 7 of 7 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici la décodification intégrale et ultra-précise de **TOUS** les éléments visuels, schémas de montages et graphes expérimentaux présentés dans le sujet officiel du Baccalauréat National (Session Ordinaire 2013 - BIOF).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 3/7) - Titrage pH-métrique] ---
+- **Contexte de l'exercice** : Chimie – Dosages d'une solution d'ammoniac par l'acide chlorhydrique.
+- **Description du dispositif ou montage** :
+  * Montage de titrage pH-métrique classique (Burette graduée contenant la solution titrante d'acide chlorhydrique $(S_A)$ et becher contenant la solution titrée d'ammoniac $(S'_B)$).
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : $pH$ (Sans unité). Échelle : $1\text{ unité pH} = 2\text{ carreaux}$ (soit $0,5\text{ pH/division}$).
+  * **Grandeur en abscisse (Axe X)** : Volume d'acide ajouté $V_A$ en $\text{mL}$. Échelle : $4\text{ mL}$ représentés par $4\text{ carreaux}$ (soit $1\text{ mL/division}$).
+  * **Allure de la courbe** : Décroissante à saut de $pH$ caractéristique du titrage d'une base faible par un acide fort. Les tangentes parallèles et la droite médiane perpendiculaire sont tracées en pointillés sur la figure.
+  * **Valeurs remarquables & points clés** :
+    - $pH(V_A = 0) = 10,75$ (cohérent avec l'énoncé).
+    - **Point d'équivalence $E$ (méthode des tangentes)** :
+      * Volume d'équivalence : $V_{AE} = 15\text{ mL}$ (exactement à 3 divisions après $12\text{ mL}$).
+      * $pH$ à l'équivalence : $pH_E = 5,7$ à $5,8$ (situé entre $5,5$ et $6,0$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation de titrage : $\text{NH}_{3(\text{aq})} + \text{H}_3\text{O}^+_{(\text{aq})} \rightarrow \text{NH}_{4(\text{aq})}^+ + \text{H}_2\text{O}_{(\ell)}$.
+  * À l'équivalence : $C_A \cdot V_{AE} = C'_B \cdot V_B \implies C'_B = \dfrac{C_A \cdot V_{AE}}{V_B}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 4/7) - Dispositif de Diffraction] ---
+- **Contexte de l'exercice** : Physique – Ondes lumineuses (Diffraction de la lumière monochromatique).
+- **Description du dispositif ou montage** :
+  * Source Laser émettant un faisceau monochromatique de longueur d'onde $\lambda$.
+  * Obstacle : Fil fin vertical de diamètre $a$ placé perpendiculairement au faisceau.
+  * Écran d'observation $E$ situé à une distance $D = 5,54\text{ m}$ du fil.
+  * Sur l'écran, on observe une tache centrale horizontale de largeur $L$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 4/7) - Graphe L = f(1/a)] ---
+- **Contexte de l'exercice** : Physique – Exploitation de la diffraction pour la détermination du diamètre d'un cheveu.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Largeur de la tache centrale $L$ en $\text{mm}$. Échelle : Graduations principales de $14\text{ mm}$ par tranche de 2 carreaux (soit $7\text{ mm/division}$).
+  * **Grandeur en abscisse (Axe X)** : Inverse du diamètre $\dfrac{1}{a}$ en $\text{mm}^{-1}$ (soit $10^3\text{ m}^{-1}$). Échelle : Graduations principales de $2\text{ mm}^{-1}$ tous les 2 carreaux (soit $1\text{ mm}^{-1}/\text{division}$).
+  * **Allure de la courbe** : Droite linéaire passant par l'origine $(0,0)$.
+  * **Valeurs remarquables & points clés** :
+    - Coefficient directeur (pente) $k = \dfrac{\Delta L}{\Delta(1/a)} = \dfrac{14 \cdot 10^{-3}\text{ m}}{2 \cdot 10^3\text{ m}^{-1}} = 7,0 \cdot 10^{-6}\text{ m}^2$.
+    - Pour la frange centrale $L' = 42\text{ mm}$ (déterminée avec le cheveu) : lecture directe sur l'axe des abscisses $\dfrac{1}{d} = 6\text{ mm}^{-1} = 6 \cdot 10^3\text{ m}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Écart angulaire : $\theta = \dfrac{L}{2D} = \dfrac{\lambda}{a} \implies L = (2\lambda D) \cdot \dfrac{1}{a}$.
+  * Pente de la droite : $k = 2\lambda D \implies \lambda = \dfrac{k}{2D} = \dfrac{7,0 \cdot 10^{-6}}{2 \times 5,54} = 6,32 \cdot 10^{-7}\text{ m} = 632\text{ nm}$.
+  * Diamètre du cheveu : $d = \dfrac{1}{6\text{ mm}^{-1}} = 0,167\text{ mm} = 167\ \mu\text{m}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 5/7) - Montage Dipôle RC] ---
+- **Contexte de l'exercice** : Électricité – Décharge d'un condensateur dans un conducteur ohmique.
+- **Description du dispositif ou montage** :
+  * Circuit à deux positions (Interrupteur $K$) :
+    - Position (1) : Charge du condensateur $C$ via le générateur idéal de tension de f.é.m. $E$.
+    - Position (2) : Basculement à $t=0$, décharge du condensateur $C$ dans la résistance $R = 10^6\ \Omega$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 5/7) - Courbe u_C(t) du dipôle RC] ---
+- **Contexte de l'exercice** : Électricité – Étude expérimentale de la réponse d'un dipôle RC.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Tension $u_C$ en Volts ($\text{V}$). Échelle : $1\text{ division vertical} = 0,5\text{ V}$.
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ en millisecondes ($\text{ms}$). Échelle : $1\text{ division horizontal} = 1\text{ ms}$.
+  * **Allure de la courbe** : Exponentielle décroissante.
+  * **Valeurs remarquables & points clés** :
+    - Tension maximale initiale à $t=0$ : $u_C(0) = U_{\text{max}} = 2,5\text{ V}$.
+    - Tangente à l'origine $(t=0)$ : Coupe l'axe des temps à $t = \tau = 1,0\text{ ms} = 10^{-3}\text{ s}$.
+    - À $t = \tau$ : $u_C(\tau) = 0,37 \times 2,5\text{ V} \approx 0,925\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle en décharge : $\dfrac{\text{d}u_C}{\text{d}t} + \dfrac{1}{RC}u_C = 0$.
+  * Constante de temps : $\tau = R \cdot C \implies C = \dfrac{\tau}{R} = \dfrac{10^{-3}\text{ s}}{10^6\ \Omega} = 10^{-9}\text{ F} = 1\text{ nF}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 5/7) - Montage Circuit RLC Série] ---
+- **Contexte de l'exercice** : Électricité – Oscillations libres amorties dans un circuit RLC série.
+- **Description du dispositif ou montage** :
+  * Modification du circuit précédent : En position (2), le condensateur $C$ se décharge dans une bobine rélle $(b)$ caractérisée par une inductance $L$ et une résistance interne $r$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Page 5/7) - Oscillogramme q(t) du circuit RLC] ---
+- **Contexte de l'exercice** : Électricité – Régime pseudo-périodique de la charge $q(t)$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Charge $q(t)$ en coulombs, affectée du facteur de puissance $10^{-9}\text{ C}$ ($\text{nC}$). Échelle : $1\text{ division} = 0,5 \cdot 10^{-9}\text{ C}$.
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ en millisecondes ($\text{ms}$). Échelle : $1\text{ carreau} = 0,1\text{ ms}$.
+  * **Allure de la courbe** : Oscillations sinusoïdales dont l'amplitude diminue au cours du temps (régime pseudo-périodique).
+  * **Valeurs remarquables & points clés** :
+    - Charge initiale à $t=0$ : $q(0) = q_0 = +2,5 \cdot 10^{-9}\text{ C} = 2,5\text{ nC}$.
+    - Pseudo-période $T$ : Mesurée entre le 1er sommet ($t=0$) et le 2ème sommet positif ($t = 2\text{ carreaux} = 0,2\text{ ms}$). Ainsi $T = 0,2\text{ ms} = 2 \cdot 10^{-4}\text{ s}$.
+    - Amplitude à $t_1 = 0$ : $q(0) = 2,5\text{ nC}$.
+    - Amplitude à $t_2 = 2T = 0,4\text{ ms}$ : $q(2T) = +1,5 \cdot 10^{-9}\text{ C} = 1,5\text{ nC}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Avec la relation $T \approx T_0 = 2\pi\sqrt{L \cdot C}$ :
+    $$L = \dfrac{T^2}{4\pi^2 C} = \dfrac{(2 \cdot 10^{-4})^2}{4\pi^2 \times 10^{-9}} \approx \dfrac{4 \cdot 10^{-8}}{40 \cdot 10^{-9}} = 1,0\text{ H}$$
+  * Énergie totale du circuit à un instant $t$ : $E_T(t) = \dfrac{1}{2}\dfrac{q(t)^2}{C} + \dfrac{1}{2}L \cdot i(t)^2$.
+  * Aux sommets ($t_1=0$ et $t_2=2T$), la vitesse de variation de la charge est nulle, donc $i = \dfrac{\text{d}q}{\text{d}t} = 0$.
+  * Énergie dissipée par effet Joule : $|\Delta E_T| = E_T(0) - E_T(2T) = \dfrac{1}{2C}\left[q(0)^2 - q(2T)^2\right]$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 (Page 6/7) - Récepteur AM / Démodulation] ---
+- **Contexte de l'exercice** : Électricité – Réception et démodulation d'un signal modulé en amplitude (AM).
+- **Description du dispositif ou montage** :
+  * **Partie 1 (Circuit Bouchon / Sélecteur)** : Antenne + Circuit parallèle $(L_1, C)$ + Amplificateur. Rôle : Sélection de l'onde porteuse de fréquence $f_0$.
+  * **Partie 2 (Détecteur d'enveloppe)** : Diode $D$ en série associée au bloc parallèle $(R_2, C_2)$. Rôle : Élimination de la porteuse (haute fréquence) pour ne garder que l'enveloppe du signal.
+  * **Partie 3 (Filtre passe-haut / Éliminateur de composante continue)** : Condensateur $C_3$ en série et conducteur ohmique $R_3$ en parallèle. Rôle : Supprimer la composante continue de tension (décalage $U_0$) pour ne laisser passer que le signal audio $s(t)$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 6/7) - Mouvement de la Balle de Volleyball] ---
+- **Contexte de l meca** : Mécanique – Mouvement d'un projectile dans un champ de pesanteur uniforme.
+- **Description du dispositif ou montage** :
+  * Repère orthonormé $(O, \vec{i}, \vec{j})$ : Origine $O$ au sol directement sous le point de frappe $A$.
+  * Point d'émission $A$ à l'altitude $z_A = H = 2,60\text{ m}$.
+  * Vecteur vitesse initiale $\vec{V}_0$ incliné d'un angle $\alpha$ par rapport à l'horizontale.
+  * Filet : Situé à l'abscisse $x = d = 9\text{ m}$, avec une hauteur maximale $h = 2,50\text{ m}$.
+  * Terrain adverse : S'étend de $x = d = 9\text{ m}$ à $x = d + D = 18\text{ m}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 7/7) - Graphes v_x(t) et v_y(t)] ---
+- **Contexte de l'exercice** : Mécanique – Composantes du vecteur vitesse lors du service.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Composantes de vitesse $v_x$ et $v_y$ en $\text{m.s}^{-1}$. Échelle : Graduations principales de $5\text{ m.s}^{-1}$ représentées par 2 carreaux (soit $2,5\text{ m.s}^{-1}/\text{division}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ en secondes ($\text{s}$). Échelle : 2 carreaux representent $0,2\text{ s}$ (soit $0,1\text{ s/division}$).
+  * **Allure des courbes** :
+    - $v_x(t)$ : Droite horizontale constante $v_x(t) = v_{x0} = 13,0\text{ m.s}^{-1}$.
+    - $v_y(t)$ : Droite affine décroissante s'annulant à $t \approx 0,4\text{ s}$. Ordonnée à l'origine : $v_{y0} = 4,0\text{ m.s}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $v_x(0) = V_0 \cdot \cos\alpha = 13,0\text{ m.s}^{-1}$.
+  * $v_y(0) = V_0 \cdot \sin\alpha = 4,0\text{ m.s}^{-1}$.
+  * Norme du vecteur vitesse initiale : $V_0 = \sqrt{v_{x0}^2 + v_{y0}^2} = \sqrt{13,0^2 + 4,0^2} = 13,6\text{ m.s}^{-1}$.
+  * Angle d'éjection $\alpha$ : $\tan\alpha = \dfrac{v_{y0}}{v_{x0}} = \dfrac{4,0}{13,0} \approx 0,3077 \implies \alpha \approx 17^\circ$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 7/7) - Pendule de Torsion] ---
+- **Contexte de l'exercice** : Mécanique – Oscillateur mécanique en rotation (Pendule de torsion).
+- **Description du dispositif ou montage** :
+  * Axe vertical de rotation $(\Delta)$ matérialisé par un fil de torsion en acier de constante de torsion $C$.
+  * Barre homogène $AB$ suspendue en son centre d'inertie $G$ au fil. Moment d'inertie $J_\Delta = 2,9 \cdot 10^{-3}\text{ kg.m}^2$.
+  * Écartement angulaire repéré par l'angle $\theta(t)$ par rapport à la position d'équilibre.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 7/7) - Courbe E_pt = f(t)] ---
+- **Contexte de l'exercice** : Étude énergétique du pendule de torsion.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Énergie potentielle de torsion $E_{pt}$ en millijoules ($\text{mJ}$). Échelle : Valeyr maximale marquée à la ligne supérieure $E_{pt,\text{max}} = 1,8\text{ mJ}$.
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ en secondes ($\text{s}$). Repère temporel indiqué à $t = 1\text{ s}$.
+  * **Allure de la courbe** : Oscillations strictement positives représentant la fonction $\theta(t)^2$.
+  * **Valeurs remarquables & points clés** :
+    - Énergie mécanique totale (sans frottements) : $E_m = E_{pt,\text{max}} = 1,8\text{ mJ} = 1,8 \cdot 10^{-3}\text{ J}$.
+    - Période des variations énergétiques $T_E$ : Entre $t=0$ et $t=1\text{ s}$, la courbe effectue 4 motifs complets d'énergie $\implies T_E = \dfrac{1}{4} = 0,25\text{ s}$.
+    - Période propre des oscillations angulaires du pendule : $T_0 = 2 \cdot T_E = 0,5\text{ s}$.
+    - À l'instant $t_1 = 0,5\text{ s} = T_0$ : La courbe repasse par son maximum $E_{pt}(t_1) = 1,8\text{ mJ}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Énergie mécanique : $E_m = E_{c} + E_{pt} = \dfrac{1}{2}J_\Delta \dot{\theta}^2 + \dfrac{1}{2}C\theta^2 = \text{Constante} = 1,8 \cdot 10^{-3}\text{ J}$.
+  * À l'instant $t_1 = 0,5\text{ s}$, $E_{pt}(t_1) = E_{pt,\text{max}} = 1,8\text{ mJ} \implies E_c(t_1) = 0 \implies \dot{\theta}(t_1) = 0\text{ rad.s}^{-1}$.
+  * Travail du couple de torsion entre $t_0=0$ et $t_1$ : $W_{t_0 \to t_1}(W_C) = -\Delta E_{pt} = -(E_{pt}(t_1) - E_{pt}(t_0)) = -(1,8 - 1,8) = 0\text{ J}$.

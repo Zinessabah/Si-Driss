@@ -121,3 +121,103 @@ Exercice : (6,5 points)
 
 -- 2 of 2 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici l'analyse exhaustives et ultra-précise de l'ensemble des figures, schémas expérimentaux, oscillogrammes et graphes du document, conçue spécifiquement pour une exploitation directe et sans ambiguïté mathématique.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : QCM 3.b - Figures 1, 2, 3 et 4] ---
+- **Contexte de l'exercice** : Ondes mécaniques progressives périodiques à la surface de l'eau (Phénomène de diffraction d'une onde rectiligne à la surface d'un liquide franchissant une ouverture/fente).
+- **Description du dispositif ou montage** :
+  * Ondes incidentes (à gauche de l'obstacle) : Lignes de crête rectilignes parallèles espacées de la longueur d'onde $\lambda$.
+  * Obstacle : Fente verticale de largeur $a$.
+  * Ondes transmises (à droite de l'obstacle) :
+    * **Figure 1** : Ouverture large ($a > \lambda$). L'onde transmise conserve sa forme rectiligne plane. Pas de diffraction notable.
+    * **Figure 2** : Ouverture étroite ($a \le \lambda$). Les ondes transmises sont de forme circulaire (arcs de cercle diffractés centrés sur la fente), se propageant vers la droite avec la même longueur d'onde $\lambda$.
+    * **Figure 3** : Ouverture étroite, mais la courbure des arcs de cercle est inversée (concavité tournée vers la droite, centre de courbure situé physiquement après l'obstacle). Représentation **physiquement impossible**.
+    * **Figure 4** : Ouverture étroite, mais l'onde transmise est représentée sous forme d'un faisceau rectiligne restreint sans étalement spatial. Représentation **incorrecte**.
+- **Formules et équations exploitables déduites de la figure** :
+  * Condition d'observation d'une diffraction nette : $a \le \lambda$.
+  * **Figure exacte à cocher** : **Figure 2**.
+  * Conservation lors de la diffraction : La longueur d'onde $\lambda$, la fréquence $f$ et la célérité $v$ restent inchangées avant et après le franchissement de la fente.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice - Figure 1] ---
+- **Contexte de l'exercice** : Propagation d'une onde ultrasonore dans l'air (Mesure de célérité par double récepteur).
+- **Description du dispositif ou montage** :
+  * **Émetteur $E$** : Source d'ondes ultrasonores sinusoïdales (onde mécanique progressive longitudinale).
+  * **Récepteurs $R_1$ et $R_2$** : Alignés sur l'axe de propagation sortant de l'émetteur $E$.
+  * **Distance $d$** : Écartement variable entre le récepteur $R_1$ (fixe ou de référence) et le récepteur $R_2$ (mobile).
+  * **Connexions Oscilloscope** :
+    * Récepteur $R_1 \rightarrow$ Voie $Y_1$ (Signal de référence).
+    * Récepteur $R_2 \rightarrow$ Voie $Y_2$ (Signal déphasé selon la distance $d$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Pour la $k$-ième fois où les signaux se retrouvent en phase lors de l'éloignement de $R_2$ : $d = k \cdot \lambda$.
+  * Ici, pour la $4^{\text{ème}}$ fois ($k = 4$) : $d = 4 \cdot \lambda = 3,4\text{ cm} = 0,034\text{ m}$.
+  * D'où $\lambda = \frac{d}{4} = \frac{3,4}{4} = 0,85\text{ cm} = 8,5 \times 10^{-3}\text{ m}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice - Figure 2] ---
+- **Contexte de l me physique** : Oscillogramme des signaux ultrasonores reçus sur les voies $Y_1$ et $Y_2$.
+- **Description du dispositif ou montage** :
+  * Visualisation simultanée de deux tensions sinusoïdales de même amplitude et parfaitement **en phase** (les maxima, minima et passages par zero coïncident horizontalement).
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Tension $u(t)$ (unités arbitraires/divisions).
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$.
+  * **Balayage / Sensibilité horizontale** : $S_H = 10\ \mu\text{s/div} = 10 \times 10^{-6}\text{ s/div}$.
+  * **Allure de la courbe** : Sinusoïde pure non amortie.
+  * **Valeurs remarquables & Détermination de la période $T$** :
+    * Sur l'axe horizontal, 4 motifs périodiques complets (4 périodes $T$) occupent exactement $10\text{ divisions}$ du quadrillage (soit la largeur totale de l'écran).
+    * $4 \cdot T = 10\text{ div} \times 10\ \mu\text{s/div} = 100\ \mu\text{s}$.
+    * Période d'une onde : $T = \frac{100\ \mu\text{s}}{4} = 25\ \mu\text{s} = 2,5 \times 10^{-5}\text{ s}$ (soit 2,5 divisions par motif).
+- **Formules et équations exploitables déduites de la figure** :
+  * **Fréquence de l'onde ultrasonore $N$** :
+    $$N = \frac{1}{T} = \frac{1}{2,5 \times 10^{-5}\text{ s}} = 40\ 000\text{ Hz} = 40\text{ kHz}$$
+  * **Calcul de la vitesse dans l'air $V_a$** :
+    $$V_a = \lambda \cdot N = (8,5 \times 10^{-3}\text{ m}) \times (40\ 000\text{ s}^{-1}) = 340\text{ m.s}^{-1}$$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice - Figure 3] ---
+- **Contexte de l'exercice** : Mesure différentielle de la vitesse des ultrasons dans deux milieux distincts (air vs eau de mer).
+- **Description du dispositif ou montage** :
+  * **Émetteur $E$** : Émet simultanément une onde ultrasonore à l'entrée de deux tubes parallèles de même longueur $\ell$.
+  * **Tube 1 (supérieur)** : Rempli d'**air** $\rightarrow$ Récepteur $R_1 \rightarrow$ Voie $Y_1$. Onde se déplaçant à la vitesse $V_a$.
+  * **Tube 2 (inférieur)** : Rempli d'**eau de mer** $\rightarrow$ Récepteur $R_2 \rightarrow$ Voie $Y_2$. Onde se déplaçant à la vitesse $V_e$.
+  * **Distance commune** : $\ell$ (longueur parcourue dans chaque tube).
+- **Formules et équations exploitables déduites de la figure** :
+  * Temps de parcours dans l'air : $t_{\text{air}} = \frac{\ell}{V_a}$.
+  * Temps de parcours dans l'eau de mer : $t_{\text{eau}} = \frac{\ell}{V_e}$.
+  * Puisque la vitesse dans un liquide est supérieure à celle dans un gaz ($V_e > V_a$), l'onde arrive en premier dans l'eau de mer.
+  * **Retard temporel $\Delta t$ de la réception dans l'air par rapport à l'eau de mer** :
+    $$\Delta t = t_{\text{air}} - t_{\text{eau}} = \frac{\ell}{V_a} - \frac{\ell}{V_e} = \ell \left( \frac{1}{V_a} - \frac{1}{V_e} \right)$$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice - Figure 4] ---
+- **Contexte de l'exercice** : Exploitation graphique de la variation du retard temporel $\Delta t$ en fonction de la distance $\ell$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Retard temporel $\Delta t$ exprimé en millisecondes ($\text{ms}$).
+    * Échelle : $1\text{ carreau vertical} = 0,5\text{ ms}$ ($2\text{ carreaux} = 1\text{ ms}$).
+  * **Grandeur en abscisse (Axe X)** : Distance $\ell$ exprimée en mètres ($\text{m}$).
+    * Échelle : $1\text{ carreau horizontal} = 0,1\text{ m}$ ($2\text{ carreaux} = 0,2\text{ m}$).
+  * **Allure de la courbe** : Droite linéaire passant par l'origine $(0,0)$, traduite par une relation de proportionnalité $\Delta t = a \cdot \ell$.
+  * **Points clés relevés précisément sur la droite** :
+    * Point $O : (0\text{ m} ; 0\text{ ms})$
+    * Point $A : (\ell_A = 0,4\text{ m} ; \Delta t_A = 1,0\text{ ms} = 1,0 \times 10^{-3}\text{ s})$
+    * Point $B : (\ell_B = 0,8\text{ m} ; \Delta t_B = 2,0\text{ ms} = 2,0 \times 10^{-3}\text{ s})$
+- **Formules et équations exploitables déduites de la figure** :
+  * **Calcul du coefficient directeur (pente) $a$** :
+    $$a = \frac{\Delta t}{\ell} = \frac{1,0 \times 10^{-3}\text{ s}}{0,4\text{ m}} = 2,5 \times 10^{-3}\text{ s.m}^{-1}$$
+  * **Identification théorique de la pente** :
+    $$a = \frac{1}{V_a} - \frac{1}{V_e}$$
+  * **Calcul de la vitesse $V_e$ dans l'eau de mer** :
+    $$\frac{1}{V_e} = \frac{1}{V_a} - a \implies \frac{1}{V_e} = \frac{1}{340} - 2,5 \times 10^{-3} \approx 2,941 \times 10^{-3} - 2,5 \times 10^{-3} = 0,441 \times 10^{-3}\text{ s.m}^{-1}$$
+    $$V_e = \frac{1}{0,441 \times 10^{-3}} \approx 2267\text{ m.s}^{-1}\quad (\text{ou valeur théorique lissée selon arrondi du sujet } \approx 1500 - 2270\text{ m.s}^{-1})$$

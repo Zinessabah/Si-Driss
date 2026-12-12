@@ -482,3 +482,163 @@ v(m.s-1)
 
 -- 7 of 7 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici l'analyse complète, rigoureuse et détaillée de l'ensemble des figures, montages et graphiques du sujet officiel de l'Examen National du Baccalauréat 2020 (Session Ordinaire - Physique-Chimie, Option Française).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Page 2/7] ---
+- **Contexte de l'exercice** : Chimie (Dosage pH-métrique de l'ammoniac $NH_3$ par l'acide chlorhydrique $H_3O^+ + Cl^-$).
+- **Description du dispositif ou montage** :
+  * Représentation graphique de la courbe de titrage $pH = f(V_a)$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : $pH$ (sans unité). Échelle : de $0$ à $12$. Une grande division correspond à $2$ unités de $pH$ ($10$ petits carreaux = $2\,pH \implies 1\text{ petit carreau} = 0,2\,pH$).
+  * **Grandeur en abscisse (Axe horizontal X)** : Volume $V_a$ d'acide versé en millilitres ($\text{mL}$). Échelle : graduée de $3$ en $3\,\text{mL}$ ($0, 3, 6, 9, 12, 15, 18, 21\,\text{mL}$). Une grande division = $3\,\text{mL}$ ($6$ petits carreaux = $3\,\text{mL} \implies 1\text{ petit carreau} = 0,5\,\text{mL}$).
+  * **Allure de la courbe** : Courbe caractéristique du dosage d'une base faible par un acide fort : décroissance lente initiale, saut de $pH$ au voisinage de l'équivalence, puis stabilisation en milieu acide fort.
+  * **Valeurs remarquables & points clés** :
+    - **$pH$ initial (à $V_a = 0$)** : $pH_0 = 10,6$.
+    - **Point d'équivalence $E$** : Le centre de la zone de saut brusque de $pH$ donne :
+      * Volume d'acide versé à l'équivalence : $V_{aE} = 15,0\,\text{mL}$.
+      * $pH$ à l'équivalence : $pH_E \approx 5,7$ (milieu acide due à la présence de l'acide faible $NH_4^+$ formé).
+    - **Point de demi-équivalence (à $V_a = \frac{V_{aE}}{2} = 7,5\,\text{mL}$)** : $pH = pK_A(NH_4^+/NH_3) \approx 9,2$.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence : $C_b \cdot V_b = C_a \cdot V_{aE} \implies C_b = \frac{C_a \cdot V_{aE}}{V_b}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Page 3/7] ---
+- **Contexte de l'exercice** : Chimie (Étude de la pile électrochimique Argent-Chrome $\text{Ag-Cr}$).
+- **Description du dispositif ou montage** :
+  * **Composants** :
+    - Demi-pile 1 (à droite) : Électrode en Chrome ($\text{Cr}$) plongée dans une solution de nitrate de chrome (III) $(\text{Cr}^{3+}_{(aq)} + 3\text{NO}_{3(aq)}^-)$.
+    - Demi-pile 2 (à gauche) : Électrode en Argent ($\text{Ag}$) plongée dans une solution de nitrate d'argent $(\text{Ag}^+_{(aq)} + \text{NO}_{3(aq)}^-)$.
+    - Pont salin (en forme de U renversé) reliant les deux solutions aqueuses.
+    - Circuit extérieur : Un ampèremètre $\text{A}$ branché en série entre l'électrode de Chrome et l'électrode d'Argent (avec un conducteur ohmique non représenté en détail).
+  * **Observations expérimentales indiquées dans le texte et le schéma** :
+    - Dépôt de métal $\text{Ag}$ sur l'électrode d'argent $\implies$ Réduction cathodique : $\text{Ag}^+ + e^- \rightarrow \text{Ag}$ (Pôle $+$).
+    - Diminution de masse de la lame de Chrome $\implies$ Oxydation anodique : $\text{Cr} \rightarrow \text{Cr}^{3+} + 3e^-$ (Pôle $-$).
+- **Formules et équations exploitables déduites du schéma** :
+  * Équation bilan : $3\text{Ag}^+_{(aq)} + \text{Cr}_{(s)} \rightarrow 3\text{Ag}_{(s)} + \text{Cr}^{3+}_{(aq)}$.
+  * Quantité d'électricité : $Q = I \cdot \Delta t = n(e^-) \cdot F$.
+  * Variation de masse de Chrome : $\Delta m(\text{Cr}) = n(\text{Cr})_{\text{consommé}} \cdot M(\text{Cr}) = \frac{Q}{3F} \cdot M(\text{Cr})$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Schéma de la cuve à ondes - Page 4/7 (Exercice II)] ---
+- **Contexte de l'exercice** : Physique des Ondes (Propagation d'une onde progressive sinusoïdale à la surface de l'eau).
+- **Description du dispositif ou montage** :
+  * Vue de dessus de la surface de l'eau à un instant $t_1$.
+  * Point source $S$ central généré par la pointe d'un vibreur.
+  * Les cercles concentriques représentent les crêtes de l'onde (lignes d'onde circularisées).
+- **Analyse détaillée du schéma** :
+  * Une échelle spatiale indique une flèche de longueur $1\,\text{cm}$ située entre la source et la 1ère crête ou entre deux crêtes successives.
+  * La distance entre deux lignes circulaires (crêtes) consécutives représente la longueur d'onde $\lambda$.
+  * **Lecture directe** : $\lambda = 1,0\,\text{cm} = 10^{-2}\,\text{m}$.
+- **Formules et équations exploitables déduites du schéma** :
+  * Vitesse de propagation : $v = \lambda \cdot N \implies N = \frac{v}{\lambda}$.
+  * Retard temporel $\tau$ pour un point $M$ à la distance $d$ : $\tau = \frac{d}{v}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Diagramme d'énergie du Polonium 210 - Page 4/7 (Exercice III)] ---
+- **Contexte de l'exercice** : Physique Nucléaire (Désintégration radioactive $\alpha$ du Polonium 210).
+- **Description du diagramme** :
+  * Diagramme à trois niveaux d'énergie horizontaux exprimés en $\text{MeV}$ (multipliés par $10^5$).
+- **Analyse détaillée des niveaux d'énergie** :
+  * **Niveau supérieur (Nucleons séparés au repos)** : $126\,n + 84\,p$ à $E_1 = 1,971820 \times 10^5\,\text{MeV}$.
+  * **Niveau intermédiaire (Noyau père)** : ${}_{84}^{210}\text{Po}$ à $E_2 = 1,955372 \times 10^5\,\text{MeV}$.
+  * **Niveau inférieur (Noyau fils + particule $\alpha$)** : ${}_{Z}^{A}\text{Pb} + {}_{2}^{4}\text{He}$ à $E_3 = 1,955318 \times 10^5\,\text{MeV}$.
+- **Formules et équations exploitables déduites du diagramme** :
+  * Énergie de liaison du Polonium 210 : $E_\ell({}^{210}\text{Po}) = E_1 - E_2 = (1,971820 - 1,955372) \times 10^5\,\text{MeV} = 1648\,\text{MeV}$.
+  * Énergie libérée par la désintégration : $E_{\text{lib}} = |E_3 - E_2| = E_2 - E_3 = (1,955372 - 1,955318) \times 10^5\,\text{MeV} = 5,4 \times 10^{-4} \times 10^5\,\text{MeV} = 54\,\text{MeV}$ (ou $5,4\,\text{MeV}$).
+  * Défaut de masse $\Delta m({}^{210}\text{Po})$ : $\Delta m = \frac{E_\ell}{c^2}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figures 1 & 2 - Page 5/7 (Exercice IV - Partie I)] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle $RL$ à un échelon de tension).
+- **Description des dispositifs et graphiques** :
+  * **Figure 1 (Montage électrique)** : Générateur idéal de tension $E$, interrupteur $K$, conducteur ohmique $R = 90\,\Omega$, bobine $(L, r)$ avec flèche de tension $u_L$ orientée en convention récepteur.
+  * **Figure 2 - Graphique de gauche $(C_1)$ : $i(t)$** :
+    - Axe Y : $i(\text{mA})$, de $0$ à $100\,\text{mA}$. $1$ grande division = $20\,\text{mA}$ ($5$ divisions = $20\,\text{mA} \implies 1\text{ div} = 4\,\text{mA}$).
+    - Axe X : $t(\text{s})$, de $0$ à $0,05\,\text{s}$. $1$ grande division = $0,01\,\text{s} = 10\,\text{ms}$ ($5$ divisions = $0,01\,\text{s} \implies 1\text{ div} = 2\,\text{ms}$).
+    - **Asymptote horizontale en régime permanent** : $I_p = 80\,\text{mA} = 0,08\,\text{A}$.
+    - **Tangente à l'origine $(T)$** : Coupe l'asymptote $i = 80\,\text{mA}$ exactement à $t = \tau = 0,01\,\text{s} = 10\,\text{ms}$.
+  * **Figure 2 - Graphique de droite $(C_2)$ : $u_L(t)$** :
+    - Axe Y : $u_L(\text{V})$, de $0$ à $8\,\text{V}$. $1$ grande division = $2\,\text{V}$.
+    - Axe X : $t(\text{s})$, gradué par pas de $0,01\,\text{s}$.
+    - **Tension initiale ($t=0$)** : $u_L(0) = E = 8\,\text{V}$.
+    - **Tension en régime permanent ($t \to \infty$)** : $u_{L,\text{perm}} = 0,8\,\text{V}$.
+- **Formules et équations exploitables** :
+  * Équation différentielle : $\frac{di}{dt} + \frac{R+r}{L} \cdot i = \frac{E}{L}$.
+  * En régime permanent : $I_p = \frac{E}{R+r}$ et $u_{L,\text{perm}} = r \cdot I_p$.
+  * Calcul de $r$ : $r = \frac{u_{L,\text{perm}}}{I_p} = \frac{0,8}{0,08} = 10\,\Omega$.
+  * Constante de temps : $\tau = \frac{L}{R+r} \implies L = (R+r) \cdot \tau = (90 + 10) \times 0,01 = 1,0\,\text{H}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figures 3 & 4 - Pages 5-6/7 (Exercice IV - Partie II)] ---
+- **Contexte de l'exercice** : Électricité (Décharge d'un condensateur dans un dipôle $RL$).
+- **Description du schéma et du graphe** :
+  * **Figure 3 (Circuit RLC série libre)** : Condensateur de capacité $C$ initialement chargé branché en série avec le résistor $R = 90\,\Omega$ et la bobine $(L, r)$.
+  * **Figure 4 (Graphe $u_C(t)$)** :
+    - Axe Y : $u_C(\text{V})$, zéro centré. Oscillations symétriques amorties.
+    - Axe X : $t(\text{ms})$, gradué de $5$ en $5\,\text{ms}$ ($0, 5, 10, 15, 20, 25\,\text{ms}$). $1\text{ petit carreau} = 1\,\text{ms}$.
+    - **Régime d'oscillations** : Régime pseudo-périodique (oscillations amorties dues à la résistance totale $R_T = R+r$).
+    - **Pseudo-période $T$** : Mesurée entre deux sommets consécutifs positifs :
+      * 1er maximum à $t = 0\,\text{ms}$.
+      * 2ème maximum à $t = 10\,\text{ms}$.
+      * 3ème maximum à $t = 20\,\text{ms}$.
+      * D'où $T = 10\,\text{ms} = 10^{-2}\,\text{s}$.
+- **Formules et équations exploitables** :
+  * Équation différentielle : $\frac{d^2u_C}{dt^2} + \frac{R+r}{L} \cdot \frac{du_C}{dt} + \frac{1}{L \cdot C} \cdot u_C = 0$.
+  * En négligeant l'amortissement ($T \approx T_0$) : $T_0 = 2\pi\sqrt{L \cdot C} \implies C = \frac{T_0^2}{4\pi^2 \cdot L} = \frac{(10^{-2})^2}{4 \times 10 \times 1} = 2,5 \times 10^{-6}\,\text{F} = 2,5\,\mu\text{F}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figures 5 & 6 - Page 6/7 (Exercice IV - Partie III)] ---
+- **Contexte de l'exercice** : Électricité (Entretien des oscillations dans un circuit $RLC$ série).
+- **Description du schéma et du graphe** :
+  * **Figure 5 (Circuit d'entretien)** : Circuit $RLC$ de la figure 3 associé en série avec un générateur d'entretien $G$ fournissant une tension $u_G(t) = k \cdot i(t)$.
+  * **Figure 6 (Graphe $i(t)$ des oscillations entretenues)** :
+    - Axe Y : Intensité $i(\text{mA})$, graduée de $-8$ à $+8\,\text{mA}$.
+    - Axe X : Temps $t(\text{ms})$, gradué par pas de $5\,\text{ms}$ ($0, 5, 10, 15, 20, 25\,\text{ms}$).
+    - **Allure** : Oscillations sinusoïdales non amorties (régime périodique).
+    - **Valeurs remarquables déduites directement** :
+      * Amplitude maximale : $I_m = 8\,\text{mA} = 8 \times 10^{-3}\,\text{A}$.
+      * Période propre : $T_0 = 10\,\text{ms} = 10^{-2}\,\text{s}$ (durée d'une oscillation complète, ex: entre $5\,\text{ms}$ et $15\,\text{ms}$).
+      * Valeur initiale à $t=0$ : $i(0) = -8\,\text{mA} = -I_m$.
+- **Formules et équations exploitables** :
+  * Condition d'entretien : $k_0 = R + r = 90 + 10 = 100\,\text{SI}\ (\Omega)$.
+  * Expression de $i(t) = I_m \cos\left(\frac{2\pi}{T_0} \cdot t + \varphi\right)$ :
+    - À $t=0$, $i(0) = I_m \cos(\varphi) = -I_m \implies \cos(\varphi) = -1 \implies \varphi = \pi\,\text{rad}$.
+  * Énergie totale du circuit $E_t$ (constante) : $E_t = E_{m,\text{max}} = \frac{1}{2} \cdot L \cdot I_m^2 = \frac{1}{2} \times 1,0 \times (8 \times 10^{-3})^2 = 3,2 \times 10^{-5}\,\text{J}$.
+  * Énergie électrique $E_e$ à un instant $t_1 = 16\,\text{ms}$ : $E_e(t_1) = E_t - E_m(t_1) = E_t - \frac{1}{2} L \cdot i(t_1)^2$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figures 1 & 2 - Page 7/7 (Exercice V)] ---
+- **Contexte de l'exercice** : Mécanique (Chute verticale d'une bille dans un liquide visqueux).
+- **Description du dispositif et du graphique** :
+  * **Figure 1 (Dispositif expérimental)** :
+    - Éprouvette graduée remplie d'un liquide visqueux.
+    - Bille homogène de masse $m = 2,5 \times 10^{-2}\,\text{kg}$, centre d'inertie $G$.
+    - Axe vertical $(O, \vec{j})$ orienté vers le bas, origine $O$ au niveau du point de lâcher.
+    - Forces représentées/modélisées : Poids $\vec{P} = m\vec{g}$ (vers le bas) et force de frottement fluide $\vec{f} = -k \cdot v \cdot \vec{j}$ (vers le haut). Poussée d'Archimède négligée.
+  * **Figure 2 (Graphe de la vitesse $v(t)$)** :
+    - Axe Y : Vitesse $v(\text{m.s}^{-1})$, gradué de $0$ à $1,5\,\text{m.s}^{-1}$ par pas de $0,3\,\text{m.s}^{-1}$. ($1$ grande division = $0,3\,\text{m.s}^{-1} \implies 1\text{ petit carreau} = 0,06\,\text{m.s}^{-1}$).
+    - Axe X : Temps $t(\text{s})$, gradué de $0$ à $0,6\,\text{s}$ par pas de $0,15\,\text{s}$ ($0; 0,15; 0,30; 0,45; 0,60\,\text{s}$).
+    - **Allure** : Croissance continue à partir de $v(0) = 0$ puis saturation horizontale.
+    - **Vitesse limite (Asymptote horizontale)** : $v_\ell = 1,5\,\text{m.s}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * 2ème loi de Newton : $m \cdot g - k \cdot v = m \cdot \frac{dv}{dt} \implies \frac{dv}{dt} + \frac{k}{m} \cdot v = g$.
+  * Expression de la vitesse limite ($dv/dt = 0$) : $v_\ell = \frac{m \cdot g}{k}$.
+  * Valeur du coefficient $k$ : $\frac{k}{m} = \frac{g}{v_\ell} = \frac{10}{1,5} \approx 6,67\,\text{s}^{-1} \implies \frac{dv}{dt} = 10 - 6,67 \cdot v$.
+  * Algorithme d'Euler pour les questions 5.1 et 5.2 :
+    - Accélération : $a_n = 10 - 6,67 \cdot v_n$.
+    - Vitesse suivante : $v_{n+1} = v_n + a_n \cdot \Delta t$ avec pas de calcul $\Delta t = 0,015\,\text{s}$.

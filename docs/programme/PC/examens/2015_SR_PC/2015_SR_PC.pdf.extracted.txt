@@ -311,3 +311,176 @@ par l’abscisse angulaire θ1.
 
 -- 7 of 7 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici l'analyse détaillée et le décodage exhaustif de l'ensemble des figures, montages, graphes et diagrammes présents dans le sujet d'examen national (Session de rattrapage 2015 - 2BAC BIOF).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbes de dosage pH-métrique (Page 2)] ---
+- **Contexte de l'exercice** : Chimie – Titrage pH-métrique d'un acide faible ($\text{CH}_3\text{COOH}$) par une base forte ($\text{Na}^+ + \text{HO}^-$).
+- **Description du dispositif ou montage** :
+  * Évolution simultanée du $\text{pH}$ de la solution et de sa dérivée $\frac{\text{dpH}}{\text{dv}_b}$ en fonction du volume $v_b$ de base ajoutée.
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : 
+    * Double axe : $\text{pH}$ et dérivée $\frac{\text{dpH}}{\text{dv}_b}$.
+    * Échelle verticale : $1 \text{ grand carreau} = 1 \text{ unité de pH}$ (la graduation $2$ est située à 2 carreaux au-dessus de l'origine $0$).
+  * **Grandeur en abscisse (Axe horizontal X)** : 
+    * Volume $v_b$ d'hydroxyde de sodium versé en millilitres ($\text{mL}$).
+    * Échelle horizontale : $1 \text{ grand carreau} = 1 \text{ mL}$.
+  * **Allure des courbes** :
+    * Courbe de $\text{pH}$ : Forme sigmoïde caractéristique du titrage d'un acide faible par une base forte, présentant un saut de pH.
+    * Courbe de la dérivée $\frac{\text{dpH}}{\text{dv}_b}$ : Présente un pic extremum vertical très marqué à l'équivalence.
+  * **Valeurs remarquables & points clés** :
+    * **Volume à l'équivalence $V_{bE}$** : Le pic de la dérivée se situe exactement à $v_b = 10 \text{ mL}$. Donc $V_{bE} = 10 \text{ mL}$.
+    * **pH initial ($v_b = 0$)** : $\text{pH}(0) \approx 2,9$.
+    * **Demi-équivalence ($v_b = \frac{V_{bE}}{2} = 5 \text{ mL}$)** : 
+      * $\text{pH} = \text{pK}_A = 4,8$.
+      * À ce point, $[\text{CH}_3\text{COOH}]_{\text{eq}} = [\text{CH}_3\text{COO}^-]_{\text{eq}}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence : $C_a \cdot V_a = C_b \cdot V_{bE} \implies C_a = \frac{C_b \cdot V_{bE}}{V_a}$.
+  * Pour la question 1-5 ($[\text{CH}_3\text{COOH}]_{\text{eq}} = [\text{CH}_3\text{COO}^-]_{\text{eq}}$) : $\text{pH} = \text{pK}_A = 4,8$, ce qui correspond graphiquement à $v_b = 5 \text{ mL}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Photos N°8 et N°12 - Ondes le long d'une corde (Page 3)] ---
+- **Contexte de l'exercice** : Physique – Propagation d'une onde mécanique progressive transversale le long d'une corde.
+- **Description du dispositif ou montage** :
+  * Deux clichés instantanés de la corde pris à des instants différents ($t_1$ pour la photo N°8 et $t_2$ pour la photo N°12) par une caméra enregistrant à $25 \text{ images/s}$.
+  * Une règle étalon blanche (R) de longueur réelle $L = 1 \text{ m}$ placée parallèlement à la corde.
+- **Analyse détaillée du graphe / des photos** :
+  * **Échelle spatiale (Règle R)** : 
+    * La règle (R) de $1 \text{ m}$ correspond exactement à $5 \text{ divisions (grands carreaux)}$ sur le quadrillage.
+    * Par conséquent : $1 \text{ division} = 0,20 \text{ m} = 20 \text{ cm}$.
+  * **Distance parcourue $d$ entre les deux photos** :
+    * En comparant la position du front d'onde (ou de la crête de la déformation) entre la photo N°8 et la photo N°12, l'onde s'est déplacée vers la droite de $5 \text{ divisions}$.
+    * Distance parcourue : $d = 5 \times 0,20 \text{ m} = 1,00 \text{ m}$.
+  * **Durée $\Delta t$ entre les deux photos** :
+    * Intervalle de temps entre 2 images consécutives : $\delta t = \frac{1}{25} \text{ s} = 0,04 \text{ s}$.
+    * Écart entre photo N°8 et photo N°12 : $\Delta N = 12 - 8 = 4 \text{ images}$.
+    * Durée : $\Delta t = 4 \times 0,04 \text{ s} = 0,16 \text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Célérité de l'onde : $v = \frac{d}{\Delta t} = \frac{1,00 \text{ m}}{0,16 \text{ s}} = 6,25 \text{ m.s}^{-1}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Schéma du circuit RL (Page 4)] ---
+- **Contexte de l'exercice** : Électricité – Réponse d'un dipôle RL à un échelon ascendant de tension.
+- **Description du dispositif ou montage** :
+  * **Composants** :
+    * Générateur idéal de tension de f.é.m. $E$ (entre les bornes P et N).
+    * Interrupteur $K$.
+    * Bobine d'inductance $L$ et de résistance interne $r$.
+    * Résistor de résistance $R = 90\ \Omega$.
+  * **Convention et Flèches de tension** :
+    * Échelon appliqué par le générateur : $U_{PN} = E$ (orienté de N vers P).
+    * Sens du courant $i(t)$ : du pôle positif P vers le pôle négatif N à travers le circuit.
+    * Convention récepteur pour $R$ : la flèche représentative de la tension $u_R(t)$ doit être tracée en sens opposé au courant $i(t)$ (dirigée de bas en haut aux bornes du résistor $R$).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Courbes des tensions u_PN(t) et u_R(t) (Page 5)] ---
+- **Contexte de l'exercice** : Électricité – Étude expérimentale du régime transitoire et permanent dans un circuit RL.
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : 
+    * Tensions $U_{PN}$ et $u_R$ exprimées en Volts ($\text{V}$).
+    * Échelle : $1 \text{ carreau vertical} = 1 \text{ V}$ (graduations indiquées à $1 \text{ V}$ et $5 \text{ V}$).
+  * **Grandeur en abscisse (Axe horizontal X)** : 
+    * Temps $t$ exprimé en millisecondes ($\text{ms}$).
+    * Échelle : $1 \text{ carreau horizontal} = 2 \text{ ms}$ (graduations indiquées à $0$, $2 \text{ ms}$, et $10 \text{ ms}$).
+  * **Allure des courbes et valeurs remarquables** :
+    1. **Courbe constante supérieure ($U_{PN}(t)$)** : 
+       * Ligne droite horizontale fixée à $y = 6 \text{ carreaux}$.
+       * **Valeur déduite** : Force électromotrice du générateur $E = 6 \text{ V}$.
+    2. **Courbe exponentielle croissante ($u_R(t)$)** :
+       * À $t = 0$ : $u_R(0) = 0 \text{ V}$.
+       * En régime permanent ($t \to \infty$) : L'asymptote horizontale se stabilise à $u_{R,\text{max}} = 5,4 \text{ V}$ (5,4 divisions verticales).
+       * **Constante de temps $\tau$** : La tangente à l'origine coupe l'asymptote horizontale $u_R = 5,4 \text{ V}$ exactement à l'abscisse $t = 2 \text{ ms}$. Ainsi, $\tau = 2 \text{ ms} = 2 \cdot 10^{-3} \text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * En régime permanent : $I_0 = \frac{u_{R,\text{max}}}{R} = \frac{E}{R+r} \implies R+r = R \cdot \frac{E}{u_{R,\text{max}}}$.
+  * Résistance interne de la bobine : $r = R \left( \frac{E}{u_{R,\text{max}}} - 1 \right) = 90 \times \left( \frac{6}{5,4} - 1 \right) = 10\ \Omega$.
+  * Inductance de la bobine : $L = (R + r) \cdot \tau = (90 + 10) \times 2 \cdot 10^{-3} = 0,2 \text{ H}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Oscillations libres dans un circuit RLC série (Page 5)] ---
+- **Contexte de l'exercice** : Électricité – Régime pseudo-périodique des oscillations libres amorties d'un circuit RLC série.
+- **Description du dispositif ou montage** :
+  * Oscillogramme de la tension $u_C(t)$ aux bornes du condensateur de capacité $C$ déchargé à travers la bobine et le résistor.
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : 
+    * Tension $u_C(t)$ en Volts ($\text{V}$).
+    * Échelle : $1 \text{ carreau vertical} = 3 \text{ V}$ (graduations notées $-6, -3, 0, 3, 6, 9$).
+  * **Grandeur en abscisse (Axe horizontal X)** : 
+    * Temps $t$ en millisecondes ($\text{ms}$).
+    * Échelle : $1 \text{ carreau horizontal} = 3 \text{ ms}$ (graduations notées à $9 \text{ ms}$, $18 \text{ ms}$, $36 \text{ ms}$).
+  * **Allure de la courbe & points clés** :
+    * Sinusoïde amortie (Régime pseudo-périodique).
+    * **Tension initiale ($t = 0$)** : $u_C(0) = U_0 = +9 \text{ V}$ (3 carreaux vers le haut).
+    * **Pseudo-période $T$** : 
+      * Deux motifs complets (2 pseudo-périodes) sont observés entre $t = 0$ et $t = 18 \text{ ms}$.
+      * Donc $2T = 18 \text{ ms} \implies T = 9 \text{ ms} = 9 \cdot 10^{-3} \text{ s}$.
+    * **Tension à l'instant $t_1 = 36 \text{ ms}$** :
+      * L'instant $t_1 = 36 \text{ ms}$ correspond exactement à $4$ pseudo-périodes ($4T = 36 \text{ ms}$).
+      * Au 4ème sommet positif ($t = 36 \text{ ms}$), la tension se lit directement : $u_C(36 \text{ ms}) = +3 \text{ V}$ (1 carreau vertical).
+- **Formules et équations exploitables déduites de la figure** :
+  * Période propre $T_0 \approx T = 2\pi \sqrt{L \cdot C} \implies C = \frac{T^2}{4\pi^2 L}$.
+  * Énergie totale du circuit à l'instant $t$ : $\mathcal{E}(t) = \frac{1}{2} C \cdot u_C(t)^2 + \frac{1}{2} L \cdot i(t)^2$.
+  * À $t = 36 \text{ ms}$, la tension $u_C$ passe par son extremum (sommet), donc la courant $i(36 \text{ ms}) = 0$. 
+  * Ainsi : $\mathcal{E}_1 = \mathcal{E}(36 \text{ ms}) = \frac{1}{2} C \cdot [u_C(36 \text{ ms})]^2 = \frac{1}{2} C \cdot (3)^2$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma mécanique du skieur (Page 6)] ---
+- **Contexte de l'exercice** : Mécanique – Mouvement du centre d'inertie $G$ d'un skieur sur un trajet formé d'un plan incliné $AB$ puis d'un plan horizontal $BC$.
+- **Description du dispositif ou montage** :
+  * **Partie inclinée (A'B')** : 
+    * Pente inclinée d'un angle $\alpha = 18^\circ$ par rapport à l'horizontale.
+    * Distance de la pente : $AB = A'B' = 80 \text{ m}$.
+    * Repère orthonormé d'étude : $(A, \vec{i'}, \vec{j'})$ lié à la Terre.
+      * Origine $A$ coincïncide avec $G$ à $t=0$.
+      * Axe $Ax'$ parallèle au plan incliné et orienté vers le bas (vecteur unitaire $\vec{i'}$).
+      * Axe $Ay'$ orthogonal au plan incliné et orienté vers le haut (vecteur unitaire $\vec{j'}$).
+    * Absence de frottement sur cette partie.
+  * **Partie horizontale (B'C')** : 
+    * Repère d'étude : $(B, \vec{i})$ avec l'origine $x_G = 0$ au point $B$ à $t=0$ (nouvelle origine des temps).
+    * Présence de deux forces de frottement sur la partie horizontale :
+      * Frottement solide du plan : $\vec{f}_1 = -6 \cdot \vec{i}$ (en Newtons).
+      * Frottement fluide de l'air : $\vec{f}_2 = -0,06 \cdot v^2 \cdot \vec{i}$ (en Newtons).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figures 1 et 2 - Pendule de torsion (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique – Oscillateur mécanique (Pendule de torsion non amorti).
+- **Description de la Figure 1 (Schéma du dispositif)** :
+  * Fil métallique vertical d'axe $(\Delta)$, de constante de torsion $C$.
+  * Barre homogène $AB$ horizontale fixée en son centre d'inertie $G$ au fil de torsion.
+  * Écartement angulaire repéré par l'abscisse $\theta$ par rapport à la position d'équilibre $(\theta = 0)$.
+  * Lâché sans vitesse initiale depuis la position $\theta_m = 0,4 \text{ rad}$.
+
+- **Analyse détaillée de la Figure 2 (Diagramme d'énergie)** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : 
+    * Énergies (Potentielle $E_p$ et Cinétique $E_c$) en millijoules ($\text{mJ}$).
+    * Échelle : $1 \text{ carreau vertical} = 0,5 \text{ mJ}$ (la graduation $1$ est située à 2 carreaux au-dessus de 0).
+    * **Énergie mécanique totale $E_m$** : Se lit au sommet maximal des paraboles : $E_m = 4 \text{ carreaux} \times 0,5 \text{ mJ} = 2,0 \text{ mJ} = 2,0 \cdot 10^{-3} \text{ J}$.
+  * **Grandeur en abscisse (Axe horizontal X)** : 
+    * Abscisse angulaire $\theta$ en radians ($\text{rad}$).
+    * Échelle : $1 \text{ carreau horizontal} = 0,1 \text{ rad}$ (graduations notées à $-0,4$, $0$, $0,4$).
+    * Amplitude du mouvement : $\theta_m = 0,4 \text{ rad}$.
+  * **Identification des courbes $E_p(\theta)$ et $E_c(\theta)$** :
+    * **Courbe (a)** : Parabole présentant un minimum (égal à $0$) en $\theta = 0$ et des maxima en $\theta = \pm \theta_m$. 
+      * $\to$ **Représente l'Énergie Potentielle $E_p$** ($E_p = \frac{1}{2} C \theta^2$).
+    * **Courbe (b)** : Parabole inverse avec un maximum ($2,0 \text{ mJ}$) en $\theta = 0$ et s’annulant aux positions extrêmes $\theta = \pm \theta_m$. 
+      * $\to$ **Représente l'Énergie Cinétique $E_c$** ($E_c = \frac{1}{2} J_{\Delta} \dot{\theta}^2$).
+  * **Valeurs remarquables pour $\theta_1 = 0,2 \text{ rad}$ (Question 3 & 4)** :
+    * En $\theta_1 = 0,2 \text{ rad}$ (2 carreaux à droite de l'origine) :
+      * $E_p(\theta_1) = 1 \text{ carreau} = 0,5 \text{ mJ} = 0,5 \cdot 10^{-3} \text{ J}$.
+      * $E_c(\theta_1) = 3 \text{ carreaux} = 1,5 \text{ mJ} = 1,5 \cdot 10^{-3} \text{ J}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Constante de torsion $C$ : $E_{p,\text{max}} = \frac{1}{2} C \theta_m^2 = E_m \implies C = \frac{2 E_m}{\theta_m^2} = \frac{2 \times 2,0 \cdot 10^{-3}}{(0,4)^2} = 2,5 \cdot 10^{-2} \text{ N.m.rad}^{-1}$.
+  * Vitesse angulaire $|\dot{\theta}|$ à $\theta_1 = 0,2 \text{ rad}$ : $E_c(\theta_1) = \frac{1}{2} J_{\Delta} \dot{\theta}^2 \implies |\dot{\theta}| = \sqrt{\frac{2 E_c(\theta_1)}{J_{\Delta}}}$.
+  * Travail du couple de torsion $W_{0 \to \theta_1}(M_C)$ : $W_{0 \to \theta_1}(M_C) = -\Delta E_p = -(E_p(\theta_1) - E_p(0)) = -0,5 \text{ mJ} = -0,5 \cdot 10^{-3} \text{ J}$.

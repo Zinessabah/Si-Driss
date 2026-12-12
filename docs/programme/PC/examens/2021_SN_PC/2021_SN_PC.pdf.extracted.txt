@@ -1,32 +1,414 @@
+Voici la transcription complète, fidèle et exhaustive du sujet d'examen national (Session Normale 2021 - NS 28F - Option Français BIOF), suivie de la transcription visuelle complète de tous les schémas, circuits et graphiques.
 
+---
 
 -- 1 of 8 --
 
+**Royaume du Maroc**
+**Ministère de l'Éducation Nationale, de la Formation Professionnelle, de l'Enseignement Supérieur et de la Recherche Scientifique**
+**Le Centre National de l'Évaluation, des Examens et de l'Orientation**
 
+* **Examen National du Brevet de Technicien Supérieur / Baccalauréat Unifié - Session Ordinaire 2021**
+* **Filière :** Sciences Expérimentales - Option Sciences Physiques (Option Français)
+* **Matière :** Physique-Chimie
+* **Durée :** 3 heures
+* **Coefficient :** 7
+* **Code :** NS 28F
+
+---
+
+* **L'usage de la calculatrice scientifique non programmable est autorisé.**
+* **On donnera les expressions littérales avant de passer aux applications numériques.**
+
+### **Le sujet comporte 5 exercices**
+
+* **Exercice I (7 points) :**
+  * Étude cinétique d'une réaction chimique
+  * Étude d'une solution aqueuse d'un acide carboxylique
+* **Exercice II (3 points) :**
+  * Propagation des ondes lumineuses
+* **Exercice III (2,5 points) :**
+  * Désintégration du plutonium 238
+* **Exercice IV (4,75 points) :**
+  * Réponse d'un dipôle $RC$ à un échelon de tension
+  * Oscillations électriques non amorties dans un circuit $LC$
+  * Modulation d'amplitude d'un signal
+* **Exercice V (2,75 points) :**
+  * Étude du mouvement d'un parachutiste
+
+---
 
 -- 2 of 8 --
 
+## **EXERCICE I (7 points)**
 
+*Les parties 1 et 2 sont indépendantes*
+
+### **Partie 1 : Étude cinétique d'une réaction chimique**
+
+*L'une des plus anciennes réactions de synthèse est la fabrication du savon. Le savon est un produit composé de molécules obtenues par réaction chimique, entre un composé organique et une solution aqueuse d'hydroxyde de sodium.*
+
+Cette partie de l'exercice se propose d'étudier, par conductimétrie, la cinétique de la réaction de synthèse d'un savon. Cette réaction se produit entre l'éthanoate d'éthyle de formule $\text{CH}_3\text{COOC}_2\text{H}_5$ et une solution aqueuse d'hydroxyde de sodium $\text{Na}^+_{\text{(aq)}} + \text{HO}^-_{\text{(aq)}}$.
+
+À un instant choisi comme origine des dates $t = 0$, on introduit, en excès, l'éthanoate d'éthyle dans un ballon contenant une quantité de matière $n_0(\text{HO}^-) = 10^{-3}\text{ mol}$ d'ions hydroxyde. On obtient un mélange réactionnel ayant un volume $V_0 = 100\text{ mL}$.
+
+Il se produit, sous une température constante, une réaction modélisée par l'équation chimique suivante :
+$$\text{CH}_3\text{COOC}_2\text{H}_{5\text{(aq)}} + \text{HO}^-_{\text{(aq)}} \rightarrow \text{CH}_3\text{COO}^-_{\text{(aq)}} + \text{C}_2\text{H}_5\text{OH}_{\text{(aq)}}$$
+
+**[0,75] 1)** Dresser le tableau d'avancement de cette réaction et déterminer la valeur de l'avancement final $x_f$ sachant que cette réaction est totale.
+
+**2)** On mesure, à chaque instant, la conductivité $\sigma$ du mélange réactionnel.
+La courbe de la figure 1 donne les variations de la conductivité du mélange réactionnel en fonction du temps.
+La droite (T) représente la tangente à la courbe au point d'abscisse $t_1 = 4\text{ min}$.
+L'expression de la conductivité $\sigma$ du mélange réactionnel en fonction de l'avancement $x$ de la réaction est :
+$$\sigma = 0,25 - 160 \cdot x \quad \text{où } \sigma \text{ est exprimée en } \text{S.m}^{-1} \text{ et } x \text{ en } \text{mol.}$$
+
+**[0,25] 2.1)** Définir le temps de demi-réaction $t_{1/2}$.
+
+**[0,5] 2.2)** À l'aide de l'expression $\sigma = f(x)$ et de la courbe de la figure 1, déterminer la valeur de $t_{1/2}$.
+
+**[0,5] 2.3)** Montrer que la vitesse volumique de la réaction à un instant $t$ s'écrit sous la forme :
+$$v = -\frac{1}{160 \cdot V_0} \cdot \frac{d\sigma}{dt}$$
+
+**[0,5] 2.4)** Déterminer, en $\text{mol.m}^{-3}.\text{min}^{-1}$, la valeur $v_1$ de cette vitesse à l'instant $t_1 = 4\text{ min}$.
+
+---
+
+### **Partie 2 : Étude d'une solution aqueuse d'un acide carboxylique**
+
+Un flacon, dont l'étiquette est illisible, contient une solution aqueuse $S_a$ d'un acide carboxylique de formule et de concentration inconnues. Cette partie de l'exercice se propose :
+- de déterminer la concentration de cette solution aqueuse.
+- d'identifier cet acide.
+
+---
 
 -- 3 of 8 --
 
+On notera $\text{AH}$ pour désigner l'acide carboxylique et $\text{A}^-$ pour désigner sa base conjuguée.
+Toutes les mesures sont réalisées à $25^\circ\text{C}$.
 
+#### **1) Dosage de l'acide carboxylique**
+On dose un volume $V_a = 20\text{ mL}$ de la solution aqueuse $S_a$ de concentration $C_a$ par une solution aqueuse $S_b$ d'hydroxyde de sodium $\text{Na}^+_{\text{(aq)}} + \text{HO}^-_{\text{(aq)}}$ de concentration $C_b = 10^{-1}\text{ mol.L}^{-1}$.
+La courbe de la figure 2 représente les variations du $\text{pH}$ du mélange réactionnel en fonction du volume $V_b$ de la solution basique versée.
+
+**[0,5] 1.1)** Écrire l'équation de la réaction du dosage.
+
+**[0,5] 1.2)** Déterminer graphiquement les coordonnées $\text{pH}_E$ et $V_{bE}$ du point d'équivalence.
+
+**[0,5] 1.3)** Déterminer la valeur de la concentration $C_a$.
+
+#### **2) Identification de l'acide carboxylique**
+La solution $S_a$ est préparée par dissolution de l'acide $\text{AH}$ dans l'eau. La mesure du $\text{pH}$ de la solution $S_a$ donne : $\text{pH} = 2,88$.
+
+**[0,5] 2.1)** Écrire l'équation de la réaction de l'acide $\text{AH}$ avec l'eau.
+
+**[0,5] 2.2)** Montrer que le taux d'avancement final de la réaction est : $\tau \approx 1,32\%$.
+
+**[0,75] 2.3)** Déterminer l'expression du quotient de la réaction $Q_{r,\text{éq}}$ à l'équilibre en fonction de $C_a$ et $\tau$.
+Vérifier que sa valeur est : $Q_{r,\text{éq}} \approx 1,77 \cdot 10^{-5}$.
+
+**[0,5] 2.4)** Identifier l'acide carboxylique $\text{AH}$ étudié en vous aidant du tableau des valeurs de $pK_A$ des couples acide/base ci-dessous. Justifier votre réponse.
+
+| Couple acide/base | Valeur de $pK_A$ |
+| :--- | :---: |
+| $\text{HCOOH} / \text{HCOO}^-$ | $3,75$ |
+| $\text{C}_6\text{H}_5-\text{COOH} / \text{C}_6\text{H}_5-\text{COO}^-$ | $4,2$ |
+| $\text{CH}_3\text{COOH} / \text{CH}_3\text{COO}^-$ | $4,75$ |
+| $\text{CH}_3-\text{CH}_2-\text{COOH} / \text{CH}_3-\text{CH}_2-\text{COO}^-$ | $4,9$ |
+
+**[0,75] 3)** Déterminer le volume $V_{b1}$ de la solution $S_b$ versée, au cours du dosage, pour que :
+$$\frac{[\text{AH}]_{\text{(aq)}}}{[\text{A}^-]_{\text{(aq)}}} = 2,24$$
+
+---
+
+## **EXERCICE II (3 points)**
+
+### **Propagation des ondes lumineuses**
+
+**1)** Un faisceau cylindrique de lumière blanche, émis par une source S, arrive perpendiculairement à la face d'un prisme (P) en verre (figure 1). Le faisceau lumineux issu du prisme arrive sur un écran (E). On observe alors sur cet écran un spectre lumineux.
+
+---
 
 -- 4 of 8 --
 
+**[0,25] - Choisir parmi les propositions suivantes, celle qui est juste.**
+L'expérience précédente montre que la lumière blanche :
+- **A :** est monochromatique
+- **B :** n'est formée que de deux radiations différentes
+- **C :** est polychromatique
 
+**2)** On éclaire le prisme (P) successivement par deux radiations lumineuses : l'une est rouge et l'autre est jaune.
+
+**Données :**
+- La célérité de la lumière dans le vide : $c = 3 \cdot 10^8\text{ m.s}^{-1}$.
+- La longueur d'onde de la radiation rouge dans le prisme est : $\lambda_r = 474\text{ nm}$.
+- La fréquence de la radiation rouge est : $\nu_r = 3,91 \cdot 10^{14}\text{ Hz}$.
+- Les longueurs d'onde de la radiation jaune sont : $\lambda_{0j} = 589\text{ nm}$ dans le vide et $\lambda_j = 355\text{ nm}$ dans le prisme (P).
+
+**[0,5] 2.1)** Calculer la fréquence $\nu_j$ de la radiation jaune.
+
+**[0,5] 2.2)** Calculer les célérités $v_j$ et $v_r$ des radiations jaune et rouge dans le prisme.
+
+**[0,25] 2.3)** Quelle propriété du prisme est mise en évidence par les résultats de la question 2.2 ?
+
+**3)** On éclaire, avec une radiation laser ayant une longueur d'onde $\lambda$, une fente fine horizontale de largeur $a = 0,06\text{ mm}$. On observe sur un écran, placé à une distance $D$ de la fente, un ensemble de taches de direction verticale. La tache centrale a une largeur $L$ (figure 2).
+On change la distance $D$ et on mesure à chaque fois la largeur $L$.
+La courbe de la figure 3 donne les variations de $L$ en fonction de $D$ : $L = f(D)$.
+
+**[0,5] 3.1)** Établir l'expression de $L$ en fonction de $\lambda$, $a$ et $D$. ($\theta$ étant petit, on prend $\tan\theta \approx \theta$).
+
+**[0,5] 3.2)** En exploitant la courbe $L = f(D)$, montrer que $\lambda = 600\text{ nm}$.
+
+**[0,5] 3.3)** On fixe l'écran à une distance $D_1 = 2\text{ m}$ de la fente, et on remplace la fente par un cheveu fin de diamètre $d$. On obtient alors, avec la même radiation de longueur d'onde $\lambda$, une tache centrale de largeur $L_1 = 3\text{ cm}$.
+Déterminer le diamètre $d$ du cheveu.
+
+---
+
+## **EXERCICE III (2,5 points)**
+
+### **Désintégration du plutonium 238**
+
+*Le stimulateur cardiaque (pacemaker) est un dispositif qui, une fois implanté dans l'organisme, fournit des impulsions électriques destinées à stimuler les muscles cardiaques. Ces impulsions permettent d'accélérer la pulsation du cœur lorsqu'il est trop lent. Certains stimulateurs cardiaques fonctionnent à partir de l'énergie libérée lors de la désintégration alpha des noyaux du plutonium 238.*
+*Cet exercice se propose d'étudier un stimulateur cardiaque au plutonium 238.*
+
+---
 
 -- 5 of 8 --
 
+**Données :**
 
+| Noyau | Protactinium 238 | Uranium 234 | Uranium 238 | Neptunium 238 | Plutonium 238 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Symbole | ${}^{238}_{91}\text{Pa}$ | ${}^{234}_{92}\text{U}$ | ${}^{238}_{92}\text{U}$ | ${}^{238}_{93}\text{Np}$ | ${}^{238}_{94}\text{Pu}$ |
+
+**[0,5] 1)** Écrire l'équation de désintégration alpha du plutonium 238 en identifiant le noyau fils.
+
+**2)** La courbe de la figure ci-contre représente l'évolution de l'activité $a(t)$ d'un échantillon de plutonium 238, présent dans un stimulateur cardiaque. On choisit l'instant d'implantation de ce stimulateur dans l'organisme d'un patient comme origine des dates $t = 0$.
+
+**[0,5] 2.1)** Déterminer graphiquement la demi-vie $t_{1/2}$ du plutonium 238.
+
+**[0,5] 2.2)** En déduire que la valeur de la constante radioactive $\lambda$ est : $\lambda \approx 7,88 \cdot 10^{-3}\text{ ans}^{-1}$.
+
+**[0,5] 2.3)** Trouver le nombre $N_0$ de noyaux de plutonium 238, présents à $t=0$, dans ce stimulateur cardiaque. (on prend : $1\text{ an} = 365\text{ jours}$).
+
+**[0,5] 3)** On considère que ce stimulateur fonctionne de façon efficace lorsque le nombre de noyaux de plutonium 238 qui se désintègrent ne dépasse pas $30\%$ du nombre de noyaux présents dans l'échantillon à $t = 0$. Déterminer, en ans, la durée maximale $t_{\text{max}}$ du fonctionnement efficace du stimulateur cardiaque.
+
+---
+
+## **EXERCICE IV (4,75 points)**
+
+*Les circuits des appareils électriques, utilisés dans plusieurs domaines de la vie courante, sont constitués de condensateurs, de bobines, de conducteurs ohmiques, de circuits intégrés ...*
+*L'objectif de cet exercice est d'étudier :*
+- *la réponse d'un dipôle $RC$ à un échelon de tension.*
+- *les oscillations électriques non amorties dans un circuit $LC$.*
+- *la modulation d'amplitude d'un signal.*
+
+### **I- Réponse d'un dipôle $RC$ à un échelon de tension**
+
+On réalise le montage, représenté sur le schéma de la figure 1, constitué des éléments suivants :
+- un générateur idéal de tension de force électromotrice $E$ ;
+- un condensateur D de capacité $C$ initialement déchargé ;
+- un conducteur ohmique de résistance $R = 10^3\ \Omega$ ;
+- un interrupteur $K$.
+
+On ferme l'interrupteur à un instant choisi comme origine des dates $t = 0$. Un système d'acquisition informatisé permet de tracer la courbe de la figure 2, représentant les variations de $\frac{du_c}{dt}$ en fonction de $u_c$ ; $u_c$ étant la tension à un instant $t$ aux bornes du condensateur et $\frac{du_c}{dt}$ sa dérivée par rapport au temps.
+
+---
 
 -- 6 of 8 --
 
+**[0,5] 1)** Montrer que l'équation différentielle vérifiée par la tension $u_c(t)$ s'écrit sous la forme :
+$$\frac{du_c}{dt} = -\frac{1}{RC} u_c + \frac{E}{RC}$$
 
+**[0,5] 2)** En exploitant la courbe de la figure 2, montrer que la capacité du condensateur est : $C = 12\ \mu\text{F}$.
+
+### **II- Oscillations électriques non amorties dans un circuit $LC$**
+
+On réalise le montage représenté sur le schéma de la figure 3.
+Ce montage est constitué du condensateur précédent D, initialement chargé, et d'une bobine d'inductance $L$ et de résistance négligeable.
+Un système d'acquisition informatisé permet de tracer la courbe représentant l'évolution de la charge $q(t)$ du condensateur (figure 4).
+
+**[0,25] 1)** Préciser, parmi les trois régimes d'oscillations, le régime mis en évidence par la courbe de la figure 4.
+
+**[0,5] 2)** Établir l'équation différentielle vérifiée par la charge $q(t)$ du condensateur.
+
+**[0,5] 3)** Trouver l'expression de la période propre $T_0$ de l'oscillateur en fonction de $L$ et de $C$ pour que l'expression $q(t) = Q_m \cos\left(\frac{2\pi}{T_0} t\right)$ soit solution de cette équation différentielle.
+
+**[0,25] 4)** Déterminer graphiquement la valeur de $T_0$.
+
+**[0,5] 5)** En déduire la valeur de $L$. (on prend $\pi^2 = 10$).
+
+### **III- Modulation d'amplitude d'un signal**
+
+Pour obtenir un signal modulé en amplitude, on réalise le montage représenté sur le schéma de la figure 5 où le multiplieur X est un circuit intégré possédant deux entrées $E_1$ et $E_2$ et une sortie S.
+
+On applique :
+- sur l'entrée $E_1$ une tension $u_1(t)$ ayant pour expression $u_1(t) = P_m \cos(2\pi F_p \cdot t)$.
+- sur l'entrée $E_2$ une tension $u_2(t)$ ayant pour expression $u_2(t) = U_0 + s(t)$ où $s(t) = S_m \cos(2\pi f_s \cdot t)$ est la tension modulante et $U_0$ est la composante continue de cette tension.
+
+On obtient à la sortie S du multiplieur X une tension $u_s(t)$ modulée en amplitude.
+On visualise la tension $u_1(t)$ sur la voie A de l'oscilloscope et la tension $u_2(t)$ sur la voie B (figure 6).
+
+**Données :**
+- Sensibilité verticale : $1\text{ V/div}$
+- Sensibilité horizontale : $2\text{ ms/div}$
+
+---
 
 -- 7 of 8 --
 
+**[0,25] 1)** Définir la modulation d'amplitude.
 
+**2)** Déterminer graphiquement :
+- **[0,5] 2.1)** les fréquences $F_p$ et $f_s$.
+- **[0,5] 2.2)** la valeur de $S_m$ et celle de $U_0$.
+
+**[0,5] 3)** La modulation réalisée dans ce cas sera-t-elle de bonne qualité ? Justifier votre réponse.
+
+---
+
+## **EXERCICE V (2,75 points)**
+
+*Le parachute est un dispositif destiné, après son ouverture, à freiner le mouvement d'un parachutiste en chute verticale dans l'air.*
+*Cet exercice se propose d'étudier un modèle simplifié du mouvement d'un parachutiste. Ce dernier se laisse tomber sans vitesse initiale d'un hélicoptère en vol stationnaire situé à une hauteur $h$ au-dessus du sol.*
+*On étudie le mouvement du centre d'inertie G du système (S), constitué d'un parachutiste équipé de son parachute, dans le repère $(O, \vec{k})$ lié à un référentiel terrestre considéré comme galiléen (figure 1). On considère que la trajectoire de G est verticale et que l'accélération de la pesanteur reste constante.*
+
+**Données :**
+- La masse du système (S) : $m = 100\text{ kg}$ ;
+- Accélération de la pesanteur : $g = 10\text{ m.s}^{-2}$ ;
+- La hauteur $h$ : $h = 660\text{ m}$.
+
+Le mouvement du système s'effectue en deux phases.
+
+### **1) Phase 1 : parachute fermé**
+Le parachutiste se laisse tomber de l'hélicoptère sans vitesse initiale à un instant choisi comme origine des dates $t = 0$. La chute se fait durant cette phase avec le parachute fermé.
+On modélise l'évolution de la vitesse du centre d'inertie G du système (S) durant cette phase par la courbe de la figure 2.
+
+**[0,5] 1.1)** Quelle est la nature du mouvement de G ? Justifier votre réponse.
+
+**[0,5] 1.2)** Peut-on considérer que le mouvement du parachutiste, durant cette phase, est une chute libre ? Justifier votre réponse.
+
+### **2) Phase 2 : parachute ouvert**
+Le parachutiste ouvre son parachute après une durée $\Delta t_1 = 4\text{ s}$ depuis le début de sa chute. On choisit l'instant d'ouverture du parachute comme nouvelle origine des dates pour cette phase.
+Durant cette phase, le système est soumis à son poids et aux frottements de l'air modélisés par une force de contact $\vec{F} = -\alpha \cdot v^2 \cdot \vec{k}$ avec $v$ la vitesse de G et $\alpha$ une constante positive.
+On modélise l'évolution de la vitesse de G durant cette phase par la courbe de la figure 3.
+
+**[0,5] 2.1)** Montrer que l'équation différentielle vérifiée par la vitesse $v$ s'écrit :
+$$\frac{dv}{dt} + \frac{\alpha}{m} \cdot v^2 = g$$
+
+---
 
 -- 8 of 8 --
 
+**[0,25] 2.2)** Trouver l'expression de la vitesse limite $V_\ell$ du mouvement en fonction de $m$, $g$ et $\alpha$.
+
+**[0,25] 2.3)** Déterminer graphiquement $V_\ell$.
+
+**[0,25] 2.4)** En déduire la valeur de $\alpha$.
+
+**[0,5] 3)** Sachant que la durée totale du mouvement de G depuis le début de la chute jusqu'à l'arrivée au sol est $\Delta t = 70\text{ s}$, trouver la distance $d$ parcourue par G durant le régime initial de la phase 2.
+
+---
+
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice I (Page 2)] ---
+- **Contexte de l'exercice** : Chimie - Cinétique de la saponification (conductimétrie).
+- **Description du dispositif ou montage** : Graphique bidimensionnel représentant l'évolution de la conductivité $\sigma$ du mélange en fonction du temps $t$.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Temps $t$ exprimé en minutes ($\text{min}$), allant de $0$ à $20\text{ min}$. Graduations principales tous les $4\text{ min}$ ($0, 4, 8, 12, 16, 20$). Subdivisions secondaires : $1\text{ min}$ par carreau.
+  - **Axe vertical** : Conductivité $\sigma$ exprimée en $\text{S.m}^{-1}$, allant de $0$ à $0,25\text{ S.m}^{-1}$. Graduations principales tous les $0,05\text{ S.m}^{-1}$ ($0; 0,05; 0,1; 0,15; 0,2; 0,25$).
+  - **Allure de la courbe** : Décroissance exponentielle partant de $(t=0, \sigma_0 = 0,25\text{ S.m}^{-1})$ et tendant asymtotiquement vers $\sigma_\infty = 0,09\text{ S.m}^{-1}$ (ce qui correspond à $x_f = 10^{-3}\text{ mol}$).
+  - **Éléments remarquables** : Une droite tangente (T) est tracée au point d'abscisse $t_1 = 4\text{ min}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice I (Page 3)] ---
+- **Contexte de l'exercice** : Chimie - Titrage pH-métrique d'un acide carboxylique par la soude.
+- **Description du dispositif ou montage** : Courbe de titrage pH-métrique $\text{pH} = f(V_b)$.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Volume de base versée $V_b$ en millilitres ($\text{mL}$), de $0$ à $25\text{ mL}$. Graduations tous les $5\text{ mL}$ ($0, 5, 10, 15, 20, 25$).
+  - **Axe vertical** : $\text{pH}$ (sans unité), allant de $0$ à $12$. Graduations tous les $2$ unités ($2, 4, 6, 8, 10, 12$).
+  - **Points remarquables** :
+    - À $V_b = 0$, $\text{pH} = 2,88$.
+    - Saut de pH très net au point d'équivalence $E$. Les méthodes des tangentes permettent de repérer $V_{bE} = 20\text{ mL}$ et $\text{pH}_E \approx 8,4$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableau des pKa - Exercice I (Page 3)] ---
+- **Contexte de l'exercice** : Chimie - Identification d'un acide carboxylique.
+- **Description du dispositif ou montage** : Tableau récapitulatif à 2 colonnes (Couple acide/base et Valeur de $pK_A$).
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - Contient 4 couples : $\text{HCOOH}/\text{HCOO}^-$ ($3,75$), $\text{C}_6\text{H}_5\text{COOH}/\text{C}_6\text{H}_5\text{COO}^-$ ($4,2$), $\text{CH}_3\text{COOH}/\text{CH}_3\text{COO}^-$ ($4,75$), $\text{CH}_3\text{CH}_2\text{COOH}/\text{CH}_3\text{CH}_2\text{COO}^-$ ($4,9$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice II (Page 3)] ---
+- **Contexte de l'exercice** : Physique - Réfraction et dispersion de la lumière par un prisme.
+- **Description du dispositif ou montage** :
+  - Une source polychromatique S émet un faisceau perpendiculaire à la face d'entrée d'un prisme en verre (P).
+  - À la sortie de la deuxième face, le faisceau est réfracté et décomposé en un spectre lumineux sur un écran d'observation (E).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice II (Page 4)] ---
+- **Contexte de l'exercice** : Physique - Diffraction d'un faisceau laser par une fente fine.
+- **Description du dispositif ou montage** :
+  - Fente horizontale de largeur $a$. Faisceau incident monochromatique (laser).
+  - Écran situé à une distance $D$, sur lequel s'affiche la figure de diffraction verticale avec un écart angulaire $\theta$ et une tache centrale de largeur $L$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Exercice II (Page 4)] ---
+- **Contexte de l'exercice** : Physique - Étude expérimentale de la diffraction $L = f(D)$.
+- **Description du dispositif ou montage** : Graphe représentant la largeur $L$ de la tache centrale en fonction de la distance $D$.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Distance $D$ en centimètres ($\text{cm}$), gradué de $0$ à $200\text{ cm}$ avec des marques principales à $0, 50, 100, 150$.
+  - **Axe vertical** : Largeur $L$ en centimètres ($\text{cm}$), gradué de $0$ à $2,4\text{ cm}$ avec des marques à $0,8; 1,6; 2,4$.
+  - **Allure** : Droite linéaire passant par l'origine. Pour $D = 100\text{ cm} = 1\text{ m}$, $L = 2,0\text{ cm} = 2 \cdot 10^{-2}\text{ m}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure de désintégration - Exercice III (Page 5)] ---
+- **Contexte de l'exercice** : Physique Nucléaire - Décroissance radioactive du Plutonium 238.
+- **Description du dispositif ou montage** : Graphe de l'activité $a(t)$ en fonction du temps $t$ en années.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Temps $t$ en années ($\text{ans}$), de $0$ à $120\text{ ans}$, repères à $20, 40, 60, 80, 100$.
+  - **Axe vertical** : Activité $a$ en Becquerels ($\text{Bq}$), allant de $0$ à $10^{11}\text{ Bq}$ avec des repères à $2,5 \cdot 10^{10}; 5 \cdot 10^{10}; 7,5 \cdot 10^{10}; 10^{11}$.
+  - **Points clés** :
+    - À $t = 0$, $a_0 = 10^{11}\text{ Bq}$.
+    - Pour $a = a_0/2 = 5 \cdot 10^{10}\text{ Bq}$, la lecture graphique donne la demi-vie $t_{1/2} \approx 88\text{ ans}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice IV (Page 5)] ---
+- **Contexte de l'exercice** : Électricité - Charge d'un condensateur (Dipôle RC).
+- **Description du dispositif ou montage** :
+  - Circuit série comportant un générateur idéal de tension de f.é.m $E$, un conducteur ohmique de résistance $R$, un condensateur de capacité $C$ (désigné D), sous une tension $u_c$, orienté avec un courant $i$, et un interrupteur $K$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice IV (Page 5)] ---
+- **Contexte de l'exercice** : Électricité - Exploitation de la dérivée de la tension $\frac{du_c}{dt} = f(u_c)$.
+- **Description du dispositif ou montage** : Graphe montrant la relation linéaire entre la dérivée temporelle de la tension $u_c$ et la tension $u_c$ elle-même.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Tension $u_c$ en Volts ($\text{V}$), de $0$ à $12\text{ V}$.
+  - **Axe vertical** : Dérivée $\frac{du_c}{dt}$ en $\text{V.s}^{-1}$, de $0$ à $1000\text{ V.s}^{-1}$ (repère intermédiaire à $500$).
+  - **Allure** : Droite affine décroissante.
+    - Ordonnée à l'origine : pour $u_c = 0$, $\frac{du_c}{dt} = 1000\text{ V.s}^{-1} = \frac{E}{RC}$.
+    - Abscisse à l'origine : pour $\frac{du_c}{dt} = 0$, $u_c = E = 12\text{ V}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 & Figure 4 - Exercice IV (Page 6)] ---
+- **Contexte de l'exercice** : Électricité - Circuit $LC$ idéal (Oscillateur libre non amorti).
+- **Description du dispositif ou montage** :
+  - **Figure 3** : Circuit fermé constitué d'un condensateur de capacité $C$ monté en parallèle avec une bobine idéale d'inductance $L$.
+  - **Figure 4** : Graphe de la charge $q(t)$ en microcoulombs ($\mu\text{C}$).
+- **Analyse détaillée du graphe (Figure 4)** :
+  - **Axe horizontal** : Temps $t$ en millisecondes ($\text{ms}$), subdivisions notées $7, 14, 21, 28\text{ ms}$.
+  - **Axe vertical** : Charge $q(t)$ en $\mu\text{C}$, oscillant de $-72\ \mu\text{C}$ à $+72\ \mu\text{C}$.
+  - **Allure** : Sinusoïde pure de régime périodique non amorti. La période propre lue graphiquement est $T_0 = 14\text{ ms}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 & Figure 6 - Exercice IV (Page 6)] ---
+- **Contexte de l'exercice** : Électricité - Modulation d'amplitude.
+- **Description du dispositif ou montage** :
+  - **Figure 5** : Schéma du composant multiplieur X à deux entrées $E_1$ (tension porteuse $u_1(t)$), $E_2$ (tension modulante avec composante continue $u_2(t)$) et une sortie S (tension modulée $u_s(t)$).
+  - **Figure 6** : Écran d'oscilloscope visualisant les signaux $u_1(t)$ et $u_2(t)$.
+- **Analyse détaillée des signaux (Figure 6)** :
+  - Sensibilité verticale : $1\text{ V/div}$.
+  - Sensibilité horizontale : $2\text{ ms/div}$.
+  - Le signal modulant $u_2(t)$ présente une ondulation sinusoïdale au-dessus de l'axe zéro (composante continue $U_0$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1, 2 & 3 - Exercice V (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique - Chute d'un parachutiste (2 phases).
+- **Description des figures** :
+  - **Figure 1** : Représentation du parachutiste sous un axe vertical $(O, \vec{k})$ orienté vers le bas (axe $Oz$).
+  - **Figure 2 (Phase 1 : parachute fermé)** : Courbe de vitesse $v = f(t)$.
+    - **Axes** : $t(\text{s})$ de $0$ à $3\text{ s}$ ; $v(\text{m.s}^{-1})$ de $0$ à $30\text{ m.s}^{-1}$.
+    - **Allure** : Droite passant par l'origine (pente constante égale à $g = 10\text{ m.s}^{-2}$).
+  - **Figure 3 (Phase 2 : parachute ouvert)** : Courbe de vitesse $v = f(t)$.
+    - **Axes** : $t(\text{s})$ de $0$ à $50\text{ s}$ ; $v(\text{m.s}^{-1})$ de $0$ à $40\text{ m.s}^{-1}$.
+    - **Allure** : Décroissance exponentielle à partir d'une vitesse initiale $v_0 = 40\text{ m.s}^{-1}$ vers une valeur asymptotique constante $V_\ell = 5\text{ m.s}^{-1}$ (régime permanent).

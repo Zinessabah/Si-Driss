@@ -329,3 +329,181 @@ instants t0 et t1. Donner une explication du résultat obtenu.
 
 -- 7 of 7 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici le décodage exhaustif et ultra-précis de l'ensemble des schémas, montages, graphes et oscillogrammes présentés dans ce sujet d'examen national.
+
+---
+
+### --- [SCHÉMA DÉCODÉ : Dispositif d'électrolyse (Page 2)] ---
+- **Contexte de l'exercice** : Chimie (Partie 1 : Électrolyse d'une solution de chlorure de sodium $\text{Na}^+_{(\text{aq})} + \text{Cl}^-_{(\text{aq})}$).
+- **Description du dispositif ou montage** :
+  * **Générateur de courant continu** : Situé en haut, connecté aux deux électrodes.
+    - Borne positive **$(+)$** reliée à l'**Électrode (B)** (à gauche).
+    - Borne négative **$(-)$** reliée à l'**Électrode (A)** (à droite).
+  * **Électrodes et polarité** :
+    - **Électrode (B)** = **Anode** (reliée au pôle $+$) $\rightarrow$ Siège d'une réaction d'oxydation ($\text{Cl}^-$ oxydé en $\text{Cl}_{2(\text{g})}$).
+    - **Électrode (A)** = **Cathode** (reliée au pôle $-$) $\rightarrow$ Siège d'une réaction de réduction ($\text{H}_2\text{O}$ réduite en $\text{H}_{2(\text{g})}$ et ions $\text{HO}^-$).
+  * **Système de collecte des gaz** : Deux tubulures au-dessus de chaque électrode (« Sortie du gaz ») permettant de recueillir le dichlore $\text{Cl}_2$ à gauche (anode) et le dihydrogène $\text{H}_2$ à droite (cathode).
+  * **Électrolyte** : Solution concentrée de chlorure de sodium introduite dans la cuve en U.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Montage expérimental pour fibre optique (Page 3)] ---
+- **Contexte de l'exercice** : Ondes lumineuses (Propagation dans une fibre optique).
+- **Description du dispositif ou montage** :
+  * **Source lumineuse** : Laser émettant une onde monochromatique de longueur d'onde $\lambda = 530\text{ nm}$.
+  * **Fibre optique** : De longueur $L$, dans laquelle se propage la lumière.
+  * **Récepteurs optiques** :
+    - $R_1$ : Placé à l'entrée de la fibre optique, convertit le signal lumineux en tension $u_1(t)$ appliquée sur l'**Entrée 1** de l'oscilloscope.
+    - $R_2$ : Placé à la sortie de la fibre optique, convertit le signal lumineux en tension $u_2(t)$ appliquée sur l'**Entrée 2** de l'oscilloscope.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Oscillogramme des signaux lumineux (Page 3)] ---
+- **Contexte de l'exercice** : Ondes lumineuses (Détermination du retard temporel $\tau$).
+- **Analyse détaillée du graphe** :
+  * **Axe vertical** : Tension (Signaux créneaux issus de $R_1$ et $R_2$).
+  * **Axe horizontal** : Temps $t$, avec une sensibilité horizontale $S_H = 0,2\,\mu\text{s/div}$.
+  * **Allure et lecture de l'écart temporel** :
+    - Le premier créneau (issue de $R_1$) monte à $t_1$.
+    - Le second créneau (issue de $R_2$) monte à $t_2$.
+    - Décalage horizontal entre les deux fronts montants : exactement **$5\text{ divisions}$** (carreaux).
+- **Formules et équations exploitables** :
+  * Retard temporel : $\tau = 5 \text{ div} \times 0,2\,\mu\text{s/div} = 1,0\,\mu\text{s}$.
+  * Indice de réfraction : $n = \frac{c}{v} = \frac{3,00 \cdot 10^8}{1,87 \cdot 10^8} \approx 1,6$.
+  * Énergie du photon : $E = h \cdot \nu = \frac{h \cdot c}{\lambda} = \frac{6,63 \cdot 10^{-34} \times 3 \cdot 10^8}{530 \cdot 10^{-9}} \approx 3,75 \cdot 10^{-19}\text{ J}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Graphe de la décroissance radioactive $\ln(N) = f(t)$ (Page 4)] ---
+- **Contexte de l'exercice** : Physique Nucléaire (Décroissance de l'Astate 211).
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée** : $\ln(N)$ (sans unité).
+  * **Grandeur en abscisse** : Temps $t$ en heures ($\text{h}$).
+  * **Allure** : Droite affine décroissante de pente négative $-\lambda$.
+  * **Points remarquables** :
+    - Ordonnée à l'origine ($t = 0\text{ h}$) : $\ln(N_0) = 37,94$.
+    - Point particulier repéré : à $t = 3\text{ h}$, $\ln(N) = 37,65$.
+- **Formules et équations exploitables** :
+  * Loi de décroissance : $N(t) = N_0 \cdot e^{-\lambda t} \implies \ln(N) = \ln(N_0) - \lambda \cdot t$.
+  * Pente de la droite : $-\lambda = \frac{37,65 - 37,94}{3 - 0} = \frac{-0,29}{3} \approx -0,09667\text{ h}^{-1} \implies \lambda \approx 0,0967\text{ h}^{-1}$.
+  * Demi-vie $t_{1/2}$ : $t_{1/2} = \frac{\ln(2)}{\lambda} = \frac{0,693}{0,09667} \approx 7,17\text{ h}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Schéma du circuit RC avec thermistance (Page 4)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC soumis à un échelon de tension ascendant).
+- **Description du dispositif ou montage** :
+  * **Générateur idéal de tension** : $E = 6\text{ V}$.
+  * **Interrupteur $K$** : En série dans le circuit.
+  * **Condensateur** : De capacité $C = 1,5\,\mu\text{F}$.
+  * **Sonde thermique (Thermistance)** : Résistance $R(\theta)$ dépendant de la température $\theta$, immergée dans une enceinte à température $\theta$.
+  * **Interface informatique** : Connectée aux bornes du condensateur pour mesurer $u_C(t)$.
+  * **Convention récepteur à représenter (Question 1-1)** :
+    - Flèche de tension $u_C(t)$ à l'opposé du courant $i(t)$ aux bornes du condensateur.
+    - Flèche de tension $u_R(t)$ à l'opposé du courant $i(t)$ aux bornes de la thermistance.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Réponses $u_C(t)$ à différentes températures (Page 5)] ---
+- **Contexte de l'exercice** : Électricité (Charge du condensateur pour $\theta = 205^\circ\text{C}$, $185^\circ\text{C}$ et $175^\circ\text{C}$).
+- **Analyse détaillée du graphe** :
+  * **Axe vertical** : Tension aux bornes du condensateur $u_C(t)$ en Volts ($\text{V}$). Échelle : 1 grande division (5 carreaux) = $2\text{ V}$, soit $0,4\text{ V/carreau}$.
+  * **Axe horizontal** : Temps $t$ en millisecondes ($\text{ms}$). Échelle : 1 grande division (5 carreaux) = $1\text{ ms}$, soit $0,2\text{ ms/carreau}$.
+  * **Allure des courbes** : Exponentielles croissantes convergeant vers l'asymptote horizontale $u_C = E = 6\text{ V}$.
+  * **Détermination de $\tau_1$ à $\theta_1 = 205^\circ\text{C}$** :
+    - Pour la courbe correspondant à $205^\circ\text{C}$ (la plus rapide) : à $t = \tau_1$, $u_C(\tau_1) = 0,63 \times E = 0,63 \times 6\text{ V} = 3,78\text{ V}$.
+    - Sur le graphe, la valeur $3,78\text{ V}$ (juste sous la graduation $4\text{ V}$) correspond à $t = \tau_1 = 0,3\text{ ms}$ (soit $1,5$ carreau horizontal).
+  * **Conclusion physique** : Quand la température $\theta$ augmente, la constante de temps $\tau$ diminue, donc la charge du condensateur est plus rapide.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Étalonnage $R = f(\theta)$ de la thermistance (Page 5)] ---
+- **Contexte de l'exercice** : Électricité / Thermométrie.
+- **Analyse détaillée du graphe** :
+  * **Axe vertical** : Résistance de la sonde $R$ en kilo-ohms ($\text{k}\Omega$). Échelle : graduée de $0$ à $1\text{ k}\Omega$ par pas de $0,2\text{ k}\Omega$ (chaque carreau = $0,1\text{ k}\Omega$).
+  * **Axe horizontal** : Température $\theta$ en deg C ($^\circ\text{C}$). Graduations de $170^\circ\text{C}$ à $220^\circ\text{C}$ par pas de $10^\circ\text{C}$ (chaque carreau = $5^\circ\text{C}$).
+  * **Allure** : Courbe strictement décroissante (caractéristique d'une thermistance CTN).
+  * **Exploitation pour la question 1-5** :
+    - Pour $\tau_2 = 0,45\text{ ms}$ et $C = 1,5\,\mu\text{F}$ : $R_2 = \frac{\tau_2}{C} = \frac{0,45 \cdot 10^{-3}}{1,5 \cdot 10^{-6}} = 300\,\Omega = 0,3\text{ k}\Omega$.
+    - Sur la figure 3, l'ordonnée $R = 0,3\text{ k}\Omega$ (située à mi-chemin entre $0,2$ et $0,4\text{ k}\Omega$) correspond à une température $\theta_2 = 200^\circ\text{C}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 - Circuit multiplieur pour la modulation (Page 6)] ---
+- **Contexte de l'exercice** : Électricité (Modulation d'amplitude).
+- **Description du composant** :
+  * Boîtier multiplieur (symbole $\times$).
+  * **Entrée $E_1$** : Signal modulant avec composante continue $u_1(t) = U_0 + U_{1m}\cos(2\pi f t)$.
+  * **Entrée $E_2$** : Onde porteuse $u_2(t) = U_{2m}\cos(2\pi F t)$.
+  * **Sortie $S$** : Signal modulé en amplitude $u_S(t) = k \cdot u_1(t) \cdot u_2(t) = A[1 + m\cos(2\pi f t)]\cos(2\pi F t)$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 - Oscillogramme de la tension modulée $u_S(t)$ (Page 6)] ---
+- **Contexte de l'exercice** : Électricité (Analyse du signal modulé).
+- **Analyse détaillée de l'oscillogramme** :
+  * **Sensibilité verticale** : $1\text{ V/div}$.
+  * **Sensibilité horizontale** : $0,5\text{ ms/div}$.
+  * **Lecture du signal modulant (Enveloppe basse fréquence)** :
+    - La période du signal modulant $T_s$ correspond à la période de l'enveloppe supérieure.
+    - Sur le graphe, $1$ période complète de l'enveloppe occupe exactement **$4\text{ divisions}$** horizontales.
+    - $T_s = 4 \text{ div} \times 0,5\text{ ms/div} = 2,0\text{ ms} = 2,0 \cdot 10^{-3}\text{ s} \implies f = \frac{1}{T_s} = 500\text{ Hz}$.
+  * **Lecture du signal porteuse (Haute fréquence)** :
+    - On compte les micro-oscillations rapides à l'intérieur d'une période $T_s$ (ou demi-période). Il y a 10 périodes $T_p$ dans une période $T_s$.
+    - $T_p = 0,2\text{ ms} \implies F = 5\text{ kHz}$ (ou $F = 10 \cdot f = 5000\text{ Hz}$).
+  * **Tension maximale $U_{s,\max}$ et minimale $U_{s,\min}$ de l'enveloppe** :
+    - $U_{s,\max} = 3\text{ div} \times 1\text{ V/div} = 3\text{ V}$.
+    - $U_{s,\min} = 1\text{ div} \times 1\text{ V/div} = 1\text{ V}$.
+  * **Taux de modulation $m$** :
+    - $m = \frac{U_{s,\max} - U_{s,\min}}{U_{s,\max} + U_{s,\min}} = \frac{3 - 1}{3 + 1} = \frac{2}{4} = 0,5$.
+    - Puisque $m = 0,5 < 1$ et $F \gg f$, la modulation est de très bonne qualité.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Trajectoire de la balle de golf (Page 6)] ---
+- **Contexte de l'exercice** : Mécanique (Champs de pesanteur uniforme).
+- **Description du dispositif géométrique** :
+  * **Repère d'espace** : $(O, \vec{i}, \vec{j})$ lié au sol. Origine $O$ au point de lancement.
+  * **Conditions initiales** :
+    - Position initiale à $t=0$ : $x(0) = 0$, $y(0) = 0$.
+    - Vecteur vitesse initiale $\vec{V}_0$ : norme $V_0 = 10\text{ m}\cdot\text{s}^{-1}$, faisant un angle $\theta = 45^\circ$ par rapport à l'axe horizontal $(O, x)$.
+  * **Géométrie du parcours de golf** :
+    - Tronçon horizontal $OA = 2,2\text{ m}$.
+    - Tronçon incliné $AB = 4\text{ m}$, avec un angle d'inclinaison $\alpha = 24^\circ$ par rapport à l'horizontale.
+    - Tronçon horizontal $BC$ contenant le trou $T$ à une distance $BT = 2,1\text{ m}$ du point $B$.
+  * **Coordonnées du centre du trou $T$ dans le repère $(O, x, y)$** :
+    - $x_T = OA + AB \cdot \cos(\alpha) + BT = 2,2 + 4 \cdot \cos(24^\circ) + 2,1 = 2,2 + 3,654 + 2,1 = 7,954\text{ m}$.
+    - $y_T = AB \cdot \sin(\alpha) = 4 \cdot \sin(24^\circ) = 1,627\text{ m}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Oscillateur horizontal amorti (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique (Système solide-ressort horizontal avec frottement fluide).
+- **Description du montage** :
+  * **Ressort** : De raideur $k = 20\text{ N}\cdot\text{m}^{-1}$, axe horizontal coincïdanant avec l'axe $(O, x)$.
+  * **Solide $(S)$** : De masse $m$, centre d'inertie $G$.
+  * **Amortisseur** : Une tige fixée à $(S)$ porte une plaque partiellement immergée dans un liquide visqueux (origine des frottements fluides).
+  * **Origine $O$** : Position d'équilibre du centre d'inertie $G_0$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Graphe $x = f(t)$ de l'oscillateur (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique (Régime pseudo-périodique des oscillations).
+- **Analyse détaillée du graphe** :
+  * **Axe vertical** : Abscisse $x$ en centimètres ($\text{cm}$). Échelle : 1 grande division = $1\text{ cm}$ (donc 1 petit carreau = $0,5\text{ cm}$).
+  * **Axe horizontal** : Temps $t$ en secondes ($\text{s}$). Points repérés à $0,3\text{ s}$ et $1,2\text{ s}$.
+  * **Caractéristiques lues sur le graphe** :
+    - **Régime d'oscillation** : Régime **pseudo-périodique** (oscillations sinusoïdales dont l'amplitude diminue au cours du temps).
+    - **Position initiale à $t_0 = 0\text{ s}$** : $x(t_0) = d = 1,5\text{ cm} = 1,5 \cdot 10^{-2}\text{ m}$.
+    - **Position à l'instant $t_1 = 1,2\text{ s}$** : Le graphe montre qu'à $t_1 = 1,2\text{ s}$ (correspondant à la fin de la 1ère pseudo-période $T \approx 1,2\text{ s}$), l'écarte maximal vaut $x(t_1) = 0,5\text{ cm} = 0,5 \cdot 10^{-2}\text{ m}$.
+- **Formules et équations exploitables** :
+  * Énergie potentielle d'élasticité : $E_{pe} = \frac{1}{2} k x^2$.
+  * Variation d'énergie potentielle : $\Delta E_{pe} = E_{pe}(t_1) - E_{pe}(t_0) = \frac{1}{2} k (x(t_1)^2 - x(t_0)^2) = \frac{1}{2} \times 20 \times ((0,5 \cdot 10^{-2})^2 - (1,5 \cdot 10^{-2})^2) = -2,0 \cdot 10^{-3}\text{ J}$.
+  * Travail de la force de rappel : $W_{t_0 \to t_1}(\vec{F}) = -\Delta E_{pe} = +2,0 \cdot 10^{-3}\text{ J}$.
+  * À ces instants ($t_0$ et $t_1$), la vitesse est nulle ($v=0$), donc l'énergie cinétique est nulle ($E_c = 0$). Ainsi, la variation d'énergie mécanique $\Delta E_m = \Delta E_{pe} = -2,0 \cdot 10^{-3}\text{ J} < 0$, ce qui traduit la dissipation d'énergie mécanique sous forme de chaleur sous l'effet des frottements fluides.

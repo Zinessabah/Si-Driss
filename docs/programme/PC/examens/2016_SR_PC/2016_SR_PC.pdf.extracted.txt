@@ -406,3 +406,171 @@ positionθ = 0	 .
 
 -- 7 of 7 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici l'analyse complète, minutieuse et rigoureuse de l'ensemble des figures, montages et graphes expérimentaux présentés dans ce sujet d'examen national (Session de Rattrapage 2016 - PC - BIOF).
+
+---
+
+### --- [SCHÉMA / DIAGRAMME DÉCODÉ : Diagramme d'énergie du Magnésium 24 (Page 3)] ---
+
+- **Contexte de l'exercice** : Exercice II – Physique Nucléaire (Radioactivité et transitions énergétiques du noyau de Magnésium $^{24}_{12}\text{Mg}$).
+- **Description du dispositif ou montage** :
+  * Diagramme des niveaux d'énergie quantifiés du noyau fils issue de la désintégration du Sodium 24.
+- **Analyse détaillée du diagramme** :
+  * **Axe vertical** : Énergie $E$ exprimée en Mégaélectronvolts ($\text{MeV}$).
+  * **Niveau supérieur (excite)** : État excité du noyau représenté par ${}^{24}_{12}\text{Mg}^*$ correspondant au niveau d'énergie $E_2 = 1,37\text{ MeV}$.
+  * **Niveau inférieur (fondamental)** : État fondamental représenté par ${}^{24}_{12}\text{Mg}$ correspondant au niveau d'énergie $E_1 = 0\text{ MeV}$.
+  * **Transition** : Flèche verticale orientée vers le bas allant de $E_2$ vers $E_1$, indiquant la désoxcitation du noyau avec émission d'un photon $\gamma$ (rayonnement électromagnétique).
+- **Formules et équations exploitables** :
+  * Énergie du photon émis : $\Delta E = E_2 - E_1 = 1,37\text{ MeV} = h \cdot \nu$.
+  * Fréquence du rayonnement émis : $\nu = \dfrac{E_2 - E_1}{h} = \dfrac{1,37 \times 1,6 \cdot 10^{-13}\text{ J}}{6,62 \cdot 10^{-34}\text{ J}\cdot\text{s}}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Courbe cinétique $\sigma(t)$ (Page 3)] ---
+
+- **Contexte de l'exercice** : Exercice I – Partie II : Chimie (Suivi conductimétrique de la saponification de l'éthanoate d'éthyle par les ions hydroxyde $\text{HO}^-$).
+- **Description du graphe** :
+  * **Grandeur en ordonnée (Axe Y)** : Conductivité $\sigma$ de la solution en $\text{mS}\cdot\text{m}^{-1}$.
+    - Échelle : 1 grande division (5 petits carreaux) = $50\text{ mS}\cdot\text{m}^{-1} \implies 1\text{ petit carreau} = 10\text{ mS}\cdot\text{m}^{-1}$.
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ exprimé en minutes ($\text{min}$).
+    - Échelle : Lignes principales repérées à $0$, $15$, $30\text{ min}$. 15 petits carreaux séparant 0 et 15 $\implies 1\text{ carreau} = 1\text{ min}$.
+- **Allure de la courbe et points clés** :
+  * Courbe strictement décroissante à allure linéaire au départ, tendant vers une valeur asymptote.
+  * **Valeur initiale à $t = 0$** : $\sigma_0 = \sigma(0) = 250\text{ mS}\cdot\text{m}^{-1}$.
+  * **Tangente $(T)$ à l'origine ($t = 0$)** :
+    - Passe par le point de départ $(t=0\text{ min}, \sigma = 250\text{ mS}\cdot\text{m}^{-1})$.
+    - Passe exactement par le nœud du quadrillage $(t=15\text{ min}, \sigma = 100\text{ mS}\cdot\text{m}^{-1})$.
+    - Pente/coefficient directeur de la tangente : $p = \dfrac{100 - 250}{15 - 0} = -10\text{ mS}\cdot\text{m}^{-1}\cdot\text{min}^{-1} = -10\text{ S}\cdot\text{m}^{-1}\cdot\text{min}^{-1} \cdot 10^{-3}$.
+    - L'intersection de la tangente $(T)$ avec l'axe des temps ($\sigma = 0$) a lieu à $t = 25\text{ min}$.
+- **Formules et équations exploitables** :
+  * Relation d'avancement donnée : $x(t) = -6,3 \cdot 10^{-3} \cdot \sigma(t) + 1,57 \cdot 10^{-3}$ (avec $x$ en $\text{mol}$ et $\sigma$ en $\text{S}\cdot\text{m}^{-1}$).
+  * Vitesse volumique de réaction : $v(t) = \dfrac{1}{V} \dfrac{\mathrm{d}x}{\mathrm{d}t} = -\dfrac{6,3 \cdot 10^{-3}}{V} \cdot \dfrac{\mathrm{d}\sigma}{\mathrm{d}t}$.
+  * À $t = 0$ : $v(0) = -\dfrac{6,3 \cdot 10^{-3}}{10^{-4}} \cdot \left(-10 \cdot 10^{-3}\right) = 0,63\text{ mol}\cdot\text{m}^{-3}\cdot\text{min}^{-1}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Circuit électrique du dipôle RL (Page 4)] ---
+
+- **Contexte de l'exercice** : Exercice III – Partie I : Électricité (Établissement du courant dans un circuit série $RL$).
+- **Description du montage électrique** :
+  * **Composants** :
+    - Générateur idéal de tension de f.é.m. $E = 12\text{ V}$.
+    - Deux conducteurs ohmiques de résistances respectives $r$ (en haut) et $R = 40\ \Omega$ (en bas).
+    - Une bobine d'inductance $L$ et de résistance négligeable ($r_b = 0$).
+    - Un interrupteur $K$.
+  * **Connexions et système d'acquisition** :
+    - **Point P** : Potentiel positif du générateur.
+    - **Point N (Masse)** : Potentiel nul, relié à la masse du système d'acquisition.
+    - **Voie A (Entrée A)** : Branchement au nœud situé entre l'interrupteur $K$ et la bobine $L$. Elle mesure la tension $u_{\text{PN}}(t) = u_A(t) = E - r \cdot i(t)$.
+    - **Voie B (Entrée B)** : Branchement au nœud situé entre la bobine $L$ et le résistor $R$. Elle mesure la tension $u_B(t) = u_R(t) = R \cdot i(t)$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Graphe des tensions $u(t)$ du dipôle RL (Page 4)] ---
+
+- **Contexte de l'exercice** : Électrocinétique – Réponse d'un dipôle $RL$ à un échelon de tension.
+- **Analyse des axes** :
+  * **Axe vertical (Ordonnée)** : Tension $u$ en Volts ($\text{V}$). Échelle : 1 grand carreau = $2\text{ V}$.
+  * **Axe horizontal (Abscisse)** : Temps $t$ en millisecondes ($\text{ms}$). Échelle : 1 grand carreau = $1\text{ ms}$ (repères chiffrés tous les $3\text{ ms}$).
+- **Analyse des deux courbes** :
+  * **Courbe $(C_1)$ (Tension mesurée sur la voie A, $u_{\text{PN}}(t)$)** :
+    - Valeur initiale à $t = 0$ : $u_1(0) = 12\text{ V} = E$.
+    - Évolution : Décroissante exponentielle.
+    - Valeur en régime permanent ($t \to \infty$) : $u_1(\infty) = 10\text{ V}$.
+  * **Courbe $(C_2)$ (Tension mesurée sur la voie B, $u_R(t)$)** :
+    - Valeur initiale à $t = 0$ : $u_2(0) = 0\text{ V}$ (continuité de l'intensité $i(0) = 0$).
+    - Évolution : Croissante exponentielle.
+    - Valeur en régime permanent ($t \to \infty$) : $u_R(\infty) = R \cdot I_p = 10\text{ V}$.
+- **Déductions expérimentales directes** :
+  * **Intensité en régime permanent $I_p$** : $I_p = \dfrac{u_R(\infty)}{R} = \dfrac{10\text{ V}}{40\ \Omega} = 0,25\text{ A}$.
+  * **Résistance interne $r$** : À $t \to \infty$, $u_{\text{PN}}(\infty) = E - r \cdot I_p = 10\text{ V} \implies r \cdot I_p = 12 - 10 = 2\text{ V} \implies r = \dfrac{2}{0,25} = 8\ \Omega$.
+  * **Constante de temps $\tau$** :
+    - La tangente à l'origine de la courbe $(C_2)$ (tracée en pointillés) coupe l'asymptote horizontale $u = 10\text{ V}$ à l'instant $t = \tau = 1,5\text{ ms} = 1,5 \cdot 10^{-3}\text{ s}$.
+  * **Inductance $L$** : $\tau = \dfrac{L}{R + r} \implies L = (R + r) \cdot \tau = (40 + 8) \times 1,5 \cdot 10^{-3} = 0,072\text{ H} = 72\text{ mH}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Chaîne de réception radio AM (Page 5)] ---
+
+- **Contexte de l'exercice** : Exercice III – Partie II : Physique des Ondes / Électronique (Réception d'une onde modulée en amplitude - Récepteur radio).
+- **Description des blocs fonctionnels** :
+  * **Partie 1 (Circuit de sélection / Circut d'accord / Circuit bouchon LC)** :
+    - Composants : Antenne réceptrice, bobine d'inductance $L_1 = 1,44\text{ mH}$ montée en parallèle avec un condensateur de capacité variable $C$.
+    - Rôle : Capturer et sélectionner l'onde radio de fréquence porteuse $f_0 = 594\text{ kHz}$ par phénomène de résonance LC ($\omega_0^2 L_1 C = 1$).
+  * **Partie 2 (Détecteur d'enveloppe)** :
+    - Composants : Diode $D$ en série, branchée en parallèle avec un dipôle $R_2 C_2$ ($C_2 = 50\text{ nF}$).
+    - Rôle : Redresser le signal (diode) et éliminer la haute fréquence porteuse pour conserver uniquement l'enveloppe du signal modulant.
+  * **Partie 3 (Filtre passe-haut / Éliminateur de composante continue)** :
+    - Composants : Condensateur de liaison $C_3$ en série et résistor $R_3$ en parallèle.
+    - Rôle : Éliminer la tension continue d'offset (composante continue) afin de restituer le signal audio d'origine.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Gravimètre à pendule de torsion (Page 6)] ---
+
+- **Contexte de l'exercice** : Exercice IV – Mécanique (Oscillateur mécanique – Tige et solide en rotation autour d'un axe fixe avec ressort spiral).
+- **Description géométrique et mécanique** :
+  * **Axe de rotation** : Axe horizontal $\Delta$ passant par l'extrémité A.
+  * **Repère orthonormé** : $(A, \vec{i}, \vec{j})$ lié au référentiel terrestre.
+    - $\vec{i}$ axe horizontal $Ax$.
+    - $\vec{j}$ axe vertical ascendant $Ay$.
+  * **Système oscillant** :
+    - Tige $AB$ de longueur $L$ et de masse négligeable.
+    - Solide $(S)$ ponctuel de masse $m$ situé à l'extrémité B ($AB = L$).
+    - Ressort spiral fixé en A de constante de torsion $C$, exerçant un couple de rappel de moment $M_C = -C \cdot \theta$.
+  * **Repérage angulaire** :
+    - Positon d'équilibre $B_0$ sur l'axe vertical ascendant $Ay$ ($\theta = 0$).
+    - Angle $\theta$ mesuré entre la tige $AB$ et la verticale ascendante $Ay$.
+    - Sens positif de rotation défini dans le sens anti-horaire (flèche curved "+").
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Oscillation angulaire $\theta(t)$ (Page 6)] ---
+
+- **Contexte de l'exercice** : Mécanique – Étude dynamique des oscillations libres non amorties.
+- **Analyse des axes** :
+  * **Axe vertical (Ordonnée)** : Abscisse angulaire $\theta$ en radians ($\text{rad}$).
+    - Valeurs repérées : $-0,15$, $0$, $+0,15\text{ rad}$.
+    - Échelle : 3 carreaux = $0,15\text{ rad} \implies 1\text{ carreau} = 0,05\text{ rad}$.
+  * **Axe horizontal (Abscisse)** : Temps $t$ en secondes ($\text{s}$).
+    - Valeurs repérées : $0$, $0,5$, $1,0\text{ s}$.
+    - Échelle : 5 carreaux = $0,5\text{ s} \implies 1\text{ carreau} = 0,1\text{ s}$.
+- **Analyse de la courbe sinusoïdale** :
+  * **Amplitude maximale $\theta_{\max}$** : Read à $t=0$, $\theta(0) = \theta_{\max} = 0,15\text{ rad}$.
+  * **Phase à l'origine $\varphi$** : À $t=0$, $\theta(0) = \theta_{\max} \cos(\varphi) = \theta_{\max} \implies \cos(\varphi) = 1 \implies \varphi = 0\text{ rad}$.
+  * **Période propre $T$** :
+    - La courbe accomplit 1 cycle complet entre $t = 0\text{ s}$ et $t = 0,8\text{ s}$ (8 carreaux).
+    - Donc la période des oscillations est $T = 0,8\text{ s}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Énergie cinétique $E_c(\theta)$ (Page 7)] ---
+
+- **Contexte de l'exercice** : Exercice IV – Partie 2 : Étude énergétique du système oscillant.
+- **Analyse des axes** :
+  * **Axe vertical (Ordonnée)** : Énergie cinétique $E_c$ exprimée en millijoules ($\text{mJ}$).
+    - Valeurs graduées : $0$, $2$, $4$.
+    - Échelle : 2 carreaux = $2\text{ mJ} \implies 1\text{ carreau} = 1\text{ mJ}$.
+  * **Axe horizontal (Abscisse)** : Abscisse angulaire $\theta$ en radians ($\text{rad}$).
+    - Repères gradués : $-0,15$, $0$, $+0,15\text{ rad}$.
+- **Analyse de la parabole $E_c(\theta)$** :
+  * **Parabole concave orientée vers le bas**, symétrique par rapport à l'axe $\theta = 0$.
+  * **Énergie mécanique totale $E_m$** :
+    - À la position d'équilibre ($\theta = 0$), la valeur potentielle est nulle ($E_p(0) = 0$), donc toute l'énergie est cinétique : $E_m = E_{c,\max}$.
+    - Sommet de la parabole à $\theta = 0$ : $E_{c,\max} = 6\text{ mJ}$ (6 carreaux vers le haut).
+    - D'où $E_m = 6\text{ mJ} = 6 \cdot 10^{-3}\text{ J}$.
+  * **Points d'annulation ($E_c = 0$)** :
+    - Aux positions extrêmes $\theta = \pm \theta_{\max} = \pm 0,15\text{ rad}$, $E_c = 0\text{ mJ}$.
+  * **Valeur de $E_p$ à $\theta_1 = 0,10\text{ rad}$** :
+    - Sur le graphe, pour $\theta_1 = 0,10\text{ rad}$ (2 carreaux à droite de 0), la courbe donne $E_c(\theta_1) = 3,33\text{ mJ}$ (ou lecture exacte via conservation $E_m = E_c + E_p$).
+    - $E_p(\theta_1) = E_m - E_c(\theta_1) = \dfrac{1}{2}\left(C - m \cdot g \cdot L\right)\theta_1^2$.
+  * **Vitesse angulaire absolue $|\dot{\theta}|$ à $\theta = 0$** :
+    - À $\theta = 0$, $E_c = \dfrac{1}{2} J_\Delta \dot{\theta}^2 = E_m$.
+    - Avec $J_\Delta = m \cdot L^2 = (5 \cdot 10^{-2}) \times (7 \cdot 10^{-1})^2 = 2,45 \cdot 10^{-2}\text{ kg}\cdot\text{m}^2$.
+    - $|\dot{\theta}| = \sqrt{\dfrac{2 E_m}{J_\Delta}} = \sqrt{\dfrac{2 \times 6 \cdot 10^{-3}}{2,45 \cdot 10^{-2}}} \approx 0,70\text{ rad}\cdot\text{s}^{-1}$.

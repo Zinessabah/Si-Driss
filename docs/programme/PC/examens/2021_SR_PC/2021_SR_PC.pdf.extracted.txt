@@ -1,32 +1,346 @@
+Voici la transcription complète, rigoureuse et conforme aux normes pédagogiques et scientifiques BIOF de l'épreuve d'examen national (Session de rattrapage 2021 - Sciences Physiques, Option Français).
 
+---
 
 -- 1 of 8 --
 
+**المملكة المغربية - وزارة التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي**
+**المركز الوطني للتقويم والامتحانات**
 
+* **الامتحان الوطني الموحد للبكالوريا 2021 - الدورة الاستدراكية**
+* **الموضوع :** RS 28F
+* **المادة :** الفيزياء والكيمياء
+* **الشعبة أو المسلك :** شعبة العلوم التجريبية مسلك العلوم الفيزيائية (خيار فرنسية)
+* **مدة الإنجاز :** 3h
+* **المعامل :** 7
+
+---
+
+*L'usage de la calculatrice scientifique non programmable est autorisé.*
+*On donnera les expressions littérales avant de passer aux applications numériques.*
+
+### **Le sujet comporte cinq exercices**
+
+* **Exercice 1 (7 points) :**
+  - Étude d'une solution aqueuse d'acide méthanoïque
+  - Étude de la pile nickel - argent
+
+* **Exercice 2 (2 points) :**
+  - Les ondes sonores
+
+* **Exercice 3 (2,5 points) :**
+  - Désintégration du phosphore 32
+
+* **Exercice 4 (5,5 points) :**
+  - Réponse d'un dipôle RC à un échelon de tension
+  - Réponse d'un dipôle RL à un échelon de tension
+  - Oscillations libres dans un circuit RLC série
+
+* **Exercice 5 (3 points) :**
+  - Étude du mouvement d'un solide dans le champ de pesanteur
+
+---
 
 -- 2 of 8 --
 
+**EXERCICE 1 (7 points)**
 
+**Les parties 1 et 2 sont indépendantes**
+
+#### **Partie 1 : Étude d'une solution aqueuse d'acide méthanoïque**
+L'acide méthanoïque $\text{HCOOH}$ est un acide qui appartient au couple acide/base $\text{HCOOH} / \text{HCOO}^-$.
+Cet acide est utilisé dans les industries suivantes : textile, insecticides, peinture ...
+On notera $\text{AH}$ pour désigner l'acide méthanoïque et $\text{A}^-$ pour désigner sa base conjuguée.
+Toutes les mesures sont réalisées à $25^\circ\text{C}$.
+Cet exercice se propose d'étudier :
+- le dosage d'une solution aqueuse d'acide méthanoïque.
+- une solution aqueuse d'acide méthanoïque.
+- l'influence de la dilution sur le taux d'avancement final.
+
+##### **I- Dosage d'une solution aqueuse d'acide méthanoïque**
+On dispose au laboratoire d'un flacon contenant une solution aqueuse $S_a$ d'acide méthanoïque de concentration $C_a$ inconnue. On dose un volume $V_a = 15\text{ mL}$ de cette solution avec une solution aqueuse $S_b$ d'hydroxyde de sodium $\text{Na}^+_{(\text{aq})} + \text{HO}^-_{(\text{aq})}$ de concentration $C_b = 10^{-1}\text{ mol}\cdot\text{L}^{-1}$ en suivant les variations du $\text{pH}$ du mélange réactionnel en fonction du volume $V_b$ versé de la solution $S_b$.
+Les courbes $C_1$ et $C_2$ de la figure 1 représentent respectivement les variations du $\text{pH}$ en fonction du volume $V_b$ versé au cours du dosage et $\frac{\text{dpH}}{\text{d}V_b} = f(V_b)$.
+
+**1)** [1 pt] Le schéma de la figure 2 représente le montage expérimental utilisé pour effectuer ce dosage. Nommer les éléments numérotés sur cette figure.
+**2)** [0,5 pt] Écrire l'équation de la réaction du dosage.
+**3)** [0,25 pt] Déterminer, graphiquement, le volume $V_{bE}$ à l'équivalence.
+**4)** [0,5 pt] Déduire la valeur de la concentration $C_a$.
+
+---
 
 -- 3 of 8 --
 
+##### **II- Étude de la solution $S_a$**
+**1)** [0,5 pt] Écrire l'équation de la réaction entre l'acide méthanoïque et l'eau.
+**2)** La mesure du $\text{pH}$ de la solution $S_a$ donne : $\text{pH} = 2,38$.
+* **2.1)** [0,5 pt] Montrer que l'expression du rapport $\left[\frac{\text{A}^-_{(\text{aq})}}{\text{AH}_{(\text{aq})}}\right]$ dans la solution $S_a$ est :
+  $$\left[\frac{\text{A}^-_{(\text{aq})}}{\text{AH}_{(\text{aq})}}\right] = \frac{10^{-\text{pH}}}{C_a - 10^{-\text{pH}}}$$
+  Calculer sa valeur.
+* **2.2)** [0,25 pt] En déduire l'espèce chimique prédominante dans la solution $S_a$.
+**3)** [0,5 pt] Déterminer la valeur du $\text{pK}_a$ du couple $\text{AH}/\text{A}^-$.
 
+##### **III- Influence de la dilution sur le taux d'avancement final**
+On prépare par dilution plusieurs solutions aqueuses d'acide méthanoïque. Un système d'acquisition informatisé permet de tracer la courbe de la figure 3 représentant les variations du taux d'avancement final $\tau$ de la réaction de l'acide méthanoïque avec l'eau en fonction du $\text{pH}$ de la solution préparée.
+
+**1)** [0,25 pt] Montrer que le taux d'avancement final $\tau$ de la réaction de l'acide avec l'eau s'écrit sous la forme : $\tau = \frac{10^{-\text{pH}}}{C}$ où $C$ est la concentration de la solution préparée.
+**2)** [0,5 pt] Recopier le tableau suivant et le compléter en meublant/exploitant la courbe de la figure 3 :
+
+| Solution | $S_1$ | $S_2$ |
+| :--- | :---: | :---: |
+| $\text{pH}$ | 2,8 | 3,6 |
+| $\tau$ | | |
+| $C\ (\text{mol}\cdot\text{L}^{-1})$ | | |
+
+**3)** [0,25 pt] En déduire l'effet de la dilution sur le taux d'avancement final de la réaction.
+
+#### **Partie 2 : pile nickel - argent**
+On réalise une pile électrochimique dont le schéma conventionnel est le suivant :
+$$\ominus \text{Ni} / \text{Ni}^{2+} \text{ // } \text{Ag}^+ / \text{Ag} \oplus$$
+
+Chaque électrode est plongée dans une solution aqueuse de volume $V = 600\text{ mL}$.
+La concentration initiale effective des ions $\text{Ni}^{2+}$ est : $[\text{Ni}^{2+}_{(\text{aq})}]_0 = C_1 = 0,2\text{ mol}\cdot\text{L}^{-1}$ et la concentration initiale effective des ions $\text{Ag}^+$ est : $[\text{Ag}^+_{(\text{aq})}]_0 = C_2$.
+La masse de l'électrode du nickel immergée dans la solution est $m = 0,587\text{ g}$.
+La pile alimente un conducteur ohmique par un courant électrique d'intensité considérée constante $I = 60\text{ mA}$.
+
+**On donne :**
+- la masse molaire du nickel $M(\text{Ni}) = 58,7\text{ g}\cdot\text{mol}^{-1}$ ;
+- $1\text{F} = 96500\text{ C}\cdot\text{mol}^{-1}$.
+
+**1)** [0,5 pt] Préciser parmi les deux électrodes de nickel et d'argent, celle au niveau de laquelle se produit la réaction d'oxydation. Justifier votre réponse.
+**2)** [0,5 pt] Écrire l'équation bilan de la réaction lors du fonctionnement de la pile.
+**3)** [0,5 pt] Déterminer, en heures, la durée nécessaire pour que la partie immergée de l'électrode de nickel disparaisse totalement.
+**4)** [0,5 pt] Calculer, à la fin de la réaction, la concentration effective des ions $\text{Ni}^{2+}$.
+
+---
 
 -- 4 of 8 --
 
+**EXERCICE 2 (2 points)**
 
+### **Les ondes sonores**
+**1)** Recopier le numéro de la question et répondre par vrai ou faux.
+- **a)** [0,25 pt] L'onde sonore est une onde électromagnétique.
+- **b)** [0,25 pt] L'onde sonore est une onde longitudinale.
+- **c)** [0,25 pt] L'onde sonore est une onde qui se propage dans le vide.
+- **d)** [0,25 pt] L'onde sonore se propage avec une célérité qui dépend du milieu de propagation.
+
+**2)** Pour déterminer la nature du matériau constituant une barre métallique, on réalise l'expérience représentée par le schéma du dispositif (figure 1). Ce dispositif est composé d'une barre métallique, de deux capteurs $C_1$ et $C_2$ séparés l'un de l'autre d'une distance $d$ et d'un système d'acquisition informatisé.
+On produit une impulsion sonore par un bref coup de marteau sur l'extrémité gauche de la barre et on mesure, pour différentes valeurs de la distance $d$, la durée de propagation $\Delta t$ de l'onde entre les deux capteurs. Le système d'acquisition permet de tracer la courbe de variations de $\Delta t$ en fonction de $d$. (figure 2).
+
+**Donnée :** célérité du son dans différents métaux
+| Métal | fer | cuivre | aluminium | zinc |
+| :--- | :---: | :---: | :---: | :---: |
+| $v\ (\text{m}\cdot\text{s}^{-1})$ | 5960 | 3900 | 5000 | 4190 |
+
+**2.1)** [0,75 pt] Déterminer la célérité $v$ de l'onde dans la barre.
+**2.2)** [0,25 pt] En déduire la nature du métal constituant la barre.
+
+---
 
 -- 5 of 8 --
 
+**EXERCICE 3 (2,5 points)**
 
+### **Désintégration du phosphore 32**
+D'énormes progrès de diagnostic et de traitement des maladies ont été réalisés en médecine grâce à la radioactivité. Ainsi, on utilise le phosphore 32 pour réduire la production excessive des globules rouges.
+On s'intéresse dans cet exercice à la radioactivité du phosphore 32 : $^{32}_{15}\text{P}$.
+Le phosphore 32 est émetteur $\beta^-$.
+
+**Donnée :** numéro atomique de quelques éléments chimiques
+| $Z$ | 13 | 14 | 15 | 16 |
+| :--- | :---: | :---: | :---: | :---: |
+| Symbole | $\text{Al}$ | $\text{Si}$ | $\text{P}$ | $\text{S}$ |
+
+**1)** [0,5 pt] Écrire l'équation de la réaction de désintégration de $^{32}_{15}\text{P}$. Identifier le noyau fils.
+**2)** Un échantillon radioactif du phosphore 32 contient $N_0$ noyaux à l'instant de date $t = 0$.
+La courbe de la figure ci-contre représente les variations de $\ln(N)$ en fonction du temps : $\ln(N) = f(t)$ où $N$ est le nombre de noyaux du phosphore 32 restants à un instant de date $t$.
+
+* **2.1)** [0,5 pt] Montrer que $\ln(N)$ s'écrit sous la forme :
+  $$\ln(N) = \ln(N_0) - \lambda t$$
+  $\lambda$ est la constante radioactive du phosphore 32.
+* **2.2)** [0,5 pt] Déterminer, en $\text{jours}^{-1}$, la valeur de $\lambda$.
+* **2.3)** [0,25 pt] En déduire que la demi-vie $t_{1/2}$ du phosphore 32 vaut : $t_{1/2} = 14,29\text{ jours}$.
+
+**3)** [0,75 pt] Un patient reçoit, à un instant de date $t = 0$, une solution de phosphate de sodium contenant un échantillon de phosphore 32 de masse $m_0 = 10^{-5}\text{ mg}$.
+Trouver l'activité $a_1$ de l'échantillon à l'instant de date $t_1 = 28,58\text{ jours}$.
+
+**Données :**
+- La masse molaire du phosphore 32 : $M(\text{P}) = 32\text{ g}\cdot\text{mol}^{-1}$ ;
+- Le nombre d'Avogadro : $N_A = 6,02 \times 10^{23}\text{ mol}^{-1}$.
+
+---
 
 -- 6 of 8 --
 
+**EXERCICE 4 (5,5 points)**
 
+Cet exercice se propose d'étudier :
+- la réponse d'un dipôle RC à un échelon de tension
+- la réponse d'un dipôle RL à un échelon de tension
+- les oscillations libres dans un circuit RLC série
+
+Pour cela, on dispose d'un générateur idéal de tension ayant une force électromotrice $E = 6\text{ V}$, d'un condensateur de capacité $C$, d'une bobine d'inductance $L$ et de résistance $r$, d'un conducteur ohmique de résistance $R$ réglable et d'un interrupteur $K$.
+
+#### **I- Réponse d'un dipôle RC à un échelon de tension**
+On réalise le montage représenté sur le schéma de la figure 1. On ajuste la résistance $R$ sur la valeur $R_1$, puis on ferme le circuit à un instant choisi comme origine des dates $t = 0$. La courbe de la figure 2 donne l'évolution de l'intensité du courant $i(t)$ dans le circuit. $(T)$ est la tangente à la courbe au point d'abscisse $t = 0$.
+
+**1)** [0,5 pt] Montrer que la valeur de $R_1$ est : $R_1 = 120\ \Omega$.
+**2)** [0,5 pt] Montrer que l'équation différentielle vérifiée par l'intensité du courant s'écrit sous la forme : $i + R_1 C \frac{\text{d}i}{\text{d}t} = 0$.
+**3)** [0,5 pt] Déterminer l'expression de la constante de temps $\tau$ pour que la fonction $i = I_0 \text{e}^{-\frac{t}{\tau}}$ soit solution de cette équation différentielle.
+**4)** [0,5 pt] Déterminer, graphiquement, la valeur de $\tau$, puis en déduire que $C = 100\ \mu\text{F}$.
+
+#### **II- Réponse d'un dipôle RL à un échelon de tension**
+On remplace, dans le montage de la figure 1, le condensateur par la bobine en ajustant $R$ sur la valeur $R_2 = 95\ \Omega$.
+On ferme le circuit ainsi réalisé à un instant choisi comme nouvelle origine des dates $t = 0$.
+La courbe de la figure 3 représente l'évolution de l'intensité $i(t)$ du courant dans le circuit.
+$(T)$ est la tangente à la courbe à l'instant de date $t = 0$.
+
+**1)** [0,25 pt] Schématiser le montage expérimental ainsi réalisé.
+**2)** [0,5 pt] Montrer que l'équation différentielle vérifiée par l'intensité du courant s'écrit sous la forme : $\frac{\text{d}i}{\text{d}t} + \frac{1}{\tau} \cdot i = \frac{E}{L}$ en précisant l'expression de la constante du temps $\tau$.
+**3)** [0,5 pt] En déduire l'expression de l'intensité du courant $I_p$ en régime permanent en fonction de $E$, $r$ et $R_2$.
+**4)** [0,5 pt] Déterminer la valeur de la résistance $r$ de la bobine.
+**5)** [0,25 pt] Montrer que : $L = 0,51\text{ H}$.
+
+#### **III- Oscillations libres dans un circuit RLC série**
+On charge totalement le condensateur précédent puis on le monte en série, à un instant choisi comme origine des dates $t = 0$, avec la bobine précédente et le conducteur ohmique (figure 4). On ajuste la résistance du conducteur ohmique successivement sur la valeur $R_3 = 10\ \Omega$ puis sur la valeur $R_4 = 100\ \Omega$. Un système d'acquisition informatisé permet de suivre l'évolution de la charge $q(t)$ du condensateur pour chaque résistance. On obtient alors les deux courbes (a) et (b) représentées sur la figure 5.
+
+**1)** [0,5 pt] Affecter chaque courbe à la résistance qui lui correspond.
+**2)** [0,5 pt] Déterminer, graphiquement, la pseudo-période $T$ des oscillations obtenues avec la résistance $R_3$. Vérifier que cette pseudo-période est approximativement égale à la période propre $T_0$ du circuit idéal LC.
+
+---
 
 -- 7 of 8 --
 
+**3)** [0,5 pt] Les courbes de la figure 6 représentent, pour la résistance $R_3$, l'évolution de l'énergie électrique $E_e(t)$ emmagasinée dans le condensateur ainsi que l'évolution de l'énergie magnétique $E_m(t)$ emmagasinée dans la bobine.
+Déterminer l'énergie dissipée par effet Joule entre les instants de dates $t_0 = 0$ et $t_1 = 11,25\text{ ms}$.
 
+---
+
+**EXERCICE 5 (3 points)**
+
+### **Étude du mouvement d'un solide dans le champ de pesanteur**
+Le tir à l'arc est un sport de précision et de concentration dans lequel les compétiteurs tentent de tirer leurs flèches au centre d'une cible avec leur arc.
+Un compétiteur lance, à partir d'un point $A$, une flèche de masse $m$ et de centre d'inertie $G$ avec une vitesse $\vec{V}_0$ vers une cible. La cible, de forme circulaire et de centre $C$, est située à une distance $D = 80\text{ m}$ du compétiteur (figure 1).
+La vitesse $\vec{V}_0$ fait un angle $\alpha$ avec l'horizontale.
+On étudie le mouvement du centre d'inertie $G$ dans un repère $(O, \vec{i}, \vec{j})$ lié à un référentiel terrestre supposé galiléen.
+On néglige la résistance de l'air et la poussée d'Archimède.
+Les deux courbes $C_1$ et $C_2$ de la figure 2 représentent respectivement l'évolution des deux composantes $v_x(t)$ et $v_y(t)$ du vecteur vitesse $\vec{v}$ du centre d'inertie $G$. On prend comme origine des dates $t = 0$, l'instant du tir de la flèche du point $A$.
+
+---
 
 -- 8 of 8 --
 
+**1)** [0,5 pt] En appliquant la deuxième loi de Newton, établir les équations différentielles vérifiées par $v_x$ et $v_y$.
+**2)** [0,5 pt] Déduire les expressions littérales des équations $v_x(t)$ et $v_y(t)$ en fonction de $V_0$, $\alpha$ et $t$.
+**3)** Trouver, en meublant/exploitant les courbes $C_1$ et $C_2$ :
+* **3.1)** [0,5 pt] L'accélération de la pesanteur $g$.
+* **3.2)** [0,5 pt] L'angle $\alpha$ de tir.
+* **3.3)** [0,5 pt] La vitesse initiale $V_0$.
+**4)** [0,5 pt] La flèche atteint la cible en un point $E$ situé sur la verticale qui passe par le centre $C$. Déterminer la vitesse $V_E$ de la flèche au point $E$.
+
+---
+
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 1 - FIGURE 1] ---
+- **Contexte de l'exercice** : Chimie - Titrage pH-métrique de l'acide méthanoïque par la soude.
+- **Description du dispositif ou montage** : Superposition de deux courbes associées au dosage d'un volume $V_a = 15\text{ mL}$ d'acide par une base forte $C_b = 0,1\text{ mol/L}$.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Volume de base versé $V_b\ (\text{mL})$, gradué de 0 à 21 mL (pas de 3 mL).
+  - **Axe vertical principal** : $\text{pH}$, gradué de 0 à 12 (pas de 2).
+  - **Courbe $C_1$** : Courbe pH-métrique $\text{pH} = f(V_b)$. Valeur initiale de $\text{pH} \approx 2,4$ à $V_b = 0$. Saut de $\text{pH}$ très net autour de $V_b = 15\text{ mL}$.
+  - **Courbe $C_2$** : Courbe dérivée $\frac{\text{dpH}}{\text{d}V_b} = f(V_b)$. Présente un pic extrêmement aigu positionné exactement à la verticale de $V_{bE} = 15\text{ mL}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 1 - FIGURE 2] ---
+- **Contexte de l'exercice** : Chimie - Schéma du montage expérimental de titrage.
+- **Description du dispositif ou montage** :
+  - Élément **1** : pH-mètre (boîtier d'affichage numérique de mesure du pH, connecté à l'électrode).
+  - Élément **2** : Burette graduée (contenant la solution titrante d'hydroxyde de sodium).
+  - Élément **3** : Agitateur magnétique (support avec barreau aimanté).
+  - Élément **4** : Électrode combinée / Sonde pH-métrique (plongée dans le bécher contenant la solution titrée).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 1 - FIGURE 3] ---
+- **Contexte de l'exercice** : Chimie - Taux d'avancement final $\tau$ en fonction du $\text{pH}$.
+- **Description du dispositif ou montage** : Graphique montrant la variation de $\tau$ en fonction du pH de la solution d'acide méthanoïque.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : $\text{pH}$, gradué de 0 à 7 (quadrillage fin avec sous-divisions décimales).
+  - **Axe vertical** : Taux d'avancement final $\tau$, allant de 0 à 1 (repères à 0,5 et 1).
+  - **Allure** : Courbe sigmoïde croissante. À $\text{pH} = 2,8$, $\tau \approx 0,04$ à $0,05$. À $\text{pH} = 3,6$, $\tau \approx 0,15$ à $0,20$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 2 - FIGURE 1] ---
+- **Contexte de l'exercice** : Physique - Ondes mécaniques progressives sonores.
+- **Description du dispositif ou montage** :
+  - Barre métallique de longueur variable, frappée sur la gauche par un marteau.
+  - Deux capteurs piezoélectriques $C_1$ et $C_2$ fixés sur la barre et séparés par une distance $d$.
+  - Interface d'acquisition reliée à un ordinateur pour traiter la différence de temps de parcours $\Delta t$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 2 - FIGURE 2] ---
+- **Contexte de l'exercice** : Physique - Détermination expérimentale de la vitesse du son.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Distance $d\ (\text{cm})$, gradué de 0 à 40 cm.
+  - **Axe vertical** : Retard temporel $\Delta t\ (\text{ms})$, gradué de 0 à 0,08 ms (pas de 0,02 ms).
+  - **Allure** : Droite passant par l'origine $(0,0)$.
+  - **Point remarquable** : Pour $d = 40\text{ cm} = 0,4\text{ m}$, on lit $\Delta t = 0,08\text{ ms} = 8 \times 10^{-5}\text{ s}$.
+  - **Pente** : $\frac{\Delta t}{d} = \frac{0,08}{40} = 2 \times 10^{-3}\text{ ms/cm} = 2 \times 10^{-4}\text{ s/m}$, soit une vitesse $v = \frac{d}{\Delta t} = 5000\text{ m/s}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 3 - GRAPH] ---
+- **Contexte de l'exercice** : Physique Nucléaire - Décroissance radioactive du Phosphore 32.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Temps $t\ (\text{jours})$, gradué de 0 à 200 jours.
+  - **Axe vertical** : $\ln(N)$, avec pour ordonnée à l'origine la valeur $\ln(N_0) = 33$.
+  - **Point remarquable** : À $t = 200\text{ jours}$, $\ln(N) = 23,3$.
+  - **Allure** : Droite affine décroissante de pente négative $-\lambda = \frac{23,3 - 33}{200} = \frac{-9,7}{200} = -0,0485\text{ jours}^{-1}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 4 - FIGURE 1] ---
+- **Contexte de l'exercice** : Électricité - Dipôle RC en charge.
+- **Description du dispositif ou montage** : Circuit série comportant en boucle un générateur idéal de tension de f.é.m. $E$, un interrupteur $K$, un conducteur ohmique de résistance $R$ et un condensateur de capacité $C$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 4 - FIGURE 2] ---
+- **Contexte de l'exercice** : Électricité - Réponse du dipôle RC à un échelon de tension.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Temps $t\ (\text{ms})$, gradué avec des repères à 12, 24, 36 ms.
+  - **Axe vertical** : Courant $i\ (\text{mA})$, allant de 0 à 50 mA.
+  - **Valeur initiale** : $I_0 = i(0) = 50\text{ mA} = 0,05\text{ A}$.
+  - **Tangente $(T)$ à $t = 0$** : Intersecte l'axe des temps (asymptote $i=0$) au point d'abscisse $\tau = 12\text{ ms}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 4 - FIGURE 3] ---
+- **Contexte de l'exercice** : Électricité - Établissement du courant dans un dipôle RL.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Temps $t\ (\text{ms})$, gradué à 5,1 / 10,2 / 15,3 / 20,4 ms.
+  - **Axe vertical** : Courant $i\ (\text{mA})$, allant de 0 à 60 mA (repères à 15, 30, 45, 60 mA).
+  - **Régime permanent** : Intensité maximale asymptote $I_p = 60\text{ mA}$.
+  - **Tangente $(T)$ à $t = 0$** : Coupe l'asymptote $i = I_p = 60\text{ mA}$ à la date $\tau = 5,1\text{ ms}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 4 - FIGURE 4] ---
+- **Contexte de l'exercice** : Électricité - Circuit RLC série.
+- **Description du dispositif ou montage** : Association en série d'un condensateur initialement chargé $C$, d'un interrupteur $K$, d'une bobine d'inductance $L$ et résistance $r$, et d'une boîte de résistance réglable $R$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 4 - FIGURE 5] ---
+- **Contexte de l'exercice** : Électricité - Régimes d'oscillations libres (pseudopériodique vs aperiodique).
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Temps $t\ (\text{ms})$.
+  - **Axe vertical** : Charge $q\ (\text{mC})$, graduée de $-0,6$ à $+0,6\text{ mC}$.
+  - **Courbe (a)** : Régime pseudo-périodique amorti (correspondant à la faible résistance $R_3 = 10\ \Omega$). Présente des oscillations amorties sinusoidales. La pseudo-période mesurée entre deux pics consécutifs est $T \approx 45\text{ ms}$.
+  - **Courbe (b)** : Régime aversif / fortement amorti (correspondant à la forte résistance $R_4 = 100\ \Omega$). La charge s'annule sans osciller.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 4 - FIGURE 6] ---
+- **Contexte de l'exercice** : Électricité - Échanges énergétiques dans un circuit RLC.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Axe horizontal** : Temps $t\ (\text{ms})$, gradué à 22,5 ms et 45 ms.
+  - **Axe vertical** : Énergies $E_e$ et $E_m$ en milliJoules ($\text{mJ}$), repères à 0, 0,36, 1,08, 1,80 mJ.
+  - **Courbe d'énergie électrique $E_e(t)$** : Part de $E_{e,\text{max}}(0) = 1,80\text{ mJ}$ à $t=0$, s'annule périodiquement.
+  - **Courbe d'énergie magnétique $E_m(t)$** : Nulle à $t=0$, oscille en opposition de phase avec $E_e$.
+  - **Énergie totale à $t_1 = 11,25\text{ ms}$** (correspondant à $T/4$) : La somme $E_T(t_1) = 1,08\text{ mJ}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 5 - FIGURE 1] ---
+- **Contexte de l'exercice** : Mécanique - Tir parabolique à l'arc dans le champ de pesanteur uniforme.
+- **Description du dispositif ou montage** :
+  - Repère d'espace orthonormé $(O, \vec{i}, \vec{j})$ avec $O$ au sol.
+  - Point de tir $A$ situé sur l'axe vertical $(Oy)$. Vecteur vitesse initiale $\vec{V}_0$ incliné d'un angle $\alpha$ au-dessus de l'horizontale.
+  - Cible verticale circulaire de centre $C$ positionnée à la distance $D = 80\text{ m}$ sur l'axe $Ox$. La flèche frappe la cible au point $E$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE 5 - FIGURE 2] ---
+- **Contexte de l'exercice** : Mécanique - Analyse cinématique des composantes du vecteur vitesse.
+- **Analyse détaillée du graphe / courbe / tableau** :
+  - **Graphe de gauche (Courbe $C_1$)** : Composante horizontale $v_x(t)$ en $\text{m}\cdot\text{s}^{-1}$ en fonction de $t\ (\text{s})$. C'est une droite horizontale constante de valeur $v_x = 69,3\text{ m}\cdot\text{s}^{-1}$.
+  - **Graphe de droite (Courbe $C_2$)** : Composante verticale $v_y(t)$ en $\text{m}\cdot\text{s}^{-1}$ en fonction de $t\ (\text{s})$. C'est une droite affine décroissante. Ordonnée à l'origine $v_y(0) = 4\text{ m}\cdot\text{s}^{-1}$. Elle s'annule à $t = 0,4\text{ s}$ et atteint $-2\text{ m}\cdot\text{s}^{-1}$ à $t = 0,6\text{ s}$. Pente de la droite : $a_y = \frac{-2 - 4}{0,6 - 0} = -10\text{ m}\cdot\text{s}^{-2}$, d'où $g = 10\text{ m}\cdot\text{s}^{-2}$.

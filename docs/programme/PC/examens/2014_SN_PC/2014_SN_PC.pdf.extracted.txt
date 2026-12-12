@@ -355,3 +355,162 @@ xA = X0 à la position O.
 
 -- 7 of 7 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici l'analyse minutieuse et l'expertise graphique/schématique complète du sujet de l'**Examen National 2014 - Session Ordinaire (2BAC PC - Option Française)**. 
+
+Ce décodage exhaustif est conçu pour fournir à **Si Driss** une précision absolue dans la résolution analytique et numérique de chaque exercice.
+
+---
+
+### --- [SCHÉMA DÉCODÉ : Formule de l'acide salicylique (Page 2)] ---
+- **Contexte de l'exercice** : Chimie (Étude d'un acide carboxylique / titrage / estérification).
+- **Description du dispositif ou montage** :
+  * **Structure chimique** : Noyau benzénique (cycle aromatique à 6 carbones) substitué par deux groupes fonctionnels adjacents (position *ortho*) :
+    1. Groupe carboxyle $-\text{COOH}$ (fonction acide carboxylique).
+    2. Groupe hydroxyle $-\text{OH}$ (fonction alcool / phénol).
+  * **Notation dans le sujet** : Désigné par $\text{AH}$ lorsque la fonction acide $-\text{COOH}$ réagit, et par son groupe alcool lors de l'estérification.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Courbe du dosage pH-métrique (Page 3)] ---
+- **Contexte de l'exercice** : Chimie (Titrage pH-métrique de l'acide salicylique par l'hydroxyde de sodium $(\text{Na}^+_{(aq)} + \text{HO}^-_{(aq)})$).
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : $\text{pH}$ (sans unité).
+    * *Échelle* : $1 \text{ carreau (subdivision principale)} = 1 \text{ unité de pH}$. (Les graduations chiffrées sont indiquées tous les 2 carreaux : $2, 4, 6, 8, 10, 12$).
+  * **Grandeur en abscisse (Axe horizontal X)** : Volume $V_B$ d'hydroxyde de sodium versé en millilitres ($\text{mL}$).
+    * *Échelle* : $1 \text{ carreau} = 1 \text{ mL}$. (Graduations chiffrées tous les 2 carreaux : $0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22$).
+  * **Allure de la courbe** : Courbe sigmoïdale caractéristique du titrage d'un acide faible par une base forte, présentant un saut de pH net.
+  * **Valeurs remarquables & points clés** :
+    - **pH initial (à $V_B = 0$)** : $\text{pH}_0 \approx 2,7$ (cohérent avec le calcul de la question 1-3).
+    - **Point d'équivalence $E(V_{BE}, \text{pH}_E)$** (méthode des tangentes parallèles) :
+      * Volume à l'équivalence : $V_{BE} = 15,0 \text{ mL}$ (exactement sur la ligne verticale de $15 \text{ mL}$, soit à 15 carreaux de l'origine).
+      * pH à l'équivalence : $\text{pH}_E = 8,0$ (exactement au milieu du saut de pH, sur la ligne horizontale $\text{pH} = 8$).
+    - **Point de demi-équivalence (à $V_B = \frac{V_{BE}}{2} = 7,5 \text{ mL}$)** : $\text{pH} = \text{pK}_A = 3,0$.
+    - **Point particulier à $V_B = 6 \text{ mL}$ (Question 2-3-d)** :
+      * Lecture sur le graphe à $V_B = 6 \text{ mL}$ : $\text{pH} \approx 2,9$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Diffraction de l'onde Tsunami (Page 4)] ---
+- **Contexte de l'exercice** : Ondes mécaniques (Propagation et diffraction des ondes à la surface de l'eau).
+- **Description du dispositif ou montage** :
+  * **Géométrie** : Deux îles A et B séparées par un détroit de largeur $d = 100 \text{ km}$.
+  * **Onde incidente** : Onde rectiligne (fronts d'onde parallèles plans) de longueur d'onde $\lambda = 120 \text{ km}$.
+  * **Condition de diffraction** : La largeur de l'ouverture $d = 100 \text{ km}$ est du même ordre de grandeur et inférieure à la longueur d'onde $\lambda = 120 \text{ km}$ ($d \le \lambda$). La condition de diffraction est donc parfaitement vérifiée.
+  * **Aspect après le détroit** : L'onde transmise (diffractée) prend une forme circulaire centrée sur le milieu du détroit avec la même longueur d'onde $\lambda' = \lambda = 120 \text{ km}$.
+
+---
+
+### --- [FIGURE 1 DÉCODÉE : Réponse d'un dipôle RL à un échelon de tension (Page 5)] ---
+- **Contexte de l'exercice** : Électricité (Établissement du courant dans un circuit série $RL$).
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Intensité du courant $i(t)$ en milliampères ($\text{mA}$).
+    * *Échelle* : $1 \text{ carreau vertical} = 5 \text{ mA}$. Graduations chiffrées à $10, 20, 30 \text{ mA}$ (tous les 2 carreaux).
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    * *Échelle* : $1 \text{ carreau horizontal} = 1 \text{ ms}$. Graduations chiffrées à $0, 2, 4, 6, 8, 10 \text{ ms}$ (tous les 2 carreaux).
+  * **Allure de la courbe** : Croissance exponentielle asymptotique modélisant l'établissement du courant $i(t) = I_0 (1 - e^{-t/\tau})$.
+  * **Valeurs remarquables & points clés** :
+    - **Régime permanent (Asymptote horizontale)** : $I_0 = I_{\max} = 30 \text{ mA} = 30 \times 10^{-3} \text{ A}$.
+    - **Tangente à l'origine ($t = 0$)** : Tracée en pointillés.
+    - **Temps caractéristique $\tau$** : L'intersection de la tangente à l'origine avec l'asymptote $i = 30 \text{ mA}$ se produit exactement à l'abscisse $t = 2 \text{ ms}$. Ainsi, $\tau = 2 \text{ ms} = 2 \times 10^{-3} \text{ s}$.
+
+---
+
+### --- [FIGURE 2 DÉCODÉE : Montage de l'oscillateur RLC entretenu (Page 5)] ---
+- **Contexte de l'exercice** : Électricité (Oscillations électriques libres et entretien par un générateur de compensation d'énergie).
+- **Description du dispositif ou montage** :
+  * **Position 1 du commutateur $K$** : Charge du condensateur de capacité variable $C$ par le générateur idéal de tension de f.é.m. $E$.
+  * **Position 2 du commutateur $K$** : Décharge du condensateur dans le circuit série comprenant :
+    - Un condensateur de capacité $C$.
+    - Une bobine $(b)$ d'inductance $L$ et de résistance interne $r$.
+    - Un conducteur ohmique de résistance $R'$.
+    - Un générateur d'entretien $G$ délivrant une tension $u_G(t) = k \cdot i(t)$.
+  * **Conventions** :
+    - Sens du courant $i(t)$ indiqué dans le sens horaire lors de la décharge.
+    - Flechage en convention récepteur pour le condensateur ($u_C$) et le générateur d'entretien ($u_G$).
+
+---
+
+### --- [FIGURE 3 DÉCODÉE : Oscillogramme de la tension $u_C(t)$ entretenue (Page 5)] ---
+- **Contexte de l me'exercice** : Électricité (Régime périodique non amorti pour $k = r$).
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Tension aux bornes du condensateur $u_C(t)$ en Volts ($\text{V}$).
+    * *Échelle* : $1 \text{ carreau vertical} = 1 \text{ V}$. Graduation chiffrée "2" à 2 carreaux au-dessus de l'axe central.
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    * *Échelle* : $1 \text{ carreau horizontal} = 1 \text{ ms}$. Graduation chiffrée "2" à 2 carreaux de l'origine.
+  * **Allure de la courbe** : Sinusoïde parfaite d'amplitude constante (oscillations périodiques non amorties).
+  * **Valeurs remarquables & points clés** :
+    - **Amplitude maximale $U_m$** : $U_m = 4 \text{ V}$ (la crête atteint exactement 4 carreaux au-dessus de zéro).
+    - **Tension initiale à $t = 0$** : $u_C(0) = U_m = 4 \text{ V}$.
+    - **Période propre $T_0$** :
+      * Crête 1 à $t = 0 \text{ ms}$.
+      * Crête 2 à $t = 4 \text{ ms}$ (4 carreaux).
+      * Crête 3 à $t = 8 \text{ ms}$ (8 carreaux).
+      * Période propre lue directement : $T_0 = 4 \text{ ms} = 4 \times 10^{-3} \text{ s}$.
+
+---
+
+### --- [FIGURE 1 & 2 DÉCODÉES : Mouvement de levage de la charge (Page 6)] ---
+- **Contexte de l'exercice** : Mécanique (Mouvement rectiligne d'un solide soumis à son poids et à la tension d'un câble).
+- **Description du dispositif (Figure 1)** :
+  * Système (C) de masse $m = 400 \text{ kg}$.
+  * Repère d'espace $(O, \vec{k})$ vertical orienté vers le haut.
+  * Force appliquée : Tension $\vec{T}$ du câble orientée vers le haut.
+- **Analyse détaillée du graphe de vitesse $v_G(t)$ (Figure 2)** :
+  * **Grandeur en ordonnée (Axe Y)** : Vitesse du centre d'inertie $v_G$ en $\text{m}\cdot\text{s}^{-1}$.
+    * *Échelle* : $1 \text{ carreau vertical} = 2 \text{ m}\cdot\text{s}^{-1}$. Graduation chiffrée "4" à 2 carreaux de hauteur.
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ en secondes ($\text{s}$).
+    * *Échelle* : $1 \text{ carreau horizontal} = 1 \text{ s}$. Graduation chiffrée "1" à 1 carreau de l'origine.
+  * **Décomposition du mouvement par intervalles de temps** :
+    - **Intervalle $[0 ; 3\text{s}]$** : Segment de droite linéaire croissant.
+      * $v_G(0) = 2 \text{ m}\cdot\text{s}^{-1}$ (1 carreau au-dessus de l'origine).
+      * $v_G(3\text{s}) = 8 \text{ m}\cdot\text{s}^{-1}$ (4 carreaux de hauteur).
+      * Nature du mouvement : **Mouvement Rectiligne Uniformément Accéléré (MRUA)**.
+      * Accélération : $a_1 = \frac{8 - 2}{3 - 0} = 2 \text{ m}\cdot\text{s}^{-2}$.
+    - **Intervalle $[3\text{s} ; 4\text{s}]$** : Segment horizontal.
+      * $v_G(t) = 8 \text{ m}\cdot\text{s}^{-1} = \text{constante}$.
+      * Nature du mouvement : **Mouvement Rectiligne Uniforme (MRU)**.
+      * Accélération : $a_2 = 0 \text{ m}\cdot\text{s}^{-2}$.
+
+---
+
+### --- [FIGURE 3 DÉCODÉE : Chute verticale dans l'air (Page 6)] ---
+- **Contexte de l'exercice** : Mécanique (Chute verticale d'un solide avec frottement fluide).
+- **Description du dispositif** :
+  * Solide (S) de masse $m_S = 30 \text{ kg}$.
+  * Axé de référence $(O, \vec{j})$ vertical orienté **vers le bas**.
+  * Origine $O$ coïncidant avec la position initiale $G_S(t=0)$.
+  * Forces appliquées : Poids $\vec{P} = m_S g \vec{j}$ et force de frottement fluide $\vec{f} = -k v^2 \vec{j}$ (poussée d'Archimède négligée).
+
+---
+
+### --- [FIGURE 4 & 5 DÉCODÉES : Oscillateur horizontal et Graphes énergétiques (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique (Étude énergétique d'un système solide-ressort horizontal sans frottement).
+- **Description du dispositif (Figure 4)** :
+  * Solide (S) attaché à un ressort de raideur $k = 10 \text{ N}\cdot\text{m}^{-1}$.
+  * Repère $(O, \vec{i})$ horizontal, $O$ coïncide avec la position d'équilibre.
+  * Position initiale : Écarté de $x(0) = X_0 > 0$ et lâché sans vitesse initiale ($v_0 = 0$).
+
+- **Analyse détaillée des courbes d'énergie (Figure 5)** :
+  * **Grandeur en ordonnée (Axe Y)** : Énergies $E_c$ et $E_{pe}$ en millijoules ($\text{mJ}$).
+    * *Échelle* : $1 \text{ carreau vertical} = 0,5 \text{ mJ}$. Graduation chiffrée "0,5" au premier carreau.
+    * Valeur maximale de l'énergie (sommet des courbes) : 4 carreaux $= 4 \times 0,5 \text{ mJ} = 2,0 \text{ mJ}$.
+  * **Grandeur en abscisse (Axe X)** : Temps $t$.
+  * **Identification irréfutable des courbes (a) et (b)** :
+    - **Conditions initiales à $t = 0$** :
+      * Le solide est lâché sans vitesse initiale $\Rightarrow v(0) = 0 \Rightarrow E_c(0) = 0$.
+      * Le solide est écarté à la position $X_0 \Rightarrow E_{pe}(0) = \frac{1}{2} k X_0^2 = E_m$.
+    - **Courbe (a)** : Démarre à sa valeur maximale $2,0 \text{ mJ}$ à $t=0$. Elle représente donc **l'énergie potentielle d'élasticité $E_{pe}(t)$**.
+    - **Courbe (b)** : Démarre de zéro à $t=0$. Elle représente donc **l'énergie cinétique $E_c(t)$**.
+  * **Valeurs remarquables exploitables** :
+    - **Énergie mécanique du système $E_m$** : 
+      $$E_m = E_c(t) + E_{pe}(t) = 2,0 \text{ mJ} = 2,0 \times 10^{-3} \text{ J}$$
+    - **Déduction de l'amplitude $X_0$** : 
+      $$E_m = \frac{1}{2} k X_0^2 = 2,0 \times 10^{-3} \text{ J} \implies X_0 = \sqrt{\frac{2 E_m}{k}} = \sqrt{\frac{2 \times 2,0 \times 10^{-3}}{10}} = 0,02 \text{ m} = 2 \text{ cm}$$
+    - **Travail de la force de rappel $W_{A \rightarrow O}(\vec{T})$** :
+      $$W_{A \rightarrow O}(\vec{T}) = -\Delta E_{pe} = E_{pe}(A) - E_{pe}(O) = E_m - 0 = +2,0 \text{ mJ} = +2,0 \times 10^{-3} \text{ J}$$

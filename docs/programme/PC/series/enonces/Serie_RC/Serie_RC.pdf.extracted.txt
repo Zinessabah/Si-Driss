@@ -133,3 +133,163 @@ D. Zinessabah
 
 -- 4 of 4 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici le décodage technique, graphique et métrologique exhaustif de l'ensemble des figures, circuits et graphes présents dans le document.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1 – Graphe $u_C(t)$] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC – Charge d'un condensateur à courant constant).
+- **Description du dispositif ou montage** :
+  * Charge par un générateur de courant continu délivrant $I = 12\,\mu\text{A} = 12 \times 10^{-6}\text{ A}$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Tension $u_C(t)$ aux bornes du condensateur en volts ($\text{V}$). Échelle : graduée de 0 à 80 V par pas de 10 V (1 graduation majeure = 10 V ; subdivisions fines de 2 V).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ noté « Temps (s) » en secondes ($\text{s}$). Échelle : graduée de 0 à 7 s par pas de 1 s.
+  * **Allure de la courbe** : Droite linéaire passant par l'origine, traduisant une proportionnalité directe entre la tension et le temps.
+  * **Valeurs remarquables & points clés explicitement repérés sur le graphe** :
+    - $(t_0 = 0\text{ s} \,;\, u_C = 0\text{ V})$
+    - $(t_1 = 1{,}5\text{ s} \,;\, u_C = 18\text{ V})$
+    - $(t_2 = 3\text{ s} \,;\, u_C = 36\text{ V})$
+    - $(t_3 = 4{,}5\text{ s} \,;\, u_C = 54\text{ V})$
+    - $(t_4 = 6\text{ s} \,;\, u_C = 72\text{ V})$
+  * **Pente (coefficient directeur)** : 
+    $$\frac{\Delta u_C}{\Delta t} = \frac{72 - 0}{6 - 0} = \frac{54 - 18}{4{,}5 - 1{,}5} = 12\text{ V}\cdot\text{s}^{-1}$$
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation charge-courant constant : $q(t) = I \cdot t$
+  * Relation tension-charge : $u_C(t) = \frac{q(t)}{C} = \frac{I}{C}\cdot t$
+  * Identification de la pente : $\frac{I}{C} = 12\text{ V/s} \implies C = \frac{I}{12} = \frac{12 \times 10^{-6}\text{ A}}{12\text{ V/s}} = 1{,}0 \times 10^{-6}\text{ F} = 1{,}0\,\mu\text{F}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2 (Partie I) – Schéma du circuit de charge/décharge] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC – Charge et décharge par commutateur à deux positions).
+- **Description du dispositif ou montage** :
+  * **Générateur** : Idéal de tension continue de f.é.m. $E$ (cercle bleu avec flèche orientée vers le haut).
+  * **Commutateur K** : Sélecteur à 2 positions :
+    - *Position 1* : Relie le générateur au dipôle RC (circuit de charge).
+    - *Position 2* : Court-circuite le générateur et boucle le dipôle RC sur un fil de connexion (circuit de décharge).
+  * **Branche centrale commune** :
+    - Ampèremètre $\text{A}$ (en série, borne d'entrée en haut).
+    - Conducteur ohmique de résistance $R$.
+    - Condensateur de capacité $C$ (armature supérieure notée $A$, armature inférieure notée $B$).
+    - Voltmètre $\text{V}$ branché en dérivation aux bornes du condensateur (borne V sur l'armature A, borne COM sur l'armature B).
+  * **Flèches et conventions d'orientation** :
+    - Courant $i(t)$ : Flèche orientée vers le bas dans la branche médiane (de la position 1/2 vers le bas).
+    - Tension $u_R(t)$ : Flèche orientée vers le haut (opposée à $i$, convention récepteur).
+    - Tension $u_C(t)$ : Flèche orientée vers le haut, de $B$ vers $A$ (opposée à $i$, convention récepteur).
+- **Formules et équations exploitables déduites de la figure** :
+  * En position 1 (charge) : $E = u_R + u_C \iff R\,i + u_C = E \iff R\,C\,\frac{\mathrm{d}u_C}{\mathrm{d}t} + u_C = E$.
+  * En position 2 (décharge) : $u_R + u_C = 0 \iff R\,C\,\frac{\mathrm{d}u_C}{\mathrm{d}t} + u_C = 0$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3 – Figure 1 (Schéma du circuit) et Figure 2 (Courbe de charge)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC – Réponse indicielle à un échelon de tension).
+- **Description du dispositif de la Figure 1** :
+  * Circuit série fermé comprenant :
+    - Générateur idéal de f.é.m. $E$ (pôle positif vers le haut, courant $i$ sortant du pôle positif).
+    - Interrupteur $K$.
+    - Conducteur ohmique de résistance $R$.
+    - Condensateur initialement déchargé de capacité $C$.
+- **Analyse détaillée du graphe (Figure 2)** :
+  * **Grandeur en ordonnée (Axe Y)** : Tension $u_C$ en volts ($\text{V}$).
+    - Échelle : Graduée de 0 à 14 V avec des repères principaux tous les 2 V ($0, 2, 4, 6, 8, 10, 12$).
+    - Grille secondaire : Chaque intervalle de 2 V est divisé en 5 carreaux $\implies 0{,}4\text{ V}$ par division fine.
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ en secondes ($\text{s}$).
+    - Échelle : Graduée de 0 à 5 s avec des repères principaux tous les 1 s ($0, 1, 2, 3, 4, 5$).
+    - Grille secondaire : Chaque intervalle de 1 s est divisé en 5 carreaux $\implies 0{,}2\text{ s}$ par division fine.
+  * **Allure de la courbe** : Exponentielle croissante partant de l'origine.
+  * **Valeurs remarquables & points clés** :
+    - Valeur initiale à $t = 0\text{ s}$ : $u_C(0) = 0\text{ V}$.
+    - Valeur en régime permanent (asymptote horizontale) : $u_C(\infty) = E = 12\text{ V}$.
+    - Tangente à l'origine ($t=0$) : Tracée en trait fin continu noir. Elle coupe l'asymptote horizontale $u_C = 12\text{ V}$ exactement à l'abscisse $t = 1{,}0\text{ s}$.
+    - Constante de temps déduite : $\tau = 1{,}0\text{ s}$.
+    - Vérification à $t = \tau = 1\text{ s}$ : $u_C(\tau) = 0{,}632 \times 12\text{ V} \approx 7{,}58\text{ V}$ (sur la courbe, à $t = 1\text{ s}$, la valeur est située juste sous le 4ème carreau au-dessus de 6 V, soit à $6 + 4 \times 0{,}4 = 7{,}6\text{ V}$).
+    - Régime permanent atteint à $t \approx 5\tau = 5{,}0\text{ s}$ où $u_C(5) \approx 12\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $u_C(t) = E\left(1 - \mathrm{e}^{-t/\tau}\right)$ avec $E = 12\text{ V}$ et $\tau = 1\text{ s}$.
+  * Avec $\tau = R \cdot C = 1\text{ s}$, si $R = 1\text{ k}\Omega = 10^3\,\Omega$, on obtient $C = \frac{\tau}{R} = 10^{-3}\text{ F} = 1\text{ mF}$.
+  * Énergie maximale stockée : $E_e = \frac{1}{2}\,C\,E^2 = \frac{1}{2} \times 10^{-3} \times 12^2 = 72\text{ mJ}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4 – Graphe $\ln(u_C) = f(t)$] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC – Étude de la décharge d'un condensateur sous forme linéarisée).
+- **Description du dispositif ou montage** :
+  * Décharge d'un condensateur de capacité $C$ préalablement chargé sous une tension $E$, à travers un résistor $R = 2\text{ k}\Omega = 2000\,\Omega$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Fonction $\ln(u_C)$ (sans unité).
+    - Échelle : Graduée de 0 à 2 avec des repères majeurs tous les 0,5 ($0\,;\, 0{,}5\,;\, 1\,;\, 1{,}5\,;\, 2$).
+    - Grille fine : 5 carreaux par intervalle de 0,5 $\implies 0{,}1$ par division fine.
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle : Graduée de 0 à 6 ms de 1 en 1 ms.
+    - Grille fine : 5 carreaux par milliseconde $\implies 0{,}2\text{ ms}$ par division fine.
+  * **Allure de la courbe** : Droite affine décroissante de la forme $\ln(u_C) = a \cdot t + b$.
+  * **Valeurs remarquables & points clés** :
+    - Ordonnée à l'origine (à $t = 0$) : $\ln(u_C(0)) = \ln(E) = 1{,}8$ (exactement au 3ème petit carreau au-dessus de 1,5).
+    - Intersection avec l'axe horizontal ($\ln(u_C) = 0$) : $t_0 = 5{,}4\text{ ms}$ (2 carreaux fins avant 5,6 ou 2 divisions fines à droite de 5,0).
+    - Autre point remarquable : à $t = 3\text{ ms}$, $\ln(u_C) = 0{,}8$.
+  * **Pente (coefficient directeur)** :
+    $$a = \frac{0 - 1{,}8}{5{,}4 \times 10^{-3} - 0} = -\frac{1{,}8}{5{,}4 \times 10^{-3}} = -\frac{1}{3 \times 10^{-3}\text{ s}} \approx -333{,}3\text{ s}^{-1}$$
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation de la droite : $\ln(u_C) = -\frac{1}{\tau}\,t + \ln(E)$.
+  * Valeur de $E$ : $\ln(E) = 1{,}8 \implies E = \mathrm{e}^{1{,}8} \approx 6{,}05\text{ V} \approx 6\text{ V}$.
+  * Constante de temps : $\tau = -\frac{1}{a} = 3{,}0\text{ ms} = 3{,}0 \times 10^{-3}\text{ s}$.
+  * Capacité $C$ : $C = \frac{\tau}{R} = \frac{3{,}0 \times 10^{-3}\text{ s}}{2000\,\Omega} = 1{,}5 \times 10^{-6}\text{ F} = 1{,}5\,\mu\text{F}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 5 – Figure 1 (Montage d'une minuterie d'escalier)] ---
+- **Contexte de l'exercice** : Électricité appliquée (Système automatisé de minuterie basé sur le dipôle RC).
+- **Description du dispositif ou montage** :
+  * **Boucle de charge principale** :
+    - Générateur continu idéal de f.é.m. $E$ (pôle $+$ en haut, pôle $-$ relié à la ligne de masse inférieure D).
+    - Interrupteur général $K$ en série sur la branche supérieure.
+    - Conducteur ohmique de résistance $R$ placé entre les nœuds A et B.
+    - Condensateur de capacité $C = 220\,\mu\text{F}$ branché entre le nœud B et le nœud D.
+  * **Boucle de commande (remise à zéro)** :
+    - Bouton poussoir $P$ monté en dérivation directe aux bornes du condensateur (entre les bornes B et D). L'appui court-circuite et décharge instantanément le condensateur.
+  * **Bloc de détection et actionneur** :
+    - « Composant électronique » branché en parallèle aux bornes du condensateur (entrée connectée aux points B et D), avec impédance d'entrée infinie (le courant d'entrée reste nul à tout instant).
+    - Lampe d'éclairage L connectée en sortie du composant électronique.
+  * **Fléchage des tensions** :
+    - Tension aux bornes du condensateur : notée $u_C$, flèche orientée de D vers B (convention récepteur).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 5 – Figure 2 (Courbe de réponse $u_C(t)$ de la minuterie)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC – Détermination expérimentale des paramètres d'une minuterie).
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Tension $u_C(\text{V})$ aux bornes du condensateur en volts.
+    - Échelle : De 0 à 25 V, graduée tous les 5 V ($0, 5, 10, 15, 20, 25$).
+    - Grille fine : Chaque intervalle de 5 V comporte 5 carreaux $\implies 1\text{ V}$ par carreau vertical.
+  * **Grandeur en abscisse (Axe X)** : Temps $t(\text{s})$ en secondes.
+    - Échelle : De 0 à 180 s, graduée tous les 20 s ($0, 20, 40, 60, 80, 100, 120, 140, 160, 180$).
+    - Grille : Chaque pas de 20 s comporte 2 grands carreaux $\implies 10\text{ s}$ par division/carreau horizontal.
+  * **Allure de la courbe** : Évolution exponentielle asymptotique typique d'une charge d'un dipôle RC.
+  * **Valeurs remarquables & points clés** :
+    - Condition initiale : $u_C(0) = 0\text{ V}$.
+    - Asymptote horizontale (tension maximale en régime permanent) : $u_{C,\infty} = A = E = 25\text{ V}$.
+    - Tangente à l'origine ($t=0$) : Ligne pointillée tracée dès l'origine. Elle coupe l'asymptote $u_C = 25\text{ V}$ exactement à l'abscisse :
+      $$t = \tau = 50\text{ s}$$
+      (point de coordonnées $(50\text{ s} \,;\, 25\text{ V})$, situé pile au milieu de l'intervalle [40 s, 60 s]).
+    - Seuil de déclenchement $U_S = 15\text{ V}$ :
+      - Pour l'ordonnée $u_C = 15\text{ V}$ (ligne horizontale majeure à 15 V), l'intersection avec la courbe expérimentale se situe à :
+        $$t_S \approx 46\text{ s}$$
+        (lecture graphique : à un peu plus de 4,5 carreaux de 10 s).
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation horaire : $u_C(t) = 25\left(1 - \mathrm{e}^{-t/50}\right)\text{ (en V)}$.
+  * Résistance du circuit :
+    $$R = \frac{\tau}{C} = \frac{50\text{ s}}{220 \times 10^{-6}\text{ F}} \approx 2{,}27 \times 10^5\,\Omega \approx 227\text{ k}\Omega$$
+  * Calcul analytique exact de la date d'extinction $t_S$ pour $U_S = 15\text{ V}$ :
+    $$U_S = E\left(1 - \mathrm{e}^{-t_S/\tau}\right) \implies t_S = -\tau \cdot \ln\left(1 - \frac{U_S}{E}\right) = -50 \cdot \ln\left(1 - \frac{15}{25}\right) = -50 \cdot \ln(0{,}4) \approx 45{,}8\text{ s}$$
+  * Comparaison avec $\Delta t = 80\text{ s}$ :
+    $$t_S \approx 45{,}8\text{ s} < \Delta t = 80\text{ s}$$
+    (La lampe s'éteint avant l'arrivée de l'habitant).
+  * Résistance minimale limite $R_S$ pour un fonctionnement d'au moins $80\text{ s}$ :
+    $$\tau_S \ge \frac{\Delta t}{-\ln(0{,}4)} = \frac{80}{0{,}9163} \approx 87{,}3\text{ s} \implies R_S = \frac{\tau_S}{C} = \frac{87{,}3}{220 \times 10^{-6}} \approx 3{,}97 \times 10^5\,\Omega \approx 397\text{ k}\Omega$$

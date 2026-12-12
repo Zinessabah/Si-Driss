@@ -331,3 +331,156 @@ positif.
 
 -- 7 of 7 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici l'analyse décodée et exhaustive de l'ensemble des figures, schémas de montages, circuits électriques, oscillogrammes et graphes expérimentaux du sujet d'examen national (Session de Rattrapage 2011 - Option PC, Tr. Fr.).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Dispositif de dosage pH-métrique (Page 2)] ---
+- **Contexte de l'exercice** : Chimie (Titrage pH-métrique de l'acide méthanoïque par la soude).
+- **Description du dispositif ou montage** :
+  * **Composants & numérotation des éléments** :
+    * **(1)** : Burette graduée (contenant la solution titrante d'hydroxyde de sodium $S_b : \text{Na}^+_{(aq)} + \text{HO}^-_{(aq)}$ de concentration $C_b = 10^{-2}\text{ mol.L}^{-1}$).
+    * **(2)** : Becher (contenant le volume $V_a = 20\text{ mL}$ de la solution titrée d'acide méthanoïque $S_a$).
+    * **(3)** : Agitateur magnétique (socle motorisé).
+    * **(4)** : Solution titrée / Mélange réactionnel d'acide méthanoïque et d'hydroxyde de sodium.
+    * **Sonde & Appareil de mesure** : Électrode combinée immergée dans le bécher, reliée au **pH-mètre**.
+  * **Valeur affichée sur l'écran** : Le pH-mètre indique un pH de **$3{,}74$** (obtenu pour un volume versé $V_b = 10\text{ mL}$).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figures 1 & 2 - Propagation d'ondes ultrasonores dans l'air (Page 3)] ---
+- **Contexte de l'exercice** : Physique - Ondes mécaniques progressives (Détermination de la célérité des ultrasons dans l'air).
+- **Description du dispositif ou montage (Figure 1)** :
+  * **Émetteur E** : Émetteur fixe d'impulsions ultrasonores.
+  * **Récepteurs $R_1$ et $R_2$** : Alignés sur un banc d'essai rectiligne dans l'air à une distance relative **$d = 0{,}5\text{ m}$** l'un de l'autre.
+  * **Mesure de temps** : Les signaux captés par $R_1$ et $R_2$ sont envoyés respectivement sur les voies $Y_1$ et $Y_2$ d'un oscilloscope.
+- **Analyse détaillée du graphe / de l'oscillogramme (Figure 2)** :
+  * **Grandeur en ordonnée** : Tension des signaux reçus (en unité arbitraire / V).
+  * **Grandeur en abscisse** : Temps $t$.
+  * **Échelle horizontale** : Un rectangle repère indique que **$1\text{ grand carreau} = 0{,}2\text{ ms}$**.
+  * **Allure de la courbe** : Deux paquets d'ondes sinusoïdales amorties décalés dans le temps.
+    * Le point **A** marque le début de la réception du signal au niveau du récepteur $R_1$.
+    * Le point **B** marque le début de la réception du signal au niveau du récepteur $R_2$.
+  * **Valeurs remarquables & Décalage temporel ($\tau$)** :
+    * En comptant les carreaux entre le point A et le point B : le retard horaire correspond exactement à **$7{,}5\text{ divisions}$** de $0{,}2\text{ ms}$, soit **$\tau = 1{,}5\text{ ms} = 1{,}5 \times 10^{-3}\text{ s}$**.
+- **Formules et équations exploitables déduites de la figure** :
+  * Vitesse de propagation dans l'air : $v_{\text{air}} = \dfrac{d}{\tau} = \dfrac{0{,}5\text{ m}}{1{,}5 \times 10^{-3}\text{ s}} = 333{,}33\text{ m.s}^{-1}$.
+  * Relation entre les élongations : $y_B(t) = y_A(t - \tau)$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figures 3 & 4 - Échographie d'une nappe de pétrole (Page 4)] ---
+- **Contexte de l'exercice** : Physique - Ondes (Réflexion d'ondes ultrasonores / Échographie sous-terraine).
+- **Description du dispositif ou montage (Figure 3)** :
+  * **Sonde** : Positionnée au-dessus de la couche de pétrole brut, émettant une onde vers le bas perpendiculairement à la surface.
+  * **Milieux & Interfaces** :
+    * Surface libre du pétrole (première réflexion).
+    * Fond de la couche de pétrole (seconde réflexion).
+    * Épaisseur de la couche : $L$.
+- **Analyse détaillée du graphe d'impulsions (Figure 4)** :
+  * **Grandeur en ordonnée** : Amplitude des raies/pics réfléchis.
+  * **Grandeur en abscisse** : Temps $t$ en millisecondes ($\text{ms}$).
+  * **Positions des raies (Pics de réflexion)** :
+    * **Raie $P_1$** (Réflexion sur la surface libre) : Détectée à l'instant **$t_1 = 1{,}0\text{ ms}$**.
+    * **Raie $P_2$** (Réflexion sur le fond) : Détectée à l'instant **$t_2 = 2{,}2\text{ ms}$**.
+  * **Durée du trajet aller-retour dans le pétrole** :
+    * $\Delta t = t_2 - t_1 = 2{,}2 - 1{,}0 = 1{,}2\text{ ms} = 1{,}2 \times 10^{-3}\text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $2 L = v \cdot \Delta t \implies L = \dfrac{v \cdot (t_2 - t_1)}{2}$ avec $v = 1{,}3\text{ km.s}^{-1} = 1300\text{ m.s}^{-1}$.
+  * $L = \dfrac{1300 \times 1{,}2 \times 10^{-3}}{2} = 0{,}78\text{ m} = 78\text{ cm}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Décharge d'un condensateur RC (Page 4)] ---
+- **Contexte de l'exercice** : Électricité (Dipôle RC - Décharge d'un condensateur à travers une résistance $R = 200\,\Omega$).
+- **Analyse détaillée du graphe $u_C(t)$** :
+  * **Grandeur en ordonnée (Y)** : Tension aux bornes du condensateur $u_C(t)$ en Volts ($\text{V}$).
+    * Échelle : $1\text{ grand carreau} = 4\text{ V}$ (Graduations de 0 à 12 V par pas de 4 V).
+  * **Grandeur en abscisse (X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    * Échelle : $1\text{ grand carreau} = 3\text{ ms}$ (Graduations : 0, 3, 6, 9, 12 ms).
+  * **Allure de la courbe** : Exponentielle décroissante.
+  * **Valeurs remarquables & points clés** :
+    * **Tension initiale ($t=0$)** : $u_C(0) = U_0 = 12\text{ V}$.
+    * **Asymptote horizontale** : $u_C(\infty) = 0\text{ V}$.
+    * **Tangente à l'origine ($t=0$)** : Tracée sur le graphe en pointillés. Elle intersecte l'axe des temps ($u_C = 0\text{ V}$) exactement au point d'abscisse **$t = \tau = 3\text{ ms}$**.
+- **Formules et équations exploitables déduites de la figure** :
+  * Détermination de la constante de temps : $\tau = 3\text{ ms} = 3 \times 10^{-3}\text{ s}$.
+  * Déduction de la capacité $C$ : $C = \dfrac{\tau}{R} = \dfrac{3 \times 10^{-3}\text{ s}}{200\,\Omega} = 1{,}5 \times 10^{-5}\text{ F} = 15\,\mu\text{F}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figures 2 & 3 - Circuit RLC et oscillogramme de décharge amortie (Page 5)] ---
+- **Contexte de l'exercice** : Électricité (Circuit RLC série en régime pseudo-périodique pour l'ajustement d'une fréquence musicale).
+- **Description du schéma de montage (Figure 2)** :
+  * **Générateur de tension** : f.é.m $E = 12\text{ V}$ (résistance interne négligeable).
+  * **Interrupteur $K$** : Double position ($0$, $1$, $2$).
+    * Position (1) : Charge du condensateur de capacité $C' = 0{,}5\,\mu\text{F}$.
+    * Position (2) : Décharge dans le dipôle RL formé par un conducteur ohmique $R = 200\,\Omega$ et une bobine d'inductance $L$ ajustable.
+- **Analyse détaillée du graphe $u_{C'}(t)$ (Figure 3)** :
+  * **Grandeur en ordonnée (Y)** : Tension $u_{C'}(t)$ en Volts ($\text{V}$).
+    * Échelle : $1\text{ grand carreau (5 petites divisions)} = 3\text{ V}$. Graduations : $-6, -3, 0, 3, 6, 9\text{ V}$.
+  * **Grandeur en abscisse (X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    * Échelle : $1\text{ grand carreau (5 petites divisions)} = 2\text{ ms}$ (soit $1\text{ petite division} = 0{,}4\text{ ms}$). Graduations : $0, 2, 4, 6, 8\text{ ms}$.
+  * **Allure de la courbe** : Oscillations sinusoïdales amorties (régime pseudo-périodique).
+  * **Valeurs remarquables** :
+    * **Tension maximale initiale** à $t=0$ : $u_{C'}(0) = E = 12\text{ V}$.
+    * **Pseudo-période $T$** :
+      * Premier sommet / maximum : $t = 0\text{ ms}$.
+      * Deuxième sommet / maximum : $t = 2{,}5\text{ ms}$.
+      * Troisième sommet / maximum : $t = 5{,}0\text{ ms}$.
+      * Donc la pseudo-période est **$T = 2{,}5\text{ ms} = 2{,}5 \times 10^{-3}\text{ s}$**.
+    * **Analyse au point $t = 3{,}4\text{ ms}$** :
+      * L'instant $t = 3{,}4\text{ ms}$ correspond exactement au **deuxième creux (minimum local)** de la courbe.
+      * À cet instant extremum, la dérivée est nulle : $\dfrac{du_{C'}}{dt} = 0 \implies i(t) = C' \dfrac{du_{C'}}{dt} = 0\text{ A}$.
+      * L'énergie magnétique de la bobine est donc nulle ($E_m = 0$).
+      * La valeur lue sur la courbe à cet instant est $u_{C'}(3{,}4\text{ ms}) = -5{,}0\text{ V}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Période propre $T_0 \approx T = 2{,}5\text{ ms} = 2\pi \sqrt{L \cdot C'}$.
+  * Inductance $L = \dfrac{T_0^2}{4 \pi^2 C'}$.
+  * Énergie totale à $t = 3{,}4\text{ ms}$ : $\mathcal{E}_T = \mathcal{E}_e + \mathcal{E}_m = \dfrac{1}{2} C' u_{C'}^2(3{,}4) + 0 = \dfrac{1}{2} \times (0{,}5 \times 10^{-6}) \times (-5)^2 = 6{,}25 \times 10^{-6}\text{ J}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Système mécanique Poulie-Solide en rotation/translation (Page 6)] ---
+- **Contexte de l'exercice** : Mécanique (Situation 1 - Étude dynamique d'une grue modélisée par une poulie et une charge).
+- **Description du dispositif (Figure 1)** :
+  * **Poulie $(\mathcal{P})$** : Homogène, de rayon $r = 20\text{ cm} = 0{,}2\text{ m}$, tournant autour d'un axe horizontal fixe $(\Delta)$ avec un moment d'inertie $J_\Delta$.
+  * **Solide $(S_1)$** : Masse $m_1 = 50\text{ kg}$, suspendu à la poulie par un fil inextensible et de masse négligeable.
+  * **Repère d'espace** : Axe vertical $(O, \vec{k})$ orienté vers le haut avec l'origine $O$ coïncidant avec le centre de gravité $G_1$ du solide à $t_0 = 0$.
+  * **Action motrice** : Couple moteur de moment constant $\mathcal{M} = 104{,}2\text{ N.m}$ faisant tourner la poulie et monter $(S_1)$.
+  * **Équation horaire expérimentale** : $z(t) = 0{,}2 \cdot t^2$.
+- **Formules exploitables déduites du dispositif** :
+  * Par double dérivation : $a_{G1} = \dfrac{d^2z}{dt^2} = 2 \times 0{,}2 = 0{,}4\text{ m.s}^{-2}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figures 2 & 3 - Oscillateur mécanique horizontal (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique (Situation 2 - Étude dynamique et énergétique d'un oscillateur élastique horizontal $\{S_2 - \text{ressort}\}$).
+- **Description du dispositif (Figure 2)** :
+  * **Solide $(S_2)$** : Masse $m_2 = 182\text{ g} = 0{,}182\text{ kg}$, glissant sans frottement sur un plan horizontal.
+  * **Ressort** : Spire non jointives, raideur $K$, fixé à un support rigide à gauche.
+  * **Repère d'espace** : Axe $(O, \vec{i})$ horizontal orienté vers la droite, origine $O$ à la position d'équilibre du centre de gravité $G_2$.
+- **Analyse détaillée du graphe $x(t)$ (Figure 3)** :
+  * **Grandeur en ordonnée (Y)** : Position $x(t)$ en centimètres ($\text{cm}$).
+    * Échelle : $1\text{ carreau} = 2\text{ cm}$. Graduations : $-4, -2, 0, 2, 4\text{ cm}$.
+  * **Grandeur en abscisse (X)** : Temps $t$ en secondes ($\text{s}$).
+    * Échelle : $1\text{ grand carreau} = 0{,}3\text{ s}$. Graduations : $0, 0.3, 0.6, 0.9, 1.2\text{ s}$.
+  * **Allure de la courbe** : Sinusoïde non amortie de formule $x(t) = X_m \cos\left(\dfrac{2\pi}{T_0} t + \varphi\right)$.
+  * **Valeurs remarquables** :
+    * **Amplitude $X_m$** : $X_m = 4\text{ cm} = 0{,}04\text{ m}$.
+    * **Position initiale ($t=0$)** : $x(0) = +4\text{ cm} = X_m$.
+    * **Phase à l'origine $\varphi$** : $X_m \cos(\varphi) = X_m \implies \cos(\varphi) = 1 \implies \mathbf{\varphi = 0\text{ rad}}$.
+    * **Période propre $T_0$** :
+      * La courbe effectue une oscillation complète entre $t = 0\text{ s}$ et $t = 0{,}6\text{ s}$.
+      * Deuxième oscillation complète terminée à $t = 1{,}2\text{ s}$.
+      * Donc la période propre est **$T_0 = 0{,}6\text{ s}$**.
+- **Formules et équations exploitables déduites de la figure** :
+  * Raideur du ressort : $T_0 = 2\pi \sqrt{\dfrac{m_2}{K}} \implies K = \dfrac{4 \pi^2 \cdot m_2}{T_0^2} = \dfrac{4 \times 10 \times 0{,}182}{(0{,}6)^2} = 20{,}22\text{ N.m}^{-1} \approx 20\text{ N.m}^{-1}$.
+  * Énergie mécanique totale : $E_m = \dfrac{1}{2} K X_m^2 = E_c + E_{pe} = \dfrac{1}{2} m_2 v^2 + \dfrac{1}{2} K x^2$.
+  * Vitesse au passage par la position d'équilibre dans le sens positif ($x=0$, $v > 0$) : $V_{G2} = X_m \omega_0 = X_m \dfrac{2\pi}{T_0} = 0{,}04 \times \dfrac{2\pi}{0{,}6} \approx 0{,}42\text{ m.s}^{-1}$.

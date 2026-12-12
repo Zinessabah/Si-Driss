@@ -304,3 +304,147 @@ m
 
 -- 6 of 6 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici l'analyse minutieuse et l'explicitation intégrale de l'ensemble des figures, montages électriques, oscillogrammes et graphes expérimentaux présents dans le sujet officiel de la session de rattrapage 2013 (Filière PC / SVT - Option Française).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Chimie - Figure de la Partie 2 (Suivi temporel $x(t)$)] ---
+- **Contexte de l'exercice** : Chimie – Cinétique chimique (Synthèse du méthanoate d'éthyle, réaction d'estérification).
+- **Description du dispositif ou montage** :
+  * Mélange équimolaire d'acide méthanoïque ($n_0 = 100\text{ mmol}$) et d'éthanol ($n_0 = 100\text{ mmol}$) avec quelques gouttes d'acide sulfurique concentré (catalyseur), porté à température constante dans un bain-marie. Volume total $V = 25\text{ mL}$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Avancement $x$ en millimoles ($\text{mmol}$).
+    - Échelle : $1\text{ grande division} = 10\text{ mmol}$ (marquages explicites à $20, 40, 60\text{ mmol}$).
+    - Chaque grande division est divisée en $5\text{ carreaux}$, soit $1\text{ carreau} = 2\text{ mmol}$.
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en minutes ($\text{min}$).
+    - Échelle : $1\text{ grande division} = 10\text{ min}$ (marquages tous les $20\text{ min}$ : $0, 20, 40, 60, 80\text{ min}$).
+    - Chaque grande division contient $5\text{ carreaux}$, soit $1\text{ carreau} = 2\text{ min}$.
+  * **Allure de la courbe** : Courbe croissante de type cinétique athermique/lente se stabilisant vers une valeur limite à l'équilibre.
+  * **Valeurs remarquables & points clés** :
+    - **À $t = 0$** : $x(0) = 0\text{ mmol}$.
+    - **Avancement final / à l'équilibre $x_{eq}$** : L'asymptote horizontale s'établit à $x_{eq} = 66,7\text{ mmol}$ (ou $67\text{ mmol}$ sur le réseau de lignes, correspondant exactement à $3\text{ carreaux et demi}$ au-dessus de $60\text{ mmol}$).
+    - **Temps de demi-réaction $t_{1/2}$** : Pour $x(t_{1/2}) = \frac{x_{eq}}{2} = 33,35\text{ mmol}$, la lecture graphique donne $t_{1/2} \approx 9\text{ à } 10\text{ min}$.
+    - **Tangente $(T)$ au point $t = 20\text{ min}$** : La droite tangente $(T)$ est tracée sur la figure.
+      * Elle passe par le point de tangence $(t = 20\text{ min}, x = 50\text{ mmol})$.
+      * Elle coupe l'axe des ordonnées ($t = 0$) à la valeur $x = 20\text{ mmol}$.
+      * Autre point remarquable de $(T)$ : $(t = 40\text{ min}, x = 80\text{ mmol})$.
+      * Pente de la tangente : $\frac{dx}{dt} = \frac{80 - 20}{40 - 0} = \frac{60\text{ mmol}}{40\text{ min}} = 1,5\text{ mmol}\cdot\text{min}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Vitesse volumique de réaction à $t = 20\text{ min}$ :
+    $$v(t = 20\text{ min}) = \frac{1}{V} \cdot \left(\frac{dx}{dt}\right)_{t=20}$$
+    $$v(20\text{ min}) = \frac{1}{25 \cdot 10^{-3}\text{ L}} \times 1,5 \cdot 10^{-3}\text{ mol}\cdot\text{min}^{-1} = 6,0 \cdot 10^{-2}\text{ mol}\cdot\text{L}^{-1}\cdot\text{min}^{-1}$$
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Électricité - Figure 1 (Montage RL - Réponse à un échelon de tension)] ---
+- **Contexte de l'exercice** : Électricité – Étude du dipôle RL (Établissement du courant).
+- **Description du dispositif ou montage** :
+  * **Source de tension** : Générateur idéal de tension continue de force électromotrice $E = 12\text{ V}$.
+  * **Dipôles en série** :
+    - Interrupteur $K$.
+    - Résistor de résistance $R = 42\ \Omega$.
+    - Bobine d'inductance $L$ et de résistance interne $r$ (entre les bornes B et C).
+  * **Conventions d'orientation** :
+    - Le courant $i(t)$ sort par le pôle positif du générateur (flèche vers le haut).
+    - La tension aux bornes du résistor $u_R(t)$ est représentée en convention récepteur par une flèche orientée de B vers A (opposée au courant $i$).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Électricité - Figure 2 (Évolution temporel de $u_R(t)$)] ---
+- **Contexte de l'exercice** : Électricité – Établissement du courant dans un dipôle RL.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Tension $u_R(t)$ aux bornes du résistor en Volts ($\text{V}$).
+    - Échelle : $1\text{ grande division} = 2\text{ V}$ (repères explicites à $0, 2, 6, 10\text{ V}$).
+    - $1\text{ carreau fine graduation} = 0,4\text{ V}$ ($5\text{ carreaux} = 2\text{ V}$).
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle : $1\text{ grande division} = 5\text{ ms}$ (repères explicites à $0, 5, 15, 25\text{ ms}$).
+    - $1\text{ carreau fine graduation} = 1\text{ ms}$.
+  * **Allure de la courbe** : Croissance exponentielle standard d'un dipôle RL sous tension continue.
+  * **Valeurs remarquables & points clés** :
+    - **Régime initial ($t = 0$)** : $u_R(0) = 0\text{ V}$ (continuité de l'intensité dans la bobine $i(0) = 0\text{ A}$).
+    - **Régime permanent ($t \to \infty$)** : Asymptote horizontale située à $u_{R,\max} = 10,5\text{ V}$ (soit $1,25\text{ carreau}$ au-dessus de $10\text{ V}$).
+    - **Constante de temps $\tau$** :
+      - Pour $t = \tau$, la tension vaut $u_R(\tau) = 0,63 \times u_{R,\max} = 0,63 \times 10,5\text{ V} \approx 6,6\text{ V}$.
+      - Détermination par abscisse correspondant à $u_R = 6,6\text{ V}$ ou par tangente à l'origine : $\tau = 2,5\text{ ms} = 2,5 \cdot 10^{-3}\text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Expression en régime permanent : $I_0 = \frac{u_{R,\max}}{R} = \frac{E}{R+r} \implies 10,5 = \frac{42}{42+r} \times 12 \implies r = 6\ \Omega$.
+  * Constante de temps : $\tau = \frac{L}{R+r} \implies L = \tau \cdot (R+r) = 2,5 \cdot 10^{-3} \times 48 = 0,12\text{ H} = 120\text{ mH}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Électricité - Figure 3 (Circuit RLC pseudo-oscillant)] ---
+- **Contexte de l'exercice** : Électricité – Oscillations libres amorties dans un circuit RLC série.
+- **Description du dispositif ou montage** :
+  * Association en série :
+    - Condensateur de capacité $C = 0,2\ \mu\text{F}$, initialement chargé sous la tension $U_0$. Flèche de tension $u_C$ orientée du bas vers le haut.
+    - Résistor de résistance $R' = 200\ \Omega$.
+    - Bobine $(L, r)$ entre les points B et C.
+    - Interrupteur $K$ fermé à $t=0$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Électricité - Figure 4 (Oscillogramme de $u_C(t)$)] ---
+- **Contexte de l'exercice** : Électricité – Régime pseudo-périodique du circuit RLC.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Tension $u_C(t)$ en Volts ($\text{V}$).
+    - L'axe central horizontal représente la tension nulle ($0\text{ V}$).
+    - Échelle : $1\text{ grande division} = 1\text{ V}$ (repère $+1\text{ V}$ placé à une grande division au-dessus de zéro).
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    - Graduations : La valeur $\frac{\pi}{5}\text{ ms}$ est annotée à la $2^{\text{ème}}$ division principale à partir de l'origine.
+    - Par conséquent, $1\text{ grande division} = \frac{\pi}{10}\text{ ms} \approx 0,314\text{ ms}$.
+  * **Allure de la courbe** : Pseudo-oscillations sinusoïdales amorties (régime pseudo-périodique).
+  * **Valeurs remarquables & points clés** :
+    - **À $t = 0$** : Peak positif à $u_C(0) = +3\text{ V}$ ($3\text{ divisions}$ au-dessus de $0$).
+    - **Pseudo-période $T$** :
+      - Premier passage par zéro à $t = 1\text{ div} = \frac{\pi}{10}\text{ ms}$.
+      - Premier minimum (peak négatif) à $t = 2\text{ div} = \frac{\pi}{5}\text{ ms}$.
+      - Fin de la première période complète (deuxième peak positif) à $t = 4\text{ div} = \frac{2\pi}{5}\text{ ms}$.
+      - Donc la pseudo-période est $T = \frac{2\pi}{5}\text{ ms} = 0,4\pi\text{ ms} \approx 1,257 \cdot 10^{-3}\text{ s}$.
+    - **Instant $t_1 = \frac{3}{2}T = \frac{3\pi}{5}\text{ ms}$ (soit 6 divisions)** :
+      - Correspond au deuxième minimum (troisième extrémum).
+      - Tension lue : $u_C(t_1) = -1,2\text{ V}$ ($1,2\text{ division}$ sous l'axe central).
+- **Formules et équations exploitables déduites de la figure** :
+  * Période propre $T_0 \approx T = 2\pi\sqrt{L \cdot C} \implies \frac{2\pi}{5} \cdot 10^{-3} = 2\pi\sqrt{L \cdot 0,2 \cdot 10^{-6}} \implies L = 0,125\text{ H} = 120\text{ mH}$.
+  * Énergie dissipée par effet Joule entre $t_0=0$ et $t_1=\frac{3}{2}T$ :
+    $$\Delta E = E_e(t_1) - E_e(0) = \frac{1}{2}C \left[u_C(t_1)^2 - u_C(0)^2\right] = \frac{1}{2} (0,2 \cdot 10^{-6}) \left[(-1,2)^2 - 3^2\right] = -7,56 \cdot 10^{-7}\text{ J}$$
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Mécanique - Figure 1 (Schéma du pendule pesant)] ---
+- **Contexte de l'exercice** : Mécanique – Oscillateur mécanique (Pendule pesant constitué d'une barre rigide).
+- **Description du dispositif ou montage** :
+  * Barre homogène AB de masse $m = 0,203\text{ kg}$ et de longueur $\ell = 1,5\text{ m}$.
+  * Axe horizontal fixe $(\Delta)$ passant par l'extrémité A.
+  * Position d'équilibre vertical : repérée par la ligne discontinue $AG_0$.
+  * Écartement angulaire à un instant $t$ : abscisse angulaire $\theta$ mesurée entre l'axe vertical $AG_0$ et la barre $AG$.
+  * Sens positif des rotations (+) indiqué par la flèche au niveau de l'extrémité inférieure B.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Mécanique - Figure 2 (Diagramme d'énergie potentielle $E_{pp}(\theta)$)] ---
+- **Contexte de l'exercice** : Mécanique – Étude énergétique du pendule pesant.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Énergie potentielle de pesanteur $E_{pp}$ en millijoules ($\text{mJ}$).
+    - Échelle : $1\text{ grande division} = 10\text{ mJ}$ (repères explicites à $0, 10, 20\text{ mJ}$).
+    - Chaque grande division comporte $5\text{ carreaux}$, soit $1\text{ carreau} = 2\text{ mJ}$.
+  * **Grandeur en abscisse (Axe horizontal X)** : Abscisse angulaire $\theta$ en radians ($\text{rad}$).
+    - Symétrie de l'intervalle d'oscillation : $[-\theta_m, +\theta_m]$.
+  * **Allure de la courbe** : Parabole ouverte vers le haut d'équation $E_{pp}(\theta) = \frac{1}{2} K \theta^2$, passant par l'origine $(0,0)$.
+  * **Valeurs remarquables & points clés** :
+    - **Position d'équilibre ($\theta = 0$)** : $E_{pp}(0) = 0\text{ mJ}$ (état de référence défini dans le sujet).
+    - **Positions extrêmes ($\theta = \pm \theta_m$)** :
+      - L'énergie potentielle atteint sa valeur maximale : $E_{pp}(\theta_m) = 20\text{ mJ}$.
+      - Comme le pendule est lâché sans vitesse initiale à $\theta = \theta_m$, l'énergie cinétique est nulle en ce point ($E_c(\theta_m) = 0$).
+      - **Énergie mécanique totale du système** : $E_m = E_{pp}(\theta_m) = 20\text{ mJ} = 2,0 \cdot 10^{-2}\text{ J}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Pour $\theta = \frac{2}{3}\theta_m$ :
+    - L'énergie potentielle est $E_{pp}\left(\frac{2}{3}\theta_m\right) = \left(\frac{2}{3}\right)^2 E_{pp}(\theta_m) = \frac{4}{9} \times 20\text{ mJ} = 8,89\text{ mJ}$.
+    - L'énergie cinétique vaut $E_c = E_m - E_{pp} = 20 - 8,89 = 11,11\text{ mJ}$.
+    - Calcul de la vitesse angulaire $|\dot{\theta}|$ :
+      $$E_c = \frac{1}{2} J_\Delta \dot{\theta}^2 \implies |\dot{\theta}| = \sqrt{\frac{2 E_c}{J_\Delta}} \quad \text{avec } J_\Delta = \frac{1}{3} m \ell^2$$

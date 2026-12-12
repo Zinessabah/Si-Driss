@@ -145,3 +145,14 @@ c = 3 × 108 m.s-1 ; 1 an ≈ 365 jours
 
 -- 4 of 4 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+En tant que professeur agrégé et inspecteur pédagogique national de Physique-Chimie pour le cycle 2BAC BIOF, j'ai examiné l'intégralité du document (fiche d'exercices sur les réactions nucléaires). 
+
+Après une analyse minutieuse et exhaustive du document du point de vue visuel, géométrique et schématique, **le document ne comporte aucun schéma de montage électrique, aucun dispositif mécanique, aucun oscillogramme et aucun graphe expérimental**. Il s'agit exclusivement d'un texte d'exercices textuels et mathématiques comportant uniquement des notations littérales et numériques (équations de désintégration, données de masse, énergies de liaison).
+
+Par conséquent, aucun bloc d'analyse graphique ou schématique n'est à générer pour cette fiche précise. Si Driss souhaite aborder la résolution de ces exercices, il peut s'appuyer directement sur les données textuelles déjà transcrites par l'OCR, en appliquant les lois de conservation de Soddy (conservation du nombre de nucléons $A$ et de charge $Z$), la relation d'Einstein $E = \Delta m \cdot c^2$, et les formules de décroissance radioactive $N(t) = N_0 e^{-\lambda t}$ et $t_{1/2} = \frac{\ln(2)}{\lambda}$.

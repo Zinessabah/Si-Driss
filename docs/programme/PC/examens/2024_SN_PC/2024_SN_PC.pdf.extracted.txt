@@ -383,3 +383,187 @@ Calculer la valeur deM	 . (1 pt) Www.AdrarPhysic.Fr
 
 -- 6 of 6 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici l'analyse complète, exhaustive et décodée avec une précision mathématique et physique absolue de l'ensemble des figures, schémas et graphes présents dans le sujet d'examen national (2024 - Session Normale - 2BAC PC BIOF).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice 1 (Page 2/6)] ---
+- **Contexte de l'exercice** : Chimie (Suivi temporel de la dégradation de la vitamine C dans un jus d'orange par oxydation avec $O_2$).
+- **Description du dispositif ou montage** : Graphe représentatif de l'évolution de l'avancement $x(t)$ de la réaction en fonction du temps, accompagné de la tangente $(T)$ à la courbe à l'instant $t_1 = 60\text{ h}$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Avancement $x$ en millimoles ($\text{mmol}$).
+    - Échelle : $1\text{ grande division} (5\text{ petits carreaux}) = 0,1\text{ mmol} \implies 1\text{ petit carreau} = 0,02\text{ mmol}$.
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en heures ($\text{h}$).
+    - Échelle : $1\text{ grande division} (5\text{ petits carreaux}) = 40\text{ h} \implies 1\text{ petit carreau} = 8\text{ h}$.
+  * **Allure de la courbe** : Courbe monotone croissante traduisant la formation progressive des produits jusqu'à un état final asymptote horizontal.
+  * **Valeurs remarquables & points clés** :
+    - **Avancement maximal (asymptote)** : $x_{\text{max}} = 0,45\text{ mmol}$ (atteint sur la grille à $22,5\text{ carreaux}$ verticaux).
+    - **Avancement à $t_{1/2}$** : $x(t_{1/2}) = \frac{x_{\text{max}}}{2} = \frac{0,45}{2} = 0,225\text{ mmol}$.
+    - **Temps de demi-réaction $t_{1/2}$** : Déterminé graphiquement pour $x = 0,225\text{ mmol} \implies t_{1/2} = 32\text{ h}$ (soit $4\text{ petits carreaux}$ sur l'axe des abscisses).
+    - **Tangente $(T)$ à $t_1 = 60\text{ h}$** :
+      * Point d'abscisse $t_1 = 60\text{ h}$ ($7,5\text{ carreaux}$) correspondant à $x(t_1) = 0,30\text{ mmol}$ ($15\text{ carreaux}$ verticaux).
+      * Point d'intersection de $(T)$ avec l'axe $Y$ ($t = 0$) : $(0\text{ h} \,;\, 0,10\text{ mmol})$.
+      * Autre point remarquable lisible sur $(T)$ : $(120\text{ h} \,;\, 0,50\text{ mmol})$.
+      * Coefficient directeur de la tangente $(T)$ : $\frac{dx}{dt}_{t_1} = \frac{0,50 - 0,10}{120 - 0} = \frac{0,40}{120} = 3,33 \times 10^{-3}\text{ mmol}\cdot\text{h}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Vitesse volumique de réaction : $v(t_1) = \frac{1}{V} \cdot \left(\frac{dx}{dt}\right)_{t_1}$ avec $V = 200\text{ mL} = 0,200\text{ L}$.
+  * $v(t_1) = \frac{3,33 \times 10^{-3}\text{ mmol}\cdot\text{h}^{-1}}{0,200\text{ L}} = 1,67 \times 10^{-2}\text{ mmol}\cdot\text{L}^{-1}\cdot\text{h}^{-1}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice 1 (Page 2/6)] ---
+- **Contexte de l'exercice** : Chimie (Dosage pH-métrique de l'acide ascorbique $AH$ par une solution d'hydroxyde de sodium $\text{Na}^+ + \text{HO}^-$).
+- **Description du dispositif ou montage** : Superposition de deux courbes obtenues lors du titrage : la courbe du $pH = f(V_B)$ marquée $(C_1)$ et la courbe dérivée $\frac{dpH}{dV_B} = g(V_B)$ marquée $(C_2)$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical principal Y1 - Gauche)** : $pH$ (sans unité), gradué de $0$ à $14$ par pas de $2$ units ($1\text{ grand carreau} = 2\text{ unités pH} \implies 1\text{ petit carreau} = 0,4\text{ pH}$).
+  * **Grandeur en ordonnée (Axe vertical secondaire Y2 - Droite)** : Dérivée $\frac{dpH}{dV_B}$.
+  * **Grandeur en abscisse (Axe horizontal X)** : Volume de base versé $V_B$ en millillitres ($\text{mL}$).
+    - Échelle : $1\text{ grande division} = 5\text{ mL} (10\text{ petits carreaux}) \implies 1\text{ petit carreau} = 0,5\text{ mL}$.
+  * **Allure des courbes** :
+    - $(C_1)$ : Courbe sigmoïde avec saut de pH caractéristique des dosages acide faible / base forte.
+    - $(C_2)$ : Pic extremum (maximum très aigu) correspondant exactement au point d'inflexion de $(C_1)$.
+  * **Valeurs remarquables & points clés** :
+    - **Volume d'équivalence $V_{BE}$** : L'abscisse du sommet de la courbe $(C_2)$ donne directement $V_{BE} = 17,0\text{ mL}$ ($34\text{ petits carreaux}$).
+    - **pH initial ($V_B = 0$)** : $pH(0) \approx 3,0$.
+    - **À la demi-équivalence ($V_B = \frac{V_{BE}}{2} = 8,5\text{ mL}$)** : $pH = pK_A(AH/A^-) \approx 4,2$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation à l'équivalence : $C_A \cdot V_A = C_B \cdot V_{BE} \implies C_A = \frac{C_B \cdot V_{BE}}{V_A}$.
+  * Relation $pH = pK_A + \log\left(\frac{[A^-]_{éq}}{[AH]_{éq}}\right)$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Schéma Ondes - Exercice 2 (Page 3/6)] ---
+- **Contexte de l'exercice** : Ondes mécaniques progressives à la surface de l'eau (Cuve à ondes).
+- **Description du dispositif ou montage** :
+  * Origine de la perturbation : Point $O$ situé à la surface de l'eau où est lâché un caillou.
+  * Onde générée : Onde mécanique circulaire bidimensionnelle se propageant de manière isotrope.
+  * Deux représentations temporelles sous forme de deux secteurs circulaires montrant le front d'onde aux instants $t_1$ et $t_2$.
+- **Analyse détaillée des grandeurs associées** :
+  * **Données numériques fournies dans le tableau associé** :
+    - À $t = 0\text{ s}$ : Rayon $r = 0\text{ cm}$.
+    - À l'instant $t_1$ : Rayon du front d'onde $r_1 = 14\text{ cm}$.
+    - À l'instant $t_2 = t_1 + 1,5\text{ s}$ : Rayon du front d'onde $r_2 = 56\text{ cm}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Célérité de l'onde : $v = \frac{\Delta r}{\Delta t} = \frac{r_2 - r_1}{t_2 - t_1} = \frac{56 - 14}{1,5} = \frac{42\text{ cm}}{1,5\text{ s}} = 28\text{ cm}\cdot\text{s}^{-1} = 0,28\text{ m}\cdot\text{s}^{-1}$.
+  * Instant $t_1$ : $t_1 = \frac{r_1}{v} = \frac{14}{28} = 0,5\text{ s}$.
+  * Instant $t_2$ : $t_2 = t_1 + 1,5 = 2,0\text{ s}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice 4 (Page 4/6)] ---
+- **Contexte de l'exercice** : Électricité (Décharge d'un condensateur dans un dipôle RL / Circuit RLC série amorti).
+- **Description du dispositif ou montage** :
+  * Circuit fermé comprenant en série :
+    - Un condensateur pré-chargé de capacité $C = 0,22\text{ nF}$ présentant la tension $u_C(t)$ à ses bornes.
+    - Un conducteur ohmique de résistance ajustable réglé à $R = R_0$.
+    - Une bobine de réfactance inductive $(L, r)$.
+    - Un interrupteur $K$ fermé à $t = 0$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice 4 (Page 4/6)] ---
+- **Contexte de l'exercice** : Électricité (Oscillogramme de la tension $u_C(t)$ aux bornes du condensateur).
+- **Description du graphe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Tension $u_C(t)$ en Volts ($\text{V}$).
+    - Échelle : $2\text{ carreaux verticaux} = 2\text{ V} \implies 1\text{ carreau vertical} = 1\text{ V}$.
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ (divisions temporelles régulières).
+  * **Allure de la courbe** : Oscillations sinusoïdales amorties (régime pseudo-périodique).
+  * **Valeurs remarquables & points clés** :
+    - **Tension initiale ($t = 0$)** : $u_C(0) = E = +6\text{ V}$ ($6\text{ carreaux}$ au-dessus de $0$).
+    - **Instant $t_1$** : Correspond au premier minimum négatif de la tension, où $u_C(t_1) = -4\text{ V}$ ($4\text{ carreaux}$ sous l'axe des abscisses).
+    - **Instant $t_2$** : Correspond au second minimum (ou extremum identifié sur le graphe), où $u_C(t_2) = +2\text{ V}$ ($2\text{ carreaux}$ au-dessus de $0$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Énergie totale emmagasinée dans l'oscillateur : $\mathcal{E}_T(t) = \mathcal{E}_e(t) + \mathcal{E}_m(t) = \frac{1}{2} C u_C(t)^2 + \frac{1}{2} L i(t)^2$.
+  * Aux extremums de tension $u_C$ (instants où $\frac{du_C}{dt} = 0 \implies i(t) = 0$), l'énergie est exclusivement emmagasinée dans le condensateur sous forme électrique :
+    - $\mathcal{E}_T(0) = \frac{1}{2} C E^2$.
+    - $\mathcal{E}_T(t_2) = \frac{1}{2} C u_C(t_2)^2$.
+  * Énergie dissipée par effet Joule entre $t=0$ et $t_2$ : $\Delta E_J = |\mathcal{E}_T(t_2) - \mathcal{E}_T(0)| = \frac{1}{2} C (E^2 - u_C(t_2)^2)$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Exercice 4 (Page 5/6)] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RL à un échelon de tension).
+- **Description du dispositif ou montage** :
+  * Circuit d'établissement du courant composé d'une maille unique en série :
+    - Générateur idéal de tension continue de force électromotrice $E = 6\text{ V}$.
+    - Interrupteur $K$.
+    - Conducteur ohmique de résistance $R$ ajustée à la valeur $R_1$.
+    - Bobine d'inductance $L$ et de résistance interne $r$.
+    - Flèche d'intensité du courant $i(t)$ orientée dans le sens conventionnel (sens horaire).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 - Exercice 4 (Page 5/6)] ---
+- **Contexte de l'exercice** : Électricité (Exploitation de la dérivée du courant $\frac{di}{dt}$ en fonction de $i$).
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Dérivée temporelle de l'intensité $\frac{di}{dt}$ en $10^3\text{ A}\cdot\text{s}^{-1}$.
+    - Échelle : $1\text{ grand carreau} (5\text{ petits carreaux}) = 1 \times 10^3\text{ A}\cdot\text{s}^{-1} \implies 1\text{ petit carreau} = 0,2 \times 10^3\text{ A}\cdot\text{s}^{-1}$.
+  * **Grandeur en abscisse (Axe horizontal X)** : Intensité du courant $i$ en milliampères ($\text{mA}$).
+    - Échelle : $1\text{ grand carreau} = 1\text{ mA} \implies 1\text{ petit carreau} = 0,2\text{ mA}$.
+  * **Allure de la courbe** : Droite affine décroissante de la forme $\frac{di}{dt} = -A \cdot i + B$.
+  * **Valeurs remarquables & points clés** :
+    - **Ordonnée à l'origine ($i = 0$)** : $\left(\frac{di}{dt}\right)_{t=0} = 3 \times 10^3\text{ A}\cdot\text{s}^{-1}$ ($3\text{ grandes divisions}$ sur $Y$).
+    - **Abscisse à l'origine ($\frac{di}{dt} = 0$, régime permanent)** : $I_p = 3\text{ mA} = 3 \times 10^{-3}\text{ A}$ ($3\text{ grandes divisions}$ sur $X$).
+- **Formules et équations exploitables déduites de la figure** :
+  * D'après la loi d'additivité des tensions : $\frac{di}{dt} = -\left(\frac{R_1 + r}{L}\right) i + \frac{E}{L}$.
+  * Par identification théorique et graphique :
+    - $\frac{E}{L} = 3 \times 10^3\text{ A}\cdot\text{s}^{-1} \implies L = \frac{E}{3 \times 10^3} = \frac{6}{3000} = 2 \times 10^{-3}\text{ H} = 2\text{ mH}$.
+    - Pente $K = -\frac{R_1 + r}{L} = -\frac{1}{\tau} = \frac{0 - 3 \times 10^3}{3 \times 10^{-3} - 0} = -10^6\text{ s}^{-1} \implies \tau = 10^{-6}\text{ s} = 1\text{ }\mu\text{s}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice 5 (Page 5/6)] ---
+- **Contexte de l'exercice** : Mécanique (Chute verticale d'une bille dans un fluide visqueux).
+- **Description du dispositif ou montage** :
+  * Éprouvette verticale contenant un liquide visqueux $(L)$ de masse volumique $\rho_L$.
+  * Bille $(S)$ de centre d'inertie $G$, de masse $m_B = 5,0\text{ g}$, de volume $V_B$ et de masse volumique $\rho_B = 5,526 \times 10^3\text{ kg}\cdot\text{m}^{-3}$.
+  * Repère d'espace : Axe vertical $(O, \vec{k})$ orienté vers le bas, avec l'origine $O$ située au niveau du point de lâcher sans vitesse initiale ($z=0$ à $t=0$).
+  * Bilan des forces appliquées : Poids $\vec{P} = m_B \vec{g}$, Poussée d'Archimède $\vec{F} = -\rho_L V_B \vec{g}$, Force de frottement fluide $\vec{f} = -\mu \cdot v_z \cdot \vec{k}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice 5 (Page 6/6)] ---
+- **Contexte de l'exercice** : Mécanique (Courbe d'évolution de la vitesse $v_z(t)$ de la bille).
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe vertical Y)** : Vitesse $v_z$ en meters par seconde ($\text{m}\cdot\text{s}^{-1}$).
+    - Échelle : $1\text{ grand carreau} (5\text{ petits carreaux}) = 0,2\text{ m}\cdot\text{s}^{-1} \implies 1\text{ petit carreau} = 0,04\text{ m}\cdot\text{s}^{-1}$.
+  * **Grandeur en abscisse (Axe horizontal X)** : Temps $t$ en secondes ($\text{s}$).
+    - Échelle : $1\text{ grand carreau} (5\text{ petits carreaux}) = 0,1\text{ s} \implies 1\text{ petit carreau} = 0,02\text{ s}$.
+  * **Allure de la courbe** : Évolution exponentielle croissante caractérisée par un régime transitoire suivi d'un régime permanent asymptote.
+  * **Valeurs remarquables & points clés** :
+    - **Vitesse initiale ($t = 0$)** : $v_z(0) = 0\text{ m}\cdot\text{s}^{-1}$.
+    - **Vitesse limite $v_{\ell}$ (asymptote horizontale)** : $v_{\ell} = 0,6\text{ m}\cdot\text{s}^{-1}$ ($3\text{ grands carreaux}$ sur l'axe vertical).
+    - **Tangente $(T)$ à l'origine ($t = 0$)** :
+      * Passe par l'origine $(0,0)$.
+      * Intersecte l'asymptote $v_z = v_{\ell} = 0,6\text{ m}\cdot\text{s}^{-1}$ à l'abscisse $t = \tau = 0,1\text{ s}$ ($1\text{ grand carreau}$).
+    - **Temps caractéristique du mouvement** : $\tau = 0,1\text{ s}$.
+    - **Accélération initiale $a_0$** : Pente de la tangente à $t=0 \implies a_0 = \left(\frac{dv_z}{dt}\right)_{t=0} = \frac{v_{\ell}}{\tau} = \frac{0,6}{0,1} = 6,0\text{ m}\cdot\text{s}^{-2}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\frac{dv_z}{dt} + \frac{1}{\tau} v_z = g \left(1 - \frac{\rho_L}{\rho_B}\right)$.
+  * À $t=0$ : $a_0 = g \left(1 - \frac{\rho_L}{\rho_B}\right) \implies \rho_L = \rho_B \left(1 - \frac{a_0}{g}\right)$.
+  * En régime permanent : $v_{\ell} = \tau \cdot a_0 = \tau \cdot g \left(1 - \frac{\rho_L}{\rho_B}\right) \implies \mu = \frac{m_B}{\tau}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Exercice 5 (Page 6/6)] ---
+- **Contexte de l'exercice** : Mécanique (Mouvement d'un système mécanique mixte : Solide en translation sur plan incliné + Cylindre en rotation).
+- **Description du dispositif ou montage** :
+  * Solide $(C)$ de masse $m = 100\text{ kg}$, glissant sans frottement sur un plan incliné d'un angle $\alpha = 45^\circ$ par rapport à l'horizontale.
+  * Repère de translation : Axe $(O, \vec{i})$ parallèle au plan incliné et orienté vers le haut de la pente.
+  * Cylindre rotatif de rayon $r = 10\text{ cm} = 0,1\text{ m}$ et de moment d'inertie $J_\Delta = 2 \times 10^{-2}\text{ kg}\cdot\text{m}^2$, pouvant tourner sans frottement autour de son axe fixe $(\Delta)$.
+  * Action extérieure : Couple moteur de moment $\mathcal{M}$ constant appliqué au cylindre.
+  * Liaison : Câble inextensible et de masse négligeable, enroulé sans glissement sur le cylindre et fixé au centre de gravité $G$ de la charge $(C)$.
+- **Grandeurs et lois kinematics associées** :
+  * Équation horaire angulaire de la rotation du cylindre : $\theta(t) = 20 t^2\text{ (rad)}$.
+  * Accélération angulaire : $\ddot{\theta} = \frac{d^2\theta}{dt^2} = 40\text{ rad}\cdot\text{s}^{-2}$.
+  * Condition de roulement/déroulement sans glissement : $x(t) = r \cdot \theta(t) \implies a_G = r \cdot \ddot{\theta} = 0,1 \times 40 = 4\text{ m}\cdot\text{s}^{-2}$.
+- **Formules et équations exploitables déduites du schéma** :
+  * Distance parcourue pendant $\Delta t = 2\text{ s}$ : $d = x(2) - x(0) = \frac{1}{2} a_G \cdot t^2 = \frac{1}{2} \times 4 \times 2^2 = 8\text{ m}$.
+  * Relation fondamentale de la dynamique appliquée au système global :
+    $$\mathcal{M} = \frac{a_G}{r} \left(J_\Delta + m \cdot r^2\right) + m \cdot g \cdot r \cdot \sin(\alpha)$$

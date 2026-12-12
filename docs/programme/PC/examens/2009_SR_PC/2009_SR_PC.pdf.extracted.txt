@@ -271,3 +271,128 @@ l’abscisse angulaire.
 
 -- 6 of 6 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici la décompilation et l'analyse minutieuse, scientifique et graphique de l'ensemble des figures, schémas de montages et graphes présentés dans ce sujet d'examen national (2009 - Session de Rattrapage - Option PC).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 4) – Coupe verticale de la surface de l'eau] ---
+- **Contexte de l'exercice** : Physique – Exercice 1 : Les ondes (Onde mécanique progressive sinusoïdale à la surface de l'eau).
+- **Description du dispositif ou montage** :
+  * Coupe verticale représentant l'état de la surface de l'eau à un instant $t$.
+  * $S$ est la source de l'onde (à gauche) et $M$ représente le front d'onde à l'instant $t$.
+  * La propagation s'effectue de la gauche vers la droite le long de l'axe horizontal.
+- **Analyse détaillée du graphe / du schéma** :
+  * **Périodicité spatiale ($\lambda$)** : Entre la source $S$ et le point $M$, on observe la succession de crêtes et de creux.
+  * **Comptage des longueurs d'onde** : En observant les crêtes consécutives entre $S$ et $M$, la distance $SM$ correspond exactement à $3$ longueurs d'onde complètes : $SM = 3\lambda$.
+  * **Mouvement du point $M$** : À l'instant $t$ où le front d'onde atteint $M$, la surface de l'eau s'élève (mouvement vers le haut), car $S$ a débuté son mouvement vers le haut à $t=0$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Retard temporel : $\tau = \dfrac{SM}{V} = \dfrac{3\lambda}{V} = 3T$.
+  * Avec $T = 7\text{ s}$, on trouve immédiatement : $\tau = 3 \times 7\text{ s} = 21\text{ s}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 4) – Diffraction à l'entrée d'un port] ---
+- **Contexte de l'exercice** : Physique – Exercice 1 : Les ondes (Diffraction des ondes à la surface de l'eau).
+- **Description du dispositif ou montage** :
+  * Ondes planes incidentes représentées par des lignes droites parallèles (crêtes) de longueur d'onde $\lambda$.
+  * Passage de l'onde à travers un portail (ouverture) de largeur $a = 60\text{ m}$ situé entre deux quais verticaux (Quai 1 et Quai 2).
+- **Analyse graphique et condition de diffraction** :
+  * Distance entre deux crêtes incidentes : $\lambda = d = 70\text{ m}$.
+  * Dimension de l'ouverture : $a = 60\text{ m}$.
+  * Condition $a \le \lambda$ ($60\text{ m} < 70\text{ m}$) : **Le phénomène de diffraction a lieu**.
+  * **Représentation après le portail** : Ondes circulaires diffractées de centre le milieu de l'ouverture $a$, se propageant dans toute la région située derrière le portail, avec la **même longueur d'onde $\lambda = 70\text{ m}$** et la même fréquence.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 4) – Circuit de charge à courant constant] ---
+- **Contexte de l'exercice** : Physique – Exercice 2 (Électricité) : Partie I – Charge d'un condensateur par un générateur idéal de courant.
+- **Description du dispositif ou montage** :
+  * Circuit série comprenant : un générateur idéal de courant $G$, un interrupteur $K$ et un condensateur de capacité $C$ (armatures armées $A$ et $B$).
+  * La borne $(+)$ du générateur est orientée vers l'armature $A$.
+- **Analyse des polarités et charges** :
+  * Le courant continu d'intensité $I = 0,3\text{ A}$ sort par la borne $(+)$ de $G$ et arrive sur l'armature $A$.
+  * L'armature $A$ se charge positivement ($q_A > 0$).
+  * L'armature $B$ se charge négativement ($q_B < 0$). C'est donc l'**armature B** qui porte les charges électriques négatives.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 4) – Graphe $u_C = f(t)$] ---
+- **Contexte de l'exercice** : Physique – Exercice 2 (Électricité) : Partie I.
+- **Analyse détaillée du graphe** :
+  * **Axe vertical (Ordonnée)** : Tension aux bornes du condensateur $u_C(\text{V})$. Échelle : $1\text{ division (carreau)} = 1\text{ V}$.
+  * **Axe horizontal (Abscisse)** : Temps $t(\text{s})$. Échelle : $1\text{ division (carreau)} = 0,5\text{ s}$.
+  * **Allure de la courbe** : Droite linéaire passant par l'origine $(0,0)$.
+  * **Valeurs remarquables & points clés** :
+    - À $t = 0$, $u_C(0) = 0\text{ V}$ $\implies$ Le condensateur était totalement déchargé à $t = 0$.
+    - Point remarquable choisi sur la droite : pour $t = 1\text{ s}$, $u_C = 3\text{ V}$.
+    - Coefficient directeur (pente) : $k = \dfrac{\Delta u_C}{\Delta t} = \dfrac{3 - 0}{1 - 0} = 3\text{ V}\cdot\text{s}^{-1}$.
+- **Formules et équations exploitables déduites du graphe** :
+  * Équation de la droite : $u_C(t) = 3 \cdot t$ (avec $u_C$ en $\text{V}$ et $t$ en $\text{s}$).
+  * Équation théorique : $q(t) = I \cdot t \implies u_C(t) = \dfrac{I}{C} \cdot t$.
+  * Identification : $\dfrac{I}{C} = 3 \implies C = \dfrac{I}{3} = \dfrac{0,3}{3} = 0,1\text{ F}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 5) – Circuit à deux branches avec bobine et résistances] ---
+- **Contexte de l'exercice** : Physique – Exercice 2 (Électricité) : Partie II – Établissement du courant (Circuit RL).
+- **Description du dispositif ou montage** :
+  * Générateur idéal de tension de f.é.m. $E = 6\text{ V}$.
+  * Branche 1 : Interrupteur $K_1$ en série avec le résistor $D_1$ de résistance $R_1 = 48\ \Omega$.
+  * Branche 2 : Interrupteur $K_2$ en série avec le résistor $D_2$ de résistance $R_2$ et la bobine $b$ d'inductance $L$ et de résistance interne $r = R_2$.
+  * La résistance totale de la branche 2 est $R_T = R_2 + r = 2R_2$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 (Page 5) – Courbes de courant $i(t)$] ---
+- **Contexte de l'exercice** : Physique – Exercice 2 (Électricité) : Partie II.
+- **Analyse détaillée des courbes (a) et (b)** :
+  * **Axe vertical (Ordonnée)** : Intensité du courant $i(\text{mA})$. Échelle : $1\text{ carreau} = 20\text{ mA}$.
+  * **Axe horizontal (Abscisse)** : Temps $t(\text{ms})$. Échelle : $1\text{ carreau} = 20\text{ ms}$ (marquages à $0, 40, 80, 120\text{ ms}$).
+  * **Analyse de la courbe (a)** :
+    - Établissement **instantané** du courant dès $t = 0$ vers sa valeur maximale permanente $I_{01} = 125\text{ mA} = 0,125\text{ A}$.
+    - Absolument aucun retard à l'établissement du courant $\implies$ Branche purement résistive (sans inductance).
+    - **Association** : La courbe (a) correspond à la **1ère phase** ($K_2$ ouvert, $K_1$ fermé).
+    - Vérification : $I_{01} = \dfrac{E}{R_1} = \dfrac{6}{48} = 0,125\text{ A} = 125\text{ mA}$.
+  * **Analyse de la courbe (b)** :
+    - Établissement **progressif** (croissance exponentielle) dû à l'effet d'auto-induction de la bobine $b$ qui s'oppose à l'établissement du courant.
+    - **Association** : La courbe (b) correspond à la **2ème phase** ($K_1$ ouvert, $K_2$ fermé).
+    - **Régime permanent** : L'asymptote horizontale s'établit à $I_B = B = 100\text{ mA} = 0,1\text{ A}$.
+    - **Tangente à l'origine ($t=0$)** : Coupe l'asymptote $i = 100\text{ mA}$ à l'instant $\tau = 10\text{ ms} = 10^{-2}\text{ s}$.
+- **Formules déduites du graphe** :
+  * $B = I_{02} = \dfrac{E}{R_2 + r} = \dfrac{E}{2R_2} = 0,1\text{ A} \implies R_2 = \dfrac{6}{2 \times 0,1} = 30\ \Omega$.
+  * Constante de temps : $\lambda = \dfrac{1}{\tau} = \dfrac{2R_2}{L} \implies L = \tau \cdot (2R_2) = 10^{-2} \times 60 = 0,6\text{ H}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Graphes (c) et (d) (Page 5) – Oscillogrammes de $u_C(t)$] ---
+- **Contexte de l'exercice** : Physique – Exercice 2 (Électricité) : Partie II (Question 3 - Décharge d'un condensateur initialement chargé dans une bobine).
+- **Analyse comparative des deux oscillogrammes** :
+  * **Graphe (c)** : La tension débute à $t = 0$ par la valeur $u_C(0) = 0\text{ V}$.
+  * **Graphe (d)** : La tension débute à $t = 0$ par sa valeur **maximale** positive $u_C(0) = U_{max} > 0$ (condensateur complètement chargé avant le basculement).
+  * **Conclusion** : Le condensateur étant **initialement complètement chargé**, la condition initiale impose $u_C(0) = U_{max} \neq 0$. C'est donc le **graphe (d)** qui correspond à l'expérience.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure Mécanique (Page 6) – Pendule simple] ---
+- **Contexte de l'exercice** : Physique – Exercice 3 : Mécanique (Étude dynamique et énergétique du pendule simple).
+- **Description du dispositif mécanique** :
+  * Axe de rotation fixe $(\Delta)$ horizontal passant par $O$.
+  * Tige/câble de longueur $\ell$ et de masse négligeable.
+  * Solide $(S)$ ponctuel de masse $m$ situé au point $M$.
+  * Repère de position angulaire :
+    - Axe vertical passant par la position d'équilibre stable $M_0$.
+    - Écartement angulaire à l'instant $t$ : $\theta = (\overline{OM_0}, \overline{OM})$.
+    - Sens positif $(+)$ choisi : Sens anti-horaire (trigonométrique), indiqué par une flèche orientée au bas du schéma.
+- **Bilan des forces appliquées sur le solide $(S)$** :
+  1. Le poids $\vec{P}$ : Vertical, dirigé vers le bas, appliqué en $M$.
+  2. La tension du câble $\vec{T}$ : Centripète, dirigée de $M$ vers $O$ le long du câble.
+- **Caractéristiques géométriques pour le calcul de l'énergie potentielle** :
+  * Origine des altitudes $z = 0$ choisie au niveau de la position d'équilibre $M_0$.
+  * Altitude du point $M$ : $z_M = \ell(1 - \cos\theta)$.
+  * Pour de petites oscillations ($\cos\theta \approx 1 - \dfrac{\theta^2}{2}$) : $z_M \approx \dfrac{1}{2}\ell\theta^2$.

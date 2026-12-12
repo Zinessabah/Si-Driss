@@ -543,3 +543,180 @@ i
 
 -- 8 of 8 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici le décodage exhaustif et ultra-précis de l'ensemble des figures, montages et graphes expérimentaux du sujet officiel (Examen National 2022 - Session de Rattrapage - 2BAC PC BIOF).
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Courbe de titrage pH-métrique (Page 3)] ---
+- **Contexte de l'exercice** : Chimie (Partie 2) – Dosage pH-métrique de la méthylamine ($\text{CH}_3\text{NH}_2$) par l'acide chlorhydrique ($\text{H}_3\text{O}^+ + \text{Cl}^-$).
+- **Description du dispositif ou montage** :
+  * Évolution du $pH$ du milieu réactionnel en fonction du volume $V_a$ d'acide versé.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : $pH$ (sans unité).
+    * Échelle : $2$ unités de pH par carreau principal (divisions secondaires : 1 petit carreau = 0,4 unité de pH).
+  * **Grandeur en abscisse (Axe X)** : Volume d'acide versé $V_a$ en $\text{mL}$.
+    * Échelle : $3\text{ mL}$ par grand carreau (divisions secondaires : 1 petit carreau = 0,6 mL).
+  * **Allure de la courbe** : Courbe décroissante en forme de "S" inverse, caractéristique du titrage d'une base faible par un acide fort, présentant un saut de pH net.
+  * **Valeurs remarquables & points clés** :
+    - **pH initial ($V_a = 0$)** : $pH_0 = 11,3$.
+    - **Point d'équivalence $E(V_{aE}, pH_E)$** :
+      * Volume d'équivalence lu à l'inflection du saut de pH : $V_{aE} = 15\text{ mL}$.
+      * pH à l'équivalence : $pH_E \approx 5,8$ (milieu acide à l'équivalence).
+    - **Demi-équivalence ($V_a = V_{aE}/2 = 7,5\text{ mL}$)** :
+      * $pH_{1/2} = pK_A = 10,7$.
+    - **Point particulier pour $V_{a1} = 20,4\text{ mL}$** (soit 0,8 carreau après 20 mL) :
+      * $pH(V_{a1}) \approx 2,1$.
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence : $C_b \cdot V_b = C_a \cdot V_{aE} \implies C_b = \frac{C_a \cdot V_{aE}}{V_b} = \frac{10^{-2} \times 15}{15} = 10^{-2}\text{ mol}\cdot\text{L}^{-1}$.
+  * À la demi-équivalence ($V_a = 7,5\text{ mL}$) : $pH = pK_A = 10,7$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Courbe $y_M(t)$ - Onde mécanique (Page 3)] ---
+- **Contexte de l'exercice** : Physique (Exercice 2 - Partie 1) – Propagation d'une onde mécanique progressive sinusoïdale à la surface de l'eau.
+- **Description du dispositif ou montage** :
+  * Représentation temporelle de l'élongation $y_M(t)$ d'un point $M$ situé à la distance $L = 2,5\text{ cm}$ de la source $S$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Élongation $y_M$ en millimètres ($\text{mm}$).
+    * Échelle : $3\text{ mm}$ par division principale. Amplitude maximale : $Y_m = 5\text{ mm}$.
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    * Graduations visibles : $0$, $10\text{ ms}$, $25\text{ ms}$, $35\text{ ms}$, $45\text{ ms}$.
+    * Échelle horizontale : $1\text{ carreau} = 5\text{ ms}$.
+  * **Allure de la courbe** :
+    * De $t = 0$ à $t = \tau = 10\text{ ms}$ : $y_M(t) = 0$ (le signal n'a pas encore atteint le point M).
+    * Pour $t \ge 10\text{ ms}$ : Sinusoïdale d'amplitude constante $Y_m = 5\text{ mm}$.
+  * **Valeurs remarquables & points clés** :
+    - **Retard temporel ($\tau$)** : Début du mouvement du point $M$ à $t = \tau = 10\text{ ms} = 0,01\text{ s}$.
+    - **Période temporelle ($T$)** :
+      * Premier sommet à $t = 15\text{ ms}$, deuxième sommet à $t = 35\text{ ms} \implies T = 35 - 15 = 20\text{ ms} = 0,02\text{ s}$.
+      * Fréquence : $N = \frac{1}{T} = \frac{1}{0,02} = 50\text{ Hz}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Vitesse de propagation : $v = \frac{L}{\tau} = \frac{2,5 \times 10^{-2}\text{ m}}{0,01\text{ s}} = 2,5\text{ m}\cdot\text{s}^{-1}$.
+  * Longueur d'onde : $\lambda = v \cdot T = 2,5 \times 0,02 = 0,05\text{ m} = 5\text{ cm}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Circuit RL (Page 5)] ---
+- **Contexte de l'exercice** : Électricité (Exercice 3 - Partie 1) – Réponse d'un dipôle RL à un échelon de tension.
+- **Description du dispositif ou montage** :
+  * **Composants** :
+    - Générateur idéal de tension de f.é.m $E = 10\text{ V}$.
+    - Interrupteur $K$.
+    - Bobine d'inductance $L$ réglable et de résistance interne $r$, montée en série.
+    - Conducteur ohmique de résistance $R = 490\ \Omega$.
+    - Orientation du courant $i(t)$ : Sens horaire.
+- **Branchements pour visualiser $u_R(t)$** :
+  * Voie $Y$ branchée entre le conducteur ohmique et la bobine (flèche de tension $u_R$ à l'opposé du courant $i$).
+  * Masse $M$ branchée au pôle négatif du générateur.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Courbe $C_1$ : Évolution de $u_R(t)$ (Page 5)] ---
+- **Contexte de l'exercice** : Électricité – Établissement du courant dans un dipôle RL pour $L = L_0$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : Tension $u_R(t)$ aux bornes du conducteur ohmique en Volts ($\text{V}$).
+    * Échelle : $2\text{ V}$ par carreau (graduations de $0$ à $10\text{ V}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ en millisecondes ($\text{ms}$).
+    * Échelle : $1\text{ ms}$ par carreau (graduations de $0$ à $6\text{ ms}$).
+  * **Allure de la courbe** : Exponentielle croissante traduisant le retard à l'établissement du courant imposé par l'inductance de la bobine.
+  * **Valeurs remarquables & points clés** :
+    - **Valeur initiale** : $u_R(0) = 0\text{ V}$.
+    - **Régime permanent (Asymptote horizontale)** : $U_0 = 9,8\text{ V}$ (exactement une graduation en dessous de $10\text{ V}$).
+    - **Tangente à l'origine $(T)$** :
+      * Intersection entre la tangente $(T)$ à $t=0$ et l'asymptote $u_R = 9,8\text{ V}$ au point d'abscisse $t = \tau_0 = 1,0\text{ ms} = 10^{-3}\text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $U_0 = \frac{R}{R+r} E \implies r = R \left( \frac{E}{U_0} - 1 \right) = 490 \times \left( \frac{10}{9,8} - 1 \right) = 10\ \Omega$.
+  * Constante de temps : $\tau_0 = \frac{L_0}{R+r} = 10^{-3}\text{ s} \implies L_0 = \tau_0 \cdot (R+r) = 10^{-3} \times (490 + 10) = 0,5\text{ H}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Comparaison des courbes $C_2, C_3, C_4$ (Page 5)] ---
+- **Contexte de l'exercice** : Électricité – Influence de la valeur de l'inductance $L$ sur le régime transitoire.
+- **Analyse détaillée des courbes** :
+  * **Courbe $C_1$** : Référence pour $L = L_0$ ($\tau_0 = 1\text{ ms}$, asymptote $9,8\text{ V}$).
+  * **Courbe $C_2$** : Montée plus lente (établissement retardé du courant), asymptote identique $U_0 = 9,8\text{ V}$. Tangente à l'origine coupant l'asymptote à $\tau_1 = 2\text{ ms}$.
+  * **Courbe $C_3$** : Montée plus rapide ($\tau < 1\text{ ms}$).
+  * **Courbe $C_4$** : Asymptote supérieure à $9,8\text{ V}$ ($U_0 \approx 10\text{ V}$).
+- **Déduction physique** :
+  * Pour $L_1 = 2 L_0$, la nouvelle constante de temps devient $\tau_1 = \frac{L_1}{R+r} = 2 \tau_0 = 2\text{ ms}$.
+  * L'asymptote $U_0$ ne dépend pas de $L$. La courbe associée à $L_1 = 2 L_0$ est donc **$C_2$**.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 & Figure 5 - Circuit RLC et Courbe $q(t)$ (Page 6)] ---
+- **Contexte de l'exercice** : Électricité (Exercice 3 - Partie 2) – Oscillations libres dans un circuit RLC série.
+- **Description des schémas** :
+  * **Figure 4** : Circuit série composé d'un condensateur de capacité $C$ (initialement chargé), d'un interrupteur $K$ et d'une bobine $(L=1\text{ H}, r)$.
+  * **Figure 5 (Graphe $q(t)$)** :
+    * **Axe Y** : Charge $q(t)$ du condensateur en millicoulombs ($\text{mC}$).
+      * Échelle : $1\text{ mC}$ par grand carreau (graduations de $-2\text{ mC}$ à $+2\text{ mC}$).
+    * **Axe X** : Temps $t$ en secondes ($\text{s}$).
+      * Échelle : Graduations principales à $0,04\text{ s}$, $0,08\text{ s}$, $0,12\text{ s}$, $0,16\text{ s}$, $0,20\text{ s}$ ($1\text{ carreau} = 0,02\text{ s}$).
+    * **Allure** : Oscillations pseudo-périodiques amorties (l'amplitude diminue au cours du temps à cause de la résistance $r$).
+    * **Valeurs remarquables** :
+      - Charge initiale : $q(0) = Q_0 = 2,0\text{ mC}$.
+      - Pseudo-période $T$ : Durée entre deux maxima consécutifs $t_0 = 0$ et $t_1 = 0,08\text{ s} \implies T \approx T_0 = 0,08\text{ s}$.
+- **Formules et équations exploitables** :
+  * $T_0 = 2\pi \sqrt{L \cdot C} \implies T_0^2 = 4\pi^2 L C \implies C = \frac{T_0^2}{4\pi^2 L} = \frac{(0,08)^2}{4 \times 10 \times 1} = 1,6 \times 10^{-4}\text{ F} = 160\ \mu\text{F}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 6 - Schéma synoptique du récepteur radio (Page 6)] ---
+- **Contexte de l'exercice** : Électricité (Exercice 3 - Partie 3) – Réception d'une onde modulée en amplitude ($f_0 = 171\text{ kHz}$).
+- **Description du dispositif** :
+  * **Partie 1 (Circuit d'accord / Filtre passe-bande)** : Antenne + Circuit $L C_1$ parallèle (avec $L$ réglable et $C_1 = 85,4\text{ pF}$).
+    * *Rôle* : Sélection de la station radio désirée (résonance pour $f_0$).
+  * **Bloc central** : Amplificateur.
+  * **Partie 2 (Détecteur d'enveloppe)** : Diode $D$ + Filtre $R'C$ parallèle.
+    * *Rôle* : Démodulation (élimination de la porteuse haute fréquence).
+  * **Partie 3 (Filtre passe-haut / Décalage)** : Condensateur de liaison $C_2$ en série + Résistor $R_2$ en parallèle.
+    * *Rôle* : Élimination de la composante continue de tension (pour ne garder que le signal basse fréquence de l'information).
+- **Formule exploitable** :
+  * Fréquence de résonance : $f_0 = \frac{1}{2\pi \sqrt{L \cdot C_1}} \implies L = \frac{1}{4\pi^2 f_0^2 C_1} = \frac{1}{4 \times 10 \times (171 \times 10^3)^2 \times 85,4 \times 10^{-12}} \approx 10^{-2}\text{ H} = 10\text{ mH}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 - Mouvement sur plan incliné (Page 7)] ---
+- **Contexte de l'exercice** : Mécanique (Exercice 4 - Partie 1) – Étude du mouvement d'un solide $(S)$ de masse $m = 2\text{ kg}$ sur un plan incliné ($\alpha = 17,5^\circ$).
+- **Description du montage (Figure 1)** :
+  * Solide $(S)$ gravissant le plan incliné le long de l'axe $(O, \vec{i})$.
+  * Forces appliquées sur la portion $OA$ : Poids $\vec{P}$, force motrice constante $\vec{F}$ dirigée vers le haut, force de frottement $\vec{f}$ opposée au mouvement ($f = 2\text{ N}$).
+- **Analyse détaillée du graphe (Figure 2 : $x = f(t^2)$)** :
+  * **Grandeur en ordonnée (Axe Y)** : Position $x$ en mètres ($\text{m}$).
+    * Échelle : $2\text{ m}$ par carreau (graduation jusqu'à $4\text{ m}$).
+  * **Grandeur en abscisse (Axe X)** : Carré du temps $t^2$ en secondes carrées ($\text{s}^2$).
+    * Échelle : $2\text{ s}^2$ par carreau (graduation jusqu'à $4\text{ s}^2$).
+  * **Allure de la courbe** : Droite passant par l'origine, équation $x = K \cdot t^2$.
+  * **Pente de la droite** : $K = \frac{\Delta x}{\Delta(t^2)} = \frac{4 - 0}{4 - 0} = 1,0\text{ m}\cdot\text{s}^{-2}$.
+- **Formules et équations exploitables** :
+  * Pour un mouvement rectiligne uniformément accéléré sans vitesse initiale : $x(t) = \frac{1}{2} a_{1x} \cdot t^2$.
+  * Par identification avec $x = K \cdot t^2$ : $a_{1x} = 2 K = 2,0\text{ m}\cdot\text{s}^{-2}$.
+  * Vitesse au point A ($x_A = OA = 4\text{ m}$) : $V_A = \sqrt{2 \cdot a_{1x} \cdot OA} = \sqrt{2 \times 2,0 \times 4} = 4,0\text{ m}\cdot\text{s}^{-1}$.
+
+---
+
+### --- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 & Figure 4 - Oscillateur mécanique horizontal (Page 8)] ---
+- **Contexte de l'exercice** : Mécanique (Exercice 4 - Partie 2) – Oscillateur mécanique horizontal (système masse-ressort).
+- **Description du montage (Figure 3)** :
+  * Solide $(S)$ de masse $m = 0,5\text{ kg}$ attaché à un ressort à spires non jointives de raideur $k$.
+  * Repère de position $(O, \vec{i})$ horizontal, l'origine $O$ correspondant à la position d'équilibre.
+- **Analyse détaillée du graphe (Figure 4 : $x = f(t)$)** :
+  * **Grandeur en ordonnée (Axe Y)** : Élongation $x(t)$ en centimètres ($\text{cm}$).
+    * Échelle : $2\text{ cm}$ par grand carreau (graduations de $-4\text{ cm}$ à $+4\text{ cm}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ en secondes ($\text{s}$).
+    * Échelle : $0,5\text{ s}$ par grand carreau (graduations à $0,5\text{ s}$, $1,0\text{ s}$, $1,5\text{ s}$).
+  * **Allure** : Sinusoïde d'amplitude constante (oscillations harmoniques non amorties).
+  * **Valeurs remarquables** :
+    - **Amplitude maximale** : $X_m = 4\text{ cm} = 0,04\text{ m}$.
+    - **Position initiale à $t=0$** : $x(0) = +X_m = 4\text{ cm}$ (lâché sans vitesse initiale depuis la position maximale).
+    - **Période propre $T_0$** : Durée d'un cycle complet (ex: du 1er sommet à $t=0$ au 2ème sommet à $t=1,0\text{ s}$) $\implies T_0 = 1,0\text{ s}$.
+- **Formules et équations exploitables** :
+  * Nature du mouvement : Rectiligne sinusoïdal (harmonique).
+  * Équation différentielle : $\ddot{x} + \frac{k}{m} x = 0$.
+  * Raideur du ressort $k$ : $T_0 = 2\pi \sqrt{\frac{m}{k}} \implies k = \frac{4\pi^2 m}{T_0^2} = \frac{4 \times 10 \times 0,5}{(1,0)^2} = 20\text{ N}\cdot\text{m}^{-1}$.

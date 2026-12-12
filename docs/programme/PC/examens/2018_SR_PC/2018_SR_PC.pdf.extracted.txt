@@ -434,3 +434,76 @@ m .
 
 -- 7 of 7 --
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Bonjour Si Driss. En tant que professeur agrégé et inspecteur national de Physique-Chimie, je te propose l'analyse visuelle, graphique et schématique exhaustive de tous les documents graphiques et expérimentaux de cet examen national (Session de Rattrapage 2018 - Option Physique-Chimie BIOF). 
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Les montages de chauffage à reflux - Page 3] ---
+- **Contexte de l'exercice** : Chimie organique (Exercice I, Partie II - Étude de l'hydrolyse d'un ester)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Trois montages de chauffage expérimentaux étiquetés (a), (b) et (c).
+  * Analyse des schémas :
+    - Montage (a) : Erlenmeyer ou ballon surmonté d'un réfrigérant à reflux (refroidissement par circulation d'eau), mais le montage présente des anomalies géométriques (orientation du réfrigérant).
+    - Montage (b) : Montage de distillation (avec tête de distillation et réfrigérant incliné + erlenmeyer collecteur), **inadapté** au chauffage à reflux (car les vapeurs seraient condensées et récupérées dans un autre récipient au lieu de retomber dans le ballon).
+    - Montage (c) : Montage correct de **chauffage à reflux** vertical avec un ballon (ou erlenmeyer) chauffé par un chauffe-ballon (ou bain-marie), surmonté verticalement d'un réfrigérant à eau (l'eau froide entre par le bas et sort par le haut) permettant de condenser les vapeurs sans perte de matière.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe $G(t)$ du suivi cinétique de l'hydrolyse basique - Page 3] ---
+- **Contexte de l'exercice** : Chimie (Suivi cinétique par conductimétrie, Exercice I, Partie II.2)
+- **Description du dispositif ou montage** : Graphe représentant l'évolution temporelle de la conductance $G$ du mélange réactionnel en fonction du temps $t$.
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Conductance $G$ en millisiemens ($\text{mS}$).
+    - Échelle verticale : De $0$ à $25\text{ mS}$. Entre $0$ et $5\text{ mS}$, il y a $5$ divisions -> chaque division verticale vaut $\frac{5}{5} = 1\text{ mS/div}$ (ou repères : $0, 5, 10, 15, 20, 25\text{ mS}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en minutes ($\text{min}$).
+    - Échelle horizontale : L'origine $0$ est indiquée. Le repère $15\text{ min}$ comporte $3$ divisions -> chaque division horizontale vaut $\frac{15}{3} = 5\text{ min/div}$ (ou $1\text{ carreau} = 5\text{ min}$).
+  * Allure de la courbe : Courbe décroissante monotone (la conductance diminue au cours du temps car les ions hydroxyde $\text{HO}^-$ très conducteurs sont consommés et remplacés par des ions carboxylate moins mobiles).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0\text{ min}$ : $G(0) \approx 25\text{ mS}$.
+    - Valeur finale en régime permanent (asymptote horizontale) : $G(\infty)$ se lit graphiquement autour de $8\text{ mS}$ à $9\text{ mS}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Circuit RL (Exercice III, Partie I) - Page 4] ---
+- **Contexte de l'exercice** : Électricité (Réponse du dipôle RL à un échelon de tension ascendant)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un générateur idéal de tension de force électromotrice $E$, une bobine d'inductance $L$ et de résistance négligeable ($r \approx 0$), un conducteur ohmique de résistance $R = 10\,\Omega$, et un interrupteur $K$, branchés en série. Le courant $i$ circule dans le sens horaire.
+  * Branchements & oscilloscope (ou système d'acquisition) : Pour visualiser la tension aux bornes de la bobine $u_L(t)$, la voie d'acquisition (ou CH1) doit être connectée entre les bornes de la bobine, avec la masse reliée entre la bobine et le résistor (ou selon le sens des flèches conventionnelles de tension).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Oscillogramme de $u_L(t)$ (Exercice III, Partie I) - Page 4] ---
+- **Contexte de l'exercice** : Électricité (Réponse du dipôle RL)
+- **Analyse détaillée du graphe / de la courbe** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_L$ en volts ($\text{V}$).
+    - Échelle verticale : De $0$ à $9\text{ V}$. On compte $3$ divisions principales pour $3\text{ V}$ -> $1\text{ division} = 3\text{ V}$ ou l'échelle est graduée en $0, 3, 6, 9\text{ V}$ ($3$ carreaux par palier de $3\text{ V}$, soit $1\text{ carreau} = 1\text{ V}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en millisecondes ($\text{ms}$).
+    - Échelle horizontale : Les repères $1, 2, 3, 4\text{ ms}$ sont indiqués. $1\text{ ms}$ correspond à $1$ grand carreau (ou division) -> $1\text{ div} = 1\text{ ms}$.
+  * Allure de la courbe : Courbe exponentielle décroissante.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $u_L(0) = E = 9\text{ V}$ (fermeture de l'interrupteur).
+    - Asymptote en régime permanent ($t \to \infty$) : $u_L(\infty) = 0\text{ V}$ (car la résistance interne de la bobine est nulle).
+    - À l'instant $t = \tau$ (constante de temps) : $u_L(\tau) = E \cdot e^{-1} = 9 \times 0{,}37 = 3{,}33\text{ V}$. Graphiquement, par projection de $3{,}33\text{ V}$ sur la courbe, on détermine la valeur de $\tau \approx 1\text{ ms}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Schéma de réception d'une onde modulée (Exercice III, Partie II) - Page 5] ---
+- **Contexte de l'exercice** : Ondes (Réception d'une onde radio modulée en amplitude)
+- **Description du dispositif ou montage** :
+  * Composants & notations : 
+    - **Partie 1 (Circuit bouchon)** : Antenne reliée en parallèle à un circuit $LC$ (bobine d'inductance $L$ et condensateur à capacité variable $C$).
+    - **Partie 2 (Détection d'enveloppe)** : Comporte une diode $D$, un résistor $R_1$ et un condensateur $C_1$ montés en parallèle après la diode, reliés à la masse $M$.
+    - **Partie 3 (Élimination de la composante continue)** : Condensateur de liaison $C_2$ en série suivi d'un résistor $R_2$ pour bloquer la tension continue et ne conserver que la composante alternative modulée (le signal audio).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Trajectoires dans le champ magnétique (Exercice IV, Partie I) - Page 6] ---
+- **Contexte de l'exercice** : Mécanique / Particules chargées (Mouvement dans un champ magnétique uniforme - Spectromètre de masse)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Champ magnétique uniforme $\vec{B}$ dirigé vers l'arrière (symbolisé par des croix $\otimes$). Une fente d'entrée $A$ où les ions ${}^{4}\text{He}^{2+}$ et ${}^{16}\text{O}^{2-}$ pénètrent avec la même vitesse initiale $\vec{V}$ perpendiculaire à $\vec{B}$.
+  * Trajectoires :
+    - Trajectoire (1) : Demi-cercle de plus grand rayon, aboutissant au point $D$.
+    - Trajectoire (2) : Demi-cercle de plus petit rayon, aboutissant au point $C$ (situé du même côté que la déviation due à la force de Lorentz selon le signe de la charge et le sens de $\vec{B}$).
+  * Exploitation géométrique : Le diamètre de la trajectoire pour chaque ion est $D = 2R = \text{distance entre } A \text{ et le point d'impact } ($ $C$ ou $D$ $)$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Pendule simple (Exercice IV, Partie II) - Page 6 & 7] ---
+- **Contexte de l'exercice** : Mécanique (Étude énergétique d'un pendule simple)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un fil inextensible de longueur $L$ (masse négligeable), une masse ponctuelle $S$ de masse $m$. Axe vertical ascendant $\text{Ox}$ ou $\text{Oz}$ (ici $z$ positif vers le haut, origine $O$ au niveau de la position d'équilibre stable où $\theta = 0$). L'abscisse angulaire $\theta$ repère la position du pendule par rapport à la verticale. Sens positif indiqué par une flèche courbe.
+
+---
+*Toutes les bases visuelles et graphiques sont désormais parfaitement décodées et prêtes pour la résolution numérique rigoureuse, Si Driss !*
