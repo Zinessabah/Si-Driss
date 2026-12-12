@@ -75,7 +75,7 @@ export const GeminiSidebar: React.FC<GeminiSidebarProps> = ({
     {
       id: 'simulators' as const,
       name: 'Laboratoires Virtuels',
-      desc: 'RLC, AM, Mécanique, Titrage',
+      desc: 'Ondes, RLC, Cinétique, Piles, Titrage',
       icon: Zap,
       color: 'text-sky-400',
     },

@@ -209,11 +209,10 @@ export const TitrationSimulator: React.FC = () => {
 
         <button
           onClick={() => setShowTangents(!showTangents)}
-          className={`px-3 py-1.5 text-xs font-semibold rounded-lg border transition-all ${
-            showTangents
-              ? 'bg-purple-600/20 border-purple-500/40 text-purple-300'
-              : 'bg-slate-800 border-slate-700 text-slate-400'
-          }`}
+          className={`px-3 py-1.5 text-xs font-semibold rounded-lg border transition-all ${showTangents
+            ? 'bg-purple-600/20 border-purple-500/40 text-purple-300'
+            : 'bg-slate-800 border-slate-700 text-slate-400'
+            }`}
         >
           {showTangents ? 'Masquer repères d\'équivalence' : 'Afficher repères d\'équivalence'}
         </button>
@@ -245,13 +244,12 @@ export const TitrationSimulator: React.FC = () => {
               <button
                 key={indicator.name}
                 onClick={() => setSelectedIndicator(indicator.name)}
-                className={`p-2.5 rounded-xl border text-left transition-all ${
-                  isSelected
-                    ? valid
-                      ? 'bg-emerald-950/60 border-emerald-500/50 shadow-md ring-1 ring-emerald-500'
-                      : 'bg-rose-950/60 border-rose-500/50 shadow-md ring-1 ring-rose-500'
-                    : 'bg-slate-900 border-slate-800 hover:border-slate-700'
-                }`}
+                className={`p-2.5 rounded-xl border text-left transition-all ${isSelected
+                  ? valid
+                    ? 'bg-emerald-950/60 border-emerald-500/50 shadow-md ring-1 ring-emerald-500'
+                    : 'bg-rose-950/60 border-rose-500/50 shadow-md ring-1 ring-rose-500'
+                  : 'bg-slate-900 border-slate-800 hover:border-slate-700'
+                  }`}
               >
                 <div className="text-xs font-bold text-slate-200 truncate">{indicator.name}</div>
                 <div className="text-[10px] text-slate-400 font-mono mt-0.5">

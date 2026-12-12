@@ -32,6 +32,9 @@ import {
   Activity,
   Sun,
   Moon,
+  Timer,
+  BatteryCharging,
+  Flame,
 } from 'lucide-react';
 
 // (H10) Code-splitting : les onglets secondaires, les simulateurs et le générateur
@@ -50,6 +53,9 @@ const RcExaoSimulator = lazy(() => import('./components/simulators/RcExaoSimulat
 const AmModulationSimulator = lazy(() => import('./components/simulators/AmModulationSimulator').then((m) => ({ default: m.AmModulationSimulator })));
 const MechanicsFallSimulator = lazy(() => import('./components/simulators/MechanicsFallSimulator').then((m) => ({ default: m.MechanicsFallSimulator })));
 const TitrationSimulator = lazy(() => import('./components/simulators/TitrationSimulator').then((m) => ({ default: m.TitrationSimulator })));
+const KineticsSimulator = lazy(() => import('./components/simulators/KineticsSimulator').then((m) => ({ default: m.KineticsSimulator })));
+const ElectrochemistrySimulator = lazy(() => import('./components/simulators/ElectrochemistrySimulator').then((m) => ({ default: m.ElectrochemistrySimulator })));
+const EsterificationSimulator = lazy(() => import('./components/simulators/EsterificationSimulator').then((m) => ({ default: m.EsterificationSimulator })));
 
 const TabSuspenseFallback = () => (
   <div className="flex-1 flex items-center justify-center text-xs text-[#8e918f]">
@@ -63,7 +69,20 @@ export default function App() {
   const { theme, toggleTheme } = useTheme();
 
   const [activeTab, setActiveTab] = useState<'chat' | 'audit' | 'simulators' | 'formulas' | 'pitfalls' | 'documents'>('chat');
-  const [activeSimulator, setActiveSimulator] = useState<'waves' | 'diffraction' | 'dispersion' | 'rlc' | 'rc-exao' | 'am' | 'mechanics' | 'titration'>('waves');
+  const [activeSimulator, setActiveSimulator] = useState<
+    | 'waves'
+    | 'diffraction'
+    | 'dispersion'
+    | 'rlc'
+    | 'rc-exao'
+    | 'am'
+    | 'mechanics'
+    | 'titration'
+    | 'kinetics'
+    | 'electrochemistry'
+    | 'esterification'
+  >('waves');
+  const [simSubjectFilter, setSimSubjectFilter] = useState<'all' | 'physique' | 'chimie'>('all');
   const [chatInitialPrompt, setChatInitialPrompt] = useState<string>('');
   // (dette) Nonce : garantit que le même prompt poussé deux fois relance bien l'effet
   const [chatPromptNonce, setChatPromptNonce] = useState<number>(0);
@@ -327,131 +346,105 @@ export default function App() {
           )}
 
           {/* 3. Virtual Labs */}
-          {activeTab === 'simulators' && (
-            <div className="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 no-scrollbar">
-              <div className="max-w-4xl mx-auto space-y-6">
-                <div className="flex items-center justify-between pb-2 border-b border-[#282a2c]">
-                  <div>
-                    <h2 className="text-xl font-bold text-white">Laboratoires Virtuels</h2>
-                    <p className="text-xs text-[#8e918f]">
-                      Expérimentez les circuits et phénomènes physiques du programme 2BAC
-                    </p>
+          {activeTab === 'simulators' && (() => {
+            const simulatorTabs = [
+              { id: 'waves' as const, label: 'Ondes (Propagation)', subject: 'physique' as const, icon: Waves, color: 'text-sky-400' },
+              { id: 'diffraction' as const, label: 'Diffraction (Cuve & Laser)', subject: 'physique' as const, icon: Maximize2, color: 'text-cyan-400' },
+              { id: 'dispersion' as const, label: 'Dispersion (Prisme & Eau)', subject: 'physique' as const, icon: Palette, color: 'text-amber-400' },
+              { id: 'rlc' as const, label: 'RC & RLC', subject: 'physique' as const, icon: Zap, color: 'text-blue-400' },
+              { id: 'rc-exao' as const, label: 'RC ExAO (Charge & Décharge)', subject: 'physique' as const, icon: Activity, color: 'text-rose-400' },
+              { id: 'am' as const, label: 'Modulation AM (PC)', subject: 'physique' as const, icon: Radio, color: 'text-emerald-400' },
+              { id: 'mechanics' as const, label: 'Chute & Euler', subject: 'physique' as const, icon: Compass, color: 'text-sky-400' },
+              { id: 'kinetics' as const, label: 'Cinétique Chimique', subject: 'chimie' as const, icon: Timer, color: 'text-emerald-400' },
+              { id: 'titration' as const, label: 'Titrage pH & Virage', subject: 'chimie' as const, icon: FlaskConical, color: 'text-purple-400' },
+              { id: 'electrochemistry' as const, label: 'Piles & Électrolyse', subject: 'chimie' as const, icon: BatteryCharging, color: 'text-amber-400' },
+              { id: 'esterification' as const, label: 'Estérification & Reflux', subject: 'chimie' as const, icon: Flame, color: 'text-pink-400' },
+            ];
+
+            const visibleTabs = simSubjectFilter === 'all'
+              ? simulatorTabs
+              : simulatorTabs.filter((t) => t.subject === simSubjectFilter);
+
+            return (
+              <div className="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 no-scrollbar">
+                <div className="max-w-4xl mx-auto space-y-6">
+                  <div className="flex flex-wrap items-center justify-between gap-3 pb-2 border-b border-[#282a2c]">
+                    <div>
+                      <h2 className="text-xl font-bold text-white">Laboratoires Virtuels</h2>
+                      <p className="text-xs text-[#8e918f]">
+                        Expérimentez les phénomènes physiques et réactions chimiques du programme 2BAC
+                      </p>
+                    </div>
+
+                    <div className="flex items-center gap-1 bg-[#1e1f20] p-1 rounded-full border border-[#282a2c] text-xs">
+                      {[
+                        { id: 'all' as const, label: 'Tous (11)' },
+                        { id: 'physique' as const, label: 'Physique (7)' },
+                        { id: 'chimie' as const, label: 'Chimie (4)' },
+                      ].map((f) => (
+                        <button
+                          key={f.id}
+                          onClick={() => {
+                            setSimSubjectFilter(f.id);
+                            if (f.id !== 'all') {
+                              const firstMatch = simulatorTabs.find((t) => t.subject === f.id);
+                              const currentTab = simulatorTabs.find((t) => t.id === activeSimulator);
+                              if (firstMatch && currentTab?.subject !== f.id) {
+                                setActiveSimulator(firstMatch.id);
+                              }
+                            }
+                          }}
+                          className={`px-3 py-1 rounded-full font-medium transition cursor-pointer ${
+                            simSubjectFilter === f.id
+                              ? 'bg-[#282a2c] text-white shadow-xs'
+                              : 'text-[#8e918f] hover:text-white'
+                          }`}
+                        >
+                          {f.label}
+                        </button>
+                      ))}
+                    </div>
                   </div>
+
+                  {/* Simulator Selector Tabs */}
+                  <div className="flex items-center gap-2 overflow-x-auto pb-1 text-xs no-scrollbar">
+                    {visibleTabs.map((tab) => {
+                      const Icon = tab.icon;
+                      return (
+                        <button
+                          key={tab.id}
+                          onClick={() => setActiveSimulator(tab.id)}
+                          className={`px-3.5 py-1.5 rounded-full font-medium flex items-center gap-1.5 transition shrink-0 cursor-pointer ${
+                            activeSimulator === tab.id
+                              ? 'bg-[#282a2c] text-white border border-[#3c4043]'
+                              : 'bg-[#1e1f20] text-[#8e918f] hover:text-white'
+                          }`}
+                        >
+                          <Icon className={`w-3.5 h-3.5 ${tab.color}`} />
+                          {tab.label}
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {/* Render Selected Simulator (H10 : chargé à la demande) */}
+                  <Suspense fallback={<TabSuspenseFallback />}>
+                    {activeSimulator === 'waves' && <WavesSimulator />}
+                    {activeSimulator === 'diffraction' && <DiffractionSimulator />}
+                    {activeSimulator === 'dispersion' && <DispersionSimulator />}
+                    {activeSimulator === 'rlc' && <RlcSimulator />}
+                    {activeSimulator === 'rc-exao' && <RcExaoSimulator />}
+                    {activeSimulator === 'am' && <AmModulationSimulator />}
+                    {activeSimulator === 'mechanics' && <MechanicsFallSimulator />}
+                    {activeSimulator === 'kinetics' && <KineticsSimulator />}
+                    {activeSimulator === 'titration' && <TitrationSimulator />}
+                    {activeSimulator === 'electrochemistry' && <ElectrochemistrySimulator />}
+                    {activeSimulator === 'esterification' && <EsterificationSimulator />}
+                  </Suspense>
                 </div>
-
-                {/* Simulator Selector Tabs */}
-                <div className="flex items-center gap-2 overflow-x-auto pb-1 text-xs no-scrollbar">
-                  <button
-                    onClick={() => setActiveSimulator('waves')}
-                    className={`px-3.5 py-1.5 rounded-full font-medium flex items-center gap-1.5 transition shrink-0 ${
-                      activeSimulator === 'waves'
-                        ? 'bg-[#282a2c] text-white border border-[#3c4043]'
-                        : 'bg-[#1e1f20] text-[#8e918f] hover:text-white'
-                    }`}
-                  >
-                    <Waves className="w-3.5 h-3.5 text-sky-400" />
-                    Ondes (Propagation)
-                  </button>
-
-                  <button
-                    onClick={() => setActiveSimulator('diffraction')}
-                    className={`px-3.5 py-1.5 rounded-full font-medium flex items-center gap-1.5 transition shrink-0 ${
-                      activeSimulator === 'diffraction'
-                        ? 'bg-[#282a2c] text-white border border-[#3c4043]'
-                        : 'bg-[#1e1f20] text-[#8e918f] hover:text-white'
-                    }`}
-                  >
-                    <Maximize2 className="w-3.5 h-3.5 text-cyan-400" />
-                    Diffraction (Cuve & Laser)
-                  </button>
-
-                  <button
-                    onClick={() => setActiveSimulator('dispersion')}
-                    className={`px-3.5 py-1.5 rounded-full font-medium flex items-center gap-1.5 transition shrink-0 ${
-                      activeSimulator === 'dispersion'
-                        ? 'bg-[#282a2c] text-white border border-[#3c4043]'
-                        : 'bg-[#1e1f20] text-[#8e918f] hover:text-white'
-                    }`}
-                  >
-                    <Palette className="w-3.5 h-3.5 text-amber-400" />
-                    Dispersion (Prisme & Eau)
-                  </button>
-
-                  <button
-                    onClick={() => setActiveSimulator('rlc')}
-                    className={`px-3.5 py-1.5 rounded-full font-medium flex items-center gap-1.5 transition shrink-0 ${
-                      activeSimulator === 'rlc'
-                        ? 'bg-[#282a2c] text-white border border-[#3c4043]'
-                        : 'bg-[#1e1f20] text-[#8e918f] hover:text-white'
-                    }`}
-                  >
-                    <Zap className="w-3.5 h-3.5 text-blue-400" />
-                    RC & RLC
-                  </button>
-
-                  <button
-                    onClick={() => setActiveSimulator('rc-exao')}
-                    className={`px-3.5 py-1.5 rounded-full font-medium flex items-center gap-1.5 transition shrink-0 ${
-                      activeSimulator === 'rc-exao'
-                        ? 'bg-[#282a2c] text-white border border-[#3c4043]'
-                        : 'bg-[#1e1f20] text-[#8e918f] hover:text-white'
-                    }`}
-                  >
-                    <Activity className="w-3.5 h-3.5 text-rose-400" />
-                    RC ExAO (Charge & Décharge)
-                  </button>
-
-                  <button
-                    onClick={() => setActiveSimulator('am')}
-                    className={`px-3.5 py-1.5 rounded-full font-medium flex items-center gap-1.5 transition shrink-0 ${
-                      activeSimulator === 'am'
-                        ? 'bg-[#282a2c] text-white border border-[#3c4043]'
-                        : 'bg-[#1e1f20] text-[#8e918f] hover:text-white'
-                    }`}
-                  >
-                    <Radio className="w-3.5 h-3.5 text-emerald-400" />
-                    Modulation AM (PC)
-                  </button>
-
-                  <button
-                    onClick={() => setActiveSimulator('mechanics')}
-                    className={`px-3.5 py-1.5 rounded-full font-medium flex items-center gap-1.5 transition shrink-0 ${
-                      activeSimulator === 'mechanics'
-                        ? 'bg-[#282a2c] text-white border border-[#3c4043]'
-                        : 'bg-[#1e1f20] text-[#8e918f] hover:text-white'
-                    }`}
-                  >
-                    <Compass className="w-3.5 h-3.5 text-sky-400" />
-                    Chute & Euler
-                  </button>
-
-                  <button
-                    onClick={() => setActiveSimulator('titration')}
-                    className={`px-3.5 py-1.5 rounded-full font-medium flex items-center gap-1.5 transition shrink-0 ${
-                      activeSimulator === 'titration'
-                        ? 'bg-[#282a2c] text-white border border-[#3c4043]'
-                        : 'bg-[#1e1f20] text-[#8e918f] hover:text-white'
-                    }`}
-                  >
-                    <FlaskConical className="w-3.5 h-3.5 text-purple-400" />
-                    Titrage pH
-                  </button>
-                </div>
-
-                {/* Render Selected Simulator (H10 : chargé à la demande) */}
-                <Suspense fallback={<TabSuspenseFallback />}>
-                  {activeSimulator === 'waves' && <WavesSimulator />}
-                  {activeSimulator === 'diffraction' && <DiffractionSimulator />}
-                  {activeSimulator === 'dispersion' && <DispersionSimulator />}
-                  {activeSimulator === 'rlc' && <RlcSimulator />}
-                  {activeSimulator === 'rc-exao' && <RcExaoSimulator />}
-                  {activeSimulator === 'am' && <AmModulationSimulator />}
-                  {activeSimulator === 'mechanics' && <MechanicsFallSimulator />}
-                  {activeSimulator === 'titration' && <TitrationSimulator />}
-                </Suspense>
               </div>
-            </div>
-          )}
+            );
+          })()}
 
           {/* 4. Formula Cheatsheet */}
           {activeTab === 'formulas' && (
