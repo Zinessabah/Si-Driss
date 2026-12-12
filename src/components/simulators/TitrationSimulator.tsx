@@ -13,6 +13,8 @@ import {
 } from 'lucide-react';
 import { MathView } from '../MathView';
 
+type TitrationMode = 'acid-by-base' | 'base-by-acid';
+
 interface Indicator {
   name: string;
   pKa: number;
@@ -31,7 +33,7 @@ const INDICATORS: Indicator[] = [
     pKa: 3.7,
     minPh: 3.1,
     maxPh: 4.4,
-    acidRgb: [239, 68, 68, 0.72],
+    acidRgb: [239, 68, 68, 0.74],
     baseRgb: [245, 158, 11, 0.72],
     acidLabel: 'Rouge',
     baseLabel: 'Jaune-orangé',
@@ -41,7 +43,7 @@ const INDICATORS: Indicator[] = [
     pKa: 5.1,
     minPh: 4.2,
     maxPh: 6.2,
-    acidRgb: [244, 63, 94, 0.72],
+    acidRgb: [244, 63, 94, 0.74],
     baseRgb: [234, 179, 8, 0.72],
     acidLabel: 'Rouge',
     baseLabel: 'Jaune',
@@ -69,21 +71,37 @@ const INDICATORS: Indicator[] = [
   },
 ];
 
-/** Exact charge-balance pH solver for weak acid (Ca, Va, pKa) + strong base (Cb, Vb) at 25°C. */
-function computeExactPh(vb: number, va: number, ca: number, cb: number, pKa: number): number {
+/**
+ * Exact charge-balance pH solver at 25 °C for both titration directions:
+ * - 'acid-by-base': weak acid (cAnalyte, vAnalyte, pKa) titrated by strong base (cTitrant, vAdded)
+ * - 'base-by-acid': weak base (cAnalyte, vAnalyte, pKa of BH+/B) titrated by strong acid (cTitrant, vAdded)
+ */
+function computeExactPh(
+  vAdded: number,
+  vAnalyte: number,
+  cAnalyte: number,
+  cTitrant: number,
+  pKa: number,
+  mode: TitrationMode
+): number {
   const Ka = Math.pow(10, -pKa);
   const Ke = 1e-14;
-  const vt = va + Math.max(0, vb);
-  const cNa = (cb * Math.max(0, vb)) / vt;
-  const cAcid = (ca * va) / vt;
+  const vPos = Math.max(0, vAdded);
+  const vt = vAnalyte + vPos;
+  const cEffAnalyte = (cAnalyte * vAnalyte) / vt;
+  const cEffTitrant = (cTitrant * vPos) / vt;
 
   let low = 0.0;
   let high = 14.0;
   for (let i = 0; i < 26; i++) {
     const mid = 0.5 * (low + high);
     const h = Math.pow(10, -mid);
-    const val = h + cNa - Ke / h - (cAcid * Ka) / (h + Ka);
-    if (val > 0) low = mid;
+    const chargeBalance =
+      mode === 'acid-by-base'
+        ? h + cEffTitrant - Ke / h - (cEffAnalyte * Ka) / (h + Ka)
+        : h + (cEffAnalyte * h) / (h + Ka) - Ke / h - cEffTitrant;
+
+    if (chargeBalance > 0) low = mid;
     else high = mid;
   }
   return 0.5 * (low + high);
@@ -115,17 +133,18 @@ function interpolateSolutionColor(ph: number, ind: Indicator): string {
 }
 
 export const TitrationSimulator: React.FC = () => {
-  const [Va] = useState<number>(20.0); // mL
-  const [Ca, setCa] = useState<number>(0.075); // mol/L
-  const [Cb, setCb] = useState<number>(0.1); // mol/L
-  const [pKa, setPKa] = useState<number>(4.8); // Acide éthanoïque
+  const [mode, setMode] = useState<TitrationMode>('acid-by-base');
+  const [vAnalyte] = useState<number>(20.0); // mL (Va ou Vb)
+  const [cAnalyte, setCAnalyte] = useState<number>(0.075); // mol/L (Ca ou Cb)
+  const [cTitrant, setCTitrant] = useState<number>(0.1); // mol/L (Cb ou Ca)
+  const [pKa, setPKa] = useState<number>(4.8); // 4.8 (CH3COOH) ou 9.2 (NH4+/NH3)
   const [selectedIndicator, setSelectedIndicator] = useState<string>('Phénolphtaléine');
 
   // Animation & apparatus state
-  const [vb, setVb] = useState<number>(0);
+  const [vAdded, setVAdded] = useState<number>(0);
   const [isPouring, setIsPouring] = useState<boolean>(true);
   const [simSpeed, setSimSpeed] = useState<number>(1.0);
-  const [stirrerSpeed, setStirrerSpeed] = useState<number>(1.2); // 0 à 2
+  const [stirrerSpeed, setStirrerSpeed] = useState<number>(1.2);
   const [showTangents, setShowTangents] = useState<boolean>(true);
   const [showDerivative, setShowDerivative] = useState<boolean>(true);
 
@@ -133,7 +152,7 @@ export const TitrationSimulator: React.FC = () => {
   const graphCanvasRef = useRef<HTMLCanvasElement | null>(null);
 
   // Refs for smooth 60 FPS loop
-  const vbRef = useRef<number>(vb);
+  const vAddedRef = useRef<number>(vAdded);
   const isPouringRef = useRef<boolean>(isPouring);
   const simSpeedRef = useRef<number>(simSpeed);
   const stirrerSpeedRef = useRef<number>(stirrerSpeed);
@@ -143,25 +162,51 @@ export const TitrationSimulator: React.FC = () => {
   const stirAngleRef = useRef<number>(0);
   const lastTimeRef = useRef<number>(0);
 
-  vbRef.current = vb;
+  vAddedRef.current = vAdded;
   isPouringRef.current = isPouring;
   simSpeedRef.current = simSpeed;
   stirrerSpeedRef.current = stirrerSpeed;
 
-  const maxVb = 30.0;
+  const maxV = 30.0;
+  const isAcidByBase = mode === 'acid-by-base';
+  const volSymbol = isAcidByBase ? 'Vb' : 'Va';
+  const eqSymbol = isAcidByBase ? 'V_bE' : 'V_aE';
 
   // Derived equivalence metrics
-  const VbE = (Ca * Va) / Cb;
-  const pHe = useMemo(() => computeExactPh(VbE, Va, Ca, Cb, pKa), [VbE, Va, Ca, Cb, pKa]);
-  const VbHalf = VbE / 2;
-  const currentPh = useMemo(() => computeExactPh(vb, Va, Ca, Cb, pKa), [vb, Va, Ca, Cb, pKa]);
+  const vEq = (cAnalyte * vAnalyte) / cTitrant;
+  const pHe = useMemo(
+    () => computeExactPh(vEq, vAnalyte, cAnalyte, cTitrant, pKa, mode),
+    [vEq, vAnalyte, cAnalyte, cTitrant, pKa, mode]
+  );
+  const vHalf = vEq / 2;
+  const currentPh = useMemo(
+    () => computeExactPh(vAdded, vAnalyte, cAnalyte, cTitrant, pKa, mode),
+    [vAdded, vAnalyte, cAnalyte, cTitrant, pKa, mode]
+  );
 
   const ind = INDICATORS.find((i) => i.name === selectedIndicator) || INDICATORS[3];
   const isIndicatorValid = pHe >= ind.minPh && pHe <= ind.maxPh;
 
+  const handleModeChange = useCallback((nextMode: TitrationMode) => {
+    setMode(nextMode);
+    setVAdded(0);
+    vAddedRef.current = 0;
+    dropPhaseRef.current = 0;
+    rippleAlphaRef.current = 0;
+    localPlumeAlphaRef.current = 0;
+    if (nextMode === 'acid-by-base') {
+      setPKa(4.8);
+      setSelectedIndicator('Phénolphtaléine');
+    } else {
+      setPKa(9.2);
+      setSelectedIndicator('Rouge de Méthyle');
+    }
+    setIsPouring(true);
+  }, []);
+
   const handleReset = useCallback(() => {
-    setVb(0);
-    vbRef.current = 0;
+    setVAdded(0);
+    vAddedRef.current = 0;
     dropPhaseRef.current = 0;
     rippleAlphaRef.current = 0;
     localPlumeAlphaRef.current = 0;
@@ -170,8 +215,8 @@ export const TitrationSimulator: React.FC = () => {
 
   const handleAddDrop = useCallback(() => {
     setIsPouring(false);
-    setVb((prev) => {
-      const next = Math.min(maxVb, Number((prev + 0.1).toFixed(2)));
+    setVAdded((prev) => {
+      const next = Math.min(maxV, Number((prev + 0.1).toFixed(2)));
       rippleAlphaRef.current = 1.0;
       localPlumeAlphaRef.current = 1.0;
       dropPhaseRef.current = 0.2;
@@ -180,32 +225,32 @@ export const TitrationSimulator: React.FC = () => {
   }, []);
 
   const handleBenchClick = useCallback(() => {
-    if (vbRef.current >= maxVb) {
+    if (vAddedRef.current >= maxV) {
       handleReset();
     } else {
       setIsPouring((prev) => !prev);
     }
   }, [handleReset]);
 
-  // Precompute curve & derivative points
+  // Precompute curve & |dpH/dV| derivative points
   const curveSamples = useMemo(() => {
     const pts: { v: number; ph: number; dph: number }[] = [];
     const n = 300;
-    const dv = maxVb / n;
+    const dv = maxV / n;
     for (let i = 0; i <= n; i++) {
       const v = i * dv;
-      const ph = computeExactPh(v, Va, Ca, Cb, pKa);
+      const ph = computeExactPh(v, vAnalyte, cAnalyte, cTitrant, pKa, mode);
       pts.push({ v, ph, dph: 0 });
     }
     for (let i = 1; i < n; i++) {
-      pts[i].dph = (pts[i + 1].ph - pts[i - 1].ph) / (2 * dv);
+      pts[i].dph = Math.abs(pts[i + 1].ph - pts[i - 1].ph) / (2 * dv);
     }
     pts[0].dph = pts[1].dph;
     pts[n].dph = pts[n - 1].dph;
     return pts;
-  }, [Va, Ca, Cb, pKa]);
+  }, [vAnalyte, cAnalyte, cTitrant, pKa, mode]);
 
-  // 60 FPS Laboratory Bench Animation Loop (Burette, Stopcock, Droplets, Beaker, Magnetic Stirrer, pH-meter)
+  // 60 FPS Laboratory Bench Animation Loop
   useEffect(() => {
     let frameId: number;
 
@@ -214,18 +259,16 @@ export const TitrationSimulator: React.FC = () => {
       const dt = Math.min(0.05, (now - lastTimeRef.current) / 1000);
       lastTimeRef.current = now;
 
-      // Magnetic stir bar rotation & local plume dissipation
       stirAngleRef.current = (stirAngleRef.current + dt * (8.5 * stirrerSpeedRef.current)) % (Math.PI * 2);
       rippleAlphaRef.current = Math.max(0, rippleAlphaRef.current - dt * 2.1);
       const plumeDecay = 0.8 + stirrerSpeedRef.current * 1.4;
       localPlumeAlphaRef.current = Math.max(0, localPlumeAlphaRef.current - dt * plumeDecay);
 
-      // Burette flow
-      if (isPouringRef.current && vbRef.current < maxVb) {
-        const distToEq = Math.abs(vbRef.current - VbE);
-        const rateFactor = distToEq < 2.0 ? 0.35 : 1.0; // Goutte à goutte près de l'équivalence
-        const dVb = dt * 1.85 * simSpeedRef.current * rateFactor;
-        const nextVb = Math.min(maxVb, vbRef.current + dVb);
+      if (isPouringRef.current && vAddedRef.current < maxV) {
+        const distToEq = Math.abs(vAddedRef.current - vEq);
+        const rateFactor = distToEq < 2.0 ? 0.35 : 1.0;
+        const dV = dt * 1.85 * simSpeedRef.current * rateFactor;
+        const nextV = Math.min(maxV, vAddedRef.current + dV);
 
         dropPhaseRef.current += dt * (distToEq < 2.0 ? 2.4 : 4.2) * simSpeedRef.current;
         if (dropPhaseRef.current >= 1) {
@@ -234,9 +277,9 @@ export const TitrationSimulator: React.FC = () => {
           localPlumeAlphaRef.current = 0.9;
         }
 
-        vbRef.current = nextVb;
-        setVb(Number(nextVb.toFixed(2)));
-        if (nextVb >= maxVb) setIsPouring(false);
+        vAddedRef.current = nextV;
+        setVAdded(Number(nextV.toFixed(2)));
+        if (nextV >= maxV) setIsPouring(false);
       } else if (dropPhaseRef.current > 0 && dropPhaseRef.current < 1) {
         dropPhaseRef.current += dt * 3.5;
         if (dropPhaseRef.current >= 1) {
@@ -246,7 +289,6 @@ export const TitrationSimulator: React.FC = () => {
         }
       }
 
-      // Draw High-Detail Bench
       const bench = benchCanvasRef.current;
       if (bench) {
         const ctx = bench.getContext('2d');
@@ -255,14 +297,13 @@ export const TitrationSimulator: React.FC = () => {
           const h = bench.height;
           ctx.clearRect(0, 0, w, h);
 
-          // Bench background
           const bg = ctx.createLinearGradient(0, 0, 0, h);
           bg.addColorStop(0, '#090d16');
           bg.addColorStop(1, '#0f172a');
           ctx.fillStyle = bg;
           ctx.fillRect(0, 0, w, h);
 
-          // Lab table surface
+          // Lab table
           ctx.fillStyle = '#1e293b';
           ctx.fillRect(0, h - 18, w, 18);
           ctx.strokeStyle = '#334155';
@@ -272,16 +313,15 @@ export const TitrationSimulator: React.FC = () => {
           ctx.lineTo(w, h - 18);
           ctx.stroke();
 
-          const currVb = vbRef.current;
-          const currPh = computeExactPh(currVb, Va, Ca, Cb, pKa);
+          const currV = vAddedRef.current;
+          const currPh = computeExactPh(currV, vAnalyte, cAnalyte, cTitrant, pKa, mode);
           const solColor = interpolateSolutionColor(currPh, ind);
 
-          // 1. Retort Stand (Potence & Noix de serrage)
+          // 1. Retort Stand
           ctx.fillStyle = '#475569';
           ctx.fillRect(28, 12, 7, h - 30);
           ctx.fillStyle = '#334155';
           ctx.fillRect(14, h - 24, 210, 7);
-          // Burette clamp
           ctx.fillStyle = '#64748b';
           ctx.fillRect(35, 58, 76, 5);
           ctx.fillStyle = '#94a3b8';
@@ -289,7 +329,7 @@ export const TitrationSimulator: React.FC = () => {
           ctx.arc(31.5, 60.5, 5, 0, Math.PI * 2);
           ctx.fill();
 
-          // 2. Magnetic Stirrer (Agitateur magnétique)
+          // 2. Magnetic Stirrer
           const stirX = 64;
           const stirY = h - 54;
           const stirW = 152;
@@ -302,17 +342,14 @@ export const TitrationSimulator: React.FC = () => {
           ctx.fill();
           ctx.stroke();
 
-          // Stirrer top white ceramic plate
           ctx.fillStyle = '#cbd5e1';
           ctx.fillRect(stirX + 18, stirY - 3, stirW - 36, 3);
 
-          // Stirrer LED + speed dial
           ctx.fillStyle = stirrerSpeedRef.current > 0.05 ? '#22c55e' : '#64748b';
           ctx.beginPath();
           ctx.arc(stirX + 18, stirY + 17, 3.5, 0, Math.PI * 2);
           ctx.fill();
 
-          // Rotary knob
           ctx.fillStyle = '#334155';
           ctx.strokeStyle = '#94a3b8';
           ctx.beginPath();
@@ -332,16 +369,15 @@ export const TitrationSimulator: React.FC = () => {
           ctx.font = 'bold 9px sans-serif';
           ctx.fillText('AGITATEUR', stirX + 30, stirY + 20);
 
-          // 3. Graduated Beaker (Bécher)
+          // 3. Graduated Beaker
           const bx = 86;
           const by = stirY - 102;
           const bw = 108;
           const bh = 99;
-          const liqRatio = 0.38 + (currVb / maxVb) * 0.42;
+          const liqRatio = 0.38 + (currV / maxV) * 0.42;
           const liqH = bh * liqRatio;
           const liqY = by + bh - liqH;
 
-          // Liquid body
           ctx.save();
           ctx.beginPath();
           ctx.roundRect(bx + 2, liqY, bw - 4, liqH - 2, [2, 2, 8, 8]);
@@ -350,9 +386,10 @@ export const TitrationSimulator: React.FC = () => {
           ctx.fillStyle = solColor;
           ctx.fillRect(bx, liqY, bw, liqH);
 
-          // Ephemeral color plume when base droplet hits acid before mixing
-          if (localPlumeAlphaRef.current > 0.05 && currPh < ind.maxPh) {
-            const [br, bgC, bb] = ind.baseRgb;
+          // Ephemeral droplet plume (base color for acid-by-base, acid color for base-by-acid)
+          const showPlume = isAcidByBase ? currPh < ind.maxPh : currPh > ind.minPh;
+          if (localPlumeAlphaRef.current > 0.05 && showPlume) {
+            const [pr, pg, pb] = isAcidByBase ? ind.baseRgb : ind.acidRgb;
             const plumeGrad = ctx.createRadialGradient(
               bx + bw / 2,
               liqY + 12,
@@ -363,14 +400,13 @@ export const TitrationSimulator: React.FC = () => {
             );
             plumeGrad.addColorStop(
               0,
-              `rgba(${br}, ${bgC}, ${bb}, ${(localPlumeAlphaRef.current * 0.65).toFixed(2)})`
+              `rgba(${pr}, ${pg}, ${pb}, ${(localPlumeAlphaRef.current * 0.65).toFixed(2)})`
             );
-            plumeGrad.addColorStop(1, `rgba(${br}, ${bgC}, ${bb}, 0)`);
+            plumeGrad.addColorStop(1, `rgba(${pr}, ${pg}, ${pb}, 0)`);
             ctx.fillStyle = plumeGrad;
             ctx.fillRect(bx + 12, liqY, bw - 24, 44);
           }
 
-          // Vortex dip at surface when stirring
           const vortexDepth = stirrerSpeedRef.current * 4.5;
           if (vortexDepth > 0.4) {
             ctx.strokeStyle = 'rgba(255, 255, 255, 0.28)';
@@ -382,7 +418,6 @@ export const TitrationSimulator: React.FC = () => {
           }
           ctx.restore();
 
-          // Liquid meniscus & surface ripple
           ctx.strokeStyle = 'rgba(255,255,255,0.38)';
           ctx.lineWidth = 1.2;
           ctx.beginPath();
@@ -397,14 +432,12 @@ export const TitrationSimulator: React.FC = () => {
             ctx.stroke();
           }
 
-          // Magnetic stir bar (barreau aimanté) rotating at bottom
           const barHalf = 14 * Math.abs(Math.cos(stirAngleRef.current)) + 3.5;
           ctx.fillStyle = '#f8fafc';
           ctx.beginPath();
           ctx.roundRect(bx + bw / 2 - barHalf, by + bh - 10, barHalf * 2, 5.5, 2.5);
           ctx.fill();
 
-          // Beaker graduations
           ctx.strokeStyle = 'rgba(148, 163, 184, 0.5)';
           ctx.lineWidth = 1;
           [0.3, 0.55, 0.8].forEach((frac) => {
@@ -415,7 +448,6 @@ export const TitrationSimulator: React.FC = () => {
             ctx.stroke();
           });
 
-          // Beaker glass walls
           ctx.strokeStyle = '#94a3b8';
           ctx.lineWidth = 2;
           ctx.beginPath();
@@ -440,7 +472,6 @@ export const TitrationSimulator: React.FC = () => {
           ctx.lineTo(256, by - 16);
           ctx.stroke();
 
-          // Electrode body & sensing bulb
           ctx.fillStyle = '#0284c7';
           ctx.fillRect(probeX - 3.5, by + bh - 44, 7, 26);
           ctx.fillStyle = '#7dd3fc';
@@ -448,10 +479,9 @@ export const TitrationSimulator: React.FC = () => {
           ctx.arc(probeX, by + bh - 16, 4, 0, Math.PI * 2);
           ctx.fill();
 
-          // Digital pH-Meter Instrument Box
           const meterX = 212;
           const meterY = 124;
-          const isAtEq = Math.abs(currVb - VbE) <= 0.2;
+          const isAtEq = Math.abs(currV - vEq) <= 0.2;
           ctx.fillStyle = '#1e293b';
           ctx.strokeStyle = isAtEq ? '#34d399' : '#38bdf8';
           ctx.lineWidth = 1.6;
@@ -464,7 +494,6 @@ export const TitrationSimulator: React.FC = () => {
           ctx.font = 'bold 9px sans-serif';
           ctx.fillText('pH-MÈTRE', meterX + 10, meterY + 16);
 
-          // LCD screen
           ctx.fillStyle = '#090d16';
           ctx.fillRect(meterX + 8, meterY + 22, 80, 32);
           ctx.fillStyle = isAtEq ? '#34d399' : '#38bdf8';
@@ -473,29 +502,28 @@ export const TitrationSimulator: React.FC = () => {
 
           ctx.fillStyle = isAtEq ? '#34d399' : '#cbd5e1';
           ctx.font = 'bold 8.5px monospace';
-          ctx.fillText(
-            isAtEq ? 'ÉQUIVALENCE !' : currVb > VbE ? 'Milieu basique' : '25.0 °C • OK',
-            meterX + 12,
-            meterY + 67
-          );
+          const statusLabel = isAtEq
+            ? 'ÉQUIVALENCE !'
+            : currPh >= 7
+              ? 'Milieu basique'
+              : 'Milieu acide';
+          ctx.fillText(statusLabel, meterX + 12, meterY + 67);
 
-          // 5. Graduated Burette (0 to 30 mL)
+          // 5. Graduated Burette
           const burX = bx + bw / 2 - 10;
           const burW = 20;
           const burTop = 14;
           const burH = 114;
-          const fillFrac = 1 - currVb / maxVb;
+          const fillFrac = 1 - currV / maxV;
           const usableH = burH - 12;
           const bLiqH = Math.max(0, usableH * fillFrac);
           const meniscusY = burTop + (usableH - bLiqH);
 
-          // Base solution inside burette
-          ctx.fillStyle = 'rgba(186, 230, 253, 0.36)';
+          ctx.fillStyle = isAcidByBase ? 'rgba(186, 230, 253, 0.36)' : 'rgba(253, 186, 116, 0.36)';
           ctx.fillRect(burX + 2, meniscusY, burW - 4, bLiqH + 10);
 
-          // Meniscus highlight
           if (bLiqH > 2) {
-            ctx.strokeStyle = '#7dd3fc';
+            ctx.strokeStyle = isAcidByBase ? '#7dd3fc' : '#fdba74';
             ctx.lineWidth = 1.4;
             ctx.beginPath();
             ctx.moveTo(burX + 2, meniscusY);
@@ -503,12 +531,10 @@ export const TitrationSimulator: React.FC = () => {
             ctx.stroke();
           }
 
-          // Burette glass tube
           ctx.strokeStyle = '#cbd5e1';
           ctx.lineWidth = 1.8;
           ctx.strokeRect(burX, burTop, burW, burH);
 
-          // Fine graduations (0, 10, 20, 30 mL)
           ctx.strokeStyle = '#94a3b8';
           ctx.fillStyle = '#94a3b8';
           ctx.font = '8px "Fira Code", monospace';
@@ -525,7 +551,6 @@ export const TitrationSimulator: React.FC = () => {
             }
           }
 
-          // Burette nozzle & Stopcock (Robinet cliquable)
           ctx.strokeStyle = '#cbd5e1';
           ctx.lineWidth = 1.6;
           ctx.beginPath();
@@ -535,7 +560,7 @@ export const TitrationSimulator: React.FC = () => {
           ctx.lineTo(burX + burW - 5, burTop + burH);
           ctx.stroke();
 
-          const isOpen = isPouringRef.current && currVb < maxVb;
+          const isOpen = isPouringRef.current && currV < maxV;
           ctx.save();
           ctx.translate(burX + burW / 2, burTop + burH + 8);
           ctx.rotate(isOpen ? Math.PI / 2 : 0);
@@ -545,17 +570,15 @@ export const TitrationSimulator: React.FC = () => {
           ctx.fill();
           ctx.restore();
 
-          // Stopcock label
           ctx.fillStyle = isOpen ? '#34d399' : '#fb7185';
           ctx.font = 'bold 8.5px sans-serif';
           ctx.fillText(isOpen ? 'Robinet ouvert' : 'Robinet fermé', burX + 26, burTop + burH + 11);
 
-          // Falling droplet
           if (dropPhaseRef.current > 0) {
             const startY = burTop + burH + 21;
             const endY = liqY;
             const dropY = startY + dropPhaseRef.current * (endY - startY);
-            ctx.fillStyle = '#bae6fd';
+            ctx.fillStyle = isAcidByBase ? '#bae6fd' : '#fed7aa';
             ctx.beginPath();
             ctx.arc(burX + burW / 2, dropY, 3.2, 0, Math.PI * 2);
             ctx.fill();
@@ -566,14 +589,17 @@ export const TitrationSimulator: React.FC = () => {
             ctx.fill();
           }
 
-          // Readouts & apparatus labels
           ctx.fillStyle = '#e2e8f0';
           ctx.font = 'bold 11px "Fira Code", monospace';
-          ctx.fillText(`Vb = ${currVb.toFixed(1)} mL`, 182, 34);
+          ctx.fillText(`${volSymbol} = ${currV.toFixed(1)} mL`, 182, 34);
           ctx.fillStyle = '#94a3b8';
           ctx.font = '9px sans-serif';
-          ctx.fillText('Burette : Na⁺ + HO⁻', 182, 48);
-          ctx.fillText(`Bécher : AH (${Va} mL)`, bx + 10, by + bh + 50);
+          ctx.fillText(isAcidByBase ? 'Burette : Na⁺ + HO⁻' : 'Burette : H₃O⁺ + Cl⁻', 182, 48);
+          ctx.fillText(
+            isAcidByBase ? `Bécher : AH (${vAnalyte} mL)` : `Bécher : B (${vAnalyte} mL)`,
+            bx + 10,
+            by + bh + 50
+          );
         }
       }
 
@@ -582,9 +608,9 @@ export const TitrationSimulator: React.FC = () => {
 
     frameId = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frameId);
-  }, [Va, Ca, Cb, pKa, VbE, ind]);
+  }, [vAnalyte, cAnalyte, cTitrant, pKa, vEq, ind, mode, isAcidByBase, volSymbol]);
 
-  // Draw pH = f(Vb) Graph Canvas
+  // Draw pH = f(V) Graph Canvas
   useEffect(() => {
     const canvas = graphCanvasRef.current;
     if (!canvas) return;
@@ -603,13 +629,13 @@ export const TitrationSimulator: React.FC = () => {
     const plotH = originY - 18;
     const maxPh = 14;
 
-    const toX = (v: number) => originX + (v / maxVb) * plotW;
+    const toX = (v: number) => originX + (v / maxV) * plotW;
     const toY = (p: number) => originY - (p / maxPh) * plotH;
 
     // Grid
     ctx.strokeStyle = '#1e293b';
     ctx.lineWidth = 1;
-    for (let v = 0; v <= maxVb; v += 5) {
+    for (let v = 0; v <= maxV; v += 5) {
       const gx = toX(v);
       ctx.beginPath();
       ctx.moveTo(gx, 18);
@@ -664,7 +690,7 @@ export const TitrationSimulator: React.FC = () => {
     });
     ctx.stroke();
 
-    // Derivative curve dpH/dVb if enabled
+    // Derivative |dpH/dV|
     if (showDerivative) {
       const maxDeriv = Math.max(1, ...curveSamples.map((p) => p.dph));
       ctx.strokeStyle = 'rgba(56, 189, 248, 0.6)';
@@ -672,7 +698,7 @@ export const TitrationSimulator: React.FC = () => {
       ctx.beginPath();
       let started = false;
       for (const pt of curveSamples) {
-        if (pt.v > vb) break;
+        if (pt.v > vAdded) break;
         const x = toX(pt.v);
         const y = originY - (pt.dph / maxDeriv) * (plotH * 0.72);
         if (!started) {
@@ -685,13 +711,13 @@ export const TitrationSimulator: React.FC = () => {
       ctx.stroke();
     }
 
-    // Active traced pH curve up to vb
+    // Active traced pH curve up to vAdded
     ctx.strokeStyle = '#a855f7';
     ctx.lineWidth = 2.8;
     ctx.beginPath();
     let started = false;
     for (const pt of curveSamples) {
-      if (pt.v > vb) break;
+      if (pt.v > vAdded) break;
       const x = toX(pt.v);
       const y = toY(pt.ph);
       if (!started) {
@@ -701,26 +727,26 @@ export const TitrationSimulator: React.FC = () => {
         ctx.lineTo(x, y);
       }
     }
-    ctx.lineTo(toX(vb), toY(currentPh));
+    ctx.lineTo(toX(vAdded), toY(currentPh));
     ctx.stroke();
 
     // Tangents & Equivalence markers
     if (showTangents) {
-      const xE = toX(VbE);
+      const xE = toX(vEq);
       const yE = toY(pHe);
 
-      if (vb >= VbE) {
+      if (vAdded >= vEq) {
         ctx.save();
         ctx.strokeStyle = 'rgba(56, 189, 248, 0.55)';
         ctx.lineWidth = 1.2;
-        const slopePx = -0.35;
+        const slopePx = isAcidByBase ? -0.35 : 0.35;
         const offsetV = 1.4;
-        const phLow = computeExactPh(Math.max(0.5, VbE - offsetV), Va, Ca, Cb, pKa);
-        const phHigh = computeExactPh(Math.min(maxVb - 0.5, VbE + offsetV), Va, Ca, Cb, pKa);
+        const phLow = computeExactPh(Math.max(0.5, vEq - offsetV), vAnalyte, cAnalyte, cTitrant, pKa, mode);
+        const phHigh = computeExactPh(Math.min(maxV - 0.5, vEq + offsetV), vAnalyte, cAnalyte, cTitrant, pKa, mode);
 
         [
-          { x0: toX(VbE - offsetV), y0: toY(phLow) },
-          { x0: toX(VbE + offsetV), y0: toY(phHigh) },
+          { x0: toX(vEq - offsetV), y0: toY(phLow) },
+          { x0: toX(vEq + offsetV), y0: toY(phHigh) },
         ].forEach(({ x0, y0 }) => {
           ctx.beginPath();
           ctx.moveTo(x0 - 50, y0 - 50 * slopePx);
@@ -731,7 +757,7 @@ export const TitrationSimulator: React.FC = () => {
       }
 
       ctx.setLineDash([4, 4]);
-      ctx.strokeStyle = vb >= VbE ? '#34d399' : 'rgba(52, 211, 153, 0.35)';
+      ctx.strokeStyle = vAdded >= vEq ? '#34d399' : 'rgba(52, 211, 153, 0.35)';
       ctx.lineWidth = 1.2;
       ctx.beginPath();
       ctx.moveTo(xE, originY);
@@ -739,9 +765,9 @@ export const TitrationSimulator: React.FC = () => {
       ctx.lineTo(originX, yE);
       ctx.stroke();
 
-      const xHalf = toX(VbHalf);
+      const xHalf = toX(vHalf);
       const yHalf = toY(pKa);
-      ctx.strokeStyle = vb >= VbHalf ? '#f59e0b' : 'rgba(245, 158, 11, 0.3)';
+      ctx.strokeStyle = vAdded >= vHalf ? '#f59e0b' : 'rgba(245, 158, 11, 0.3)';
       ctx.beginPath();
       ctx.moveTo(xHalf, originY);
       ctx.lineTo(xHalf, yHalf);
@@ -749,7 +775,7 @@ export const TitrationSimulator: React.FC = () => {
       ctx.stroke();
       ctx.setLineDash([]);
 
-      if (vb >= VbHalf) {
+      if (vAdded >= vHalf) {
         ctx.fillStyle = '#f59e0b';
         ctx.beginPath();
         ctx.arc(xHalf, yHalf, 4.5, 0, Math.PI * 2);
@@ -757,17 +783,17 @@ export const TitrationSimulator: React.FC = () => {
         ctx.fillText(`pK_A = ${pKa.toFixed(1)}`, xHalf + 6, yHalf - 5);
       }
 
-      if (vb >= VbE) {
+      if (vAdded >= vEq) {
         ctx.fillStyle = '#34d399';
         ctx.beginPath();
         ctx.arc(xE, yE, 5.5, 0, Math.PI * 2);
         ctx.fill();
-        ctx.fillText(`E (${VbE.toFixed(1)} mL ; ${pHe.toFixed(2)})`, Math.min(width - 140, xE + 8), yE + 4);
+        ctx.fillText(`E (${vEq.toFixed(1)} mL ; ${pHe.toFixed(2)})`, Math.min(width - 140, xE + 8), yE + 4);
       }
     }
 
     // Current live point
-    const cx = toX(vb);
+    const cx = toX(vAdded);
     const cy = toY(currentPh);
     ctx.fillStyle = '#f8fafc';
     ctx.strokeStyle = '#a855f7';
@@ -780,9 +806,27 @@ export const TitrationSimulator: React.FC = () => {
     // Axis titles
     ctx.fillStyle = '#94a3b8';
     ctx.font = '10px "Fira Code", monospace';
-    ctx.fillText('Vb (mL)', width - 58, originY + 25);
+    ctx.fillText(`${volSymbol} (mL)`, width - 58, originY + 25);
     ctx.fillText('pH', originX - 32, 16);
-  }, [vb, currentPh, curveSamples, VbE, pHe, VbHalf, pKa, Va, Ca, Cb, ind, isIndicatorValid, showTangents, showDerivative]);
+  }, [
+    vAdded,
+    currentPh,
+    curveSamples,
+    vEq,
+    pHe,
+    vHalf,
+    pKa,
+    vAnalyte,
+    cAnalyte,
+    cTitrant,
+    ind,
+    isIndicatorValid,
+    showTangents,
+    showDerivative,
+    mode,
+    isAcidByBase,
+    volSymbol,
+  ]);
 
   return (
     <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl space-y-5">
@@ -819,9 +863,40 @@ export const TitrationSimulator: React.FC = () => {
                 : 'bg-slate-800 border-slate-700 text-slate-400'
             }`}
           >
-            {showDerivative ? 'dpH/dVb : ON' : 'dpH/dVb : OFF'}
+            {showDerivative ? `|dpH/d${volSymbol}| : ON` : `|dpH/d${volSymbol}| : OFF`}
           </button>
         </div>
+      </div>
+
+      {/* Titration Direction Switcher */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+        <button
+          onClick={() => handleModeChange('acid-by-base')}
+          className={`p-3 rounded-xl border text-left transition cursor-pointer ${
+            isAcidByBase
+              ? 'bg-purple-950/60 border-purple-500/50 ring-1 ring-purple-500'
+              : 'bg-slate-950 border-slate-800 hover:border-slate-700'
+          }`}
+        >
+          <div className="text-xs font-bold text-white">1. Titrage d'un Acide faible (AH) par une Base forte (HO⁻)</div>
+          <div className="text-[11px] text-slate-400 mt-0.5">
+            Bécher : AH • Burette : Na⁺ + HO⁻ • Courbe croissante (pH_E &gt; 7)
+          </div>
+        </button>
+
+        <button
+          onClick={() => handleModeChange('base-by-acid')}
+          className={`p-3 rounded-xl border text-left transition cursor-pointer ${
+            !isAcidByBase
+              ? 'bg-sky-950/50 border-sky-500/50 ring-1 ring-sky-500'
+              : 'bg-slate-950 border-slate-800 hover:border-slate-700'
+          }`}
+        >
+          <div className="text-xs font-bold text-white">2. Titrage d'une Base faible (B) par un Acide fort (H₃O⁺)</div>
+          <div className="text-[11px] text-slate-400 mt-0.5">
+            Bécher : Base B (ex. NH₃) • Burette : H₃O⁺ + Cl⁻ • Courbe décroissante (pH_E &lt; 7)
+          </div>
+        </button>
       </div>
 
       {/* Live Bench Apparatus + Live Curve */}
@@ -843,7 +918,13 @@ export const TitrationSimulator: React.FC = () => {
               </strong>
             </span>
             <span className="font-mono text-purple-300">
-              {Math.abs(vb - VbE) <= 0.2 ? 'Équivalence atteinte !' : vb > VbE ? 'Excès de HO⁻' : 'Avant équivalence'}
+              {Math.abs(vAdded - vEq) <= 0.2
+                ? 'Équivalence atteinte !'
+                : vAdded > vEq
+                  ? isAcidByBase
+                    ? 'Excès de HO⁻'
+                    : 'Excès de H₃O⁺'
+                  : 'Avant équivalence'}
             </span>
           </div>
         </div>
@@ -869,12 +950,12 @@ export const TitrationSimulator: React.FC = () => {
             }`}
           >
             {isPouring ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
-            {isPouring ? 'Fermer robinet' : vb >= maxVb ? 'Recommencer' : 'Ouvrir robinet'}
+            {isPouring ? 'Fermer robinet' : vAdded >= maxV ? 'Recommencer' : 'Ouvrir robinet'}
           </button>
 
           <button
             onClick={handleAddDrop}
-            disabled={vb >= maxVb}
+            disabled={vAdded >= maxV}
             className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-500/15 text-sky-300 border border-sky-500/30 hover:bg-sky-500/25 disabled:opacity-40 flex items-center gap-1.5 transition cursor-pointer"
           >
             <Droplets className="w-3.5 h-3.5" />
@@ -891,16 +972,16 @@ export const TitrationSimulator: React.FC = () => {
         </div>
 
         <div className="flex items-center gap-3 flex-1 min-w-[200px] max-w-xs">
-          <span className="text-[11px] font-mono text-slate-400 shrink-0">Vb = {vb.toFixed(1)} mL</span>
+          <span className="text-[11px] font-mono text-slate-400 shrink-0">{volSymbol} = {vAdded.toFixed(1)} mL</span>
           <input
             type="range"
             min={0}
-            max={maxVb}
+            max={maxV}
             step={0.1}
-            value={vb}
+            value={vAdded}
             onChange={(e) => {
               setIsPouring(false);
-              setVb(Number(e.target.value));
+              setVAdded(Number(e.target.value));
             }}
             className="w-full accent-purple-400 h-1.5 bg-slate-800 rounded-lg cursor-pointer"
           />
@@ -988,17 +1069,18 @@ export const TitrationSimulator: React.FC = () => {
         <div className="space-y-1.5">
           <div className="flex justify-between items-center text-xs">
             <span className="text-slate-400 flex items-center gap-1">
-              Concentration acide <MathView content="$C_A$" className="inline" /> :
+              {isAcidByBase ? 'Concentration acide' : 'Concentration base'}{' '}
+              <MathView content={isAcidByBase ? '$C_A$' : '$C_B$'} className="inline" /> :
             </span>
-            <span className="font-mono text-purple-400 font-bold">{Ca.toFixed(3)} mol/L</span>
+            <span className="font-mono text-purple-400 font-bold">{cAnalyte.toFixed(3)} mol/L</span>
           </div>
           <input
             type="range"
             min={0.02}
             max={0.14}
             step={0.005}
-            value={Ca}
-            onChange={(e) => setCa(Number(e.target.value))}
+            value={cAnalyte}
+            onChange={(e) => setCAnalyte(Number(e.target.value))}
             className="w-full accent-purple-400 h-1.5 bg-slate-800 rounded-lg cursor-pointer"
           />
         </div>
@@ -1006,17 +1088,18 @@ export const TitrationSimulator: React.FC = () => {
         <div className="space-y-1.5">
           <div className="flex justify-between items-center text-xs">
             <span className="text-slate-400 flex items-center gap-1">
-              Concentration base <MathView content="$C_B$" className="inline" /> :
+              {isAcidByBase ? 'Concentration base' : 'Concentration acide'}{' '}
+              <MathView content={isAcidByBase ? '$C_B$' : '$C_A$'} className="inline" /> :
             </span>
-            <span className="font-mono text-purple-400 font-bold">{Cb.toFixed(2)} mol/L</span>
+            <span className="font-mono text-purple-400 font-bold">{cTitrant.toFixed(2)} mol/L</span>
           </div>
           <input
             type="range"
             min={0.05}
             max={0.2}
             step={0.01}
-            value={Cb}
-            onChange={(e) => setCb(Number(e.target.value))}
+            value={cTitrant}
+            onChange={(e) => setCTitrant(Number(e.target.value))}
             className="w-full accent-purple-400 h-1.5 bg-slate-800 rounded-lg cursor-pointer"
           />
         </div>
@@ -1024,14 +1107,14 @@ export const TitrationSimulator: React.FC = () => {
         <div className="space-y-1.5">
           <div className="flex justify-between items-center text-xs">
             <span className="text-slate-400 flex items-center gap-1">
-              <MathView content="$pK_A$" className="inline" /> de l'acide faible :
+              <MathView content={isAcidByBase ? '$pK_A(AH/A^-)$' : '$pK_A(BH^+/B)$'} className="inline" /> :
             </span>
             <span className="font-mono text-purple-400 font-bold">{pKa.toFixed(1)}</span>
           </div>
           <input
             type="range"
-            min={3.0}
-            max={6.5}
+            min={isAcidByBase ? 3.0 : 7.5}
+            max={isAcidByBase ? 6.5 : 10.8}
             step={0.1}
             value={pKa}
             onChange={(e) => setPKa(Number(e.target.value))}
@@ -1048,15 +1131,32 @@ export const TitrationSimulator: React.FC = () => {
             <span>1. Relation à l'équivalence & Demi-équivalence :</span>
           </div>
           <div className="text-slate-300 space-y-1.5">
-            <MathView content="$$C_A \cdot V_A = C_B \cdot V_{bE} \implies V_{bE} = \frac{C_A \cdot V_A}{C_B}$$" />
+            {isAcidByBase ? (
+              <MathView content="$$C_A \cdot V_A = C_B \cdot V_{bE} \implies V_{bE} = \frac{C_A \cdot V_A}{C_B}$$" />
+            ) : (
+              <MathView content="$$C_B \cdot V_B = C_A \cdot V_{aE} \implies V_{aE} = \frac{C_B \cdot V_B}{C_A}$$" />
+            )}
             <div className="text-[11px] text-slate-400">
-              Valeur calculée : <span className="font-mono text-emerald-400 font-bold">V_bE = {VbE.toFixed(1)} mL</span>, avec{' '}
-              <MathView content={`$pH_E = ${pHe.toFixed(2)}$`} className="inline" /> (milieu basique car présence de la base conjuguée{' '}
-              <MathView content="$A^-$" className="inline" />).
+              Valeur calculée : <span className="font-mono text-emerald-400 font-bold">{eqSymbol} = {vEq.toFixed(1)} mL</span>, avec{' '}
+              <MathView content={`$pH_E = ${pHe.toFixed(2)}$`} className="inline" /> (
+              {isAcidByBase ? (
+                <>
+                  milieu basique car présence de <MathView content="$A^-$" className="inline" />
+                </>
+              ) : (
+                <>
+                  milieu acide car présence de <MathView content="$BH^+$" className="inline" />
+                </>
+              )}
+              ).
             </div>
             <div className="pt-1 border-t border-slate-800/80">
               <span className="text-amber-300 font-medium">À la demi-équivalence :</span>
-              <MathView content="$$V_b = \frac{V_{bE}}{2} \implies [AH] = [A^-] \implies pH = pK_A$$" />
+              {isAcidByBase ? (
+                <MathView content="$$V_b = \frac{V_{bE}}{2} \implies [AH] = [A^-] \implies pH = pK_A$$" />
+              ) : (
+                <MathView content="$$V_a = \frac{V_{aE}}{2} \implies [B] = [BH^+] \implies pH = pK_A$$" />
+              )}
             </div>
           </div>
         </div>
@@ -1073,11 +1173,23 @@ export const TitrationSimulator: React.FC = () => {
               <MathView content="$pH_E$" className="inline" />.
             </p>
             <p>• <strong>Équation de la réaction de dosage :</strong></p>
-            <MathView content="$$AH_{(aq)} + HO^-_{(aq)} \longrightarrow A^-_{(aq)} + H_2O_{(l)}$$" />
-            <p className="text-slate-400">
-              Constante d'équilibre : <MathView content="$$K = \frac{K_A}{K_e} \gg 10^4$$" />
-              La réaction est <strong>rapide, univoque et totale</strong>.
-            </p>
+            {isAcidByBase ? (
+              <>
+                <MathView content="$$AH_{(aq)} + HO^-_{(aq)} \longrightarrow A^-_{(aq)} + H_2O_{(l)}$$" />
+                <p className="text-slate-400">
+                  Constante d'équilibre : <MathView content="$$K = \frac{K_A}{K_e} \gg 10^4$$" />
+                  Réaction <strong>rapide, univoque et totale</strong>.
+                </p>
+              </>
+            ) : (
+              <>
+                <MathView content="$$B_{(aq)} + H_3O^+_{(aq)} \longrightarrow BH^+_{(aq)} + H_2O_{(l)}$$" />
+                <p className="text-slate-400">
+                  Constante d'équilibre : <MathView content="$$K = \frac{1}{K_A} \gg 10^4$$" />
+                  Réaction <strong>rapide, univoque et totale</strong> (ex. <MathView content="$\text{NH}_3 + H_3O^+ \to \text{NH}_4^+ + H_2O$" className="inline" />).
+                </p>
+              </>
+            )}
           </div>
         </div>
       </div>
