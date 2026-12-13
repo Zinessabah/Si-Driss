@@ -1,6 +1,18 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { Calendar, Cloud, GitCommit, RefreshCw, Server, Sparkles, X } from 'lucide-react';
+import {
+  Calendar,
+  Cloud,
+  GitCommit,
+  Mail,
+  MessageSquare,
+  RefreshCw,
+  Server,
+  User,
+  X,
+} from 'lucide-react';
 import { getAccessToken } from '../hooks/useApiKey';
+import { SiDrissLogo } from './SiDrissLogo';
+import { ContactModal } from './ContactModal';
 
 interface VersionInfo {
   version?: string;
@@ -39,6 +51,7 @@ export const VersionModal: React.FC<VersionModalProps> = ({ isOpen, onClose }) =
   const [info, setInfo] = useState<VersionInfo | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+  const [isContactOpen, setIsContactOpen] = useState(false);
 
   const loadVersion = useCallback(async () => {
     setLoading(true);
@@ -84,6 +97,7 @@ export const VersionModal: React.FC<VersionModalProps> = ({ isOpen, onClose }) =
       : 'Locale';
 
   return (
+    <>
     <div
       className="fixed inset-0 z-[120] flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm"
       role="dialog"
@@ -97,14 +111,12 @@ export const VersionModal: React.FC<VersionModalProps> = ({ isOpen, onClose }) =
       >
         <div className="flex items-center justify-between px-5 py-4 border-b border-[#2d2f31]">
           <div className="flex items-center gap-2.5">
-            <span className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#4285f4] via-[#9b72cb] to-[#f59e0b] flex items-center justify-center">
-              <Sparkles className="w-4 h-4 text-white" />
-            </span>
+            <SiDrissLogo size="md" />
             <div>
               <h2 id="version-modal-title" className="text-sm font-semibold text-white">
-                Si Driss
+                Si Driss — Physique-Chimie 2BAC
               </h2>
-              <p className="text-[11px] text-[#9aa0a6]">Version de l'application</p>
+              <p className="text-[11px] text-[#9aa0a6]">À propos & Version de l'application</p>
             </div>
           </div>
           <div className="flex items-center gap-1">
@@ -174,8 +186,39 @@ export const VersionModal: React.FC<VersionModalProps> = ({ isOpen, onClose }) =
               <p className="text-[11px] text-[#c4c7c5] leading-snug">{info.commitMessage}</p>
             </div>
           )}
+
+          <div className="pt-3 border-t border-[#2d2f31] space-y-2">
+            <p className="text-[10px] uppercase tracking-wider text-[#9aa0a6]">Développeur</p>
+            <div className="flex items-center justify-between gap-4">
+              <span className="text-[#9aa0a6] flex items-center gap-1.5">
+                <User className="w-3.5 h-3.5 text-[#38bdf8]" /> Nom
+              </span>
+              <span className="font-semibold text-white">Zinessabah Driss</span>
+            </div>
+            <div className="flex items-center justify-between gap-4">
+              <span className="text-[#9aa0a6] flex items-center gap-1.5">
+                <Mail className="w-3.5 h-3.5 text-[#f59e0b]" /> Email
+              </span>
+              <a
+                href="mailto:zinessabah60@gmail.com"
+                className="font-mono text-[#8ab4f8] hover:underline"
+              >
+                zinessabah60@gmail.com
+              </a>
+            </div>
+            <button
+              type="button"
+              onClick={() => setIsContactOpen(true)}
+              className="mt-2 w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-xs font-semibold text-white transition"
+            >
+              <MessageSquare className="w-3.5 h-3.5" />
+              Contacter le professeur
+            </button>
+          </div>
         </div>
       </div>
     </div>
+    <ContactModal isOpen={isContactOpen} onClose={() => setIsContactOpen(false)} />
+    </>
   );
 };

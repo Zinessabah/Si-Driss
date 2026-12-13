@@ -19,6 +19,7 @@ import {
   Search,
 } from 'lucide-react';
 import { SavedSession } from '../types/chat';
+import { ContactModal } from './ContactModal';
 import { useApiKey } from '../hooks/useApiKey';
 import { getProviderDef } from '../types/aiProviders';
 
@@ -63,6 +64,7 @@ export const GeminiSidebar: React.FC<GeminiSidebarProps> = ({
   const [editingSessionId, setEditingSessionId] = useState<string | null>(null);
   const [editTitle, setEditTitle] = useState<string>('');
   const [isToolsOpen, setIsToolsOpen] = useState<boolean>(true);
+  const [isContactOpen, setIsContactOpen] = useState<boolean>(false);
 
   const tools = [
     {
@@ -472,8 +474,25 @@ export const GeminiSidebar: React.FC<GeminiSidebarProps> = ({
               {hasApiKey ? 'Active' : 'Chat IA'}
             </span>
           </button>
+
+          {/* Developer Signature & Contact */}
+          <div className="pt-2 px-1 text-[10px] text-[#8e918f] flex flex-col gap-1.5 border-t border-[#282a2c]/50">
+            <span className="text-[#c4c7c5] font-medium truncate">
+              Développé par Zinessabah Driss
+            </span>
+            <button
+              type="button"
+              onClick={() => setIsContactOpen(true)}
+              className="inline-flex items-center gap-1.5 px-2 py-1 rounded-lg bg-[#202124] hover:bg-[#282a2c] border border-[#3c4043] text-[#8ab4f8] transition w-fit"
+            >
+              <MessageSquare className="w-3 h-3" />
+              Contacter le professeur
+            </button>
+          </div>
         </div>
       </aside>
+
+      <ContactModal isOpen={isContactOpen} onClose={() => setIsContactOpen(false)} />
     </>
   );
 };

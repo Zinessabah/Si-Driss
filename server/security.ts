@@ -80,6 +80,18 @@ export const documentMutationLimiter = rateLimit({
   message: RATE_LIMIT_MSG,
 });
 
+/** Limiteur du formulaire de contact public (anti-spam). */
+export const contactLimiter = rateLimit({
+  windowMs: 10 * 60_000,
+  limit: 5,
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: {
+    error: 'Trop de messages envoyés. Réessaie dans quelques minutes.',
+    message: 'Trop de messages envoyés. Réessaie dans quelques minutes.',
+  },
+});
+
 /** Limiteur dédié aux routes d'administration (métriques, maintenance). */
 export const adminLimiter = rateLimit({
   windowMs: 10 * 60_000,

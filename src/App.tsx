@@ -13,12 +13,12 @@ import { useApiKey, setAccessToken, setAdminToken } from './hooks/useApiKey';
 import { useTheme } from './hooks/useTheme';
 import { BranchSelectorModal } from './components/BranchSelectorModal';
 import { GeminiSidebar } from './components/GeminiSidebar';
+import { SiDrissLogo } from './components/SiDrissLogo';
 import { SavedSession } from './types/chat';
 import { syncVaultWithServer } from './utils/documentVault';
 import { migrateAndClearActiveSessionOnStartup, safeSaveSessions } from './utils/chatStorage';
 import {
   Menu,
-  Sparkles,
   Zap,
   Radio,
   Compass,
@@ -234,19 +234,17 @@ export default function App() {
                 <Menu className="w-5 h-5" />
               </button>
 
-              {/* App Wordmark with Gemini Spark */}
+              {/* App Wordmark with Physics & Chemistry Sigle */}
               <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => setIsVersionModalOpen(true)}
-                  className="text-base font-semibold tracking-tight text-white flex items-center gap-1.5 rounded-lg px-1 py-0.5 hover:bg-[#202124] active:bg-[#282a2c] transition cursor-pointer"
-                  title="Afficher la version de l'application"
-                  aria-label="Afficher la version de l'application Si Driss"
+                  className="text-left flex items-center gap-2 rounded-lg px-1.5 py-0.5 hover:bg-[#202124] active:bg-[#282a2c] transition cursor-pointer"
+                  title="Si Driss — À propos et version de l'application"
+                  aria-label="Afficher les informations et la version de l'application Si Driss"
                 >
-                  <span className="w-6 h-6 rounded-full bg-gradient-to-tr from-[#4285f4] via-[#9b72cb] to-[#f59e0b] flex items-center justify-center shadow-xs">
-                    <Sparkles className="w-3.5 h-3.5 text-white" />
-                  </span>
-                  Si Driss
+                  <SiDrissLogo size="sm" />
+                  <span className="text-base font-semibold tracking-tight text-white">Si Driss</span>
                 </button>
 
                 {/* Branch Selector Dropdown Pill (Gemini model selector style) */}

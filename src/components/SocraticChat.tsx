@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import {
   Send,
-  Sparkles,
   BookOpen,
   RefreshCw,
   Volume2,
@@ -29,6 +28,7 @@ import {
   Brain,
 } from 'lucide-react';
 import { MathView } from './MathView';
+import { SiDrissLogo } from './SiDrissLogo';
 import { OfficialExamPageViewer } from './OfficialExamPageViewer';
 import { SavedSession, ChatMessage, ChatAttachment, OfficialSourceRef } from '../types/chat';
 import { compressImageFile, safeSaveSessions, safeLoadSessions } from '../utils/chatStorage';
@@ -1251,10 +1251,8 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
             <div className="py-8 sm:py-16 space-y-8 animate-in fade-in duration-300">
               {/* Gemini Greeting Title */}
               <div className="space-y-2">
-                <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#4285f4] via-[#9b72cb] to-[#d96570] flex items-center justify-center shadow-md">
-                    <Sparkles className="w-4 h-4 text-white" />
-                  </div>
+                <div className="flex items-center gap-2.5">
+                  <SiDrissLogo size="md" className="shadow-md" />
                   <span className="text-xl sm:text-2xl font-medium text-[#c4c7c5]">
                     Salam mon élève,
                   </span>
@@ -1377,9 +1375,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
               {/* Message Header */}
               {msg.role === 'assistant' && (
                 <div className="flex items-center gap-2 mb-1 pl-1">
-                  <div className="w-6 h-6 rounded-full bg-gradient-to-tr from-[#4285f4] via-[#9b72cb] to-[#f59e0b] flex items-center justify-center shadow-xs">
-                    <Sparkles className="w-3 h-3 text-white" />
-                  </div>
+                  <SiDrissLogo size="sm" />
                   <span className="text-xs font-semibold text-[#e3e3e3]">Si Driss</span>
                   <span className="text-[10px] text-[#8e918f]">· {msg.timestamp}</span>
                 </div>
@@ -1537,9 +1533,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
           {/* Loading Indicator */}
           {loading && (
             <div className="flex items-start gap-3 pl-1 animate-in fade-in">
-              <div className="w-6 h-6 rounded-full bg-gradient-to-tr from-[#4285f4] via-[#9b72cb] to-[#f59e0b] flex items-center justify-center shadow-xs">
-                <Sparkles className="w-3 h-3 text-white" />
-              </div>
+              <SiDrissLogo size="sm" />
               <div className="flex items-center gap-2 text-xs text-[#c4c7c5] pt-1">
                 <RefreshCw className="w-3.5 h-3.5 animate-spin text-[#8ab4f8]" />
                 <span>Si Driss formule sa réponse selon le Cadre de Référence...</span>

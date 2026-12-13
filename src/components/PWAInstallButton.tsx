@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Smartphone, Download, CheckCircle2 } from 'lucide-react';
 import { usePWAInstall } from '../hooks/usePWAInstall';
 import { AndroidInstallModal } from './AndroidInstallModal';
+import { SiDrissLogo } from './SiDrissLogo';
 
 interface PWAInstallButtonProps {
   variant?: 'nav' | 'banner' | 'pill';
@@ -37,9 +38,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({ variant = 'n
       <>
         <div className="bg-[#1e1f20] border border-[#3c4043] rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs shadow-md">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#4285f4] via-[#9b72cb] to-[#f59e0b] flex items-center justify-center text-white shrink-0 shadow-xs">
-              <Smartphone className="w-5 h-5" />
-            </div>
+            <SiDrissLogo size="lg" className="shadow-xs" />
             <div>
               <div className="font-bold text-white flex items-center gap-2">
                 <span>Disponible en application mobile (iPhone & Android)</span>

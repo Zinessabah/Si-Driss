@@ -9,6 +9,7 @@ import { createAiRouter } from './server/routes/ai';
 import { createDocumentsRouter } from './server/routes/documents';
 import { createAdminRouter } from './server/routes/admin';
 import { createVersionRouter } from './server/routes/version';
+import { createContactRouter } from './server/routes/contact';
 
 // NOTE (Architecture) : ce fichier n'est plus qu'un point d'entrée. La logique vit
 // dans server/ : config (env), security (rate limit + jetons), ai/ (fournisseurs,
@@ -77,6 +78,7 @@ app.use('/api', createAiRouter());
 app.use('/api', createDocumentsRouter());
 app.use('/api', createAdminRouter());
 app.use('/api', createVersionRouter());
+app.use('/api', createContactRouter());
 
 // Toute route /api/* inconnue doit répondre en JSON 404 — jamais la SPA en 200.
 app.use('/api', (_req, res) => {
