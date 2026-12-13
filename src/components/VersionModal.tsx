@@ -3,14 +3,13 @@ import {
   Calendar,
   Cloud,
   GitCommit,
-  Mail,
   MessageSquare,
   RefreshCw,
   Server,
   User,
   X,
 } from 'lucide-react';
-import { getAccessToken } from '../hooks/useApiKey';
+import { getAccessToken, getAdminToken } from '../hooks/useApiKey';
 import { SiDrissLogo } from './SiDrissLogo';
 import { ContactModal } from './ContactModal';
 
@@ -52,6 +51,36 @@ export const VersionModal: React.FC<VersionModalProps> = ({ isOpen, onClose }) =
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [isContactOpen, setIsContactOpen] = useState(false);
+  const [contactMessages, setContactMessages] = useState<
+    { id: string; receivedAt: string; name: string; email: string; category: string; message: string }[] | null
+  >(null);
+  const [contactMessagesError, setContactMessagesError] = useState('');
+  const [loadingContactMessages, setLoadingContactMessages] = useState(false);
+
+  const loadContactMessages = async () => {
+    const token = getAdminToken();
+    const isLocal =
+      typeof window !== 'undefined' &&
+      ['localhost', '127.0.0.1'].includes(window.location.hostname);
+    if (!token && !isLocal) {
+      setContactMessagesError('Jeton administrateur requis. Renseigne-le dans l’onglet Documents.');
+      return;
+    }
+    setLoadingContactMessages(true);
+    setContactMessagesError('');
+    try {
+      const response = await fetch('/api/admin/contact-messages', {
+        headers: token ? { 'x-admin-token': token } : {},
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data?.error || 'Lecture impossible.');
+      setContactMessages(Array.isArray(data.messages) ? data.messages : []);
+    } catch (err: any) {
+      setContactMessagesError(err?.message || 'Impossible de charger les messages.');
+    } finally {
+      setLoadingContactMessages(false);
+    }
+  };
 
   const loadVersion = useCallback(async () => {
     setLoading(true);
@@ -95,6 +124,10 @@ export const VersionModal: React.FC<VersionModalProps> = ({ isOpen, onClose }) =
     : info?.environment
       ? info.environment
       : 'Locale';
+  const canViewContactMessages =
+    Boolean(getAdminToken()) ||
+    (typeof window !== 'undefined' &&
+      ['localhost', '127.0.0.1'].includes(window.location.hostname));
 
   return (
     <>
@@ -195,17 +228,6 @@ export const VersionModal: React.FC<VersionModalProps> = ({ isOpen, onClose }) =
               </span>
               <span className="font-semibold text-white">Zinessabah Driss</span>
             </div>
-            <div className="flex items-center justify-between gap-4">
-              <span className="text-[#9aa0a6] flex items-center gap-1.5">
-                <Mail className="w-3.5 h-3.5 text-[#f59e0b]" /> Email
-              </span>
-              <a
-                href="mailto:zinessabah60@gmail.com"
-                className="font-mono text-[#8ab4f8] hover:underline"
-              >
-                zinessabah60@gmail.com
-              </a>
-            </div>
             <button
               type="button"
               onClick={() => setIsContactOpen(true)}
@@ -214,6 +236,51 @@ export const VersionModal: React.FC<VersionModalProps> = ({ isOpen, onClose }) =
               <MessageSquare className="w-3.5 h-3.5" />
               Contacter le professeur
             </button>
+            {canViewContactMessages && (
+              <button
+                type="button"
+                onClick={loadContactMessages}
+                disabled={loadingContactMessages}
+                className="mt-2 w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-[#282a2c] hover:bg-[#323537] disabled:opacity-60 text-xs font-medium text-[#c4c7c5] transition"
+              >
+                <MessageSquare className="w-3.5 h-3.5" />
+                {loadingContactMessages ? 'Chargement…' : 'Messages reçus (admin)'}
+              </button>
+            )}
+            {contactMessagesError && (
+              <p className="mt-2 text-[10px] text-rose-300">{contactMessagesError}</p>
+            )}
+            {contactMessages && (
+              <div className="mt-2 rounded-xl border border-[#3c4043] bg-[#131314] max-h-56 overflow-y-auto">
+                <div className="flex items-center justify-between px-3 py-2 border-b border-[#2d2f31] text-[10px] text-[#9aa0a6]">
+                  <span>{contactMessages.length} message(s)</span>
+                  <button
+                    type="button"
+                    onClick={loadContactMessages}
+                    className="text-[#8ab4f8] hover:underline"
+                  >
+                    Rafraîchir
+                  </button>
+                </div>
+                {contactMessages.length === 0 ? (
+                  <p className="px-3 py-4 text-[11px] text-[#8e918f]">Aucun message reçu.</p>
+                ) : (
+                  contactMessages.map((item) => (
+                    <div key={item.id} className="px-3 py-2 border-b border-[#2d2f31] last:border-b-0">
+                      <div className="flex flex-wrap items-center gap-2 text-[10px] text-[#9aa0a6]">
+                        <span className="text-[#8ab4f8] font-medium">{item.category}</span>
+                        <span>{formatDate(item.receivedAt)}</span>
+                        {item.name && <span>· {item.name}</span>}
+                        {item.email && <span>· {item.email}</span>}
+                      </div>
+                      <p className="mt-1 text-[11px] text-[#e3e3e3] whitespace-pre-wrap break-words">
+                        {item.message}
+                      </p>
+                    </div>
+                  ))
+                )}
+              </div>
+            )}
           </div>
         </div>
       </div>

@@ -34,6 +34,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
   const [website, setWebsite] = useState('');
   const [status, setStatus] = useState<ContactStatus>('idle');
   const [error, setError] = useState<string | null>(null);
+  const [delivery, setDelivery] = useState<'telegram' | 'stored' | null>(null);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -92,6 +93,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
         throw new Error(data?.message || data?.error || 'Envoi impossible pour le moment.');
       }
       setStatus('success');
+      setDelivery(data?.delivery === 'telegram' ? 'telegram' : 'stored');
       setMessage('');
       setConsent(false);
     } catch (err: any) {
@@ -139,9 +141,13 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
         {status === 'success' ? (
           <div className="p-6 text-center space-y-3">
             <CheckCircle2 className="w-10 h-10 text-emerald-400 mx-auto" />
-            <p className="text-sm font-semibold text-white">Message bien envoyé.</p>
+            <p className="text-sm font-semibold text-white">
+              {delivery === 'telegram' ? 'Message transmis au professeur.' : 'Message enregistré.'}
+            </p>
             <p className="text-xs text-[#9aa0a6]">
-              Merci pour ton retour. Si tu as laissé un email, une réponse pourra t’être adressée.
+              {delivery === 'telegram'
+                ? 'Merci pour ton retour. Si tu as laissé un email, une réponse pourra t’être adressée.'
+                : 'Le message est bien enregistré sur le serveur. La notification instantanée n’est pas encore configurée ; il sera visible dans la boîte admin.'}
             </p>
             <button
               type="button"

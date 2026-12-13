@@ -3,7 +3,7 @@ import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { ROOT_DIR } from '../config';
-import { contactLimiter } from '../security';
+import { contactLimiter, requireAdmin } from '../security';
 
 const CATEGORIES = new Set(['bug', 'contenu', 'suggestion', 'autre']);
 const CONTACT_DIR = path.join(ROOT_DIR, 'data');
@@ -115,8 +115,45 @@ export function createContactRouter(): Router {
       });
     }
 
+    const delivery =
+      (process.env.TELEGRAM_BOT_TOKEN || '').trim() && (process.env.TELEGRAM_CHAT_ID || '').trim()
+        ? 'telegram'
+        : 'stored';
     void notifyTelegram(entry);
-    return res.status(201).json({ ok: true, id: entry.id });
+    return res.status(201).json({ ok: true, id: entry.id, delivery });
+  });
+
+  /**
+   * Boîte de réception administrateur : derniers messages du formulaire.
+   * Conservée dans data/contact-messages.jsonl (stockage local).
+   */
+  router.get('/admin/contact-messages', requireAdmin, async (_req: Request, res: Response) => {
+    try {
+      const raw = await fs.promises.readFile(CONTACT_FILE, 'utf-8').catch((err: any) => {
+        if (err?.code === 'ENOENT') return '';
+        throw err;
+      });
+      const messages = raw
+        .split('\n')
+        .filter(Boolean)
+        .slice(-50)
+        .reverse()
+        .map((line) => {
+          try {
+            return JSON.parse(line);
+          } catch {
+            return null;
+          }
+        })
+        .filter(Boolean);
+      return res.json({ ok: true, messages });
+    } catch (err) {
+      console.error('[Contact] Lecture des messages impossible:', err);
+      return res.status(500).json({
+        error: 'CONTACT_READ_ERROR',
+        message: 'Impossible de lire les messages de contact.',
+      });
+    }
   });
 
   return router;
