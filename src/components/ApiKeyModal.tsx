@@ -43,6 +43,7 @@ export const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ isOpen, onClose, onSuc
     config,
     serverHasKey,
     serverDefaultProvider,
+    serverConfiguredProviders,
     saveConfig,
     removeApiKey,
     savedProvidersMap,
@@ -191,15 +192,42 @@ export const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ isOpen, onClose, onSuc
     }
   };
 
+  const getEffectiveModel = (): string => {
+    if (isCustomModelActive) {
+      return customModelInput.trim() || activeProviderDef.defaultModel;
+    }
+    return selectedModel === '__custom__' ? activeProviderDef.defaultModel : selectedModel;
+  };
+
   const handleQuickSwitch = (providerId: AIProviderId) => {
     const def = getProviderDef(providerId);
     const saved = savedProvidersMap[providerId];
-    const keyToUse = providerId === config.provider ? config.apiKey : (saved?.apiKey || apiKeyInput || '');
-    const modelToUse = (providerId === config.provider ? config.model : (saved?.model || selectedModel)) || def.defaultModel;
-    const baseUrlToUse = (providerId === config.provider ? config.baseUrl : (saved?.baseUrl || baseUrlInput)) || def.defaultBaseUrl || undefined;
+    const isEditingThisProvider = providerId === selectedProvider;
+    const isServerConfiguredForThis = serverConfiguredProviders.includes(providerId);
 
-    if (def.requiresKey && !keyToUse && !(serverHasKey && serverDefaultProvider === providerId)) {
-      setSelectedProvider(providerId);
+    const keyToUse =
+      providerId === config.provider
+        ? config.apiKey
+        : isEditingThisProvider
+        ? sanitizeKeyString(apiKeyInput) || saved?.apiKey || ''
+        : saved?.apiKey || '';
+
+    const modelToUse =
+      (providerId === config.provider
+        ? config.model
+        : isEditingThisProvider
+        ? getEffectiveModel()
+        : saved?.model) || def.defaultModel;
+
+    const baseUrlToUse =
+      (providerId === config.provider
+        ? config.baseUrl
+        : isEditingThisProvider
+        ? baseUrlInput.trim()
+        : saved?.baseUrl) || def.defaultBaseUrl || undefined;
+
+    if (def.requiresKey && !keyToUse && !isServerConfiguredForThis) {
+      handleProviderSelect(providerId);
       setStatusMessage({
         type: 'error',
         text: `Veuillez renseigner votre clé API pour ${def.name} ci-dessous avant d'activer.`,
@@ -246,18 +274,13 @@ export const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ isOpen, onClose, onSuc
     }
   };
 
-  const getEffectiveModel = (): string => {
-    if (isCustomModelActive && customModelInput.trim()) {
-      return customModelInput.trim();
-    }
-    return selectedModel;
-  };
+  const isSelectedProviderOnServer = serverConfiguredProviders.includes(selectedProvider);
 
   const handleDirectSave = () => {
     const effectiveModel = getEffectiveModel();
     const cleanedKey = sanitizeKeyString(apiKeyInput);
 
-    if (activeProviderDef.requiresKey && !cleanedKey && !serverHasKey) {
+    if (activeProviderDef.requiresKey && !cleanedKey && !isSelectedProviderOnServer) {
       setStatusMessage({
         type: 'error',
         text: `Veuillez renseigner votre clé API pour ${activeProviderDef.name}.`,
@@ -287,7 +310,7 @@ export const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ isOpen, onClose, onSuc
     const effectiveModel = getEffectiveModel();
     const cleanedKey = sanitizeKeyString(apiKeyInput);
 
-    if (activeProviderDef.requiresKey && !cleanedKey && !serverHasKey) {
+    if (activeProviderDef.requiresKey && !cleanedKey && !isSelectedProviderOnServer) {
       setStatusMessage({
         type: 'error',
         text: `Veuillez renseigner votre clé API pour ${activeProviderDef.name}.`,
@@ -311,7 +334,7 @@ export const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ isOpen, onClose, onSuc
       saveConfig({
         provider: selectedProvider,
         apiKey: result.sanitizedKey || cleanedKey,
-        model: effectiveModel,
+        model: result.modelTested || effectiveModel,
         baseUrl: baseUrlInput.trim() || undefined,
       });
 
@@ -385,7 +408,11 @@ export const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ isOpen, onClose, onSuc
           <div className="shrink-0 bg-emerald-500/10 border-b border-emerald-500/20 px-4 py-2 flex items-center gap-2 text-xs text-emerald-300">
             <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
             <span>
-              <strong>Serveur configuré :</strong> Une clé par défaut ({serverDefaultProvider.toUpperCase()}) est déjà active sur le serveur. Tu peux l'utiliser sans rien configurer ou brancher ta propre clé ci-dessous.
+              <strong>Serveur configuré :</strong>{' '}
+              {serverConfiguredProviders.length > 1
+                ? `Clés actives sur le serveur (${serverConfiguredProviders.map((p) => p.toUpperCase()).join(', ')}).`
+                : `Une clé par défaut (${serverDefaultProvider.toUpperCase()}) est déjà active sur le serveur.`}{' '}
+              Tu peux l'utiliser sans rien configurer ou brancher ta propre clé ci-dessous.
             </span>
           </div>
         )}
@@ -411,7 +438,7 @@ export const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ isOpen, onClose, onSuc
                 const hasReadyConfig = Boolean(
                   saved?.apiKey ||
                   !prov.requiresKey ||
-                  (serverHasKey && serverDefaultProvider === prov.id)
+                  serverConfiguredProviders.includes(prov.id)
                 );
 
                 return (
@@ -480,13 +507,13 @@ export const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ isOpen, onClose, onSuc
                 <p className="text-[11px] text-slate-300">
                   {!activeProviderDef.requiresKey
                     ? 'Aucune clé requise — prêt à être activé en local !'
-                    : (apiKeyInput || (serverHasKey && serverDefaultProvider === selectedProvider))
+                    : (apiKeyInput || isSelectedProviderOnServer)
                     ? 'Clé prête — clique pour activer ce moteur immédiatement.'
                     : 'Renseigne ta clé ci-dessous puis clique sur Activer.'}
                 </p>
               </div>
 
-              {(!activeProviderDef.requiresKey || apiKeyInput || (serverHasKey && serverDefaultProvider === selectedProvider)) && (
+              {(!activeProviderDef.requiresKey || apiKeyInput || isSelectedProviderOnServer) && (
                 <button
                   type="button"
                   onClick={() => handleQuickSwitch(selectedProvider)}

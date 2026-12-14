@@ -222,6 +222,17 @@ export function createAiRouter(): Router {
   const router = Router();
 
 router.get('/ai-status', (_req, res) => {
+  const configuredSet = new Set<string>();
+  if (process.env.GEMINI_API_KEY) configuredSet.add('gemini');
+  if (process.env.GROQ_API_KEY) configuredSet.add('groq');
+  if (process.env.OPENAI_API_KEY) configuredSet.add('openai');
+  if (process.env.ANTHROPIC_API_KEY) configuredSet.add('anthropic');
+  if (process.env.DEEPSEEK_API_KEY) configuredSet.add('deepseek');
+  if (process.env.MISTRAL_API_KEY) configuredSet.add('mistral');
+  if (process.env.NVIDIA_API_KEY) configuredSet.add('nvidia');
+  if (process.env.OPENROUTER_API_KEY) configuredSet.add('openrouter');
+  if (process.env.OLLAMA_BASE_URL) configuredSet.add('custom');
+
   const serverKey =
     process.env.GEMINI_API_KEY ||
     process.env.GROQ_API_KEY ||
@@ -250,6 +261,10 @@ router.get('/ai-status', (_req, res) => {
       ? 'custom'
       : '');
 
+  if (serverProvider && (serverKey || serverProvider === 'custom')) {
+    configuredSet.add(serverProvider.toLowerCase());
+  }
+
   return res.json({
     // Ne déclarer le serveur configuré que si une VRAIE clé existe, ou si le
     // fournisseur par défaut est bien Ollama/custom ET que son URL est définie.
@@ -257,6 +272,7 @@ router.get('/ai-status', (_req, res) => {
     serverConfigured:
       Boolean(serverKey) || (serverProvider === 'custom' && Boolean(process.env.OLLAMA_BASE_URL)),
     serverProvider: serverProvider || 'none',
+    serverConfiguredProviders: Array.from(configuredSet),
     serverModel: process.env.AI_MODEL || '',
   });
 });
