@@ -7,20 +7,6 @@ import { VitePWA } from 'vite-plugin-pwa';
 export default defineConfig(() => {
   return {
     plugins: [
-      {
-        name: 'disable-vite-client-ws',
-        apply: 'serve',
-        enforce: 'post',
-        transform(code, id) {
-          if (id.includes('vite/dist/client/client.mjs') || id === '/@vite/client') {
-            return code.replace(
-              /transport\.connect\(createHMRHandler\(handleMessage\)\);?/,
-              '/* HMR/WS disabled in preview */'
-            );
-          }
-          return undefined;
-        },
-      },
       react(),
       tailwindcss(),
       VitePWA({
@@ -61,7 +47,6 @@ export default defineConfig(() => {
           ],
         },
         workbox: {
-          maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
           navigateFallback: '/index.html',
           navigateFallbackDenylist: [/^\/api\/.*/],
@@ -94,9 +79,8 @@ export default defineConfig(() => {
       },
     },
     server: {
-      // HMR and dev WebSocket are disabled in AI Studio preview
+      // HMR is disabled in AI Studio preview
       hmr: false,
-      ws: false,
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },

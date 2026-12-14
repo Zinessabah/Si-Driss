@@ -8,9 +8,10 @@ export function sseWrite(res: Response, payload: object): void {
 }
 
 /**
- * Parser SSE partagé (Anthropic + fournisseurs OpenAI-compatibles).
- * Gère le buffering de lignes, les fins CRLF (\r\n), le préfixe `data:` avec ou sans espace,
- * le vidage final du buffer à la fermeture du flux, la sentinelle [DONE], et l'arrêt propre.
+ * (Architecture) Parser SSE partagé : remplace les boucles de lecture de flux
+ * copiées-collées (Anthropic + tous les fournisseurs OpenAI-compatibles).
+ * Gère le buffering de lignes, le préfixe `data: `, la sentinelle [DONE],
+ * l'arrêt propre à la déconnexion du client et les fragments JSON invalides.
  */
 export async function pipeSseEvents(
   body: ReadableStream<Uint8Array>,
@@ -24,20 +25,6 @@ export async function pipeSseEvents(
   const decoder = new TextDecoder();
   let buffer = '';
 
-  const processLine = (rawLine: string): boolean => {
-    const line = rawLine.replace(/\r$/, '');
-    if (!line.startsWith('data:')) return false;
-    const rawData = line.slice(5).trim();
-    if (!rawData) return false;
-    if (rawData === '[DONE]') return true;
-    try {
-      handlers.onEvent(JSON.parse(rawData));
-    } catch {
-      /* fragment non JSON : ignoré */
-    }
-    return false;
-  };
-
   try {
     while (true) {
       if (handlers.shouldStop?.()) {
@@ -45,22 +32,21 @@ export async function pipeSseEvents(
         return;
       }
       const { done, value } = await reader.read();
-      if (done) {
-        buffer += decoder.decode();
-        if (buffer.trim()) {
-          for (const trailingLine of buffer.split('\n')) {
-            if (processLine(trailingLine)) return;
-          }
-        }
-        return;
-      }
+      if (done) return;
 
       buffer += decoder.decode(value, { stream: true });
       const lines = buffer.split('\n');
       buffer = lines.pop() || '';
 
       for (const line of lines) {
-        if (processLine(line)) return;
+        if (!line.startsWith('data: ')) continue;
+        const rawData = line.slice(6).trim();
+        if (rawData === '[DONE]') return; // fin réelle du flux (plus de lecture après)
+        try {
+          handlers.onEvent(JSON.parse(rawData));
+        } catch {
+          /* fragment non JSON : ignoré */
+        }
       }
     }
   } finally {

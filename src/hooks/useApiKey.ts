@@ -97,23 +97,17 @@ export function saveProviderToStore(provider: AIProviderId, data: { apiKey?: str
 // (dette) Sonde unique du statut serveur : partagée par toutes les instances du
 // hook (App, chat, audit, modales…) — un seul appel /api/ai-status au démarrage
 // au lieu d'un par composant.
-let serverStatusProbe: Promise<{ configured: boolean; provider: string; configuredProviders: string[] } | null> | null = null;
+let serverStatusProbe: Promise<{ configured: boolean; provider: string } | null> | null = null;
 
-function probeServerStatus(): Promise<{ configured: boolean; provider: string; configuredProviders: string[] } | null> {
+function probeServerStatus(): Promise<{ configured: boolean; provider: string } | null> {
   if (!serverStatusProbe) {
     serverStatusProbe = fetch('/api/ai-status')
       .then((res) => (res.ok ? res.json() : null))
-      .then((data): { configured: boolean; provider: string; configuredProviders: string[] } | null => {
-        if (!data) return null;
-        const configured = Boolean(data.serverConfigured);
-        const provider = data.serverProvider || 'gemini';
-        const configuredProviders: string[] = Array.isArray(data.serverConfiguredProviders)
-          ? data.serverConfiguredProviders.filter((p: unknown): p is string => typeof p === 'string')
-          : configured && provider && provider !== 'none'
-          ? [provider]
-          : [];
-        return { configured, provider, configuredProviders };
-      })
+      .then((data): { configured: boolean; provider: string } | null =>
+        data
+          ? { configured: Boolean(data.serverConfigured), provider: data.serverProvider || 'gemini' }
+          : null
+      )
       .catch(() => null);
   }
   return serverStatusProbe;
@@ -233,7 +227,6 @@ export function useApiKey() {
   const [config, setConfig] = useState<AIProviderConfig>(getInitialConfig);
   const [serverHasKey, setServerHasKey] = useState<boolean>(true);
   const [serverDefaultProvider, setServerDefaultProvider] = useState<string>('gemini');
-  const [serverConfiguredProviders, setServerConfiguredProviders] = useState<string[]>([]);
 
   // Probe server configuration status on mount (sonde unique partagée entre
   // toutes les instances du hook — un seul appel réseau au démarrage)
@@ -242,7 +235,6 @@ export function useApiKey() {
     probeServerStatus().then((status) => {
       if (!isMounted || !status) return;
       setServerHasKey(status.configured);
-      setServerConfiguredProviders(status.configuredProviders);
       if (status.configured) {
         setServerDefaultProvider(status.provider);
       }
@@ -443,7 +435,6 @@ export function useApiKey() {
     hasApiKey: hasValidConfig,
     serverHasKey,
     serverDefaultProvider,
-    serverConfiguredProviders,
     saveConfig,
     saveApiKey,
     removeApiKey,

@@ -12,13 +12,6 @@ export interface ClientMessage {
   attachments?: ClientAttachment[];
 }
 
-const ANTHROPIC_SUPPORTED_IMAGE_TYPES = new Set([
-  'image/jpeg',
-  'image/png',
-  'image/gif',
-  'image/webp',
-]);
-
 function extractRawBase64(data: unknown): string {
   if (typeof data !== 'string') return '';
   const compact = data.replace(/\s+/g, '');
@@ -118,20 +111,7 @@ function appendNonImageAttachmentText(att: ClientAttachment): string {
   return '';
 }
 
-function mergeOpenAiContent(prevContent: any, nextContent: any): any {
-  if (typeof prevContent === 'string' && typeof nextContent === 'string') {
-    return `${prevContent}\n\n${nextContent}`;
-  }
-  const prevArr = Array.isArray(prevContent) ? prevContent : [{ type: 'text', text: String(prevContent || '') }];
-  const nextArr = Array.isArray(nextContent) ? nextContent : [{ type: 'text', text: String(nextContent || '') }];
-  return [...prevArr, ...nextArr];
-}
-
-export function formatMessagesForOpenAI(
-  messages: ClientMessage[],
-  systemInstruction: string,
-  options?: { stripImages?: boolean }
-) {
+export function formatMessagesForOpenAI(messages: ClientMessage[], systemInstruction: string) {
   const result: any[] = [];
 
   if (systemInstruction) {
@@ -151,17 +131,15 @@ export function formatMessagesForOpenAI(
     return result;
   }
 
-  const rawTurns: Array<{ role: 'user' | 'assistant'; content: any }> = [];
-
   for (const m of relevantMessages) {
     const isAssistant = m.role === 'assistant' || m.role === 'model';
-    const role: 'user' | 'assistant' = isAssistant ? 'assistant' : 'user';
+    const role = isAssistant ? 'assistant' : 'user';
     const baseText = (typeof m.content === 'string' ? m.content : String(m.content || '')).trim();
     const atts = Array.isArray(m.attachments) ? m.attachments.filter((a) => a && typeof a === 'object') : [];
 
-    const hasImages =
-      !options?.stripImages &&
-      atts.some((a) => a.mimeType?.startsWith('image/') && typeof a.data === 'string' && a.data.trim().length > 0);
+    const hasImages = atts.some(
+      (a) => a.mimeType?.startsWith('image/') && typeof a.data === 'string' && a.data.trim().length > 0
+    );
 
     if (hasImages && !isAssistant) {
       const contentParts: any[] = [];
@@ -185,27 +163,13 @@ export function formatMessagesForOpenAI(
         text: textContent || "Voici l'image pour analyse physique-chimie.",
       });
 
-      rawTurns.push({ role, content: contentParts });
+      result.push({ role, content: contentParts });
     } else {
       let text = baseText;
       for (const att of atts) {
-        if (options?.stripImages && att.mimeType?.startsWith('image/')) {
-          text += `\n\n--- [IMAGE JOINTE: ${att.name || 'image'}] ---\n[Ce modèle IA ne supporte pas l'analyse directe d'images. Informe poliment l'élève qu'il peut basculer sur Google Gemini, OpenAI GPT-4o ou Anthropic Claude pour analyser la photo, ou recopier l'énoncé en texte.]\n---------------------------------------------`;
-        } else {
-          text += appendNonImageAttachmentText(att);
-        }
+        text += appendNonImageAttachmentText(att);
       }
-      rawTurns.push({ role, content: text || (isAssistant ? '...' : 'Bonjour Si Driss') });
-    }
-  }
-
-  // Coalesce consecutive turns with the same role (required by Mistral, DeepSeek, and several Ollama templates)
-  for (const turn of rawTurns) {
-    const prev = result[result.length - 1];
-    if (prev && prev.role === turn.role) {
-      prev.content = mergeOpenAiContent(prev.content, turn.content);
-    } else {
-      result.push(turn);
+      result.push({ role, content: text || (isAssistant ? '...' : 'Bonjour Si Driss') });
     }
   }
 
@@ -224,34 +188,27 @@ export function formatMessagesForAnthropic(messages: ClientMessage[]) {
     const baseText = (typeof m.content === 'string' ? m.content : String(m.content || '')).trim();
     const atts = Array.isArray(m.attachments) ? m.attachments.filter((a) => a && typeof a === 'object') : [];
 
-    const hasSupportedImages = atts.some(
-      (a) =>
-        a.mimeType &&
-        ANTHROPIC_SUPPORTED_IMAGE_TYPES.has(a.mimeType.toLowerCase()) &&
-        typeof a.data === 'string' &&
-        a.data.trim().length > 0
+    const hasImages = atts.some(
+      (a) => a.mimeType?.startsWith('image/') && typeof a.data === 'string' && a.data.trim().length > 0
     );
 
-    if (hasSupportedImages && !isAssistant) {
+    if (hasImages && !isAssistant) {
       const contentParts: any[] = [];
       let textContent = baseText;
 
       for (const att of atts) {
-        const lowerMime = (att.mimeType || '').toLowerCase();
-        if (ANTHROPIC_SUPPORTED_IMAGE_TYPES.has(lowerMime) && att.data) {
+        if (att.mimeType?.startsWith('image/') && att.data) {
           const rawBase64 = extractRawBase64(att.data);
           if (rawBase64) {
             contentParts.push({
               type: 'image',
               source: {
                 type: 'base64',
-                media_type: lowerMime,
+                media_type: att.mimeType,
                 data: rawBase64,
               },
             });
           }
-        } else if (lowerMime.startsWith('image/')) {
-          textContent += `\n\n--- [IMAGE NON SUPPORTÉE: ${att.name || 'image'} (${att.mimeType})] ---\n[Anthropic accepte uniquement JPEG, PNG, GIF et WebP. Invite l'élève à convertir l'image ou utiliser Google Gemini.]\n---------------------------------------------`;
         }
         textContent += appendNonImageAttachmentText(att);
       }
@@ -265,11 +222,7 @@ export function formatMessagesForAnthropic(messages: ClientMessage[]) {
     } else {
       let text = baseText;
       for (const att of atts) {
-        if (att.mimeType?.toLowerCase().startsWith('image/')) {
-          text += `\n\n--- [IMAGE NON SUPPORTÉE: ${att.name || 'image'} (${att.mimeType})] ---\n[Format d'image non pris en charge par Anthropic (JPEG/PNG/GIF/WebP requis).]\n---------------------------------------------`;
-        } else {
-          text += appendNonImageAttachmentText(att);
-        }
+        text += appendNonImageAttachmentText(att);
       }
       rawTurns.push({ role, content: text || (isAssistant ? '...' : 'Bonjour Si Driss') });
     }

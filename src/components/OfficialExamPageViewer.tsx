@@ -160,7 +160,7 @@ export const OfficialExamPageViewer: React.FC<OfficialExamPageViewerProps> = ({
         if (!pdfDocRef.current || pdfDocRef.current._sourceUrl !== pdfUrl) {
           if (pdfDocRef.current) {
             try {
-              await (pdfDocRef.current.destroy?.() ?? pdfDocRef.current.cleanup?.());
+              await pdfDocRef.current.destroy();
             } catch {}
             pdfDocRef.current = null;
           }
@@ -174,7 +174,7 @@ export const OfficialExamPageViewer: React.FC<OfficialExamPageViewerProps> = ({
           });
           const doc = await loadingTask.promise;
           if (cancelled) {
-            await loadingTask.destroy().catch(() => {});
+            await doc.destroy().catch(() => {});
             return;
           }
           (doc as any)._sourceUrl = pdfUrl;
