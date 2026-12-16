@@ -80,11 +80,17 @@ export const AuditWorkspace: React.FC = () => {
       setEvalResult(data);
 
       if (data.score >= 16) {
-        confetti({
-          particleCount: 100,
-          spread: 70,
-          origin: { y: 0.6 },
-        });
+        const reduceMotion =
+          typeof window !== 'undefined' &&
+          typeof window.matchMedia === 'function' &&
+          window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!reduceMotion) {
+          confetti({
+            particleCount: 100,
+            spread: 70,
+            origin: { y: 0.6 },
+          });
+        }
       }
     } catch (err) {
       console.error(err);

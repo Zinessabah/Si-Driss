@@ -398,6 +398,7 @@ export const GeminiSidebar: React.FC<GeminiSidebarProps> = ({
                     <button
                       key={t.id}
                       type="button"
+                      aria-current={isActive ? 'page' : undefined}
                       onClick={() => {
                         onSelectTab(t.id);
                         if (window.innerWidth < 768) onClose();

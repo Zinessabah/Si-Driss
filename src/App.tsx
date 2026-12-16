@@ -197,6 +197,13 @@ export default function App() {
 
   return (
     <div className="flex h-full w-full bg-[#131314] text-[#e3e3e3] overflow-hidden font-sans">
+      {/* Accessibilité : lien d'évitement visible uniquement au focus clavier */}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-[#8ab4f8] focus:text-[#0b1220] focus:text-sm focus:font-semibold"
+      >
+        Aller au contenu principal
+      </a>
       {/* GEMINI SIDEBAR */}
       <GeminiSidebar
         isOpen={isSidebarOpen}
@@ -311,7 +318,11 @@ export default function App() {
         <CloudUpdateBanner />
 
         {/* CONTENT STAGE */}
-        <main className="flex-1 flex flex-col overflow-hidden relative">
+        <main
+          id="main-content"
+          tabIndex={-1}
+          className="flex-1 flex flex-col overflow-hidden relative focus:outline-none"
+        >
           {/* 1. Socratic Chat (Full Canvas) — (M11) reste monté (masqué en CSS) :
               changer d'onglet n'interrompt plus le streaming ni la session en cours. */}
           <div className={activeTab === 'chat' ? 'flex-1 flex flex-col min-h-0' : 'hidden'}>

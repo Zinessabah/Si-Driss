@@ -16,6 +16,7 @@ export interface MetricEvent {
 }
 
 export interface MetricsState {
+  schemaVersion?: number;
   totalQuestions: number;
   totalSimulations: number;
   uniqueDailyVisitors: Record<string, string[]>; // date -> set of hashed visitor IDs
@@ -35,90 +36,100 @@ export interface MetricsState {
 const DATA_DIR = path.resolve(ROOT_DIR, 'data');
 const METRICS_FILE = path.resolve(DATA_DIR, 'metrics.json');
 
+/**
+ * Version du format des métriques. Le passage en v2 marque l'abandon des
+ * compteurs de démonstration fictifs qui étaient injectés dans l'état initial.
+ */
+const METRICS_SCHEMA_VERSION = 2;
+
 export const MOROCCAN_REGIONS_DEF = [
-  { name: "Casablanca-Settat", pctBase: 34.2, studentsBase: 5068, cities: "Casablanca, Mohammédia, El Jadida, Settat", color: "bg-blue-500" },
-  { name: "Rabat-Salé-Kénitra", pctBase: 21.5, studentsBase: 3186, cities: "Rabat, Salé, Kénitra, Témara", color: "bg-sky-500" },
-  { name: "Fès-Meknès", pctBase: 14.8, studentsBase: 2193, cities: "Fès, Meknès, Taza, Sefrou", color: "bg-amber-500" },
-  { name: "Marrakech-Safi", pctBase: 11.3, studentsBase: 1675, cities: "Marrakech, Safi, Essaouira", color: "bg-rose-500" },
-  { name: "Tanger-Tétouan-Al Hoceïma", pctBase: 9.1, studentsBase: 1348, cities: "Tanger, Tétouan, Larache, Al Hoceïma", color: "bg-emerald-500" },
-  { name: "Souss-Massa", pctBase: 4.7, studentsBase: 697, cities: "Agadir, Inezgane, Taroudant", color: "bg-purple-500" },
-  { name: "Béni Mellal-Khénifra", pctBase: 2.1, studentsBase: 311, cities: "Béni Mellal, Khouribga, Khénifra", color: "bg-cyan-500" },
-  { name: "L'Oriental", pctBase: 1.5, studentsBase: 222, cities: "Oujda, Nador, Berkane", color: "bg-teal-500" },
-  { name: "Drâa-Tafilalet", pctBase: 0.3, studentsBase: 45, cities: "Errachidia, Ouarzazate, Tinghir", color: "bg-orange-500" },
-  { name: "Guelmim-Oued Noun", pctBase: 0.2, studentsBase: 30, cities: "Guelmim, Tan-Tan, Sidi Ifni", color: "bg-indigo-500" },
-  { name: "Laâyoune-Sakia El Hamra", pctBase: 0.2, studentsBase: 30, cities: "Laâyoune, Boujdour, Tarfaya", color: "bg-yellow-500" },
-  { name: "Dakhla-Oued Ed-Dahab", pctBase: 0.1, studentsBase: 15, cities: "Dakhla, Aousserd", color: "bg-lime-500" }
+  { name: "Casablanca-Settat", cities: "Casablanca, Mohammédia, El Jadida, Settat", color: "bg-blue-500" },
+  { name: "Rabat-Salé-Kénitra", cities: "Rabat, Salé, Kénitra, Témara", color: "bg-sky-500" },
+  { name: "Fès-Meknès", cities: "Fès, Meknès, Taza, Sefrou", color: "bg-amber-500" },
+  { name: "Marrakech-Safi", cities: "Marrakech, Safi, Essaouira", color: "bg-rose-500" },
+  { name: "Tanger-Tétouan-Al Hoceïma", cities: "Tanger, Tétouan, Larache, Al Hoceïma", color: "bg-emerald-500" },
+  { name: "Souss-Massa", cities: "Agadir, Inezgane, Taroudant", color: "bg-purple-500" },
+  { name: "Béni Mellal-Khénifra", cities: "Béni Mellal, Khouribga, Khénifra", color: "bg-cyan-500" },
+  { name: "L'Oriental", cities: "Oujda, Nador, Berkane", color: "bg-teal-500" },
+  { name: "Drâa-Tafilalet", cities: "Errachidia, Ouarzazate, Tinghir", color: "bg-orange-500" },
+  { name: "Guelmim-Oued Noun", cities: "Guelmim, Tan-Tan, Sidi Ifni", color: "bg-indigo-500" },
+  { name: "Laâyoune-Sakia El Hamra", cities: "Laâyoune, Boujdour, Tarfaya", color: "bg-yellow-500" },
+  { name: "Dakhla-Oued Ed-Dahab", cities: "Dakhla, Aousserd", color: "bg-lime-500" }
 ];
 
-const INITIAL_STATE: MetricsState = {
-  totalQuestions: 92450,
-  totalSimulations: 38210,
-  uniqueDailyVisitors: {},
-  branchCounts: {
-    PC: 62866,
-    SM: 29584,
-  },
-  chapters: {
-    "Ondes mécaniques & Diffraction": 28420,
-    "Dipôle RC & Oscillateur RLC": 24150,
-    "Titrage pH-métrique & Acide-Base": 18900,
-    "Lois de Newton & Méthode d'Euler": 12400,
-    "Décroissance radioactive & Noyau": 9100,
-    "Modulation d'amplitude (AM)": 4500,
-    "Cinétique chimique & Équilibre": 3800,
-  },
-  aiProviders: {
-    "Google Gemini": 44376,
-    "Groq Cloud": 28659,
-    "Ollama (Local)": 11094,
-    "DeepSeek": 5547,
-    "OpenAI / Claude": 2774,
-  },
-  regions: {
-    "Casablanca-Settat": 5068,
-    "Rabat-Salé-Kénitra": 3186,
-    "Fès-Meknès": 2193,
-    "Marrakech-Safi": 1675,
-    "Tanger-Tétouan-Al Hoceïma": 1348,
-    "Souss-Massa": 697,
-    "Béni Mellal-Khénifra": 311,
-    "L'Oriental": 222,
-    "Drâa-Tafilalet": 45,
-    "Guelmim-Oued Noun": 30,
-    "Laâyoune-Sakia El Hamra": 30,
-    "Dakhla-Oued Ed-Dahab": 15,
-  },
-  isps: {
-    "Maroc Telecom (IAM)": 51,
-    "Inwi": 27,
-    "Orange Maroc": 18,
-    "Réseau Établissement": 4,
-  },
-  recentEvents: [
-    {
-      id: "ev-init-1",
-      timestamp: new Date().toLocaleTimeString('fr-FR'),
-      branch: "PC",
-      region: "Casablanca-Settat",
-      module: "Chat Socratique",
-      detail: "Diffraction de la lumière monochromatique",
-      ai: "Gemini",
-      rag: "Cadre 2BAC PC"
+function createEmptyState(): MetricsState {
+  const now = new Date().toISOString();
+  return {
+    schemaVersion: METRICS_SCHEMA_VERSION,
+    totalQuestions: 0,
+    totalSimulations: 0,
+    uniqueDailyVisitors: {},
+    branchCounts: { PC: 0, SM: 0 },
+    chapters: {},
+    aiProviders: {},
+    regions: {},
+    isps: {},
+    recentEvents: [],
+    startedAt: now,
+    lastUpdatedAt: now,
+  };
+}
+
+/**
+ * Jeu de données de démonstration, utilisé UNIQUEMENT sur demande explicite
+ * via POST /api/admin/metrics/reset { seedDemo: true }. Jamais chargé par défaut.
+ */
+function createDemoState(): MetricsState {
+  return {
+    schemaVersion: METRICS_SCHEMA_VERSION,
+    totalQuestions: 92450,
+    totalSimulations: 38210,
+    uniqueDailyVisitors: {},
+    branchCounts: {
+      PC: 62866,
+      SM: 29584,
     },
-    {
-      id: "ev-init-2",
-      timestamp: new Date(Date.now() - 15000).toLocaleTimeString('fr-FR'),
-      branch: "SM",
-      region: "Rabat-Salé-Kénitra",
-      module: "Audit Rédaction",
-      detail: "Oscillateur RLC et équation différentielle",
-      ai: "Groq",
-      rag: "Sujet SN 2022"
-    }
-  ],
-  startedAt: new Date().toISOString(),
-  lastUpdatedAt: new Date().toISOString(),
-};
+    chapters: {
+      "Ondes mécaniques & Diffraction": 28420,
+      "Dipôle RC & Oscillateur RLC": 24150,
+      "Titrage pH-métrique & Acide-Base": 18900,
+      "Lois de Newton & Méthode d'Euler": 12400,
+      "Décroissance radioactive & Noyau": 9100,
+      "Modulation d'amplitude (AM)": 4500,
+      "Cinétique chimique & Équilibre": 3800,
+    },
+    aiProviders: {
+      "Google Gemini": 44376,
+      "Groq Cloud": 28659,
+      "Ollama (Local)": 11094,
+      "DeepSeek": 5547,
+      "OpenAI / Claude": 2774,
+    },
+    regions: {
+      "Casablanca-Settat": 5068,
+      "Rabat-Salé-Kénitra": 3186,
+      "Fès-Meknès": 2193,
+      "Marrakech-Safi": 1675,
+      "Tanger-Tétouan-Al Hoceïma": 1348,
+      "Souss-Massa": 697,
+      "Béni Mellal-Khénifra": 311,
+      "L'Oriental": 222,
+      "Drâa-Tafilalet": 45,
+      "Guelmim-Oued Noun": 30,
+      "Laâyoune-Sakia El Hamra": 30,
+      "Dakhla-Oued Ed-Dahab": 15,
+    },
+    isps: {
+      "Maroc Telecom (IAM)": 51,
+      "Inwi": 27,
+      "Orange Maroc": 18,
+      "Réseau Établissement": 4,
+    },
+    recentEvents: [],
+    startedAt: new Date().toISOString(),
+    lastUpdatedAt: new Date().toISOString(),
+  };
+}
 
 let inMemoryState: MetricsState = loadMetrics();
 let saveTimeout: NodeJS.Timeout | null = null;
@@ -131,19 +142,24 @@ function loadMetrics(): MetricsState {
     if (fs.existsSync(METRICS_FILE)) {
       const raw = fs.readFileSync(METRICS_FILE, 'utf-8');
       const parsed = JSON.parse(raw);
+      if (parsed?.schemaVersion !== METRICS_SCHEMA_VERSION) {
+        console.warn('[Metrics] Ancien metrics.json (compteurs de démo) ignoré : repart à zéro.');
+        return createEmptyState();
+      }
       return {
-        ...INITIAL_STATE,
+        ...createEmptyState(),
         ...parsed,
-        branchCounts: { ...INITIAL_STATE.branchCounts, ...(parsed.branchCounts || {}) },
-        chapters: { ...INITIAL_STATE.chapters, ...(parsed.chapters || {}) },
-        aiProviders: { ...INITIAL_STATE.aiProviders, ...(parsed.aiProviders || {}) },
-        regions: { ...INITIAL_STATE.regions, ...(parsed.regions || {}) },
+        branchCounts: { PC: 0, SM: 0, ...(parsed.branchCounts || {}) },
+        chapters: { ...(parsed.chapters || {}) },
+        aiProviders: { ...(parsed.aiProviders || {}) },
+        regions: { ...(parsed.regions || {}) },
+        isps: { ...(parsed.isps || {}) },
       };
     }
   } catch (err) {
     console.warn('[Metrics] Impossible de charger metrics.json, utilisation des valeurs initiales:', err);
   }
-  return { ...INITIAL_STATE };
+  return createEmptyState();
 }
 
 function scheduleSave(): void {
@@ -210,8 +226,8 @@ function detectRegionFromReq(req: Request): string {
   const customRegion = String(req.headers['x-client-region'] || '');
   if (customRegion) return customRegion;
 
-  // 3. Répartition déterministe pour environnement local / anonyme
-  return 'Casablanca-Settat';
+  // 3. Aucune géolocalisation disponible : on ne fabrique pas de région.
+  return 'Non renseignée';
 }
 
 function normalizeProviderName(provider: string): string {
@@ -330,24 +346,7 @@ export function resetMetrics(toZero = true): MetricsState {
     saveTimeout = null;
   }
 
-  inMemoryState = {
-    totalQuestions: 0,
-    totalSimulations: 0,
-    uniqueDailyVisitors: {},
-    branchCounts: { PC: 0, SM: 0 },
-    chapters: {},
-    aiProviders: {},
-    regions: {},
-    isps: {
-      "Maroc Telecom (IAM)": 0,
-      "Inwi": 0,
-      "Orange Maroc": 0,
-      "Réseau Établissement": 0,
-    },
-    recentEvents: [],
-    startedAt: new Date().toISOString(),
-    lastUpdatedAt: new Date().toISOString(),
-  };
+  inMemoryState = createEmptyState();
 
   try {
     if (!fs.existsSync(DATA_DIR)) {
@@ -370,11 +369,7 @@ export function seedDemoMetrics(): MetricsState {
     saveTimeout = null;
   }
 
-  inMemoryState = {
-    ...INITIAL_STATE,
-    startedAt: new Date().toISOString(),
-    lastUpdatedAt: new Date().toISOString(),
-  };
+  inMemoryState = createDemoState();
 
   try {
     if (!fs.existsSync(DATA_DIR)) {
@@ -392,7 +387,6 @@ export function seedDemoMetrics(): MetricsState {
  * Génère le résumé complet des métriques formaté pour le Dashboard d'administration.
  */
 export function getAggregatedMetrics(filterBranch?: string, period?: string) {
-  const isFresh = inMemoryState.totalQuestions === 0 && inMemoryState.totalSimulations === 0;
   const totalQ = inMemoryState.totalQuestions;
   const totalSims = inMemoryState.totalSimulations;
   const pcCount = inMemoryState.branchCounts.PC || 0;
@@ -447,6 +441,16 @@ export function getAggregatedMetrics(filterBranch?: string, period?: string) {
     };
   }).sort((a, b) => parseInt(b.share, 10) - parseInt(a.share, 10));
 
+  // FAI : calculés sur les compteurs réels uniquement (vide s'ils ne sont pas instrumentés)
+  const totalIspHits = Object.values(inMemoryState.isps).reduce((a, b) => a + b, 0);
+  const ispSummary = Object.entries(inMemoryState.isps)
+    .filter(([, count]) => count > 0)
+    .map(([name, count]) => ({
+      name,
+      pct: totalIspHits > 0 ? Math.round((count / totalIspHits) * 100) : 0,
+    }))
+    .sort((a, b) => b.pct - a.pct);
+
   // Nombre d'élèves uniques (somme des jours ou base active)
   const today = new Date().toISOString().slice(0, 10);
   const todayUnique = (inMemoryState.uniqueDailyVisitors[today] || []).length;
@@ -458,17 +462,13 @@ export function getAggregatedMetrics(filterBranch?: string, period?: string) {
       todayUnique,
       totalQuestions: totalQ,
       totalSimulations: totalSims,
-      avgDurationMin: isFresh ? 0 : 26,
+      // Durée de session non instrumentée : 0 plutôt qu'une moyenne inventée.
+      avgDurationMin: 0,
       pcRatio,
       smRatio,
     },
     regions: regionsSummary,
-    isps: [
-      { name: 'Maroc Telecom (IAM)', pct: totalRegionHits > 0 ? 51 : 0 },
-      { name: 'Inwi', pct: totalRegionHits > 0 ? 27 : 0 },
-      { name: 'Orange Maroc', pct: totalRegionHits > 0 ? 18 : 0 },
-      { name: 'Réseau Établissement', pct: totalRegionHits > 0 ? 4 : 0 },
-    ],
+    isps: ispSummary,
     chapters: chaptersSummary,
     aiProviders: aiSummary,
     recentEvents: inMemoryState.recentEvents,
