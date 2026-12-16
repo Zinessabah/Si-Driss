@@ -1,0 +1,223 @@
+-- 1 of 8 --
+SUIVI TEMPOREL D’UNE TRANSORMATION
+CHIMIQUE – VITESSE DE LA REACTION
+CHIMIE 2 Bac PC
+
+
+
+
+                            D. Zinessabah
+
+-- 2 of 8 --
+    Suivi Temporel d'une transformation chimique -
+                Vitesse de la réaction
+I. Techniques du suivi temporel des réactions chimiques
+       Ø   Pour suivre temporellement l'évolution d'une transformation chimique on
+           doit connaître sa composition à chaque instant. Il existe plusieurs méthodes
+           qui permettent de suivre l'évolution d'une transformation parmi lesquelles
+           il y'a :
+             • Le dosage par titrage : Détermination de la concentration d'une espèce
+                 chimique en solution. Vidéo : dosage par titrage
+             • La PH-métrie : Cette technique
+                 est utilisée pour les milieux
+                 réactionnels contenant des ions
+                 H+ ou H3O+.
+             • La conductimétrie : Cette
+                 méthode est utilisée pour les
+                 milieux réactionnels contenant
+                 des ions.
+             • La mesure de la pression ou le
+                 volume d'un gaz : Cette
+                 technique est utilisée pour les
+                 milieux réactionnels contenant
+                 un ou plusieurs gaz.
+
+ II. Vitesse volumique d'une réaction chimique et temps de demi-réaction.
+    1. Définition
+           L'évolution d'un système chimique est caractérisée par l'avancement 𝑥. On
+              définit la vitesse volumique d'une réaction par la relation suivante :
+                                                    ! #$
+                                           𝑣 (𝑡 ) = " #%
+           •   𝑉 est le volume total du système
+               chimique.
+               #$
+           •      est la dérivée de l’avancement par
+               #%
+               rapport au temps.
+           •   𝑣 (𝑡 ) s'exprime en système
+               international en mol.m-3.s-1. Mais
+               dans la plus part des cas on trouve
+               ces unitées: mol.(L.s)-1 ou
+               mol.(L.min)-1 ou mol.(L.h)-1.
+
+-- 3 of 8 --
+   2. Détermination graphique de la vitesse volumique d'une réaction.
+       Ø Pour déterminer la vitesse de la réaction à l'instant t1 ,par exemple, on
+          trace la droite tangente à la courbe x=f(t) à cet instant ; puis on détermine
+          le coefficient directeur de cette droite et on le divise par le volume total V
+          du mélange réactionnel.
+          #$   ∆$    $! '$"           ! $ '$
+             ≈     =           𝑣 (𝑡) = ! "
+          #%   ∆%     % '%
+                        !   "         " % '%
+                                        !   "
+
+
+   3. Temps de demi-réaction 𝒕½
+        Ø C'est le temps nécessaire pour que
+          l'avancement 𝑥 de la réaction soit
+          égal à la moitié de sa valeur finale
+          𝑥) .
+                   𝒇𝒙
+          𝒙(𝒕½) = 𝟐
+        Ø Remarques :
+            • Dans le cas d'une réaction
+               chimique totale
+                       𝒙
+               𝒙(𝒕½ ) = 𝒎𝒂𝒙
+                         𝟐
+            • Si on élève la température du
+               mélange 𝒕½ diminue.
+
+III. Suivi temporel d’une transformation chimique par titrage.
+  1. Oxydation des ions iodures par l'eau oxygénée.
+         On mélange à l’instant t=0 un volume V1= 50mL d’eau oxygénée H2O2 de
+      concentration molaire C1=5,4.10-2mol.L-1 acidifiée par quelques gouttes d’acide
+      sulfurique concentré, et un volume V2=50mL d’une solution d’iodure de
+      potassium (K+ + I-) de concentration molaire C2=0,1mol.L-1.
+         On répartit le mélange sur 10 béchers à raison de 10mL par bécher. Il se
+      passe dans chaque bécher une transformation chimique d’équation de
+      réaction :
+                               𝐻, 𝑂, + 2𝐻- 𝑂. + 2𝐼 ' → 𝐼, + 3𝐻, 𝑂
+        A la date t=2min, on ajoute 20mL d’eau glacée au contenu d’un bécher, puis
+      on titre le diiode par une solution de thiosulfate de sodium (Na+ + S2O2-3) de
+      concentration molaire C=0,1mol.L-1.
+        Lors du titrage il se passe une transformation chimique d’équation de
+      réaction : 2𝑆, 𝑂-,' + 𝐼, → 2𝐼 ' + 𝑆/ 𝑂0,'
+        On reprend la même opération pour les autres béchers à différents instants.
+      Les résultats donnant les différents volumes d’équivalences sont reportés dans
+      le tableau suivant :
+       t(min)       0     2      6     10       15   20      30   40      50      60
+       Veq(mL)      0     1,2    2,7   3,7      4,4  4,8     5,2  5,3     5,4     5,4
+       x (mmol)
+
+-- 4 of 8 --
+ 1. Pourquoi on verse de l’eau glacée avant chaque titrage du diiode ?
+ 2. Dresser le tableau d’avancement de la réaction de titrage.
+ 3. Déterminer l’expression de la quantité de matière n(I2) dans chaque bécher en
+    fonction de C et Veq à l’équivalence.
+ 4. Monter que la quantité de matière ntot(I2) pour la totalité du mélange à chaque
+                                             "
+    instant s’écrit sous la forme : ntot(I2)= ,'(
+ 5. a. Dresser le tableau d’avancement de la réaction étudiée dans le mélange
+    réactionnel.
+    b. En déduire l’avancement x en fonction de ntot(I2).
+    c. Compléter le tableau ci-dessus.
+ 6. Le graphe en dessous représente les variations de l’avancement x en fonction
+    du temps.
+       a. Comment évolue la vitesse volumique de la réaction au cours du temps ?
+       b. Calculer la vitesse volumique initiale de la réaction.
+ 7. La réaction entre l’eau oxygénée et les ions iodure est supposée totale.
+       a. Préciser l’avancement maximal.
+       b. En déduire le temps de demi-réaction.
+
+
+
+
+2. Réponse :
+
+-- 5 of 8 --
+IV. Suivi temporel d’une transformation chimique par conductimétrie.
+   2. Rappel
+
+   3. Exercice :
+        2-bromo 2-méthylpropane est un liquide organique de formule (CH3)3-CBr
+      qu’on notera simplement RBr. Il réagit totalement et lentement avec l’eau
+      selon l’équation de la réaction suivante :
+                                                          .         '
+                        𝑅𝐵𝑟(2) + 2𝐻, 𝑂(2) → 𝑅𝑂𝐻(2) + 𝐻- 𝑂(45) + +𝐵𝑟(45)
+           Données :
+                 Ø La densité du RBr est d= 0,87.
+                                                       -1
+                 Ø La masse molaire M(RBr)=137g.mol .
+                 Ø La masse volumique de l’eau est 𝜌647 = 1𝑔. 𝑚𝐿'! .
+        Pour suivre temporellement l’évolution de cette transformation, on introduit
+      dans un bécher un volume V1=99mL d’eau et de la propanone et on ajoute au
+      mélange un volume V2=1mL du liquide RBr.
+        La propanone est un solvant dans lequel RBr se dissout facilement sans
+      réagir avec RBr.
+        On mesure la conductance G du milieu réactionnel avec un conductimètre
+                                           8
+      dont la constante de sa cellule 𝐾 = = 10', 𝑚 . La courbe ci-dessous donne
+                                         9
+     l’évolution de la conductance G en fonction du temps.
+        1. Vérifier que la quantité de matière initiale du RBr est n0(RBr)≈6,35mmol.
+        2. Calculer l’avancement maximale xmax sachant que RBr est le réactif
+            limitant.
+        3. Préciser la valeur maximale de la conductance Gmax.
+        4. Trouver l’expression de la conductance G(t) à l’instant t en fonction de
+            l’avancement x(t), K, Vs le volume du mélange réactionnel et les
+            conductivités molaires ioniques 𝜆:) ;* 𝑒𝑡 𝜆<= + .
+        5. Montrer que l’avancement x(t) peut s’écrire sous la forme suivante :
+                                                      𝐺(𝑡)
+                                        𝑥(𝑡) = 𝑥>4$
+                                                     𝐺>4$
+        6. En utilisant la formule de la vitesse volumique de la réaction, montrer que
+                          #?(%)
+        𝑣 (𝑡) = 9,9. 10',       avec G(t) en mS, t en min et v(t) en mmol.L-1.min-1.
+                         #%
+       7. Calculer, graphiquement, la valeur de la vitesse volumique de la réaction à
+          l’instant t0=0min et à l’instant t1=40min.
+       8. Préciser le temps de la demi-réaction t½.
+       9. En conclure la raison de la variation de la vitesse volumique au cours du
+          temps.
+
+-- 6 of 8 --
+4. Réponse :
+
+-- 7 of 8 --
+V. Suivi temporel d’une transformation chimique par mesure de pression.
+    1. Exercice :
+      Le dihydrogène est considéré comme un combustible possédant une haute
+      énergie non polluante. Il peut être synthétisé au laboratoire par action des
+      acides sur quelques métaux.
+     Le but de cet exercice est le suivi de l’action de l’acide sulfurique sur le zinc par
+     mesure de pression.
+       Données :
+       • Tous les gaz sont considérés comme parfaits ;
+       • Toutes les mesures ont été faites a 25°C ;
+       • On rappelle la loi des gaz parfaits : P. V = n.R.T ;
+       • La masse molaire atomique du zinc : M(Zn) = 65,4 g.mol-1.
+       On modélise la réaction du zinc Zn(S) avec une solution d’acide sulfurique
+       (2H3O+(aq) + SO42-(aq)), par l’équation chimique suivante :
+                                 Zn(S) + 2H3O+(aq)    Zn2+(aq) + H2(g) + 2H2O(l)
+       Pour étudier la cinétique de cette réaction, on introduit dans un ballon de
+       volume constant V = 1 L, une quantité de masse m = 0,6 g de poudre de Zinc
+       Zn(S), et on y verse à l’instant t0=0, un volume Va = 75 mL de la solution aqueuse
+       d’acide sulfurique de concentration en ions oxonium [H3O+] = 0,4 mol.L-1.
+       On mesure la pression P à l’intérieur du ballon, à chaque instant, à l’aide d’un
+       capteur de pression.
+       1. Soient ni(H3O+) et ni(Zn) les quantités de matière initiales respectivement
+          des ions oxonium et du Zn. Calculer ni(H3O+) et ni(Zn).
+       2. Dresser le tableau d’avancement de cette réaction et préciser
+          l’avancement maximale xmax.
+       3. Par application de la loi des gaz parfaits, et à l’aide du tableau descriptif
+          précédent, montrer que la pression dans le ballon à chaque instant s’écrit
+                                                          @A
+          sous la forme suivante : 𝑃 (𝑡) = 𝑃4%> + 𝑥(𝑡). "
+             • Patm est la pression atmosphérique mesurée à l’instant initial dans le
+                ballon de volume V.
+             • x(t) est l’avancement de la réaction à l’instant t.
+       4. Ecrire l’expression de la pression maximale Pmax à la fin de la réaction.
+       5. On pose : ΔP = P – Patm et ΔPmax = Pmax – Patm ; montrer que :
+                                                      ∆𝑃
+                                       𝑥(𝑡) = 𝑥>4$
+                                                    ∆𝑃>4$
+
+       6. Une étude expérimentale a permis de tracer la courbe ci-dessous,
+          traduisant les variations de ΔP en fonction du temps. Trouver
+          graphiquement la valeur du temps de demi-réaction t1/2.
+
+-- 8 of 8 --
+2. Réponse :
+

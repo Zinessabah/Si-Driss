@@ -40,6 +40,7 @@ export const SLASH_COMMANDS: SlashCommandDef[] = [
       { label: 'Circuit RLC libre (Manuel S1)', value: 'RLC libre' },
       { label: 'Titrage acido-basique (Manuel S1)', value: 'réactions acido-basiques' },
       { label: 'Transformations rapides et lentes', value: 'transformations rapides et lentes' },
+      { label: 'Suivi temporel d’une réaction chimique', value: 'suivi temporel' },
     ],
   },
   {
@@ -75,6 +76,7 @@ export const SLASH_COMMANDS: SlashCommandDef[] = [
       { label: 'Série ondes lumineuses', value: 'ondes lumineuses' },
       { label: 'Série transformations chimiques', value: 'transformations chimiques' },
       { label: 'Série réactions rapides et lentes', value: 'réactions rapides lentes' },
+      { label: 'Série suivi temporel', value: 'suivi temporel' },
       { label: 'Contrôle ondes', value: 'contrôle ondes' },
     ],
   },

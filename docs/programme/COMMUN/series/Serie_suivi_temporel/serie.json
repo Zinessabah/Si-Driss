@@ -1,0 +1,47 @@
+{
+  "id": "Serie_suivi_temporel",
+  "branche": "ALL",
+  "categorie": "series",
+  "mode": "segments",
+  "titre": "Série 2 — Suivi temporel d’une transformation chimique",
+  "pdf": "Serie_suivi_temporel.pdf",
+  "pages": 2,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice 1 : Oxydation des ions iodure par les ions peroxodisulfate",
+      "pages": [
+        1
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercice 2 : Hydrolyse du 2-chloro-2-méthylpropane par conductimétrie",
+      "pages": [
+        1
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice 3 : Action du diiode sur le zinc",
+      "pages": [
+        2
+      ],
+      "figures": 0
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercice 4 : Attaque du carbonate de calcium par l'acide chlorhydrique",
+      "pages": [
+        2
+      ],
+      "figures": 0
+    }
+  ]
+}
