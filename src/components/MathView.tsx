@@ -1,5 +1,4 @@
-import React, { useMemo } from 'react';
-import katex from 'katex';
+import React, { useEffect, useMemo, useRef } from 'react';
 import {
   ScientificGraphicsRenderer,
   ScientificSvgCard,
@@ -7,7 +6,9 @@ import {
   MindMapSpec,
   MindMapNode,
 } from './ScientificGraphicsRenderer';
-import { enforceMoroccanVectorNotation, sanitizeKatexHtml } from '../utils/vectorNotation';
+import { enforceMoroccanVectorNotation } from '../utils/vectorNotation';
+import { inspectAndHealMathDom, renderKatexWithWatchdog } from '../utils/mathWatchdog';
+import { findLatexTables, type LatexTableAlign, type LatexTableBlock } from '../utils/latexTables';
 import {
   findMarkdownTables,
   splitMarkdownTableRow,
@@ -21,21 +22,6 @@ interface MathViewProps {
   block?: boolean;
   preserveRawNotation?: boolean;
 }
-
-const KATEX_MACROS: Record<string, string> = {
-  '\\unit': '\\text{#1}',
-  '\\pu': '\\text{#1}',
-  '\\si': '\\text{#1}',
-  '\\SI': '#1\\,\\text{#2}',
-  '\\degree': '^\\circ',
-  '\\d': '\\mathrm{d}',
-  '\\dd': '\\mathrm{d}',
-  '\\vect': '\\vec{#1}',
-  '\\norm': '\\left\\|#1\\right\\|',
-  '\\R': '\\mathbb{R}',
-  '\\N': '\\mathbb{N}',
-  '\\boxed': '#1',
-};
 
 /**
  * Supprime tout encadrement \boxed{...} en conservant l'expression mathématique complète
@@ -132,33 +118,10 @@ function sanitizeLatexForKatex(
 }
 
 /**
- * Sous-composant dédié qui injecte directement le rendu LaTeX dans un conteneur DOM KaTeX
- * sans cadre contraignant et en gras avec hauteur libre
- */
-/**
- * Rendu KaTeX sécurisé : trust désactivé (bloque \htmlStyle, \htmlClass,
- * \includegraphics, \href...) + double passage DOMPurify sur le HTML généré,
- * car le contenu vient de réponses IA non fiables.
- */
-function renderKatexToSafeHtml(code: string, displayMode: boolean): string {
-  try {
-    const html = katex.renderToString(code, {
-      displayMode,
-      throwOnError: false,
-      strict: false,
-      trust: false,
-      macros: { ...KATEX_MACROS },
-    });
-    return sanitizeKatexHtml(html);
-  } catch {
-    return '';
-  }
-}
-
-/**
- * (M12) Rendu KaTeX unique et mémoïsé : un seul `renderToString` par formule et par
- * changement de contenu (plus de double rendu « initial + effet »), et composant
- * mémoïsé pour ignorer les re-rendus du parent pendant le streaming du chat.
+ * (M12) Rendu KaTeX unique et mémoïsé, passé au watchdog après chaque affichage.
+ * Le rendu est validé en mode strict (`throwOnError: true`) : toute écriture
+ * cassée est réparée automatiquement ou affichée en repli lisible, puis
+ * revérifiée dans le DOM par `inspectAndHealMathDom`.
  */
 const KatexContainer: React.FC<{
   math: string;
@@ -170,20 +133,22 @@ const KatexContainer: React.FC<{
     const { code, forceDisplay } = sanitizeLatexForKatex(math, displayMode, preserveRawNotation);
     const effectiveDisplay = displayMode || forceDisplay;
 
-    // Rendu synchrone initial pour éviter tout clignotement — calculé UNE fois par contenu
-    const initialHtml = useMemo(
-      () => renderKatexToSafeHtml(code, effectiveDisplay),
+    const rendered = useMemo(
+      () => renderKatexWithWatchdog(code, effectiveDisplay),
       [code, effectiveDisplay]
     );
 
     return (
       <span
+        data-latex={code}
+        data-display-mode={effectiveDisplay ? 'true' : 'false'}
+        data-math-status={rendered.status}
         className={`katex-container katex-render font-bold ${
           effectiveDisplay
             ? 'block my-3 py-2.5 px-1 text-center leading-relaxed'
             : 'inline mx-1 py-0.5 align-baseline leading-normal'
         } ${className}`}
-        dangerouslySetInnerHTML={{ __html: initialHtml }}
+        dangerouslySetInnerHTML={{ __html: rendered.html }}
       />
     );
   }
@@ -196,7 +161,7 @@ const KatexContainer: React.FC<{
 function autoWrapBareLatexInText(text: string): string {
   if (!text) return text;
 
-  const hasBackslashCmd = /\\(frac|dfrac|tfrac|sqrt|vec|overrightarrow|dot|ddot|bar|overline|hat|boxed|sum|prod|int|oint|tau|lambda|Lambda|omega|Omega|Delta|delta|theta|Theta|varphi|phi|Phi|psi|Psi|alpha|beta|gamma|Gamma|pi|Pi|mu|nu|rho|sigma|Sigma|epsilon|varepsilon|eta|zeta|chi|cdot|times|div|pm|mp|approx|simeq|cong|equiv|neq|ne|leq|le|geq|ge|ll|gg|propto|infty|partial|nabla|rightarrow|to|leftarrow|longrightarrow|Rightarrow|Leftrightarrow|iff|rightleftharpoons|leftrightarrows|circ|degree|perp|parallel|angle|sin|cos|tan|ln|log|exp|lim)\b/.test(
+  const hasBackslashCmd = /\\(ce|pu|frac|dfrac|tfrac|sqrt|vec|overrightarrow|dot|ddot|bar|overline|underline|underbrace|overbrace|hat|boxed|text|textrm|mathrm|mathbf|mathit|mathbb|mathcal|displaystyle|binom|sum|prod|int|oint|tau|lambda|Lambda|omega|Omega|Delta|delta|theta|Theta|varphi|phi|Phi|psi|Psi|alpha|beta|gamma|Gamma|pi|Pi|mu|nu|rho|sigma|Sigma|epsilon|varepsilon|eta|zeta|chi|cdot|times|div|pm|mp|approx|simeq|cong|equiv|neq|ne|leq|le|geq|ge|ll|gg|propto|infty|partial|nabla|rightarrow|to|leftarrow|longrightarrow|Rightarrow|Leftrightarrow|iff|rightleftharpoons|leftrightarrows|circ|degree|perp|parallel|angle|sin|cos|tan|ln|log|exp|lim)\b/.test(
     text
   );
   const hasSubOrSup = /\b[A-Za-z0-9]+_(\{[^{}\n]+\}|[a-zA-Z0-9]+)|\b[A-Za-z0-9]+\^(\{[^{}\n]+\}|[0-9+\-]+)/.test(text);
@@ -530,8 +495,80 @@ const MarkdownTable: React.FC<{
 };
 
 /**
- * Rend le texte et les formules, en détectant d'abord les tableaux Markdown
- * pour éviter leur affichage brut en « | colonne | colonne | ».
+ * Rend une cellule de tableau LaTeX : formule KaTeX si la cellule contient du
+ * LaTeX (indices, commandes chimiques, \text...), texte enrichi sinon.
+ */
+function renderLatexTableCellContent(
+  content: string,
+  keyPrefix: string,
+  preserveRawNotation: boolean
+): React.ReactNode {
+  const trimmed = content.trim();
+  if (!trimmed) return null;
+
+  if (trimmed.includes('$')) {
+    return renderMathAndTextNodesCore(trimmed, false, keyPrefix, preserveRawNotation);
+  }
+
+  const looksLikeMath = /\\[a-zA-Z]+|[_^]/.test(trimmed);
+  if (looksLikeMath) {
+    return (
+      <KatexContainer
+        math={trimmed}
+        displayMode={false}
+        preserveRawNotation={preserveRawNotation}
+      />
+    );
+  }
+
+  return renderFormattedPlainText(trimmed, keyPrefix);
+}
+
+/**
+ * Tableau LaTeX (array/tabular) converti en HTML : supporte \multicolumn (colspan),
+ * les alignements l/c/r et les filets \hline, ce que KaTeX ne sait pas faire.
+ */
+const LatexArrayTable: React.FC<{
+  block: LatexTableBlock;
+  keyPrefix: string;
+  preserveRawNotation: boolean;
+}> = ({ block, keyPrefix, preserveRawNotation }) => {
+  const alignClass = (alignment: LatexTableAlign) =>
+    alignment === 'center' ? 'text-center' : alignment === 'right' ? 'text-right' : 'text-left';
+
+  return (
+    <div className="my-3 w-full overflow-x-auto rounded-xl border border-slate-700/80 bg-slate-900/40">
+      <table className="min-w-full border-collapse text-sm text-slate-200">
+        <tbody>
+          {block.rows.map((row, rowIndex) => (
+            <tr
+              key={`${keyPrefix}-r-${rowIndex}`}
+              className={rowIndex % 2 === 0 ? 'bg-slate-900/20' : 'bg-slate-900/50'}
+            >
+              {row.cells.map((cell, cellIndex) => (
+                <td
+                  key={`${keyPrefix}-c-${rowIndex}-${cellIndex}`}
+                  colSpan={cell.colSpan > 1 ? cell.colSpan : undefined}
+                  className={`border border-slate-700/70 px-3 py-2 align-middle ${alignClass(cell.align)}`}
+                >
+                  {renderLatexTableCellContent(
+                    cell.content,
+                    `${keyPrefix}-cell-${rowIndex}-${cellIndex}`,
+                    preserveRawNotation
+                  )}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+};
+
+/**
+ * Rend le texte et les formules, en détectant d'abord les tableaux LaTeX
+ * (array/tabular) puis les tableaux Markdown pour éviter leur affichage brut.
  */
 function renderMathAndTextNodes(
   input: string,
@@ -539,6 +576,44 @@ function renderMathAndTextNodes(
   keyPrefix: string,
   preserveRawNotation: boolean = false
 ): React.ReactNode[] {
+  const latexTables = findLatexTables(input);
+  if (latexTables.length > 0) {
+    const nodes: React.ReactNode[] = [];
+    let cursor = 0;
+    latexTables.forEach((table, index) => {
+      if (table.start > cursor) {
+        nodes.push(
+          ...renderMathAndTextNodes(
+            input.slice(cursor, table.start),
+            forceBlock,
+            `${keyPrefix}-lt-pre-${index}`,
+            preserveRawNotation
+          )
+        );
+      }
+      nodes.push(
+        <LatexArrayTable
+          key={`${keyPrefix}-latex-table-${index}-${stableHash(input.slice(table.start, table.end))}`}
+          block={table}
+          keyPrefix={`${keyPrefix}-lt-${index}`}
+          preserveRawNotation={preserveRawNotation}
+        />
+      );
+      cursor = table.end;
+    });
+    if (cursor < input.length) {
+      nodes.push(
+        ...renderMathAndTextNodes(
+          input.slice(cursor),
+          forceBlock,
+          `${keyPrefix}-lt-end`,
+          preserveRawNotation
+        )
+      );
+    }
+    return nodes;
+  }
+
   const tables = findMarkdownTables(input);
   if (tables.length === 0) {
     return renderMathAndTextNodesCore(input, forceBlock, keyPrefix, preserveRawNotation);
@@ -583,11 +658,11 @@ function renderMathAndTextNodes(
 }
 
 /**
- * Composant universel de rendu mathématique KaTeX + Markdown scientifique.
+ * Composant interne : rendu universel KaTeX + Markdown scientifique.
  * (M12) Mémoïsé : un message non modifié (hors message en cours de streaming)
  * ne redéclenche AUCUN rendu KaTeX lors des re-rendus du chat.
  */
-export const MathView: React.FC<MathViewProps> = React.memo(function MathView({
+const MathViewCore: React.FC<MathViewProps> = React.memo(function MathViewCore({
   content,
   className = '',
   block = false,
@@ -598,8 +673,12 @@ export const MathView: React.FC<MathViewProps> = React.memo(function MathView({
   const trimmed = content.trim();
   if (!trimmed) return null;
 
+  // Un tableau LaTeX doit passer par le rendu HTML (KaTeX ne gère pas \multicolumn).
+  const containsLatexTable = /\\begin\{(?:array|tabular)\}/.test(content);
+
   // Cas 1 : La chaîne entière est une formule unique encadrée par $...$ ou $$...$$
   if (
+    !containsLatexTable &&
     trimmed.startsWith('$$') &&
     trimmed.endsWith('$$') &&
     trimmed.slice(2, -2).indexOf('$$') === -1
@@ -615,6 +694,7 @@ export const MathView: React.FC<MathViewProps> = React.memo(function MathView({
   }
 
   if (
+    !containsLatexTable &&
     trimmed.startsWith('$') &&
     trimmed.endsWith('$') &&
     !trimmed.startsWith('$$') &&
@@ -634,6 +714,7 @@ export const MathView: React.FC<MathViewProps> = React.memo(function MathView({
   const hasDelimiters =
     trimmed.includes('$') || trimmed.includes('\\(') || trimmed.includes('\\[');
   const isPureSingleLineFormula =
+    !containsLatexTable &&
     !hasDelimiters &&
     !trimmed.includes('\n') &&
     (block ||
@@ -761,6 +842,45 @@ export const MathView: React.FC<MathViewProps> = React.memo(function MathView({
     <Container className={`leading-relaxed ${className}`}>
       {renderMathAndTextNodes(normalized, block, 'mv', preserveRawNotation)}
     </Container>
+  );
+});
+
+/**
+ * Enveloppe watchdog : après chaque affichage (y compris chaque chunk de
+ * streaming), inspecte le DOM rendu et répare les formules KaTeX cassées.
+ */
+const MathWatchdogScope: React.FC<{ content: string; children: React.ReactNode }> = ({
+  content,
+  children,
+}) => {
+  const scopeRef = useRef<HTMLSpanElement | null>(null);
+
+  useEffect(() => {
+    const el = scopeRef.current;
+    if (!el || typeof window === 'undefined') return;
+    const raf = window.requestAnimationFrame(() => {
+      inspectAndHealMathDom(el);
+    });
+    return () => window.cancelAnimationFrame(raf);
+  }, [content]);
+
+  return (
+    <span ref={scopeRef} data-math-watchdog="scope" className="contents">
+      {children}
+    </span>
+  );
+};
+
+/**
+ * Composant universel de rendu mathématique KaTeX + Markdown scientifique,
+ * protégé par un watchdog post-affichage.
+ */
+export const MathView: React.FC<MathViewProps> = React.memo(function MathView(props) {
+  if (!props.content) return null;
+  return (
+    <MathWatchdogScope content={props.content}>
+      <MathViewCore {...props} />
+    </MathWatchdogScope>
   );
 });
 
@@ -1003,7 +1123,7 @@ function parseIndentedTextMindmap(content: string): MindMapSpec | null {
   };
 }
 
-function tryParseGraphicSpec(raw: string): GraphicSpec | null {
+export function tryParseGraphicSpec(raw: string): GraphicSpec | null {
   if (!raw) return null;
   const trimmed = raw.trim();
 

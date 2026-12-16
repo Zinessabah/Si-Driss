@@ -1,6 +1,7 @@
 import {createRoot} from 'react-dom/client';
 import App from './App.tsx';
 import {ErrorBoundary} from './components/ErrorBoundary.tsx';
+import {installGlobalMathWatchdog} from './utils/mathWatchdog';
 import 'katex/dist/katex.min.css';
 import './index.css';
 
@@ -9,3 +10,6 @@ createRoot(document.getElementById('root')!).render(
     <App />
   </ErrorBoundary>
 );
+
+// Watchdog global : revérifie le rendu des formules/équations chimiques après chaque affichage.
+installGlobalMathWatchdog();

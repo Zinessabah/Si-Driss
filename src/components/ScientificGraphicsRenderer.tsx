@@ -93,41 +93,41 @@ export function renderLatexHtml(code: string, displayMode: boolean): string {
   }
 }
 
-/**
- * Rend un texte mixte (mots français + formules $...$ ou variables mathématiques isolées)
- * en garantissant qu'aucun mot français ne soit avalé dans le mode mathématique KaTeX
- * (ce qui supprimerait les espaces entre les mots).
- */
-export const MindMapTextView: React.FC<{ text: string; className?: string }> = ({ text, className = '' }) => {
-  if (!text) return null;
-
-  // 1. Délimiteurs explicites $...$
-  if (text.includes('$')) {
-    const tokens = text.split(/(\$[^$]+\$)/g);
+function renderMindMapMathSpan(mathText: string, key: string | number): React.ReactNode {
+  const math = normalizePhysicsMathToLatex(mathText);
+  const html = renderLatexHtml(math, false);
+  if (!html) {
     return (
-      <span className={className}>
-        {tokens.map((token, i) => {
-          if (token.startsWith('$') && token.endsWith('$') && token.length > 2) {
-            const math = normalizePhysicsMathToLatex(token.slice(1, -1));
-            const html = renderLatexHtml(math, false);
-            if (!html) return <span key={i} className="font-mono text-amber-200">{token}</span>;
-            return (
-              <span
-                key={i}
-                className="inline mx-1 align-baseline font-bold text-amber-200"
-                dangerouslySetInnerHTML={{ __html: html }}
-              />
-            );
-          }
-          return <span key={i}>{token}</span>;
-        })}
+      <span key={key} className="font-mono text-amber-200">
+        {mathText}
       </span>
     );
   }
+  return (
+    <span
+      key={key}
+      className="inline mx-1 align-baseline font-bold text-amber-200"
+      dangerouslySetInnerHTML={{ __html: html }}
+    />
+  );
+}
 
-  // 2. Détection ciblée de variables scientifiques isolées (u_C, T_0, E_t, R_t, \tau, \lambda, etc.)
-  // ou égalités/inégalités simples à valeur numérique/symbolique (ex: "r = 0", "t = 0", "E = 5 V").
-  // RÈGLE STRICTE : Ne JAMAIS capturer de mots français de la phrase pour conserver tous les espaces !
+/** Détecte si le contenu de parenthèses ressemble à une expression mathématique/LaTeX. */
+function looksLikeBareLatexMath(raw: string): boolean {
+  const trimmed = raw.trim();
+  if (!trimmed) return false;
+  if (/\\[a-zA-Z]+/.test(trimmed)) return true;
+  if (/[A-Za-z0-9)}\]]\s*[_^]/.test(trimmed)) return true;
+  if (/[=≈≤≥<>]/.test(trimmed) && /[A-Za-z0-9]/.test(trimmed)) return true;
+  return false;
+}
+
+/**
+ * Détection ciblée de variables scientifiques isolées (u_C, T_0, E_t, R_t, ...)
+ * ou égalités/inégalités simples à valeur numérique/symbolique (ex: "r = 0", "E = 5 V").
+ * RÈGLE STRICTE : Ne JAMAIS capturer de mots français de la phrase pour conserver tous les espaces.
+ */
+function renderStrictMindMapMath(text: string): React.ReactNode {
   const strictMathRegex = /\b([A-Za-z]+_[A-Za-z0-9]+(?:\s*[=~<>]=?\s*(?:-?[0-9]+(?:\.[0-9]+)?(?:\s*(?:ms|V|A|Hz|rad\/s|s|m|kg|J|F|H|ohm|Ω)\b)?|[A-Za-z]+_[A-Za-z0-9]+|[0-9A-Za-z_.*\/+\^\\()-]+)*)?|[A-Za-z]\s*[=~<>]=?\s*(?:-?[0-9]+(?:\.[0-9]+)?(?:\s*(?:ms|V|A|Hz|rad\/s|s|m|kg|J|F|H|ohm|Ω)\b)?|[A-Za-z]+_[A-Za-z0-9]+))\b/g;
 
   const parts: { type: 'text' | 'math'; value: string }[] = [];
@@ -147,28 +147,90 @@ export const MindMapTextView: React.FC<{ text: string; className?: string }> = (
   }
 
   if (parts.length === 0 || (parts.length === 1 && parts[0].type === 'text')) {
-    return <span className={className}>{text}</span>;
+    return text;
   }
 
   return (
-    <span className={className}>
-      {parts.map((p, i) => {
-        if (p.type === 'math') {
-          const math = normalizePhysicsMathToLatex(p.value);
-          const html = renderLatexHtml(math, false);
-          if (!html) return <span key={i} className="font-mono text-amber-200">{p.value}</span>;
-          return (
-            <span
-              key={i}
-              className="inline mx-1 align-baseline font-bold text-amber-200"
-              dangerouslySetInnerHTML={{ __html: html }}
-            />
-          );
-        }
-        return <span key={i}>{p.value}</span>;
-      })}
-    </span>
+    <>
+      {parts.map((p, i) =>
+        p.type === 'math' ? (
+          renderMindMapMathSpan(p.value, i)
+        ) : (
+          <span key={i}>{p.value}</span>
+        )
+      )}
+    </>
   );
+}
+
+/**
+ * Rend un texte mixte (mots français + formules $...$, formules LaTeX entre parenthèses
+ * ou variables mathématiques isolées) en garantissant qu'aucun mot français ne soit
+ * avalé dans le mode mathématique KaTeX.
+ */
+export const MindMapTextView: React.FC<{ text: string; className?: string }> = ({ text, className = '' }) => {
+  if (!text) return null;
+
+  // 1. Délimiteurs explicites $...$
+  if (text.includes('$')) {
+    const tokens = text.split(/(\$[^$]+\$)/g);
+    return (
+      <span className={className}>
+        {tokens.map((token, i) => {
+          if (token.startsWith('$') && token.endsWith('$') && token.length > 2) {
+            return renderMindMapMathSpan(token.slice(1, -1), i);
+          }
+          return <span key={i}>{token}</span>;
+        })}
+      </span>
+    );
+  }
+
+  // 2. LaTeX brut entre parenthèses : "(C_A V_A = C_B V_B)", "(\sigma = \sum \lambda_i [X_i])",
+  //    "(x(t_{1/2}) = \frac{x_f}{2})"... fréquent dans les cartes mentales générées par IA.
+  const parenMathRegex = /\(((?:[^()]|\([^()]*\))*)\)/g;
+  const nodes: React.ReactNode[] = [];
+  let lastIndex = 0;
+  let foundParenMath = false;
+  let match: RegExpExecArray | null;
+
+  while ((match = parenMathRegex.exec(text)) !== null) {
+    const inner = match[1];
+    if (!looksLikeBareLatexMath(inner)) continue;
+    foundParenMath = true;
+    if (match.index > lastIndex) {
+      nodes.push(
+        <React.Fragment key={`txt-${lastIndex}`}>
+          {renderStrictMindMapMath(text.slice(lastIndex, match.index))}
+        </React.Fragment>
+      );
+    }
+    nodes.push(renderMindMapMathSpan(`(${inner})`, `math-${match.index}`));
+    lastIndex = match.index + match[0].length;
+  }
+
+  if (foundParenMath) {
+    if (lastIndex < text.length) {
+      nodes.push(
+        <React.Fragment key={`txt-end-${lastIndex}`}>
+          {renderStrictMindMapMath(text.slice(lastIndex))}
+        </React.Fragment>
+      );
+    }
+    return <span className={className}>{nodes}</span>;
+  }
+
+  // 3. Libellé entièrement en LaTeX brut sans délimiteurs ni parenthèses
+  if (/\\[a-zA-Z]+/.test(text)) {
+    return <span className={className}>{renderMindMapMathSpan(text, 'whole')}</span>;
+  }
+
+  // 4. Détection ciblée de variables scientifiques isolées
+  const rendered = renderStrictMindMapMath(text);
+  if (typeof rendered === 'string') {
+    return <span className={className}>{text}</span>;
+  }
+  return <span className={className}>{rendered}</span>;
 };
 
 /**

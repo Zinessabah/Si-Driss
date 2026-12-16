@@ -11,7 +11,7 @@
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
-    "test": "tsx --test server/*.test.ts",
+    "test": "tsx --test server/*.test.ts src/utils/*.test.ts",
     "validate:rag": "tsx scripts/validateRagSidecars.ts"
   },
   "dependencies": {

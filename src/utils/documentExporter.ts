@@ -1,9 +1,8 @@
 import { jsPDF } from 'jspdf';
 import html2canvas from 'html2canvas';
-import katex from 'katex';
 import { enforceMoroccanVectorNotation } from './vectorNotation';
 import {
-  Document,
+  Document as DocxDocument,
   Packer,
   Paragraph,
   TextRun,
@@ -22,8 +21,18 @@ import {
   MathSubSuperScript,
   ShadingType,
   BorderStyle,
+  ImageRun,
 } from 'docx';
 import { findMarkdownTables, type MarkdownTableBlock } from './markdownTables';
+import { findLatexTables, type LatexTableAlign, type LatexTableBlock } from './latexTables';
+import { convertChemArrows } from './latexRepair';
+import { renderKatexWithWatchdog } from './mathWatchdog';
+import {
+  findGraphicFenceBlocks,
+  findGraphicFenceBlocksWithLines,
+  renderGraphicBlockToPng,
+  type RenderedGraphicImage,
+} from './exportGraphics';
 
 export interface ExportOptions {
   title?: string;
@@ -242,11 +251,40 @@ function extractBracketGroup(input: string, startIndex: number): { content: stri
 /**
  * Pré-normalise le contenu Markdown + LaTeX pour que les blocs multi-lignes $$...$$
  * et les environnements \[...\], \(...\), \begin{aligned} soient uniformisés.
+ * Les tableaux LaTeX (array/tabular) sont protégés pendant la normalisation puis
+ * restaurés sur leurs propres lignes (le normaliseur d'équations ne doit pas les aplatir).
  */
-function normalizeMathInMarkdown(rawContent: string): string {
+export function normalizeMathInMarkdown(rawContent: string): string {
   if (!rawContent) return '';
 
-  let text = rawContent
+  const latexTables = findLatexTables(rawContent);
+  const tablePlaceholders: string[] = [];
+  let text = rawContent;
+
+  if (latexTables.length > 0) {
+    // Remplace de la fin vers le début pour conserver les positions.
+    for (let idx = latexTables.length - 1; idx >= 0; idx--) {
+      const table = latexTables[idx];
+      const token = `@@SIDRISS_LATEX_TABLE_${idx}@@`;
+      tablePlaceholders[idx] = text.slice(table.start, table.end);
+      text = `${text.slice(0, table.start)}\n${token}\n${text.slice(table.end)}`;
+    }
+  }
+
+  // Protège aussi les blocs graphiques (```curve, ```svg, ```mindmap...) de la
+  // normalisation mathématique et les isole sur leurs propres lignes.
+  const graphicBlocks = findGraphicFenceBlocks(text);
+  const graphicPlaceholders: string[] = [];
+  if (graphicBlocks.length > 0) {
+    for (let idx = graphicBlocks.length - 1; idx >= 0; idx--) {
+      const block = graphicBlocks[idx];
+      const token = `@@SIDRISS_GRAPHIC_BLOCK_${idx}@@`;
+      graphicPlaceholders[idx] = text.slice(block.start, block.end);
+      text = `${text.slice(0, block.start)}\n${token}\n${text.slice(block.end)}`;
+    }
+  }
+
+  text = text
     // Normalise \[ ... \] en $$ ... $$
     .replace(/\\\[([\s\S]*?)\\\]/g, (_m, inner) => `\n$$${inner.trim()}$$\n`)
     // Normalise \( ... \) en $ ... $
@@ -272,7 +310,89 @@ function normalizeMathInMarkdown(rawContent: string): string {
     return '\n' + subEquations.map((eq: string) => `$$${eq}$$`).join('\n') + '\n';
   });
 
+  // Restaure les tableaux LaTeX intacts, chacun isolé sur ses propres lignes.
+  for (let idx = 0; idx < tablePlaceholders.length; idx++) {
+    const token = `@@SIDRISS_LATEX_TABLE_${idx}@@`;
+    const restored = tablePlaceholders[idx] || '';
+    text = text.replace(token, () => `\n${restored}\n`);
+  }
+
+  // Restaure les blocs graphiques intacts.
+  for (let idx = 0; idx < graphicPlaceholders.length; idx++) {
+    const token = `@@SIDRISS_GRAPHIC_BLOCK_${idx}@@`;
+    const restored = graphicPlaceholders[idx] || '';
+    text = text.replace(token, () => `\n${restored}\n`);
+  }
+
   return text;
+}
+
+interface ExportLatexTableEntry {
+  block: LatexTableBlock;
+  startLine: number;
+  endLine: number;
+}
+
+function lineIndexAt(content: string, index: number): number {
+  let line = 0;
+  const limit = Math.min(Math.max(0, index), content.length);
+  for (let i = 0; i < limit; i++) {
+    if (content[i] === '\n') line++;
+  }
+  return line;
+}
+
+/** Associe chaque tableau LaTeX à sa ligne de début dans le contenu normalisé. */
+function findLatexTablesWithLines(content: string): Map<number, ExportLatexTableEntry> {
+  const map = new Map<number, ExportLatexTableEntry>();
+  for (const block of findLatexTables(content)) {
+    const startLine = lineIndexAt(content, block.start);
+    const endLine = lineIndexAt(content, Math.max(block.start, block.end - 1));
+    map.set(startLine, { block, startLine, endLine });
+  }
+  return map;
+}
+
+/** Convertit un contenu mhchem simple (H2O, SO4^{2-}, ->) en notation lisible. */
+function readableChemicalContent(raw: string): string {
+  let s = convertChemArrows(raw);
+  s = s.replace(/([A-Za-z)\]}])(\d+)/g, '$1_$2');
+  return s;
+}
+
+/** Remplace \ce{...} et \pu{...} par leur contenu lisible (pour Word/fallback texte). */
+function expandChemCommands(input: string): string {
+  if (!input.includes('\\ce') && !input.includes('\\pu')) return input;
+
+  let output = '';
+  let i = 0;
+  while (i < input.length) {
+    const match = input.slice(i).match(/^\\(ce|pu)(?![a-zA-Z])\s*\{/);
+    if (match) {
+      const openIndex = i + match[0].length - 1;
+      let depth = 0;
+      let j = openIndex;
+      for (; j < input.length; j++) {
+        if (input[j] === '\\') {
+          j++;
+          continue;
+        }
+        if (input[j] === '{') depth++;
+        else if (input[j] === '}') {
+          depth--;
+          if (depth === 0) break;
+        }
+      }
+      if (j < input.length) {
+        output += readableChemicalContent(input.slice(openIndex + 1, j));
+        i = j + 1;
+        continue;
+      }
+    }
+    output += input[i];
+    i++;
+  }
+  return output;
 }
 
 /**
@@ -286,7 +406,8 @@ export function latexToReadableMath(latex: string): string {
   if (s.startsWith('$$') && s.endsWith('$$')) s = s.slice(2, -2).trim();
   else if (s.startsWith('$') && s.endsWith('$')) s = s.slice(1, -1).trim();
 
-  // Déballe \boxed{...}, \text{...}, \mathrm{...}, \mathbf{...} après normalisation vectorielle BIOF
+  // Déballe \ce{...}, \pu{...}, \boxed{...}, \text{...}, \mathrm{...}, \mathbf{...}
+  s = expandChemCommands(s);
   s = enforceMoroccanVectorNotation(s);
   let prev = '';
   let guard = 0;
@@ -558,6 +679,18 @@ function parseNextMathAtom(input: string, startIndex: number): { nodes: DocxMath
           const cleanStr = latexToReadableMath(argGroup.content);
           return {
             nodes: [createBoldMathRun(cleanStr)],
+            nextIndex: argGroup.nextIndex,
+          };
+        }
+      }
+
+      // Équations et unités chimiques mhchem : \ce{...}, \pu{...}
+      if (cmdName === 'ce' || cmdName === 'pu') {
+        const argGroup = extractBracedGroup(input, cursor);
+        if (argGroup) {
+          const readable = latexToReadableMath(`\\${cmdName}{${argGroup.content}}`);
+          return {
+            nodes: [createBoldMathRun(readable)],
             nextIndex: argGroup.nextIndex,
           };
         }
@@ -840,6 +973,75 @@ function buildDocxTable(block: MarkdownTableBlock): Table {
   });
 }
 
+function docxLatexAlignment(align: LatexTableAlign) {
+  return align === 'center'
+    ? AlignmentType.CENTER
+    : align === 'right'
+    ? AlignmentType.RIGHT
+    : AlignmentType.LEFT;
+}
+
+function buildDocxLatexCellChildren(content: string): (TextRun | DocxMath)[] {
+  const trimmed = content.trim();
+  if (!trimmed) return [new TextRun({ text: '', size: 20, font: 'Calibri' })];
+  if (trimmed.includes('$')) return parseDocxParagraphChildren(trimmed);
+  const looksLikeMath = /\\[a-zA-Z]+|[_^]/.test(trimmed);
+  if (looksLikeMath) return [buildDocxMath(trimmed)];
+  return parseDocxParagraphChildren(trimmed);
+}
+
+/**
+ * Convertit un tableau LaTeX (array/tabular, avec \multicolumn) en véritable
+ * tableau Word vectoriel et éditable (columnSpan, alignements, bordures).
+ */
+export function buildDocxLatexTable(block: LatexTableBlock): Table {
+  const border = { style: BorderStyle.SINGLE, size: 4, color: 'CBD5E1' };
+  const totalColumns = Math.max(
+    1,
+    ...block.rows.map((row) => row.cells.reduce((sum, cell) => sum + (cell.colSpan || 1), 0))
+  );
+  const cellWidthPercent = (colSpan: number) =>
+    Math.max(1, Math.round(((colSpan || 1) / totalColumns) * 100));
+
+  const rows = block.rows.map(
+    (row, rowIndex) =>
+      new TableRow({
+        children: row.cells.map(
+          (cell) =>
+            new TableCell({
+              columnSpan: cell.colSpan > 1 ? cell.colSpan : undefined,
+              width: { size: cellWidthPercent(cell.colSpan), type: WidthType.PERCENTAGE },
+              shading: {
+                fill: rowIndex % 2 === 0 ? 'F8FAFC' : 'FFFFFF',
+                type: ShadingType.CLEAR,
+                color: 'auto',
+              },
+              margins: { top: 70, bottom: 70, left: 100, right: 100 },
+              children: [
+                new Paragraph({
+                  alignment: docxLatexAlignment(cell.align),
+                  children: buildDocxLatexCellChildren(cell.content),
+                }),
+              ],
+            })
+        ),
+      })
+  );
+
+  return new Table({
+    width: { size: 100, type: WidthType.PERCENTAGE },
+    borders: {
+      top: border,
+      bottom: border,
+      left: border,
+      right: border,
+      insideHorizontal: border,
+      insideVertical: border,
+    },
+    rows,
+  });
+}
+
 /**
  * Génère un document Word (.docx) structuré avec de véritables équations Word (OMML)
  */
@@ -959,11 +1161,64 @@ export async function exportToDocx(options: ExportOptions): Promise<void> {
   const docxTables = new Map(
     findMarkdownTables(normalizedContent).map((table) => [table.startLine, table] as const)
   );
+  const docxLatexTables = findLatexTablesWithLines(normalizedContent);
+  const docxGraphics = findGraphicFenceBlocksWithLines(normalizedContent);
+  const renderedDocxGraphics = new Map<number, RenderedGraphicImage>();
+  for (const [startLine, entry] of docxGraphics) {
+    const image = await renderGraphicBlockToPng(entry.block, 1400);
+    if (image) renderedDocxGraphics.set(startLine, image);
+  }
 
   for (let i = 0; i < rawLines.length; i++) {
     const line = rawLines[i].trim();
     if (!line || line === '---' || line === '***') {
       paragraphs.push(new Paragraph({ spacing: { after: 100 }, children: [] }));
+      continue;
+    }
+
+    const graphicEntry = docxGraphics.get(i);
+    if (graphicEntry) {
+      const image = renderedDocxGraphics.get(i);
+      if (image) {
+        const displayWidth = 600;
+        const displayHeight = Math.round(displayWidth * (image.height / image.width));
+        paragraphs.push(
+          new Paragraph({
+            alignment: AlignmentType.CENTER,
+            spacing: { before: 120, after: 120 },
+            children: [
+              new ImageRun({
+                type: 'png',
+                data: image.bytes,
+                transformation: { width: displayWidth, height: displayHeight },
+              }),
+            ],
+          })
+        );
+      } else {
+        paragraphs.push(
+          new Paragraph({
+            children: [
+              new TextRun({
+                text: '[Graphique scientifique non exportable pour ce bloc]',
+                italics: true,
+                size: 18,
+                color: '64748B',
+                font: 'Calibri',
+              }),
+            ],
+          })
+        );
+      }
+      i = graphicEntry.endLine;
+      continue;
+    }
+
+    const latexTableEntry = docxLatexTables.get(i);
+    if (latexTableEntry) {
+      paragraphs.push(buildDocxLatexTable(latexTableEntry.block));
+      paragraphs.push(new Paragraph({ spacing: { after: 140 }, children: [] }));
+      i = latexTableEntry.endLine;
       continue;
     }
 
@@ -1063,7 +1318,7 @@ export async function exportToDocx(options: ExportOptions): Promise<void> {
     })
   );
 
-  const doc = new Document({
+  const doc = new DocxDocument({
     sections: [
       {
         properties: {},
@@ -1083,6 +1338,57 @@ export async function exportToDocx(options: ExportOptions): Promise<void> {
 // =============================================================================
 // 2. EXPORTATION EN DOCUMENT PDF (.PDF) AVEC RENDU MATHÉMATIQUE KATEX HAUTE DÉFINITION
 // =============================================================================
+
+/**
+ * html2canvas interprète mal les fractions KaTeX basées sur `.vlist` (hauteurs
+ * nulles + décalages relatifs `top` en em) : la barre de fraction finit au niveau
+ * du numérateur. On remplace donc chaque `.mfrac` par un empilement inline-block
+ * classique (numérateur / barre 1px / dénominateur) que le rendu raster gère.
+ */
+function flattenKatexFractionsForPdf(root: HTMLElement, doc: Document): void {
+  const fractions = Array.from(root.querySelectorAll<HTMLElement>('.mfrac')).reverse();
+
+  for (const fraction of fractions) {
+    if (!fraction.isConnected) continue;
+    const fracLine = fraction.querySelector<HTMLElement>('.frac-line');
+    if (!fracLine) continue;
+    const lineWrapper = fracLine.parentElement;
+    const vlist = lineWrapper?.parentElement;
+    if (!vlist) continue;
+
+    const entries: { top: number; html: string }[] = [];
+    for (const child of Array.from(vlist.children) as HTMLElement[]) {
+      if (child === lineWrapper) continue;
+      const content = Array.from(child.children).find(
+        (grandChild) => !grandChild.classList.contains('pstrut')
+      );
+      if (!content) continue;
+      entries.push({
+        top: Number.parseFloat(child.style.top || '0') || 0,
+        html: content.innerHTML,
+      });
+    }
+    if (entries.length < 2) continue;
+
+    // Dans KaTeX, le numérateur a le `top` le plus négatif, le dénominateur le moins négatif.
+    entries.sort((a, b) => a.top - b.top);
+    const numeratorHtml = entries[0].html;
+    const denominatorHtml = entries[entries.length - 1].html;
+
+    const replacement = doc.createElement('span');
+    replacement.className = 'katex-mfrac-export';
+    replacement.setAttribute(
+      'style',
+      'display:inline-block;vertical-align:middle;text-align:center;margin:0 0.14em;line-height:1.15;'
+    );
+    replacement.innerHTML =
+      `<span style="display:block;text-align:center;padding:0 0.14em 1px;">${numeratorHtml}</span>` +
+      `<span style="display:block;height:1px;min-height:1px;background-color:#0f172a;width:100%;"></span>` +
+      `<span style="display:block;text-align:center;padding:1px 0.14em 0;">${denominatorHtml}</span>`;
+
+    fraction.replaceWith(replacement);
+  }
+}
 
 /**
  * Échappe les caractères HTML spéciaux
@@ -1117,23 +1423,16 @@ function renderInlineMarkdownAndMathToHtml(rawText: string): string {
         const latexCode = enforceMoroccanVectorNotation(
           unwrapBoxedLatex((isDisplay ? part.slice(2, -2) : part.slice(1, -1)).trim())
         );
-        try {
-          const rendered = katex.renderToString(latexCode, {
-            displayMode: isDisplay,
-            throwOnError: false,
-            strict: false,
-            trust: false,
-            macros: { '\\boxed': '#1', '\\unit': '\\text{#1}', '\\pu': '\\text{#1}', '\\si': '\\text{#1}' },
-          });
-          return `<strong class="math-bold">${rendered}</strong>`;
-        } catch {
+        const result = renderKatexWithWatchdog(latexCode, isDisplay);
+        if (result.status === 'fallback') {
           return `<strong class="math-fallback">${escapeHtml(latexToReadableMath(latexCode))}</strong>`;
         }
+        return `<strong class="math-bold">${result.html}</strong>`;
       }
 
       // Si le texte hors $ contient malgré tout une formule LaTeX oubliée (ex: \tau, \frac{...})
       let processedText = part;
-      if (/\\(frac|dfrac|sqrt|vec|sum|int|tau|omega|Omega|Delta|lambda|pi|theta|alpha|beta|cdot|times|rightleftharpoons)/.test(processedText)) {
+      if (/\\(frac|dfrac|sqrt|vec|sum|int|tau|omega|Omega|Delta|lambda|pi|theta|alpha|beta|cdot|times|rightleftharpoons|ce|pu|text|longrightarrow|mathrm)/.test(processedText)) {
         try {
           processedText = latexToReadableMath(processedText);
         } catch {
@@ -1180,6 +1479,53 @@ function renderMarkdownTableToHtml(block: MarkdownTableBlock): string {
     )
     .join('');
   return `<table class="pdf-vector-table"><thead><tr>${header}</tr></thead><tbody>${body}</tbody></table>`;
+}
+
+/**
+ * Rend une cellule de tableau LaTeX en HTML pour le PDF : formule KaTeX
+ * (avec réparation watchdog/mhchem) si la cellule contient du LaTeX, texte sinon.
+ */
+function renderLatexCellToHtml(content: string): string {
+  const trimmed = content.trim();
+  if (!trimmed) return '';
+
+  if (trimmed.includes('$')) {
+    return renderInlineMarkdownAndMathToHtml(trimmed);
+  }
+
+  const looksLikeMath = /\\[a-zA-Z]+|[_^]/.test(trimmed);
+  if (looksLikeMath) {
+    const latexCode = enforceMoroccanVectorNotation(unwrapBoxedLatex(trimmed));
+    const result = renderKatexWithWatchdog(latexCode, false);
+    if (result.status === 'fallback') {
+      return `<strong class="math-fallback">${escapeHtml(latexToReadableMath(trimmed))}</strong>`;
+    }
+    return `<strong class="math-bold">${result.html}</strong>`;
+  }
+
+  return renderInlineMarkdownAndMathToHtml(trimmed);
+}
+
+/**
+ * Tableau LaTeX (array/tabular) -> tableau HTML pour l'iframe d'impression PDF.
+ * Supporte colspan (\multicolumn), alignements et cellules mathématiques KaTeX.
+ */
+function renderLatexArrayTableToHtml(block: LatexTableBlock): string {
+  const alignStyle = (align: LatexTableAlign) => `text-align:${align};`;
+  const body = block.rows
+    .map(
+      (row, rowIndex) =>
+        `<tr class="${rowIndex % 2 === 0 ? 'even' : 'odd'}">${row.cells
+          .map(
+            (cell) =>
+              `<td${cell.colSpan > 1 ? ` colspan="${cell.colSpan}"` : ''} style="${alignStyle(
+                cell.align
+              )}">${renderLatexCellToHtml(cell.content)}</td>`
+          )
+          .join('')}</tr>`
+    )
+    .join('');
+  return `<table class="pdf-vector-table latex-array-table"><tbody>${body}</tbody></table>`;
 }
 
 /**
@@ -1306,6 +1652,13 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
   const pdfTables = new Map(
     findMarkdownTables(normalizedContent).map((table) => [table.startLine, table] as const)
   );
+  const pdfLatexTables = findLatexTablesWithLines(normalizedContent);
+  const pdfGraphics = findGraphicFenceBlocksWithLines(normalizedContent);
+  const renderedPdfGraphics = new Map<number, RenderedGraphicImage>();
+  for (const [startLine, entry] of pdfGraphics) {
+    const image = await renderGraphicBlockToPng(entry.block, 1400);
+    if (image) renderedPdfGraphics.set(startLine, image);
+  }
 
   // Construction des blocs HTML individuels (.pdf-block) pour éviter toute coupure d'équation entre 2 pages
   const htmlBlocks: string[] = [];
@@ -1331,6 +1684,33 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
 
     if (rawLine === '---' || rawLine === '***') {
       htmlBlocks.push(`<div class="pdf-block divider"></div>`);
+      continue;
+    }
+
+    const graphicEntry = pdfGraphics.get(i);
+    if (graphicEntry) {
+      const image = renderedPdfGraphics.get(i);
+      if (image) {
+        htmlBlocks.push(
+          `<div class="pdf-block graph-block"><img src="${image.dataUrl}" alt="Graphique scientifique" width="${image.width}" height="${image.height}" style="display:block;width:100%;max-width:660px;height:auto;margin:0 auto;border:1px solid #e2e8f0;border-radius:8px;background:#ffffff;" /></div>`
+        );
+      } else {
+        htmlBlocks.push(
+          `<div class="pdf-block p-block" style="color:#64748b;font-style:italic;">Graphique scientifique non exportable pour ce bloc.</div>`
+        );
+      }
+      i = graphicEntry.endLine;
+      continue;
+    }
+
+    const latexTableEntry = pdfLatexTables.get(i);
+    if (latexTableEntry) {
+      htmlBlocks.push(
+        `<div class="pdf-block table-block latex-table-block">${renderLatexArrayTableToHtml(
+          latexTableEntry.block
+        )}</div>`
+      );
+      i = latexTableEntry.endLine;
       continue;
     }
 
@@ -1363,18 +1743,11 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
 
     if (rawLine.startsWith('$$') && rawLine.endsWith('$$') && rawLine.length > 4) {
       const eqLatex = unwrapBoxedLatex(rawLine.slice(2, -2).trim());
-      let renderedEq = '';
-      try {
-        renderedEq = katex.renderToString(eqLatex, {
-          displayMode: true,
-          throwOnError: false,
-          strict: false,
-          trust: false,
-          macros: { '\\boxed': '#1', '\\unit': '\\text{#1}', '\\pu': '\\text{#1}', '\\si': '\\text{#1}' },
-        });
-      } catch {
-        renderedEq = `<div class="math-fallback"><strong>${escapeHtml(latexToReadableMath(eqLatex))}</strong></div>`;
-      }
+      const eqResult = renderKatexWithWatchdog(eqLatex, true);
+      const renderedEq =
+        eqResult.status === 'fallback'
+          ? `<div class="math-fallback"><strong>${escapeHtml(latexToReadableMath(eqLatex))}</strong></div>`
+          : eqResult.html;
       htmlBlocks.push(`<div class="pdf-block eq-block">${renderedEq}</div>`);
       continue;
     }
@@ -1444,6 +1817,17 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
   iframe.style.border = 'none';
   iframe.style.visibility = 'hidden';
   document.body.appendChild(iframe);
+
+  // html2canvas mesure les métriques de police avec une sonde <img> 1x1 insérée dans le
+  // document principal. Les resets CSS modernes (Tailwind : `img { display: block }`)
+  // cassent cette sonde et décalent verticalement le texte (barres de fraction
+  // traversant le numérateur, exposants/sous-exposants décalés). On force la sonde
+  // en inline le temps de la capture.
+  const fontProbeFix = document.createElement('style');
+  fontProbeFix.setAttribute('data-sidriss-pdf-font-probe-fix', 'true');
+  fontProbeFix.textContent =
+    'img[src^="data:image/gif;base64,R0lGODlhAQAB"]{display:inline !important;}';
+  document.head.appendChild(fontProbeFix);
 
   try {
     const iframeDoc = iframe.contentDocument || iframe.contentWindow?.document;
@@ -1618,6 +2002,17 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
           .pdf-vector-table .katex {
             font-size: 1em !important;
           }
+          .latex-array-table td {
+            vertical-align: middle;
+            line-height: 1.5;
+          }
+          .graph-block {
+            margin: 10px 0 14px;
+            text-align: center;
+          }
+          .graph-block img {
+            max-width: 100%;
+          }
           .signature-block {
             margin-top: 22px;
             padding-top: 10px;
@@ -1647,6 +2042,17 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
             padding: 0 !important;
             background: transparent !important;
           }
+          /* html2canvas ne dessine pas toujours le border-bottom de .frac-line :
+             on le remplace par un fond explicite de 1px pour éviter les barres manquantes. */
+          .katex .mfrac .frac-line,
+          .katex .frac-line {
+            border-bottom: none !important;
+            background-color: #0f172a !important;
+            height: 1px !important;
+            min-height: 1px !important;
+            display: inline-block !important;
+            width: 100% !important;
+          }
           .katex-display {
             margin: 0 !important;
             padding: 10px 0 !important;
@@ -1661,6 +2067,12 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
       </html>
     `);
     iframeDoc.close();
+
+    // Corrige le rendu des fractions KaTeX avant la mesure et la capture html2canvas.
+    const pdfRootForFractions = iframeDoc.getElementById('pdf-root');
+    if (pdfRootForFractions) {
+      flattenKatexFractionsForPdf(pdfRootForFractions, iframeDoc);
+    }
 
     // Attend que la feuille de style KaTeX et les polices soient prêtes
     await new Promise<void>((resolve) => {
@@ -1678,6 +2090,19 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
         setTimeout(checkReady, 400);
       }
     });
+
+    // Attend le décodage des images (graphiques exportés en data URL PNG)
+    const iframeImages = Array.from(iframeDoc.images || []);
+    await Promise.all(
+      iframeImages.map((image) =>
+        image.complete
+          ? Promise.resolve()
+          : new Promise<void>((resolve) => {
+              image.onload = () => resolve();
+              image.onerror = () => resolve();
+            })
+      )
+    );
 
     const rootEl = iframeDoc.getElementById('pdf-root');
     const stageEl = iframeDoc.getElementById('pdf-stage');
@@ -1823,6 +2248,7 @@ export async function exportToPdf(options: ExportOptions): Promise<void> {
 
     pdf.save(`${cleanFilename}.pdf`);
   } finally {
+    fontProbeFix.remove();
     if (iframe.parentNode) {
       iframe.parentNode.removeChild(iframe);
     }
