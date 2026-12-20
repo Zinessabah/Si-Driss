@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef } from 'react';
+import React, { createContext, useContext, useEffect, useMemo, useRef } from 'react';
 import {
   ScientificGraphicsRenderer,
   ScientificSvgCard,
@@ -15,13 +15,72 @@ import {
   type MarkdownTableBlock,
   type TableAlignment,
 } from '../utils/markdownTables';
+import { splitPageCitations } from '../utils/pageCitations';
 
 interface MathViewProps {
   content: string;
   className?: string;
   block?: boolean;
   preserveRawNotation?: boolean;
+  /** Clic sur une citation de page [p.N] (document officiel PDF affiché). */
+  onPageCitationClick?: (page: number) => void;
+  /** Page maximale du document affiché : au-delà, la citation n'est pas cliquable. */
+  maxCitationPage?: number;
 }
+
+interface PageCitationContextValue {
+  onPageCitationClick?: (page: number) => void;
+  maxPage?: number;
+}
+
+const PageCitationContext = createContext<PageCitationContextValue>({});
+
+/**
+ * Texte courant avec citations [p.N] cliquables lorsqu'un gestionnaire est fourni.
+ * Les blocs de code et les formules sont déjà isolés en amont par le parseur.
+ */
+const PlainTextSpan: React.FC<{ text: string }> = ({ text }) => {
+  const { onPageCitationClick, maxPage } = useContext(PageCitationContext);
+
+  if (!text) return null;
+  if (!onPageCitationClick || !/\[p\.?\s*\d/i.test(text)) {
+    return <span className="whitespace-pre-wrap">{text}</span>;
+  }
+
+  const segments = splitPageCitations(text);
+  if (!segments.some((seg) => seg.type === 'citation')) {
+    return <span className="whitespace-pre-wrap">{text}</span>;
+  }
+
+  return (
+    <span className="whitespace-pre-wrap">
+      {segments.map((seg, idx) => {
+        if (seg.type === 'text') {
+          return <React.Fragment key={`pt-${idx}`}>{seg.text}</React.Fragment>;
+        }
+        const valid = seg.page >= 1 && (maxPage == null || seg.page <= maxPage);
+        if (!valid) {
+          return <React.Fragment key={`pc-${idx}`}>{seg.raw}</React.Fragment>;
+        }
+        return (
+          <button
+            key={`pc-${idx}-${seg.page}`}
+            type="button"
+            onClick={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              onPageCitationClick(seg.page);
+            }}
+            title={`Ouvrir la page ${seg.page} du document officiel`}
+            className="inline-flex items-baseline align-baseline mx-0.5 px-1 rounded font-semibold text-[0.78em] leading-tight bg-sky-500/20 text-sky-300 border border-sky-500/40 hover:bg-sky-500/35 transition cursor-pointer"
+          >
+            p.{seg.page}
+          </button>
+        );
+      })}
+    </span>
+  );
+};
 
 /**
  * Supprime tout encadrement \boxed{...} en conservant l'expression mathématique complète
@@ -274,9 +333,7 @@ function renderFormattedPlainText(text: string, keyPrefix: string): React.ReactN
   while ((match = tokenRegex.exec(text)) !== null) {
     if (match.index > lastIdx) {
       parts.push(
-        <span key={`${keyPrefix}-txt-${lastIdx}`} className="whitespace-pre-wrap">
-          {text.slice(lastIdx, match.index)}
-        </span>
+        <PlainTextSpan key={`${keyPrefix}-txt-${lastIdx}`} text={text.slice(lastIdx, match.index)} />
       );
     }
 
@@ -313,9 +370,7 @@ function renderFormattedPlainText(text: string, keyPrefix: string): React.ReactN
 
   if (lastIdx < text.length) {
     parts.push(
-      <span key={`${keyPrefix}-end-${lastIdx}`} className="whitespace-pre-wrap">
-        {text.slice(lastIdx)}
-      </span>
+      <PlainTextSpan key={`${keyPrefix}-end-${lastIdx}`} text={text.slice(lastIdx)} />
     );
   }
 
@@ -877,10 +932,16 @@ const MathWatchdogScope: React.FC<{ content: string; children: React.ReactNode }
  */
 export const MathView: React.FC<MathViewProps> = React.memo(function MathView(props) {
   if (!props.content) return null;
+  const citationContext: PageCitationContextValue = {
+    onPageCitationClick: props.onPageCitationClick,
+    maxPage: props.maxCitationPage,
+  };
   return (
-    <MathWatchdogScope content={props.content}>
-      <MathViewCore {...props} />
-    </MathWatchdogScope>
+    <PageCitationContext.Provider value={citationContext}>
+      <MathWatchdogScope content={props.content}>
+        <MathViewCore {...props} />
+      </MathWatchdogScope>
+    </PageCitationContext.Provider>
   );
 });
 

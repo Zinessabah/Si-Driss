@@ -132,6 +132,8 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
   const [saveToast, setSaveToast] = useState<string | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [speakingMessageId, setSpeakingMessageId] = useState<string | null>(null);
+  // Sauts de page demandés par les citations [p.N] de chaque message (clé = id du message).
+  const [viewerJumps, setViewerJumps] = useState<Record<string, { page: number; nonce: number }>>({});
 
   // API Key management
   const { apiKey, hasApiKey, getAuthHeaders } = useApiKey();
@@ -1426,6 +1428,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
                 {msg.role === 'assistant' && msg.officialSource?.isPdf && (
                   <OfficialExamPageViewer
                     source={msg.officialSource}
+                    jumpToPage={viewerJumps[msg.id]}
                     onPreviewImage={(preview) => setPreviewImageModal(preview)}
                   />
                 )}
@@ -1445,7 +1448,22 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
                       </div>
                     );
                   }
-                  return <MathView content={msg.content} className="text-sm leading-relaxed" />;
+                  return (
+                    <MathView
+                      content={msg.content}
+                      className="text-sm leading-relaxed"
+                      onPageCitationClick={
+                        msg.role === 'assistant' && msg.officialSource?.isPdf
+                          ? (page) =>
+                              setViewerJumps((prev) => ({
+                                ...prev,
+                                [msg.id]: { page, nonce: Date.now() },
+                              }))
+                          : undefined
+                      }
+                      maxCitationPage={msg.officialSource?.totalPages}
+                    />
+                  );
                 })()}
 
                 {/* Assistant Action Toolbar (Copy, TTS) */}

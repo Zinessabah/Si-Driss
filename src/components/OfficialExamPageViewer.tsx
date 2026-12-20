@@ -20,6 +20,8 @@ import { getAccessToken } from '../hooks/useApiKey';
 interface OfficialExamPageViewerProps {
   source: OfficialSourceRef;
   onPreviewImage?: (preview: { url: string; name: string }) => void;
+  /** Demande de saut vers une page (citation [p.N] cliquée dans la réponse). */
+  jumpToPage?: { page: number; nonce: number } | null;
 }
 
 let workerInitialized = false;
@@ -94,6 +96,7 @@ async function renderPdfPageToCanvas(params: {
  */
 export const OfficialExamPageViewer: React.FC<OfficialExamPageViewerProps> = ({
   source,
+  jumpToPage,
 }) => {
   const initialPage = source.pages?.[0] && source.pages[0] >= 1 ? source.pages[0] : 1;
   const [currentPage, setCurrentPage] = useState<number>(initialPage);
@@ -137,6 +140,14 @@ export const OfficialExamPageViewer: React.FC<OfficialExamPageViewerProps> = ({
     setTotalPages(Math.max(1, source.totalPages || 1));
     setInlineZoom('fit');
   }, [source.name, source.relativePath, source.totalPages, source.pages]);
+
+  // Saut vers une page demandée par une citation [p.N] cliquée dans la réponse.
+  useEffect(() => {
+    if (!jumpToPage) return;
+    const target = Math.max(1, Math.min(totalPages, jumpToPage.page));
+    setCurrentPage(target);
+    setExpanded(true);
+  }, [jumpToPage?.nonce, jumpToPage?.page, totalPages]);
 
   // Charge le document PDF une fois quand la carte est dépliée (réutilisé par la vue inline et plein écran)
   useEffect(() => {
