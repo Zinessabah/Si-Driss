@@ -14,6 +14,7 @@ import {
   type SupportedProvider,
 } from '../ai/providers';
 import { generateUnifiedCompletion, streamUnifiedChat, trimUpstreamError } from '../ai/completion';
+import { classifyProviderError } from '../ai/errors';
 import { sseWrite } from '../ai/sse';
 import {
   extractTextFromPdf,
@@ -198,9 +199,12 @@ function parseLlmJsonObject(raw: string): any {
 function sendAiRouteError(res: any, err: any, fallbackMessage: string) {
   const explicitStatus = Number(err?.statusCode || err?.status || 0);
   const msg = String(err?.message || '');
+  const classified = classifyProviderError(err);
   let status = 500;
   if (explicitStatus >= 400 && explicitStatus < 600) {
     status = explicitStatus;
+  } else if (classified.isAuthError) {
+    status = classified.status || 401;
   } else if (/\b401\b|unauthorized|invalid.?api.?key|api.?key.?invalid/i.test(msg)) {
     status = 401;
   } else if (/\b403\b|forbidden|permission_denied/i.test(msg)) {
@@ -211,9 +215,11 @@ function sendAiRouteError(res: any, err: any, fallbackMessage: string) {
     status = 503;
   }
 
+  const isAuth = classified.isAuthError || status === 401 || status === 403;
   return res.status(status).json({
-    error: status === 401 ? 'API_KEY_REQUIRED' : fallbackMessage,
-    message: trimUpstreamError(msg) || fallbackMessage,
+    error: isAuth ? 'API_KEY_REQUIRED' : fallbackMessage,
+    message: (isAuth && classified.userMessage) || trimUpstreamError(msg) || fallbackMessage,
+    ...(isAuth ? { canSaveAnyway: false } : {}),
   });
 }
 
@@ -330,6 +336,7 @@ router.post('/validate-key', validateKeyLimiter, async (req, res) => {
       });
     } catch (testErr: any) {
       const errMsg = trimUpstreamError(testErr?.message || '');
+      const classified = classifyProviderError(testErr, provider);
 
       // If rate limited (429), provider recognized key as authentic!
       if (errMsg.includes('429') || errMsg.includes('RESOURCE_EXHAUSTED') || errMsg.includes('quota')) {
@@ -342,6 +349,16 @@ router.post('/validate-key', validateKeyLimiter, async (req, res) => {
       }
 
       console.warn(`[Validate Key] Error testing ${provider}:`, errMsg);
+
+      // Clé invalide / accès refusé : message clair et enregistrement interdit.
+      if (classified.isAuthError) {
+        return res.status(400).json({
+          valid: false,
+          error: classified.userMessage || `Clé ${provider.toUpperCase()} refusée par le fournisseur.`,
+          canSaveAnyway: false,
+        });
+      }
+
       return res.status(400).json({
         valid: false,
         error: `Erreur de connexion avec ${provider.toUpperCase()} : ${errMsg}`,
@@ -755,7 +772,16 @@ router.post('/chat/stream', async (req, res) => {
     }
   } catch (err: any) {
     console.warn('Erreur API Chat Stream:', err?.message || err);
-    sseWrite(res, { error: trimUpstreamError(err?.message || 'Erreur de flux') });
+    const classified = classifyProviderError(err, aiConfig?.provider);
+    if (classified.isAuthError && classified.userMessage) {
+      sseWrite(res, {
+        error: classified.userMessage,
+        errorCode: 'API_KEY_INVALID',
+        canSaveAnyway: false,
+      });
+    } else {
+      sseWrite(res, { error: trimUpstreamError(err?.message || 'Erreur de flux') });
+    }
     if (!res.writableEnded && !res.destroyed) res.end();
   }
 });

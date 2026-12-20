@@ -328,7 +328,7 @@ export const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ isOpen, onClose, onSuc
       setStatusMessage({
         type: 'error',
         text: result.message || 'La vérification de connexion a échoué.',
-        canSaveAnyway: true,
+        canSaveAnyway: result.canSaveAnyway !== false,
       });
     }
   };
@@ -701,7 +701,7 @@ export const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ isOpen, onClose, onSuc
                 <div className="flex-1 leading-relaxed">{statusMessage.text}</div>
               </div>
 
-              {statusMessage.type === 'error' && (
+              {statusMessage.type === 'error' && statusMessage.canSaveAnyway !== false && (
                 <div className="pt-1 border-t border-rose-500/20 flex flex-wrap items-center gap-2">
                   <button
                     type="button"

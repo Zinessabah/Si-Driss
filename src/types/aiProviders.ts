@@ -47,9 +47,9 @@ export const AI_PROVIDERS: ProviderDefinition[] = [
     badge: 'Recommandé & Gratuit',
     badgeColor: 'emerald',
     defaultModel: 'gemini-3.8-flash',
-    keyHelp: 'Clé 100% gratuite avec un simple compte Google (Gmail), sans carte bancaire.',
+    keyHelp: 'Clé 100% gratuite avec un simple compte Google (Gmail), sans carte bancaire. Les nouvelles clés AI Studio commencent par AQ.… (les anciennes clés AIza… non restreintes sont refusées depuis juin 2026).',
     keyUrl: 'https://aistudio.google.com/app/apikey',
-    keyPlaceholder: 'AIzaSy...',
+    keyPlaceholder: 'AQ.… (nouvelle clé AI Studio)',
     requiresKey: true,
     freeTier: true,
     models: [

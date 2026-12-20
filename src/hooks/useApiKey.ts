@@ -329,6 +329,7 @@ export function useApiKey() {
     ): Promise<{
       valid: boolean;
       message: string;
+      canSaveAnyway?: boolean;
       sanitizedKey?: string;
       modelTested?: string;
       providerTested?: string;
@@ -382,6 +383,7 @@ export function useApiKey() {
         return {
           valid: false,
           message: data.error || `Erreur lors de la validation avec ${providerDef.name}.`,
+          canSaveAnyway: data.canSaveAnyway !== false,
           sanitizedKey: data.sanitizedKey || targetKey,
         };
       } catch (err: any) {
@@ -390,6 +392,7 @@ export function useApiKey() {
           message:
             err?.message ||
             `Délai d'attente ou problème de communication avec le fournisseur ${providerDef.name}.`,
+          canSaveAnyway: true,
           sanitizedKey: targetKey,
         };
       }
