@@ -1,0 +1,250 @@
+[
+  {
+    "id": "exact-pc-2024-sn",
+    "question": "sujet national 2024 SN PC",
+    "branch": "PC",
+    "kind": "exact",
+    "expectedDocs": ["PC/examens/2024_SN_PC/2024_SN_PC.pdf"]
+  },
+  {
+    "id": "exact-pc-2026-sn-ex3",
+    "question": "/examen exercice 3 national 2026 SN PC",
+    "branch": "PC",
+    "kind": "exact",
+    "expectedDocs": ["PC/examens/2026_SN_PC/2026_SN_PC.pdf"],
+    "expectedExercise": 3
+  },
+  {
+    "id": "exact-pc-2025-sr",
+    "question": "épreuve de rattrapage 2025 PC",
+    "branch": "PC",
+    "kind": "exact",
+    "expectedDocs": ["PC/examens/2025_SR_PC/2025_SR_PC.pdf"]
+  },
+  {
+    "id": "exact-sm-2026-sn",
+    "question": "examen national 2026 SN SM",
+    "branch": "SM",
+    "kind": "exact",
+    "expectedDocs": ["SM/examens/2026_SN_SM/2026_SN_SM.pdf"]
+  },
+  {
+    "id": "exact-sm-2026-sn-ex2",
+    "question": "exercice 2 radioactivité potassium 2026 SN SM",
+    "branch": "SM",
+    "kind": "exact",
+    "expectedDocs": ["SM/examens/2026_SN_SM/2026_SN_SM.pdf"],
+    "expectedExercise": 2
+  },
+  {
+    "id": "exact-sm-2026-sr-ex2",
+    "question": "exercice 2 datation âge de la Terre 2026 SR SM",
+    "branch": "SM",
+    "kind": "exact",
+    "expectedDocs": ["SM/examens/2026_SR_SM/2026_SR_SM.pdf"],
+    "expectedExercise": 2
+  },
+  {
+    "id": "exact-pc-cours-rc",
+    "question": "cours dipôle RC condensateur",
+    "branch": "PC",
+    "kind": "exact",
+    "expectedDocs": ["PC/cours/Dipole RC.pdf", "PC/cours/Dipôle RC_manuscrit.pdf"]
+  },
+  {
+    "id": "exact-sm-cours-rlc",
+    "question": "cours circuit RLC série régime sinusoïdal forcé",
+    "branch": "SM",
+    "kind": "exact",
+    "expectedDocs": ["SM/cours/circuit-rlc-serie-en-regime-sinusoidal-force.pdf"]
+  },
+  {
+    "id": "exact-pc-serie-rc",
+    "question": "série RC exercice 2",
+    "branch": "PC",
+    "kind": "exact",
+    "expectedDocs": ["PC/series/enonces/Serie_RC/Serie_RC.pdf"]
+  },
+  {
+    "id": "exact-pc-serie-ondes",
+    "question": "série ondes lumineuses",
+    "branch": "PC",
+    "kind": "exact",
+    "expectedDocs": ["PC/series/enonces/Serie_ondes_lumineuses/Serie_ondes_lumineuses.pdf"]
+  },
+  {
+    "id": "exact-pc-cadre",
+    "question": "cadre de référence physique chimie 2 bac PC",
+    "branch": "PC",
+    "kind": "exact",
+    "expectedDocs": [
+      "PC/cadres/cadre-de-reference-de-l-examen-national-physique-chimie-spc-1.pdf",
+      "PC/cadres/cadre_reference_physique_2bac_pc.md",
+      "PC/cadres/cadre_reference_chimie_2bac_pc.md"
+    ]
+  },
+  {
+    "id": "exact-commun-serie-onde1",
+    "question": "série onde 1",
+    "branch": "PC",
+    "kind": "exact",
+    "expectedDocs": ["COMMUN/series/Serie_onde1/Serie_onde1.pdf"]
+  },
+  {
+    "id": "sem-pc-charge-condensateur",
+    "question": "comment évolue la tension aux bornes d'un condensateur quand on le charge à travers une résistance",
+    "branch": "PC",
+    "kind": "semantic",
+    "expectedDocs": [
+      "PC/cours/Dipole RC.pdf",
+      "PC/cours/Dipôle RC_manuscrit.pdf",
+      "PC/series/enonces/Serie_RC/Serie_RC.pdf",
+      "PC/cours/cours de soir  biof 1 semestre.pdf"
+    ]
+  },
+  {
+    "id": "sem-pc-constante-temps",
+    "question": "constante de temps tau d'un dipôle résistance condensateur",
+    "branch": "PC",
+    "kind": "semantic",
+    "expectedDocs": [
+      "PC/cours/Dipole RC.pdf",
+      "PC/cours/Dipôle RC_manuscrit.pdf",
+      "PC/series/enonces/Serie_RC/Serie_RC.pdf",
+      "PC/cours/cours de soir  biof 1 semestre.pdf"
+    ]
+  },
+  {
+    "id": "sem-pc-vitesse-limite",
+    "question": "vitesse limite d'une bille qui tombe dans un liquide visqueux avec frottement",
+    "branch": "PC",
+    "kind": "semantic",
+    "expectedDocs": [
+      "PC/cours/cours de soir  biof 1 semestre.pdf",
+      "PC/cours/cours de soir  biof 2 semestre (www.pc1.ma).pdf"
+    ]
+  },
+  {
+    "id": "sem-pc-desintegration-radioactive",
+    "question": "désintégration d'un noyau radioactif et émission de particules alpha",
+    "branch": "PC",
+    "kind": "semantic",
+    "expectedDocs": [
+      "PC/cours/Décroissance radioactive.pdf",
+      "PC/cours/Noyaux-masse et énergie.pdf",
+      "PC/series/enonces/Serie_nucleaire/Serie_nucleaire.pdf"
+    ]
+  },
+  {
+    "id": "sem-pc-energie-liaison",
+    "question": "énergie de liaison et défaut de masse d'un noyau",
+    "branch": "PC",
+    "kind": "semantic",
+    "expectedDocs": [
+      "PC/cours/Noyaux-masse et énergie.pdf",
+      "PC/cours/Décroissance radioactive.pdf",
+      "PC/series/enonces/Serie_nucleaire/Serie_nucleaire.pdf"
+    ]
+  },
+  {
+    "id": "sem-pc-diffraction-fente",
+    "question": "diffraction de la lumière par une fente fine",
+    "branch": "PC",
+    "kind": "semantic",
+    "expectedDocs": [
+      "PC/cours/onde1.pdf",
+      "PC/cours/Onde2.pdf",
+      "PC/cours/Propagation des ondes lumineuses.pdf",
+      "PC/series/enonces/Serie_ondes_lumineuses/Serie_ondes_lumineuses.pdf"
+    ]
+  },
+  {
+    "id": "sem-pc-indice-refraction",
+    "question": "indice de réfraction d'un milieu transparent et vitesse de propagation de la lumière",
+    "branch": "PC",
+    "kind": "semantic",
+    "expectedDocs": [
+      "PC/cours/Propagation des ondes lumineuses.pdf",
+      "PC/cours/onde1.pdf",
+      "PC/cours/Onde2.pdf"
+    ]
+  },
+  {
+    "id": "sem-sm-dosage-acide-base",
+    "question": "comment déterminer la concentration d'un acide par dosage avec suivi du pH",
+    "branch": "SM",
+    "kind": "semantic",
+    "expectedDocs": [
+      "SM/examens/2026_SN_SM/2026_SN_SM.pdf",
+      "SM/cadres/cadre_reference_physique_chimie_2bac_sm.md",
+      "SM/cadres/cadre-de-reference-de-l-examen-national-physique-chimie-sm-1.pdf"
+    ]
+  },
+  {
+    "id": "sem-commun-cinetique",
+    "question": "vitesse d'une réaction chimique et temps de demi-réaction",
+    "branch": "PC",
+    "kind": "semantic",
+    "expectedDocs": [
+      "COMMUN/cours/suivi-temporel.pdf",
+      "COMMUN/cours/transformations-rapides-lentes.pdf",
+      "COMMUN/series/Serie_suivi_temporel/Serie_suivi_temporel.pdf"
+    ]
+  },
+  {
+    "id": "sem-sm-resonance-rlc",
+    "question": "résonance d'intensité dans un circuit RLC avec générateur basse fréquence",
+    "branch": "SM",
+    "kind": "semantic",
+    "expectedDocs": [
+      "SM/cours/circuit-rlc-serie-en-regime-sinusoidal-force.pdf",
+      "SM/examens/2026_SN_SM/2026_SN_SM.pdf",
+      "SM/examens/2026_SR_SM/2026_SR_SM.pdf"
+    ]
+  },
+  {
+    "id": "sem-sm-champ-electrique",
+    "question": "déviation d'un électron dans un champ électrique uniforme entre deux plaques",
+    "branch": "SM",
+    "kind": "semantic",
+    "expectedDocs": [
+      "SM/examens/2026_SN_SM/2026_SN_SM.pdf",
+      "SM/examens/2026_SR_SM/2026_SR_SM.pdf",
+      "SM/cadres/cadre_reference_physique_chimie_2bac_sm.md"
+    ]
+  },
+  {
+    "id": "sem-sm-rotation-solide",
+    "question": "mouvement d'un solide en rotation autour d'un axe fixe et moment d'inertie",
+    "branch": "SM",
+    "kind": "semantic",
+    "expectedDocs": [
+      "SM/examens/2026_SN_SM/2026_SN_SM.pdf",
+      "SM/examens/2026_SR_SM/2026_SR_SM.pdf",
+      "SM/cadres/cadre_reference_physique_chimie_2bac_sm.md"
+    ]
+  },
+  {
+    "id": "sem-pc-arabe-onde",
+    "question": "كيف نحسب سرعة انتشار موجة على طول حبل",
+    "branch": "PC",
+    "kind": "semantic",
+    "expectedDocs": [
+      "PC/cours/onde1.pdf",
+      "PC/cours/Onde2.pdf",
+      "PC/cours/cours de soir  biof 2 semestre (www.pc1.ma).pdf",
+      "COMMUN/series/Serie_onde1/Serie_onde1.pdf"
+    ]
+  },
+  {
+    "id": "sem-pc-arabe-nucleaire",
+    "question": "التفكك الإشعاعي للنواة وانبعاث جسيمات ألفا",
+    "branch": "PC",
+    "kind": "semantic",
+    "expectedDocs": [
+      "PC/cours/Décroissance radioactive.pdf",
+      "PC/cours/Noyaux-masse et énergie.pdf",
+      "PC/series/enonces/Serie_nucleaire/Serie_nucleaire.pdf"
+    ]
+  }
+]

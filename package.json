@@ -12,7 +12,8 @@
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
     "test": "tsx --test server/*.test.ts src/utils/*.test.ts",
-    "validate:rag": "tsx scripts/validateRagSidecars.ts"
+    "validate:rag": "tsx scripts/validateRagSidecars.ts",
+    "rag:eval": "tsx server/scripts/evalRag.ts"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
