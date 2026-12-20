@@ -124,6 +124,20 @@ async function startServer() {
       console.log(`📚 RAG Local Actif : ${rag.pcCount} document(s) 2BAC PC, ${rag.smCount} document(s) 2BAC SM, ${rag.sharedCount} partagé(s) hors examens`);
       console.log(`🔒 Étanchéité pédagogique : PC et SM isolés ; cours et séries COMMUN/ partagés, examens jamais partagés`);
 
+      // État du RAG vectoriel (auto : actif si config d'embedding + index compatible)
+      import('./server/ragVector')
+        .then(({ getVectorRagReadiness }) => {
+          const ready = getVectorRagReadiness();
+          if (ready.available) {
+            console.log(
+              `🔎 RAG vectoriel actif : ${ready.manifest?.provider}/${ready.manifest?.model} (dim ${ready.manifest?.dim}), index du ${ready.manifest?.builtAt}`
+            );
+          } else {
+            console.log(`🔎 RAG vectoriel inactif — repli mots-clés (${ready.reason || 'index ou configuration absent'})`);
+          }
+        })
+        .catch(() => {});
+
       // Garde-fou automatique : détecte les PDF scannés sans texte lisible et lance
       // la pré-conversion en tâche de fond si une clé Vision serveur est configurée.
       import('./server/scannedPdfGuard')

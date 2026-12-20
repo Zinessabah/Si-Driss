@@ -38,6 +38,8 @@ services:
     volumes:
       # Persistance des documents du programme déposés dans /docs/programme/
       - ./docs/programme:/app/docs/programme
+      # Persistance des données locales (métriques, messages de contact, index vectoriel data/embeddings)
+      - ./data:/app/data
 
   # ---------------------------------------------------------------------------
   # Optionnel : Service Ollama 100% Local & Hors-ligne (Décommenter pour activer)

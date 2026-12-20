@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { DOCS_DIR, ROOT_DIR } from '../config';
 import { discoverProgrammeFiles, searchLocalDocumentsDetailed } from '../rag';
+import { isVectorRagAvailable } from '../ragVector';
 import type { DocumentBranch } from '../rag';
 
 interface EvalCase {
@@ -113,8 +114,6 @@ async function runOne(c: EvalCase, files: ReturnType<typeof discoverProgrammeFil
     matchedDoc,
     leakedDocs: [...leaked],
     latencyMs,
-    vectorAvailable:
-      typeof (result as any).vectorRagUsed === 'boolean' ? (result as any).vectorRagUsed : undefined,
   };
 }
 
@@ -125,6 +124,7 @@ async function main() {
     (c) => (!filterId || c.id === filterId) && (!branch || branch === 'ALL' || c.branch === branch)
   );
   const files = discoverProgrammeFiles(DOCS_DIR);
+  const vectorReady = isVectorRagAvailable(true);
 
   if (cases.length === 0) {
     console.error('Aucun cas d’évaluation ne correspond au filtre.');
@@ -145,7 +145,7 @@ async function main() {
         leakedDocs: [...new Set([...lexical.leakedDocs, ...vector.leakedDocs])],
         lexicalHit: lexical.hit,
         vectorHit: vector.hit,
-        vectorAvailable: vector.vectorAvailable,
+        vectorAvailable: vectorReady,
         latencyMs: lexical.latencyMs + vector.latencyMs,
       });
     } else {
@@ -157,7 +157,7 @@ async function main() {
         matchedDoc: r.matchedDoc,
         leakedDocs: r.leakedDocs,
         ...(mode === 'lexical' ? { lexicalHit: r.hit } : { vectorHit: r.hit }),
-        vectorAvailable: r.vectorAvailable,
+        vectorAvailable: mode === 'lexical' ? undefined : vectorReady,
         latencyMs: r.latencyMs,
       });
     }

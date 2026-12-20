@@ -5,6 +5,11 @@ import { PDFParse } from 'pdf-parse';
 import { splitPdfIntoPages as splitPdfIntoPagesCore, reorderVisionTrailingPages , pickBestPages } from './pdfPaging';
 import { DOCS_DIR } from './config';
 import {
+  searchVectorChunks,
+  type VectorRagSearchResult,
+} from './ragVector';
+import type { StoredChunk } from './vectorStore';
+import {
   SCIENTIFIC_VISION_MARKER,
   extractScannedPdfFullContent,
   extractVisualDataFromPdfDetailed,
@@ -1591,6 +1596,11 @@ export interface SearchLocalDocumentsOptions {
   latestUserText?: string;
   forcedCommand?: SlashCommandType;
   commandArg?: string;
+  /**
+   * Force le mode vectoriel pour cet appel : false = mots-clés uniquement,
+   * true = tente le vectoriel (si config + index disponibles), undefined = auto.
+   */
+  useVector?: boolean;
 }
 
 const COURSE_STOP_WORDS = new Set([
@@ -2416,11 +2426,172 @@ function findBestPdfByCategory(
   return { doc: bestDoc, score: bestScore };
 }
 
+function buildVectorChunkHeader(chunk: StoredChunk, branchUpper: 'PC' | 'SM'): string {
+  let base: string;
+  switch (chunk.category) {
+    case 'corriges':
+      base = `[CORRIGÉ / SOLUTION OFFICIELLE DU PROFESSEUR - DOCUMENT CONFIDENTIEL DE CONTRÔLE 2BAC ${branchUpper} - ${chunk.docName}]`;
+      break;
+    case 'series':
+      base = `[SÉRIE D'EXERCICES OFFICIELLE 2BAC ${branchUpper} - ${chunk.docName}]`;
+      break;
+    case 'cours':
+      base = `[COURS DU PROGRAMME 2BAC ${branchUpper} - ${chunk.docName}]`;
+      break;
+    case 'cadres':
+    case 'examens':
+      base = `[Cadre Officiel 2BAC ${branchUpper} - ${chunk.docName}]`;
+      break;
+    default:
+      base = `[Document Officiel 2BAC ${branchUpper} - ${chunk.docName}]`;
+  }
+  const details: string[] = [];
+  if (chunk.exerciseNumber != null) {
+    details.push(`Exercice ${chunk.exerciseNumber}${chunk.title ? ` : ${chunk.title}` : ''}`);
+  }
+  if (chunk.pages.length > 0) {
+    details.push(`page(s) ${chunk.pages.join(', ')}`);
+  } else if (chunk.page != null) {
+    details.push(`page ${chunk.page}`);
+  }
+  if (chunk.kind === 'figure') details.push('schéma/graphe décodé');
+  return details.length > 0 ? `${base}\n[${details.join(' | ')}]` : base;
+}
+
+function getTotalPagesForDoc(doc: CachedDoc | undefined, chunk: StoredChunk): number {
+  if (doc?.structured?.manifest?.pages) {
+    return Math.max(1, doc.structured.manifest.pages);
+  }
+  const name = doc?.name || chunk.docName;
+  if (name.toLowerCase().endsWith('.pdf')) {
+    try {
+      const text = doc ? readDocumentFullText(doc) : '';
+      const markerIdx = text.indexOf(SCIENTIFIC_VISION_MARKER);
+      const body = markerIdx !== -1 ? text.slice(0, markerIdx) : text;
+      const markers = extractPageMarkers(body);
+      if (markers.length > 0) {
+        return Math.max(1, ...markers.map((m) => Math.max(m.page, m.total)));
+      }
+    } catch {}
+  }
+  return Math.max(1, chunk.page || 1, ...chunk.pages);
+}
+
+/**
+ * Construit le contexte et la référence PDF officielle à partir des chunks
+ * vectoriels : classement hybride (similarité + bonus lexical + thème détecté),
+ * déduplication, plafond de caractères, en-têtes identiques au RAG mots-clés.
+ */
+function buildVectorRagResponse(
+  vectorResult: VectorRagSearchResult,
+  params: {
+    branchUpper: 'PC' | 'SM';
+    parsed: ParsedExamQuery;
+    expandedKeywords: string[];
+  }
+): { contextText: string; officialSource?: OfficialSourceRef; isScannedPdf: boolean; vectorRagUsed: true } | null {
+  const { branchUpper, parsed, expandedKeywords } = params;
+  const { hits, settings } = vectorResult;
+  if (!hits || hits.length === 0) return null;
+
+  const scored = hits
+    .map((hit) => {
+      const textLower = hit.chunk.text.toLowerCase();
+      const normText = normalizeSearchText(hit.chunk.text);
+      let lexical = 0;
+      for (const kw of expandedKeywords) {
+        const cleanKw = String(kw || '').trim();
+        if (cleanKw.length < 3) continue;
+        const normKw = normalizeSearchText(cleanKw) || cleanKw.toLowerCase();
+        if (normText.includes(normKw) || textLower.includes(cleanKw.toLowerCase())) lexical++;
+      }
+      let bonus = 0;
+      if (parsed.topic && TOPIC_VISION_PATTERNS[parsed.topic]?.some((re) => re.test(textLower))) {
+        bonus += 0.08;
+      }
+      if (hit.chunk.branch === branchUpper) bonus += 0.01;
+      return { hit, hybridScore: hit.score + Math.min(lexical, 6) * 0.02 + bonus };
+    })
+    .sort((a, b) => b.hybridScore - a.hybridScore || b.hit.score - a.hit.score);
+
+  const selected: typeof scored = [];
+  const seenIds = new Set<string>();
+  const seenExerciseKeys = new Set<string>();
+  let totalChars = 0;
+
+  for (const item of scored) {
+    const chunk = item.hit.chunk;
+    if (seenIds.has(chunk.id)) continue;
+    // Évite d'injecter plusieurs sous-chunks du même exercice (redondant, coûteux).
+    const exerciseKey = chunk.exerciseNumber != null
+      ? `${chunk.docRelativePath}#ex${chunk.exerciseNumber}`
+      : null;
+    if (exerciseKey && seenExerciseKeys.has(exerciseKey)) continue;
+
+    const header = buildVectorChunkHeader(chunk, branchUpper);
+    const block = `${header}\n${chunk.text}`;
+    if (selected.length >= settings.topK) break;
+    if (selected.length > 0 && totalChars + block.length > settings.maxContextChars) break;
+
+    seenIds.add(chunk.id);
+    if (exerciseKey) seenExerciseKeys.add(exerciseKey);
+    selected.push(item);
+    totalChars += block.length + 7; // séparateur "\n\n---\n\n"
+  }
+
+  if (selected.length === 0) return null;
+
+  const contextText = selected
+    .map((item) => `${buildVectorChunkHeader(item.hit.chunk, branchUpper)}\n${item.hit.chunk.text}`)
+    .join('\n\n---\n\n');
+
+  const topChunk = selected[0].hit.chunk;
+  const topDocPath = topChunk.docRelativePath;
+  const doc = documentsCache.find((d) => d.relativePath.replace(/\\/g, '/') === topDocPath);
+  const chunksOfTopDoc = selected.filter((s) => s.hit.chunk.docRelativePath === topDocPath);
+  const pagesSet = new Set<number>();
+  for (const s of chunksOfTopDoc) {
+    const chunkPages = s.hit.chunk.pages.length > 0
+      ? s.hit.chunk.pages
+      : s.hit.chunk.page != null
+      ? [s.hit.chunk.page]
+      : [];
+    for (const p of chunkPages) {
+      if (typeof p === 'number' && p >= 1) pagesSet.add(p);
+    }
+  }
+  const pages = [...pagesSet].sort((a, b) => a - b).slice(0, 4);
+  const totalPages = getTotalPagesForDoc(doc, topChunk);
+
+  const meta = extractExamMetaFromFilename(doc?.name || topChunk.docName);
+  let year: number | null = meta.year;
+  let session: 'SN' | 'SR' | null = meta.session;
+  if (doc?.structured?.manifest) {
+    if (doc.structured.manifest.annee != null) year = doc.structured.manifest.annee;
+    if (doc.structured.manifest.session !== undefined) session = doc.structured.manifest.session;
+  }
+  const docName = doc?.name || topChunk.docName;
+  const officialSource: OfficialSourceRef = {
+    name: docName,
+    relativePath: doc?.relativePath || topChunk.docRelativePath,
+    branch: doc?.branch || topChunk.branch,
+    category: doc?.category || topChunk.category,
+    year,
+    session,
+    topic: parsed.topic,
+    pages: pages.length > 0 ? pages : topChunk.page ? [topChunk.page] : [1],
+    totalPages,
+    isPdf: docName.toLowerCase().endsWith('.pdf'),
+  };
+
+  return { contextText, officialSource, isScannedPdf: false, vectorRagUsed: true };
+}
+
 export async function searchLocalDocumentsDetailed(
   query: string,
   branch: string = 'PC',
   options?: SearchLocalDocumentsOptions
-): Promise<{ contextText: string; officialSource?: OfficialSourceRef; isScannedPdf?: boolean }> {
+): Promise<{ contextText: string; officialSource?: OfficialSourceRef; isScannedPdf?: boolean; vectorRagUsed?: boolean }> {
   try {
     await refreshDocumentsCache();
     if (!documentsCache.length) return { contextText: '' };
@@ -2810,8 +2981,6 @@ export async function searchLocalDocumentsDetailed(
       .split(/\s+/)
       .filter((w) => w.length > 2);
 
-    if (keywords.length === 0) return { contextText: '' };
-
     // Expansion bilingue des mots-clés physiques (pour chercher dans les épreuves arabes et les cours BIOF)
     const expandedKeywords = [...keywords];
     if (/\b(onde|ondes|fibre|optique)\b/i.test(query)) {
@@ -2832,6 +3001,34 @@ export async function searchLocalDocumentsDetailed(
 
     const matchedSnippets: { score: number; text: string }[] = [];
     const isCadreOrTheory = /\b(definition|definir|cadre|reference|programme|cours|formule|resume|piege|pieges|enonce)\b/i.test(query);
+
+    // 2.a RECHERCHE VECTORIELLE HYBRIDE (si config d'embedding + index compatible)
+    // Le vectoriel est tenté uniquement sur la route générale : les routes
+    // prioritaires (examen/cours/série/cadre) restent déterministes et autoritaires.
+    try {
+      const vectorResult = await searchVectorChunks(query, branchUpper, {
+        useVector: options?.useVector,
+      });
+      if (vectorResult && vectorResult.hits.length > 0) {
+        const vectorResponse = buildVectorRagResponse(vectorResult, {
+          branchUpper,
+          parsed,
+          expandedKeywords: keywords.length > 0 ? expandedKeywords : query.toLowerCase().split(/\s+/).filter(Boolean),
+        });
+        if (vectorResponse) {
+          if (process.env.RAG_VECTOR_DEBUG === '1') {
+            console.log(
+              `[RAG Vectoriel] ${branchUpper} « ${query.slice(0, 60)} » → ${vectorResponse.officialSource?.name || '?'} (${vectorResult.hits.length} candidat(s))`
+            );
+          }
+          return vectorResponse;
+        }
+      }
+    } catch (vectorErr: any) {
+      console.warn('[RAG Vectoriel] Erreur, repli sur la recherche mots-clés :', vectorErr?.message || vectorErr);
+    }
+
+    if (keywords.length === 0) return { contextText: '' };
 
     for (const doc of documentsCache) {
       // ÉTANCHÉITÉ STRICTE : Si l'élève est en PC, on rejette tout document SM.
