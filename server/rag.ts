@@ -15,6 +15,11 @@ import {
   type InsightKind,
 } from './insights';
 import {
+  estimateTokens,
+  getContextTokenBudget,
+  truncateToTokenBudget,
+} from './tokenBudget';
+import {
   SCIENTIFIC_VISION_MARKER,
   extractScannedPdfFullContent,
   extractVisualDataFromPdfDetailed,
@@ -31,6 +36,27 @@ import {
 const MAX_EXAM_SECTION_CHARS = 6000;
 const MAX_VISION_TEXT_CHARS = 4500;
 const MAX_GENERIC_BODY_CHARS = 12000;
+
+/**
+ * Applique le budget de contexte optionnel `SI_DRISS_CONTEXT_TOKEN_BUDGET`.
+ * Si la variable est absente/invalide, conserve à l'identique l'ancienne
+ * coupure en caractères (aucun changement de comportement par défaut).
+ */
+export function clampContextText(text: string, maxChars: number): string {
+  const budgetTokens = getContextTokenBudget();
+  if (budgetTokens) {
+    return truncateToTokenBudget(text, budgetTokens).text;
+  }
+  return text.slice(0, maxChars);
+}
+
+function isContextTextTruncated(text: string, maxChars: number): boolean {
+  const budgetTokens = getContextTokenBudget();
+  if (budgetTokens) {
+    return estimateTokens(text) > budgetTokens;
+  }
+  return text.length > maxChars;
+}
 
 interface CachedDocSection {
   raw: string;
@@ -2006,11 +2032,11 @@ function buildStructuredSeriesResponse(
       const title = exerciseDisplayTitle(ex);
       return (
         `--- ${labels[index].toUpperCase()}${title ? ` — ${title}` : ''} ---\n` +
-        ex.content.trim().slice(0, MAX_GENERIC_BODY_CHARS)
+        clampContextText(ex.content.trim(), MAX_GENERIC_BODY_CHARS)
       );
     })
     .join('\n\n');
-  const truncated = selected.some((ex) => ex.content.trim().length > MAX_GENERIC_BODY_CHARS);
+  const truncated = selected.some((ex) => isContextTextTruncated(ex.content.trim(), MAX_GENERIC_BODY_CHARS));
   const missing = requested.filter((numero) => !selected.some((ex) => ex.numero === numero));
 
   const contextText =
@@ -2033,7 +2059,7 @@ function buildCorrigeResponse(
   branchUpper: 'PC' | 'SM',
   topic: ExamTopic | null = null
 ): { contextText: string; officialSource: OfficialSourceRef; isScannedPdf: boolean } {
-  const content = readDocumentFullText(doc).trim().slice(0, 24000);
+  const content = clampContextText(readDocumentFullText(doc).trim(), 24000);
   const officialSource: OfficialSourceRef = {
     name: doc.name,
     relativePath: doc.relativePath,
@@ -2737,7 +2763,7 @@ async function searchLocalDocumentsDetailedCore(
           const contextText =
             `[Cadre Officiel 2BAC ${branchUpper} - Document Officiel : ${explicitDoc.name}]\n` +
             `Page(s) PDF ciblée(s) : ${pages.join(', ')}/${totalPages}\n\n` +
-            bodyOnly.slice(0, MAX_GENERIC_BODY_CHARS).trim();
+            clampContextText(bodyOnly, MAX_GENERIC_BODY_CHARS).trim();
 
           return { contextText, officialSource, isScannedPdf };
         }
