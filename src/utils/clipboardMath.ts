@@ -49,14 +49,32 @@ export function katexHtmlToMarkdown(html: string): string | null {
   let converted = 0;
   for (const el of katexEls) {
     if (!el.isConnected) continue;
+    // 1) source LaTeX conservée par MathView (DOMPurify retire <annotation>)
+    // 2) sinon annotation MathML d'un rendu KaTeX non sanitisé
+    const dataTex = (el.getAttribute('data-katex-tex') || '').trim();
     const annotation =
       el.querySelector('annotation[encoding="application/x-tex"]') ||
       el.querySelector('annotation');
-    const tex = (annotation?.textContent || '').trim();
+    const tex = dataTex || (annotation?.textContent || '').trim();
     if (!tex) continue;
     const display = Boolean(el.closest('.katex-display'));
     el.replaceWith(doc.createTextNode(display ? `\n$$${tex}$$\n` : `$${tex}$`));
     converted++;
+  }
+
+  // Fragment collé sans wrapper .katex mais avec l'attribut data-katex-tex
+  if (converted === 0) {
+    const attrEls = Array.from(doc.querySelectorAll('[data-katex-tex]')).sort(
+      (a, b) => elementDepth(b) - elementDepth(a)
+    );
+    for (const el of attrEls) {
+      if (!el.isConnected) continue;
+      const tex = (el.getAttribute('data-katex-tex') || '').trim();
+      if (!tex) continue;
+      const display = Boolean(el.closest('.katex-display'));
+      el.replaceWith(doc.createTextNode(display ? `\n$$${tex}$$\n` : `$${tex}$`));
+      converted++;
+    }
   }
 
   // Fallback MathML nu (sans wrapper .katex)

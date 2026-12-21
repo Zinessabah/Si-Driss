@@ -70,8 +70,15 @@ export function renderKatexWithWatchdog(rawCode: string, displayMode: boolean): 
         trust: false,
         macros: { ...MATH_KATEX_MACROS },
       });
+      // DOMPurify retire <annotation> (MathML) du HTML KaTeX : on conserve donc
+      // le code LaTeX d'origine dans un attribut data-* (autorisé par DOMPurify)
+      // pour que la copie depuis le chat/les notes restitue le vrai LaTeX.
+      const withSource = html.replace(
+        '<span class="katex"',
+        `<span class="katex" data-katex-tex="${escapeHtml(candidate)}"`
+      );
       return {
-        html: sanitizeKatexHtml(html),
+        html: sanitizeKatexHtml(withSource),
         status: i === 0 ? 'ok' : 'repaired',
         ...(i > 0 && lastError ? { error: lastError } : {}),
       };
