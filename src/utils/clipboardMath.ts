@@ -93,6 +93,39 @@ export function katexHtmlToMarkdown(html: string): string | null {
 }
 
 /**
+ * Étend une sélection aux formules KaTeX qu'elle touche partiellement.
+ *
+ * Quand l'utilisateur sélectionne une formule à la souris, les bornes de la
+ * sélection tombent souvent À L'INTÉRIEUR de `.katex-html` (voire au milieu
+ * d'un symbole) : le fragment cloné ne contient alors ni le wrapper `.katex`
+ * ni l'annotation TeX, et la copie native renvoie un rendu visuel dupliqué.
+ * On élargit donc la sélection à la formule complète (ou au bloc
+ * `.katex-display` parent pour conserver le mode bloc).
+ */
+function expandRangeToFullKatex(range: Range): Range {
+  const expanded = range.cloneRange();
+  const targets = new Set<Element>();
+  document.querySelectorAll('.katex').forEach((katexEl) => {
+    if (!range.intersectsNode(katexEl)) return;
+    const displayBlock = katexEl.closest('.katex-display');
+    targets.add(displayBlock || katexEl);
+  });
+
+  for (const target of targets) {
+    try {
+      const startInside =
+        target === range.startContainer || target.contains(range.startContainer);
+      const endInside = target === range.endContainer || target.contains(range.endContainer);
+      if (startInside) expanded.setStartBefore(target);
+      if (endInside) expanded.setEndAfter(target);
+    } catch {
+      /* sélection exotique : on garde la borne existante */
+    }
+  }
+  return expanded;
+}
+
+/**
  * Gestionnaire `onCopy` à poser sur un conteneur rendant du MathView :
  * si la sélection contient une formule KaTeX, copie du LaTeX propre dans le
  * presse-papiers au lieu du DOM rendu. Sinon laisse le comportement natif.
@@ -103,8 +136,9 @@ export function handleRichMathCopy(event: CopyEventLike): void {
   if (!selection || selection.rangeCount === 0 || selection.isCollapsed) return;
 
   const range = selection.getRangeAt(0);
+  const expandedRange = expandRangeToFullKatex(range);
   const container = document.createElement('div');
-  container.appendChild(range.cloneContents());
+  container.appendChild(expandedRange.cloneContents());
   const html = container.innerHTML;
   if (!/katex|<math[\s>]/i.test(html)) return;
 
@@ -129,4 +163,30 @@ export function handleRichMathCopy(event: CopyEventLike): void {
 export function cleanPastedContent(html: string | null | undefined, _plain?: string): string | null {
   if (!html) return null;
   return katexHtmlToMarkdown(html);
+}
+
+let globalCopyHandlerInstalled = false;
+
+/**
+ * Installe un écouteur `copy` au niveau du document (phase de capture).
+ *
+ * Indispensable : selon le navigateur et l'élément qui a le focus, l'événement
+ * `copy` peut être émis sur `body` et ne jamais traverser le conteneur du
+ * MathView (donc un `onCopy` posé sur un wrapper React peut ne pas se déclencher).
+ * L'écouteur global intercepte toute sélection contenant une formule KaTeX.
+ */
+export function installRichMathCopyHandler(): void {
+  if (globalCopyHandlerInstalled || typeof document === 'undefined') return;
+  globalCopyHandlerInstalled = true;
+  document.addEventListener(
+    'copy',
+    (event) => {
+      handleRichMathCopy(event);
+    },
+    true
+  );
+}
+
+if (typeof document !== 'undefined') {
+  installRichMathCopyHandler();
 }
