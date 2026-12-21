@@ -10,6 +10,11 @@ import {
 } from './ragVector';
 import type { StoredChunk } from './vectorStore';
 import {
+  computeSourceHash,
+  getFreshInsights,
+  type InsightKind,
+} from './insights';
+import {
   SCIENTIFIC_VISION_MARKER,
   extractScannedPdfFullContent,
   extractVisualDataFromPdfDetailed,
@@ -1634,6 +1639,13 @@ export interface SearchLocalDocumentsOptions {
    * true = tente le vectoriel (si config + index disponibles), undefined = auto.
    */
   useVector?: boolean;
+  /**
+   * Niveau de contexte pour les documents officiels :
+   * - 'full' (défaut) : extraits complets actuels ;
+   * - 'summary' : utilise les insights précalculés (résumé dense, points clés,
+   *   pièges du barème) quand ils existent et sont frais, sinon repli 'full'.
+   */
+  contextLevel?: 'full' | 'summary';
 }
 
 const COURSE_STOP_WORDS = new Set([
@@ -2620,7 +2632,7 @@ function buildVectorRagResponse(
   return { contextText, officialSource, isScannedPdf: false, vectorRagUsed: true };
 }
 
-export async function searchLocalDocumentsDetailed(
+async function searchLocalDocumentsDetailedCore(
   query: string,
   branch: string = 'PC',
   options?: SearchLocalDocumentsOptions
@@ -3135,6 +3147,87 @@ export async function searchLocalDocumentsDetailed(
     console.warn('Erreur recherche documents RAG:', err);
   }
   return { contextText: '' };
+}
+
+const INSIGHT_SECTION_LABELS: Record<InsightKind, string> = {
+  resume_dense: 'Résumé dense',
+  points_cles: 'Points clés',
+  pieges_bareme: 'Pièges du barème',
+};
+
+/**
+ * Remplace le contexte complet d'un document officiel par ses insights
+ * précalculés frais (s'il y en a). Retourne null pour laisser le repli complet.
+ */
+function buildSummaryContextFromInsights(
+  result: { contextText: string; officialSource?: OfficialSourceRef; isScannedPdf?: boolean; vectorRagUsed?: boolean },
+  branchUpper: 'PC' | 'SM'
+): { contextText: string; officialSource?: OfficialSourceRef; isScannedPdf?: boolean; vectorRagUsed?: boolean } | null {
+  const officialSource = result.officialSource;
+  if (!officialSource?.relativePath) return null;
+  const rel = officialSource.relativePath.replace(/\\/g, '/');
+  const doc = documentsCache.find((d) => d.relativePath.replace(/\\/g, '/') === rel);
+  if (!doc) return null;
+
+  let text = '';
+  try {
+    text = readDocumentFullText(doc);
+  } catch {
+    return null;
+  }
+  if (!text.trim()) return null;
+
+  const fresh = getFreshInsights(doc.absolutePath, computeSourceHash(text));
+  if (!fresh) return null;
+
+  const kinds: InsightKind[] = ['resume_dense', 'points_cles'];
+  if (doc.category === 'examens' || doc.category === 'series') kinds.push('pieges_bareme');
+  const sections: string[] = [];
+  for (const kind of kinds) {
+    const entry = fresh[kind];
+    if (entry?.text?.trim()) {
+      sections.push(`### ${INSIGHT_SECTION_LABELS[kind]}\n${entry.text.trim()}`);
+    }
+  }
+  if (sections.length === 0) return null;
+
+  let header = `[Cadre Officiel 2BAC ${branchUpper} - ${doc.name}]`;
+  if (doc.category === 'corriges') {
+    header = `[CORRIGÉ / SOLUTION OFFICIELLE DU PROFESSEUR - DOCUMENT CONFIDENTIEL DE CONTRÔLE 2BAC ${branchUpper} - ${doc.name}]`;
+  } else if (doc.category === 'series') {
+    header = `[SÉRIE D'EXERCICES OFFICIELLE 2BAC ${branchUpper} - ${doc.name}]`;
+  } else if (doc.category === 'cours') {
+    header = `[COURS DU PROGRAMME 2BAC ${branchUpper} - ${doc.name}]`;
+  }
+  const pagesLabel = officialSource.pages?.length
+    ? `Page(s) PDF ciblée(s) : ${officialSource.pages.join(', ')}/${officialSource.totalPages}`
+    : 'Document complet';
+
+  const contextText =
+    `${header}\n` +
+    `Document officiel : ${doc.name} | ${pagesLabel}\n` +
+    `[RÉSUMÉS PRÉCALCULÉS FIDÈLES DU DOCUMENT OFFICIEL — le texte intégral et les schémas restent consultables dans la visionneuse PDF ci-dessus. Appuie-toi sur ces résumés sans rien inventer au-delà du document.]\n\n` +
+    sections.join('\n\n');
+
+  return { ...result, contextText };
+}
+
+export async function searchLocalDocumentsDetailed(
+  query: string,
+  branch: string = 'PC',
+  options?: SearchLocalDocumentsOptions
+): Promise<{ contextText: string; officialSource?: OfficialSourceRef; isScannedPdf?: boolean; vectorRagUsed?: boolean }> {
+  const result = await searchLocalDocumentsDetailedCore(query, branch, options);
+  if (options?.contextLevel === 'summary' && result?.contextText && result.officialSource) {
+    try {
+      const branchUpper = (branch || 'PC').toUpperCase() === 'SM' ? 'SM' : 'PC';
+      const summarized = buildSummaryContextFromInsights(result, branchUpper);
+      if (summarized) return summarized;
+    } catch (err: any) {
+      console.warn('[RAG] Résumé précalculé indisponible, repli texte complet :', err?.message || err);
+    }
+  }
+  return result;
 }
 
 /**

@@ -598,6 +598,8 @@ async function prepareChatContext(
   const searchTerms = activeCommandArg
     ? activeCommandArg
     : buildPersistentSearchTerms(effectiveMessages);
+  const requestedContextLevel: 'full' | 'summary' =
+    req.body?.contextLevel === 'summary' ? 'summary' : 'full';
   const searchOpts = {
     hasUserAttachments,
     explicitExamRequested,
@@ -609,6 +611,7 @@ async function prepareChatContext(
       : lastUserText,
     forcedCommand: activeCommand,
     commandArg: inheritedSlash && !slashCmd ? inheritedSlash.arg : slashCmd?.arg,
+    contextLevel: requestedContextLevel,
   };
   let { contextText: matchedDocs, officialSource, isScannedPdf } = await searchLocalDocumentsDetailed(
     searchTerms,
