@@ -1277,13 +1277,15 @@ export function hasVisualMarker(pdfPath: string): boolean {
   if (fs.existsSync(txtPath)) {
     try {
       const text = fs.readFileSync(txtPath, 'utf-8');
-      return text.includes(SCIENTIFIC_VISION_MARKER);
+      if (text.includes(SCIENTIFIC_VISION_MARKER)) return true;
     } catch {
-      return false;
+      // Sidecar illisible : on tente quand même la vérification via le manifeste structuré.
     }
   }
 
   // Document structuré : les figures sont dans les fichiers d'exercices.
+  // Vérifié aussi quand un sidecar existe mais ne contient pas le marqueur (PDF scanné
+  // dont la transcription visuelle a été portée dans exercice-XX.md).
   const examManifestPath = path.join(path.dirname(pdfPath), 'examen.json');
   const seriesManifestPath = path.join(path.dirname(pdfPath), 'serie.json');
   const manifestPath = fs.existsSync(examManifestPath)
