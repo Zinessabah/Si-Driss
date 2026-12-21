@@ -1355,6 +1355,35 @@ function readDocumentFullText(doc: CachedDoc): string {
 }
 
 /**
+ * Texte intégral d'un document officiel (visuels réordonnancés, exercices structurés
+ * concaténés) : c'est la source de vérité pour le hash et la génération des insights.
+ */
+export async function getInsightTextForDiscoveredFile(file: DiscoveredFile): Promise<string> {
+  if (file.structured) {
+    return readDocumentFullText(buildStructuredCachedDoc(file));
+  }
+  const isPdf = file.name.toLowerCase().endsWith('.pdf');
+  let content = '';
+  if (isPdf) {
+    content = await getFreshExtractedPdfText(file.absolutePath, `${file.absolutePath}.extracted.txt`);
+  } else {
+    content = fs.readFileSync(file.absolutePath, 'utf-8');
+  }
+  if (!content || !content.trim()) return '';
+  return readDocumentFullText(buildCachedDoc(file, content));
+}
+
+export async function getDocumentInsightText(
+  relativePath: string
+): Promise<{ file: DiscoveredFile; text: string } | null> {
+  const target = String(relativePath || '').replace(/\\/g, '/').replace(/^docs\/programme\//, '').replace(/^\/+/, '');
+  const files = discoverProgrammeFiles(DOCS_DIR);
+  const file = files.find((f) => f.relativePath.replace(/\\/g, '/') === target || f.name === relativePath);
+  if (!file) return null;
+  return { file, text: await getInsightTextForDiscoveredFile(file) };
+}
+
+/**
  * Rafraîchit l'index RAG en mémoire à partir du stockage local (docs/programme/PC et docs/programme/SM).
  * Extrait le texte brut des PDFs manquants avec mise en cache .extracted.txt.
  * Note : le décodage visuel Gemini est assuré en tâche de fond cadencée via startBackgroundOfficialSync()

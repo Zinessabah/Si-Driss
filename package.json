@@ -14,7 +14,8 @@
     "test": "tsx --test server/*.test.ts src/utils/*.test.ts",
     "validate:rag": "tsx scripts/validateRagSidecars.ts",
     "rag:eval": "tsx server/scripts/evalRag.ts",
-    "rag:index": "tsx server/scripts/indexRag.ts"
+    "rag:index": "tsx server/scripts/indexRag.ts",
+    "insights": "tsx server/scripts/generateInsights.ts"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

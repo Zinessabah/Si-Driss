@@ -371,3 +371,88 @@ export async function resolveAIConfig(req: Request): Promise<ResolvedAIConfig> {
 
   return { provider, apiKey, model, baseUrl, clientProvidedKey: Boolean(clientProvidedKey), reasoningEffort };
 }
+
+/**
+ * Résout la configuration IA uniquement à partir des variables d'environnement
+ * du serveur (sans requête HTTP ni clé d'élève). Utilisée pour les traitements
+ * de fond (génération des insights précalculés) et les scripts CLI.
+ * Retourne null si aucun fournisseur exploitable n'est configuré.
+ */
+export function resolveServerAIConfig(env: NodeJS.ProcessEnv = process.env): ResolvedAIConfig | null {
+  let provider = (env.AI_PROVIDER || '').trim().toLowerCase() as SupportedProvider;
+  const validProviders: SupportedProvider[] = [
+    'gemini',
+    'groq',
+    'openai',
+    'anthropic',
+    'deepseek',
+    'mistral',
+    'nvidia',
+    'openrouter',
+    'custom',
+  ];
+  if (!provider || !validProviders.includes(provider)) {
+    if (env.GEMINI_API_KEY) provider = 'gemini';
+    else if (env.GROQ_API_KEY) provider = 'groq';
+    else if (env.OPENAI_API_KEY) provider = 'openai';
+    else if (env.ANTHROPIC_API_KEY) provider = 'anthropic';
+    else if (env.DEEPSEEK_API_KEY) provider = 'deepseek';
+    else if (env.MISTRAL_API_KEY) provider = 'mistral';
+    else if (env.NVIDIA_API_KEY) provider = 'nvidia';
+    else if (env.OPENROUTER_API_KEY) provider = 'openrouter';
+    else if (env.OLLAMA_BASE_URL || env.AI_BASE_URL) provider = 'custom';
+    else return null;
+  }
+
+  let apiKey = '';
+  switch (provider) {
+    case 'gemini':
+      apiKey = sanitizeApiKey(env.GEMINI_API_KEY || env.AI_API_KEY || '');
+      break;
+    case 'groq':
+      apiKey = sanitizeApiKey(env.GROQ_API_KEY || env.AI_API_KEY || '');
+      break;
+    case 'openai':
+      apiKey = sanitizeApiKey(env.OPENAI_API_KEY || env.AI_API_KEY || '');
+      break;
+    case 'anthropic':
+      apiKey = sanitizeApiKey(env.ANTHROPIC_API_KEY || env.AI_API_KEY || '');
+      break;
+    case 'deepseek':
+      apiKey = sanitizeApiKey(env.DEEPSEEK_API_KEY || env.AI_API_KEY || '');
+      break;
+    case 'mistral':
+      apiKey = sanitizeApiKey(env.MISTRAL_API_KEY || env.AI_API_KEY || '');
+      break;
+    case 'nvidia':
+      apiKey = sanitizeApiKey(env.NVIDIA_API_KEY || env.AI_API_KEY || '');
+      break;
+    case 'openrouter':
+      apiKey = sanitizeApiKey(env.OPENROUTER_API_KEY || env.AI_API_KEY || '');
+      break;
+    case 'custom':
+      apiKey = sanitizeApiKey(env.CUSTOM_API_KEY || env.AI_API_KEY || '');
+      break;
+  }
+
+  const baseUrl = (env.AI_BASE_URL || DEFAULT_BASE_URLS[provider] || (provider === 'custom' ? env.OLLAMA_BASE_URL || '' : '') || '').replace(/\/+$/, '');
+  if (provider === 'custom' && !baseUrl) return null;
+  if (provider !== 'custom' && !apiKey) return null;
+
+  const model = remapProviderModel(provider, env.AI_MODEL || DEFAULT_MODELS[provider]);
+
+  let reasoningEffort: string | undefined;
+  if (provider === 'deepseek') {
+    const rawEffort = String(env.DEEPSEEK_REASONING_EFFORT || '').toLowerCase().trim();
+    if (rawEffort && DEEPSEEK_REASONING_EFFORTS.has(rawEffort)) reasoningEffort = rawEffort;
+  }
+
+  return {
+    provider,
+    apiKey,
+    model,
+    baseUrl,
+    clientProvidedKey: false,
+    ...(reasoningEffort ? { reasoningEffort } : {}),
+  };
+}

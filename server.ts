@@ -11,6 +11,7 @@ import { createAdminRouter } from './server/routes/admin';
 import { createVersionRouter } from './server/routes/version';
 import { createContactRouter } from './server/routes/contact';
 import { createRagIndexRouter } from './server/routes/ragIndex';
+import { createInsightsRouter } from './server/routes/insights';
 
 // NOTE (Architecture) : ce fichier n'est plus qu'un point d'entrée. La logique vit
 // dans server/ : config (env), security (rate limit + jetons), ai/ (fournisseurs,
@@ -81,6 +82,7 @@ app.use('/api', createAdminRouter());
 app.use('/api', createVersionRouter());
 app.use('/api', createContactRouter());
 app.use('/api', createRagIndexRouter());
+app.use('/api', createInsightsRouter());
 
 // Toute route /api/* inconnue doit répondre en JSON 404 — jamais la SPA en 200.
 app.use('/api', (_req, res) => {
