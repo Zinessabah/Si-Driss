@@ -40,6 +40,7 @@ function createCorpus() {
 function installMockFetch() {
   const original = globalThis.fetch;
   const kinds: string[] = [];
+  const docNames: string[] = [];
   const mock = (async (_url: any, init: any) => {
     const body = JSON.parse(init.body);
     const all = (body.messages || [])
@@ -49,6 +50,8 @@ function installMockFetch() {
     if (all.includes('MISSION : extrais les points clés')) kind = 'points_cles';
     else if (all.includes('MISSION : pour ce sujet')) kind = 'pieges_bareme';
     kinds.push(kind);
+    const docMatch = all.match(/- Nom : ([^\n]+)/);
+    docNames.push(docMatch ? docMatch[1].trim() : '');
     const content = `Contenu ${kind} fidèle au document officiel. `.repeat(3);
     return new Response(JSON.stringify({ choices: [{ message: { content } }] }), {
       status: 200,
@@ -58,6 +61,7 @@ function installMockFetch() {
   globalThis.fetch = mock;
   return {
     kinds,
+    docNames,
     restore: () => {
       globalThis.fetch = original;
     },
@@ -128,6 +132,26 @@ test('generateInsightsForDocs : ciblage --doc avec force n’altère pas les aut
     const examAfter = readInsightsFile(examPath)!;
     assert.equal(examAfter.sourceHash, examBefore.sourceHash);
     assert.ok(examAfter.insights.resume_dense);
+  } finally {
+    mock.restore();
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('generateInsightsForDocs : priorityCategories traite les cours/cadres avant le reste', async () => {
+  const { root, docsDir } = createCorpus();
+  const mock = installMockFetch();
+  try {
+    const res = await generateInsightsForDocs({
+      docsDir,
+      env: ENV,
+      delayMs: 0,
+      priorityCategories: ['cours', 'cadres'],
+    });
+    assert.equal(res.generatedCount, 5);
+    // Les 2 insights du cours sont générés avant ceux de l'examen (3).
+    assert.deepEqual(mock.docNames.slice(0, 2), ['cours-rc.md', 'cours-rc.md']);
+    assert.deepEqual(mock.docNames.slice(2), ['sujet-2025_SN_PC.md', 'sujet-2025_SN_PC.md', 'sujet-2025_SN_PC.md']);
   } finally {
     mock.restore();
     fs.rmSync(root, { recursive: true, force: true });

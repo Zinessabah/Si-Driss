@@ -11,6 +11,7 @@ import { DOCS_DIR } from './config';
 import {
   discoverProgrammeFiles,
   getInsightTextForDiscoveredFile,
+  type DocumentCategory,
 } from './rag';
 import { resolveServerAIConfig, type ResolvedAIConfig } from './ai/providers';
 import { generateUnifiedCompletion } from './ai/completion';
@@ -27,7 +28,7 @@ import {
 import { INSIGHT_DEFINITIONS, buildInsightUserMessage } from './insightPrompts';
 
 export class InsightsError extends Error {
-  code: 'NO_AI_CONFIG' | 'DOC_NOT_FOUND' | 'GENERATION_FAILED';
+  code: 'NO_AI_CONFIG' | 'DOC_NOT_FOUND' | 'GENERATION_FAILED' | 'QUOTA_EXHAUSTED';
 
   constructor(code: InsightsError['code'], message: string) {
     super(message);
@@ -59,6 +60,12 @@ export interface GenerateInsightsOptions {
   env?: NodeJS.ProcessEnv;
   /** Délai entre deux appels IA (ms), pour respecter les quotas. */
   delayMs?: number;
+  /** Catégories à traiter en priorité (puis le reste dans l'ordre de découverte). */
+  priorityCategories?: DocumentCategory[];
+  /** Délai de base (ms) du backoff sur erreurs temporaires (429/5xx/réseau). */
+  retryBaseDelayMs?: number;
+  /** Nombre maximal de tentatives par insight sur erreur temporaire. */
+  maxRetries?: number;
   signal?: AbortSignal;
 }
 
@@ -140,11 +147,25 @@ export async function generateInsightsForDocs(
       }
     }
 
+    const priorityCategories = (options.priorityCategories || []).filter(Boolean);
+    if (priorityCategories.length > 0) {
+      const rank = (cat: DocumentCategory) => {
+        const idx = priorityCategories.indexOf(cat);
+        return idx === -1 ? priorityCategories.length : idx;
+      };
+      docs = [...docs].sort((a, b) => rank(a.category) - rank(b.category));
+    }
+
     const delayEnv = parseInt(String(env.INSIGHTS_DELAY_MS || ''), 10);
     const delayMs = options.delayMs ?? (Number.isFinite(delayEnv) ? Math.max(0, delayEnv) : 1200);
     const requestedKinds = options.kinds && options.kinds.length > 0
       ? options.kinds.filter((k) => ALL_INSIGHT_KINDS.includes(k))
       : null;
+
+    const maxRetriesRaw = options.maxRetries ?? parseInt(String(env.INSIGHTS_MAX_RETRIES || ''), 10);
+    const maxRetries = Number.isFinite(maxRetriesRaw) && maxRetriesRaw > 0 ? Math.min(10, maxRetriesRaw) : 4;
+    const retryBaseRaw = options.retryBaseDelayMs ?? parseInt(String(env.INSIGHTS_RETRY_BASE_MS || ''), 10);
+    const retryBaseMs = Number.isFinite(retryBaseRaw) && retryBaseRaw >= 0 ? retryBaseRaw : 15_000;
 
     jobState.totalDocs = docs.length;
     jobState.processedDocs = 0;
@@ -194,45 +215,86 @@ export async function generateInsightsForDocs(
         if (options.signal?.aborted) {
           throw new InsightsError('GENERATION_FAILED', 'Génération des insights annulée.');
         }
-        try {
-          const def = INSIGHT_DEFINITIONS[kind];
-          const userMessage = buildInsightUserMessage({
-            docName: file.name,
-            branch: file.branch,
-            category: file.category,
-            text,
-            env,
-          });
-          const result = await generateUnifiedCompletion(
-            config,
-            [{ role: 'user', content: userMessage }],
-            def.systemPrompt,
-            false
-          );
-          const clean = stripThinking(result.text);
-          if (clean.length < 30) {
-            throw new Error('Réponse IA vide ou trop courte pour un insight exploitable.');
-          }
-          writeInsight(file.absolutePath, sourceHash, kind, {
-            text: clean,
-            generatedAt: new Date().toISOString(),
-            model: result.model,
-            provider: config.provider,
-          });
-          jobState.generatedCount++;
-          console.log(`[Insights] ${rel} — ${kind} généré (${result.model})`);
-        } catch (err: any) {
-          const classified = classifyProviderError(err, config.provider);
-          if (classified.isAuthError) {
-            throw new InsightsError(
-              'GENERATION_FAILED',
-              classified.userMessage || 'Clé IA refusée par le fournisseur.'
+        let insightDone = false;
+
+        for (let attempt = 1; attempt <= maxRetries; attempt++) {
+          try {
+            const def = INSIGHT_DEFINITIONS[kind];
+            const userMessage = buildInsightUserMessage({
+              docName: file.name,
+              branch: file.branch,
+              category: file.category,
+              text,
+              env,
+            });
+            const result = await generateUnifiedCompletion(
+              config,
+              [{ role: 'user', content: userMessage }],
+              def.systemPrompt,
+              false
             );
+            const clean = stripThinking(result.text);
+            if (clean.length < 30) {
+              throw new Error('Réponse IA vide ou trop courte pour un insight exploitable.');
+            }
+            writeInsight(file.absolutePath, sourceHash, kind, {
+              text: clean,
+              generatedAt: new Date().toISOString(),
+              model: result.model,
+              provider: config.provider,
+            });
+            jobState.generatedCount++;
+            console.log(`[Insights] ${rel} — ${kind} généré (${result.model})`);
+            insightDone = true;
+            break;
+          } catch (err: any) {
+            const classified = classifyProviderError(err, config.provider);
+            if (classified.isAuthError) {
+              throw new InsightsError(
+                'GENERATION_FAILED',
+                classified.userMessage || 'Clé IA refusée par le fournisseur.'
+              );
+            }
+            if (classified.category === 'QUOTA') {
+              throw new InsightsError(
+                'QUOTA_EXHAUSTED',
+                `${classified.userMessage || 'Quota IA épuisé.'} ` +
+                  'Progression sauvegardée : relance « npm run insights » plus tard pour reprendre.'
+              );
+            }
+            const retryable =
+              classified.retryable ||
+              classified.category === 'RATE_LIMIT' ||
+              classified.category === 'UPSTREAM' ||
+              classified.category === 'NETWORK';
+
+            if (retryable && attempt < maxRetries) {
+              const waitMs = Math.min(180_000, retryBaseMs * Math.pow(2, attempt - 1));
+              console.warn(
+                `[Insights] ${rel} — ${kind} : ${classified.category || 'erreur temporaire'} (tentative ${attempt}/${maxRetries}), attente ${Math.round(waitMs / 1000)} s…`
+              );
+              await sleep(waitMs);
+              continue;
+            }
+            if (retryable) {
+              throw new InsightsError(
+                'QUOTA_EXHAUSTED',
+                `Limite ou quota du fournisseur IA atteint (${classified.category || 'temporaire'}). ` +
+                  'Progression sauvegardée : relance « npm run insights » plus tard pour reprendre là où tu t’es arrêté.'
+              );
+            }
+            console.warn(`[Insights] Échec ${kind} pour ${rel}:`, err?.message || err);
+            docFailed = true;
+            break;
           }
-          console.warn(`[Insights] Échec ${kind} pour ${rel}:`, err?.message || err);
-          docFailed = true;
         }
-        if (delayMs > 0) await sleep(delayMs);
+
+        if (insightDone && delayMs > 0) {
+          // Jitter léger pour lisser les appels et respecter les limites par minute.
+          await sleep(delayMs + Math.floor(Math.random() * Math.min(1000, Math.max(0, delayMs))));
+        } else if (!insightDone && delayMs > 0) {
+          await sleep(delayMs);
+        }
       }
 
       if (docFailed) jobState.failedDocs++;
