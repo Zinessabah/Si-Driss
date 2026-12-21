@@ -820,7 +820,7 @@ router.post('/chat', async (req, res) => {
       studentMemory
     );
 
-    const { text, model } = await generateUnifiedCompletion(aiConfig, effectiveMessages, fullInstruction, false);
+    const { text, model, truncated } = await generateUnifiedCompletion(aiConfig, effectiveMessages, fullInstruction, false);
 
     const reply = text || "Désolé mon élève, peux-tu reformuler ta question, lah yerdi 3lik ?";
     return res.json({
@@ -828,6 +828,7 @@ router.post('/chat', async (req, res) => {
       sourceDocs: Boolean(matchedDocs),
       officialSource: officialSource?.isPdf ? officialSource : undefined,
       modelUsed: model,
+      ...(truncated ? { truncated: true } : {}),
     });
   } catch (err: any) {
     console.error('Erreur API Chat:', err);
@@ -881,12 +882,21 @@ Fournis une évaluation structurée au format JSON suivant :
 }
 `;
 
-    const { text } = await generateUnifiedCompletion(
+    const { text, truncated } = await generateUnifiedCompletion(
       aiConfig,
       [{ role: 'user', content: prompt }],
       getSiDrissBasePrompt(branch),
       true
     );
+
+    if (truncated) {
+      return res.status(502).json({
+        error: 'FORMAT_INVALID',
+        message:
+          "L'évaluation a été tronquée par la limite de sortie du modèle (réponse incomplète). " +
+          "Aucune note n'a été attribuée — réessaie ou choisis un modèle avec une limite de sortie plus grande.",
+      });
+    }
 
     let data;
     try {
@@ -971,12 +981,21 @@ Réponds UNIQUEMENT au format JSON :
 }
 `;
 
-    const { text } = await generateUnifiedCompletion(
+    const { text, truncated } = await generateUnifiedCompletion(
       aiConfig,
       [{ role: 'user', content: prompt }],
       getSiDrissBasePrompt(branch),
       true
     );
+
+    if (truncated) {
+      return res.status(502).json({
+        error: 'FORMAT_INVALID',
+        message:
+          "La génération a été tronquée par la limite de sortie du modèle (exercice incomplet). " +
+          "Réessaie ou choisis un modèle avec une limite de sortie plus grande.",
+      });
+    }
 
     let exercise;
     try {

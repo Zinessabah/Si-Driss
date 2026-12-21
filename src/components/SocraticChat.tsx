@@ -95,6 +95,9 @@ const QUICK_FORMULAS_SM = [
 const MAX_ATTACHMENTS_PER_MESSAGE = 3;
 const MAX_ATTACHMENT_BYTES = 5 * 1024 * 1024;
 
+const TRUNCATED_RESPONSE_NOTE =
+  '\n\n⚠️ *Réponse tronquée par la limite de sortie du modèle — demande « continue » pour obtenir la suite.*';
+
 function getWelcomeMessage(branch: 'PC' | 'SM' = 'PC'): ChatMessage {
   const isSM = branch === 'SM';
   const branchTitle = isSM ? '2ème Bac Sciences Mathématiques (SM)' : '2ème Bac Sciences Physiques (PC)';
@@ -938,6 +941,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
 
     resetInactivityTimeout();
     let accumulated = '';
+    let truncatedReceived = false;
     let receivedOfficialSource: OfficialSourceRef | undefined = undefined;
     const studentProfile = loadStudentProfile();
     const studentMemory = loadStudentMemory(branch);
@@ -1052,6 +1056,9 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
                   }
                   accumulated = `⚠️ *Note du professeur* : ${friendlyErr}`;
                   flushStreamedContent();
+                } else if (parsed.truncated) {
+                  // Réponse coupée par la limite de sortie du modèle : signalé en fin de flux.
+                  truncatedReceived = true;
                 }
               } catch {}
             }
@@ -1059,12 +1066,15 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
         }
 
         // Flush final : garantit que le message contient l'intégralité du texte reçu et sa source PDF
+        const finalStreamContent = truncatedReceived
+          ? `${accumulated}${TRUNCATED_RESPONSE_NOTE}`
+          : accumulated;
         setMessages((prev) =>
           prev.map((m) =>
             m.id === assistantMsgId
               ? {
                   ...m,
-                  content: accumulated,
+                  content: finalStreamContent,
                   officialSource: receivedOfficialSource || m.officialSource,
                 }
               : m
@@ -1098,7 +1108,9 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
                 m.id === assistantMsgId
                   ? {
                       ...m,
-                      content: data.reply || 'Je suis à ton écoute mon élève !',
+                      content:
+                        (data.reply || 'Je suis à ton écoute mon élève !') +
+                        (data.truncated ? TRUNCATED_RESPONSE_NOTE : ''),
                       officialSource: data.officialSource || receivedOfficialSource || m.officialSource,
                     }
                   : m
@@ -1134,7 +1146,9 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
           {
             id: assistantMsgId,
             role: 'assistant',
-            content: data.reply || 'Je suis à ton écoute !',
+            content:
+              (data.reply || 'Je suis à ton écoute !') +
+              (data.truncated ? TRUNCATED_RESPONSE_NOTE : ''),
             mode: currentMode,
             timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
             officialSource: data.officialSource,

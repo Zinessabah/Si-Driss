@@ -214,8 +214,12 @@ export async function streamUnifiedChat(
 
     console.log(`[Stream] Provider: gemini | Model: ${usedModel}`);
     const thinkFilter = new ThinkingFilter();
+    let streamTruncated = false;
     for await (const chunk of streamResult) {
       if (res.writableEnded || res.destroyed) break;
+      const finishReason =
+        (chunk as any)?.candidates?.[0]?.finishReason ?? (chunk as any)?.finishReason;
+      if (isTruncatedFinishReason(finishReason)) streamTruncated = true;
       const text = chunk.text;
       if (text) {
         const clean = thinkFilter.feed(text);
@@ -224,6 +228,7 @@ export async function streamUnifiedChat(
     }
     const tail = thinkFilter.flush();
     if (tail) sseWrite(res, { text: tail });
+    if (streamTruncated) sseWrite(res, { truncated: true, reason: 'max_tokens' });
     return;
   }
 
@@ -262,6 +267,7 @@ export async function streamUnifiedChat(
 
     // (Architecture) Parser SSE partagé — plus de boucle de lecture dupliquée
     const thinkFilter = new ThinkingFilter();
+    let streamTruncated = false;
     await pipeSseEvents(apiRes.body, {
       shouldStop: () => res.writableEnded || res.destroyed,
       onEvent: (parsed) => {
@@ -269,10 +275,14 @@ export async function streamUnifiedChat(
           const clean = thinkFilter.feed(parsed.delta.text);
           if (clean) sseWrite(res, { text: clean });
         }
+        if (parsed.type === 'message_delta' && isTruncatedFinishReason(parsed.delta?.stop_reason)) {
+          streamTruncated = true;
+        }
       },
     });
     const tail = thinkFilter.flush();
     if (tail) sseWrite(res, { text: tail });
+    if (streamTruncated) sseWrite(res, { truncated: true, reason: 'max_tokens' });
     return;
   }
 
@@ -323,6 +333,7 @@ export async function streamUnifiedChat(
 
   // (Architecture) Parser SSE partagé — plus de boucle de lecture dupliquée
   const thinkFilter = new ThinkingFilter();
+  let streamTruncated = false;
   await pipeSseEvents(apiRes.body, {
     shouldStop: () => res.writableEnded || res.destroyed,
     onEvent: (parsed) => {
@@ -331,10 +342,14 @@ export async function streamUnifiedChat(
         const clean = thinkFilter.feed(chunkText);
         if (clean) sseWrite(res, { text: clean });
       }
+      if (isTruncatedFinishReason(parsed.choices?.[0]?.finish_reason)) {
+        streamTruncated = true;
+      }
     },
   });
   const tail = thinkFilter.flush();
   if (tail) sseWrite(res, { text: tail });
+  if (streamTruncated) sseWrite(res, { truncated: true, reason: 'max_tokens' });
 }
 
 export async function generateUnifiedCompletion(
@@ -342,7 +357,7 @@ export async function generateUnifiedCompletion(
   messages: ClientMessage[],
   systemInstruction: string,
   jsonMode: boolean = false
-): Promise<{ text: string; model: string }> {
+): Promise<{ text: string; model: string; truncated: boolean }> {
   const { provider, apiKey, model, baseUrl } = config;
 
   if (provider === 'gemini') {
@@ -370,7 +385,10 @@ export async function generateUnifiedCompletion(
         }),
       'Gemini Complete'
     );
-    return { text: stripThinkingTags(response.text || ''), model: usedModel };
+    const truncated = isTruncatedFinishReason(
+      (response as any)?.candidates?.[0]?.finishReason ?? (response as any)?.finishReason
+    );
+    return { text: stripThinkingTags(response.text || ''), model: usedModel, truncated };
   }
 
   if (provider === 'anthropic') {
@@ -404,7 +422,7 @@ export async function generateUnifiedCompletion(
 
     const data: any = await apiRes.json();
     const text = stripThinkingTags(data.content?.[0]?.text || '');
-    return { text, model };
+    return { text, model, truncated: isTruncatedFinishReason(data.stop_reason) };
   }
 
   // OpenAI-compatible providers
@@ -464,7 +482,11 @@ export async function generateUnifiedCompletion(
       });
       if (retryRes.ok) {
         const retryData: any = await retryRes.json();
-        return { text: stripThinkingTags(retryData.choices?.[0]?.message?.content || ''), model };
+        return {
+          text: stripThinkingTags(retryData.choices?.[0]?.message?.content || ''),
+          model,
+          truncated: isTruncatedFinishReason(retryData.choices?.[0]?.finish_reason),
+        };
       }
     }
 
@@ -474,5 +496,5 @@ export async function generateUnifiedCompletion(
 
   const data: any = await apiRes.json();
   const text = stripThinkingTags(data.choices?.[0]?.message?.content || '');
-  return { text, model };
+  return { text, model, truncated: isTruncatedFinishReason(data.choices?.[0]?.finish_reason) };
 }
