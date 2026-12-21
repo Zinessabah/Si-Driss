@@ -39,6 +39,7 @@ import { ExercisePickerModal } from './ExercisePickerModal';
 import { AskModal } from './AskModal';
 import { RevisionNotesPanel } from './RevisionNotesPanel';
 import { saveRevisionNote, deriveNoteTitle } from '../utils/revisionNotes';
+import { handleRichMathCopy } from '../utils/clipboardMath';
 import { GraphicsGalleryModal } from './GraphicsGalleryModal';
 import { ExportResponseButtons } from './ExportResponseButtons';
 import { useApiKey } from '../hooks/useApiKey';
@@ -1518,20 +1519,22 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
                     );
                   }
                   return (
-                    <MathView
-                      content={msg.content}
-                      className="text-sm leading-relaxed"
-                      onPageCitationClick={
-                        msg.role === 'assistant' && msg.officialSource?.isPdf
-                          ? (page) =>
-                              setViewerJumps((prev) => ({
-                                ...prev,
-                                [msg.id]: { page, nonce: Date.now() },
-                              }))
-                          : undefined
-                      }
-                      maxCitationPage={msg.officialSource?.totalPages}
-                    />
+                    <span className="contents" onCopy={handleRichMathCopy}>
+                      <MathView
+                        content={msg.content}
+                        className="text-sm leading-relaxed"
+                        onPageCitationClick={
+                          msg.role === 'assistant' && msg.officialSource?.isPdf
+                            ? (page) =>
+                                setViewerJumps((prev) => ({
+                                  ...prev,
+                                  [msg.id]: { page, nonce: Date.now() },
+                                }))
+                            : undefined
+                        }
+                        maxCitationPage={msg.officialSource?.totalPages}
+                      />
+                    </span>
                   );
                 })()}
 

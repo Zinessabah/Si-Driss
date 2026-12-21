@@ -14,6 +14,7 @@ import {
 import { useModalA11y } from '../hooks/useModalA11y';
 import { useBranch } from '../hooks/useBranch';
 import { MathView } from './MathView';
+import { cleanPastedContent, handleRichMathCopy } from '../utils/clipboardMath';
 import { CURRICULUM } from '../data/curriculum';
 import {
   buildRevisionNoteMarkdown,
@@ -279,7 +280,10 @@ export const RevisionNotesPanel: React.FC<RevisionNotesPanelProps> = ({ isOpen, 
                   </div>
                 </div>
                 {editorPreview ? (
-                  <div className="w-full min-h-[220px] max-h-[50vh] overflow-y-auto rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-3">
+                  <div
+                    className="w-full min-h-[220px] max-h-[50vh] overflow-y-auto rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-3"
+                    onCopy={handleRichMathCopy}
+                  >
                     {draft.content.trim() ? (
                       <MathView content={draft.content} className="text-sm leading-relaxed" />
                     ) : (
@@ -291,6 +295,21 @@ export const RevisionNotesPanel: React.FC<RevisionNotesPanelProps> = ({ isOpen, 
                     id="note-content"
                     value={draft.content}
                     onChange={(e) => setDraft({ ...draft, content: e.target.value })}
+                    onPaste={(e) => {
+                      const html = e.clipboardData.getData('text/html');
+                      const cleaned = cleanPastedContent(html, e.clipboardData.getData('text/plain'));
+                      if (cleaned == null) return; // texte brut : collage natif
+                      e.preventDefault();
+                      const target = e.currentTarget;
+                      const start = target.selectionStart ?? draft.content.length;
+                      const end = target.selectionEnd ?? start;
+                      const next = `${draft.content.slice(0, start)}${cleaned}${draft.content.slice(end)}`;
+                      setDraft({ ...draft, content: next });
+                      requestAnimationFrame(() => {
+                        const pos = start + cleaned.length;
+                        target.selectionStart = target.selectionEnd = pos;
+                      });
+                    }}
                     rows={12}
                     className="w-full bg-slate-950 border border-slate-700 focus:border-purple-500 focus:ring-1 focus:ring-purple-500 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 outline-none resize-y font-mono"
                     placeholder="Écris ta fiche de révision ici…"
@@ -405,7 +424,7 @@ export const RevisionNotesPanel: React.FC<RevisionNotesPanelProps> = ({ isOpen, 
                             </button>
                           </div>
                         </div>
-                        <div className="max-h-28 overflow-hidden rounded-lg">
+                        <div className="max-h-28 overflow-hidden rounded-lg" onCopy={handleRichMathCopy}>
                           <MathView content={note.content} className="text-xs text-slate-400 leading-relaxed" />
                         </div>
                         {note.sources && note.sources.length > 0 && (

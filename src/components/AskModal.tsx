@@ -19,6 +19,7 @@ import { useBranch } from '../hooks/useBranch';
 import { useModalA11y } from '../hooks/useModalA11y';
 import { saveRevisionNote, deriveNoteTitle } from '../utils/revisionNotes';
 import { detectChapterTagFromText } from '../utils/studentMemory';
+import { handleRichMathCopy } from '../utils/clipboardMath';
 
 interface AskModalProps {
   isOpen: boolean;
@@ -392,7 +393,9 @@ export const AskModal: React.FC<AskModalProps> = ({
                     <p className="text-[11px] font-semibold text-slate-400 mb-1.5">
                       Recherche : <span className="text-slate-200">{a.term}</span>
                     </p>
-                    <MathView content={a.content} className="text-xs leading-relaxed" />
+                    <span className="contents" onCopy={handleRichMathCopy}>
+                      <MathView content={a.content} className="text-xs leading-relaxed" />
+                    </span>
                   </div>
                 ))}
               </div>
@@ -433,7 +436,9 @@ export const AskModal: React.FC<AskModalProps> = ({
                   </button>
                 </div>
               </div>
-              <MathView content={finalAnswer} className="text-sm leading-relaxed" />
+              <span className="contents" onCopy={handleRichMathCopy}>
+                <MathView content={finalAnswer} className="text-sm leading-relaxed" />
+              </span>
 
               {sources.length > 0 && (
                 <div className="pt-3 border-t border-slate-800 space-y-1.5">
