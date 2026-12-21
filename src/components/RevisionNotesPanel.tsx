@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { useModalA11y } from '../hooks/useModalA11y';
 import { useBranch } from '../hooks/useBranch';
+import { MathView } from './MathView';
 import { CURRICULUM } from '../data/curriculum';
 import {
   buildRevisionNoteMarkdown,
@@ -54,6 +55,7 @@ export const RevisionNotesPanel: React.FC<RevisionNotesPanelProps> = ({ isOpen, 
   const [filter, setFilter] = useState<string>('');
   const [message, setMessage] = useState<string | null>(null);
   const [saving, setSaving] = useState<boolean>(false);
+  const [editorPreview, setEditorPreview] = useState<boolean>(false);
 
   const dialogRef = useModalA11y(isOpen, onClose);
 
@@ -89,11 +91,13 @@ export const RevisionNotesPanel: React.FC<RevisionNotesPanelProps> = ({ isOpen, 
 
   const openNewNote = () => {
     setMessage(null);
+    setEditorPreview(false);
     setDraft({ ...EMPTY_DRAFT, branch });
   };
 
   const openEdit = (note: RevisionNote) => {
     setMessage(null);
+    setEditorPreview(false);
     setDraft({
       id: note.id,
       title: note.title,
@@ -247,17 +251,51 @@ export const RevisionNotesPanel: React.FC<RevisionNotesPanelProps> = ({ isOpen, 
               </div>
 
               <div>
-                <label htmlFor="note-content" className="block text-xs font-semibold text-slate-300 mb-1">
-                  Contenu (Markdown / LaTeX)
-                </label>
-                <textarea
-                  id="note-content"
-                  value={draft.content}
-                  onChange={(e) => setDraft({ ...draft, content: e.target.value })}
-                  rows={12}
-                  className="w-full bg-slate-950 border border-slate-700 focus:border-purple-500 focus:ring-1 focus:ring-purple-500 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 outline-none resize-y font-mono"
-                  placeholder="Écris ta fiche de révision ici…"
-                />
+                <div className="flex items-center justify-between gap-2 mb-1">
+                  <label htmlFor="note-content" className="block text-xs font-semibold text-slate-300">
+                    Contenu (Markdown / LaTeX)
+                  </label>
+                  <div className="inline-flex rounded-lg overflow-hidden border border-slate-700 text-[11px]">
+                    <button
+                      type="button"
+                      onClick={() => setEditorPreview(false)}
+                      className={`px-2.5 py-1 font-semibold transition ${
+                        !editorPreview ? 'bg-purple-500/20 text-purple-200' : 'text-slate-400 hover:text-slate-200'
+                      }`}
+                      aria-pressed={!editorPreview}
+                    >
+                      Écrire
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setEditorPreview(true)}
+                      className={`px-2.5 py-1 font-semibold transition ${
+                        editorPreview ? 'bg-purple-500/20 text-purple-200' : 'text-slate-400 hover:text-slate-200'
+                      }`}
+                      aria-pressed={editorPreview}
+                    >
+                      Aperçu
+                    </button>
+                  </div>
+                </div>
+                {editorPreview ? (
+                  <div className="w-full min-h-[220px] max-h-[50vh] overflow-y-auto rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-3">
+                    {draft.content.trim() ? (
+                      <MathView content={draft.content} className="text-sm leading-relaxed" />
+                    ) : (
+                      <p className="text-xs text-slate-500">Aucun contenu à afficher.</p>
+                    )}
+                  </div>
+                ) : (
+                  <textarea
+                    id="note-content"
+                    value={draft.content}
+                    onChange={(e) => setDraft({ ...draft, content: e.target.value })}
+                    rows={12}
+                    className="w-full bg-slate-950 border border-slate-700 focus:border-purple-500 focus:ring-1 focus:ring-purple-500 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 outline-none resize-y font-mono"
+                    placeholder="Écris ta fiche de révision ici…"
+                  />
+                )}
               </div>
 
               <div className="flex flex-wrap items-center gap-2">
@@ -367,10 +405,9 @@ export const RevisionNotesPanel: React.FC<RevisionNotesPanelProps> = ({ isOpen, 
                             </button>
                           </div>
                         </div>
-                        <p className="text-xs text-slate-400 whitespace-pre-wrap line-clamp-3">
-                          {note.content.slice(0, 220)}
-                          {note.content.length > 220 ? '…' : ''}
-                        </p>
+                        <div className="max-h-28 overflow-hidden rounded-lg">
+                          <MathView content={note.content} className="text-xs text-slate-400 leading-relaxed" />
+                        </div>
                         {note.sources && note.sources.length > 0 && (
                           <p className="text-[10px] text-slate-500">
                             Sources : {note.sources.map((s) => `${s.key ? `[${s.key}] ` : ''}${s.docName}`).join(' · ')}
