@@ -26,6 +26,7 @@ import {
   AlertTriangle,
   TrendingUp,
   Brain,
+  Search,
 } from 'lucide-react';
 import { MathView } from './MathView';
 import { SiDrissLogo } from './SiDrissLogo';
@@ -35,6 +36,7 @@ import { compressImageFile, safeSaveSessions, safeLoadSessions } from '../utils/
 import { extractClientPdfText, hasMeaningfulPdfText } from '../utils/pdfClientExtractor';
 import { useModalA11y } from '../hooks/useModalA11y';
 import { ExercisePickerModal } from './ExercisePickerModal';
+import { AskModal } from './AskModal';
 import { GraphicsGalleryModal } from './GraphicsGalleryModal';
 import { ExportResponseButtons } from './ExportResponseButtons';
 import { useApiKey } from '../hooks/useApiKey';
@@ -137,6 +139,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
   const [speakingMessageId, setSpeakingMessageId] = useState<string | null>(null);
   // Sauts de page demandés par les citations [p.N] de chaque message (clé = id du message).
   const [viewerJumps, setViewerJumps] = useState<Record<string, { page: number; nonce: number }>>({});
+  const [isAskOpen, setIsAskOpen] = useState<boolean>(false);
   // Niveau de contexte des documents officiels : texte intégral (full) ou résumés précalculés (summary).
   const [contextLevel, setContextLevel] = useState<'full' | 'summary'>(() => {
     try {
@@ -1940,6 +1943,17 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
                   <span className="hidden sm:inline font-sans font-semibold">Commandes</span>
                 </button>
 
+                {/* RECHERCHE TRANSVERSALE (ASK) BUTTON */}
+                <button
+                  type="button"
+                  onClick={() => setIsAskOpen(true)}
+                  className="px-2 py-1 rounded-full hover:bg-[#282a2c] text-[#8e918f] hover:text-sky-300 transition flex items-center gap-1 text-xs font-semibold"
+                  title="Recherche transversale dans tous les documents officiels (Ask)"
+                >
+                  <Search className="w-3.5 h-3.5 text-sky-400" />
+                  <span className="hidden md:inline">Recherche</span>
+                </button>
+
                 {/* USER.md / MEMORY.md PROFILE & MEMORY BUTTON */}
                 <button
                   type="button"
@@ -2018,6 +2032,15 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
       </div>
 
       {/* Modals */}
+      <AskModal
+        isOpen={isAskOpen}
+        onClose={() => setIsAskOpen(false)}
+        initialQuestion={input.trim()}
+        onOpenApiKey={() => {
+          setIsAskOpen(false);
+          setIsApiKeyModalOpen(true);
+        }}
+      />
       <ExercisePickerModal
         isOpen={isExercisePickerOpen}
         onClose={() => setIsExercisePickerOpen(false)}
