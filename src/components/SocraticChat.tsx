@@ -134,6 +134,23 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
   const [speakingMessageId, setSpeakingMessageId] = useState<string | null>(null);
   // Sauts de page demandés par les citations [p.N] de chaque message (clé = id du message).
   const [viewerJumps, setViewerJumps] = useState<Record<string, { page: number; nonce: number }>>({});
+  // Niveau de contexte des documents officiels : texte intégral (full) ou résumés précalculés (summary).
+  const [contextLevel, setContextLevel] = useState<'full' | 'summary'>(() => {
+    try {
+      return localStorage.getItem('sidriss_context_level_v1') === 'summary' ? 'summary' : 'full';
+    } catch {
+      return 'full';
+    }
+  });
+  const toggleContextLevel = () => {
+    setContextLevel((prev) => {
+      const next = prev === 'full' ? 'summary' : 'full';
+      try {
+        localStorage.setItem('sidriss_context_level_v1', next);
+      } catch {}
+      return next;
+    });
+  };
 
   // API Key management
   const { apiKey, hasApiKey, getAuthHeaders } = useApiKey();
@@ -941,6 +958,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
           branch,
           studentProfile,
           studentMemory,
+          contextLevel,
         }),
       });
 
@@ -1070,6 +1088,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
               branch,
               studentProfile,
               studentMemory,
+              contextLevel,
             }),
           });
           if (res.ok) {
@@ -1104,6 +1123,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
             branch,
             studentProfile,
             studentMemory,
+            contextLevel,
           }),
         });
 
@@ -1921,8 +1941,28 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
                 </button>
               </div>
 
-              {/* Right Action Buttons (Socratic toggle, Send) */}
+              {/* Right Action Buttons (Context level, Socratic toggle, Send) */}
               <div className="flex items-center gap-2">
+                {/* Context level toggle: full official text vs precomputed insights */}
+                <button
+                  type="button"
+                  onClick={toggleContextLevel}
+                  className={`flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium transition border ${
+                    contextLevel === 'summary'
+                      ? 'bg-sky-500/15 text-sky-300 border-sky-500/30'
+                      : 'bg-[#282a2c] text-[#8e918f] hover:text-[#e3e3e3] border-transparent'
+                  }`}
+                  title={
+                    contextLevel === 'summary'
+                      ? "Contexte docs : Résumé — utilise les résumés précalculés des documents officiels quand ils existent (plus rapide, moins coûteux), sinon le texte complet."
+                      : "Contexte docs : Complet — envoie le texte intégral des documents officiels (bascule vers Résumé pour utiliser les résumés précalculés)."
+                  }
+                  aria-pressed={contextLevel === 'summary'}
+                >
+                  <FileText className="w-3 h-3" />
+                  <span className="text-[11px]">{contextLevel === 'summary' ? 'Résumé' : 'Complet'}</span>
+                </button>
+
                 {/* Socratic Mode Toggle Pill */}
                 <button
                   type="button"
