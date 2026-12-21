@@ -1084,8 +1084,12 @@ export function discoverProgrammeFiles(dir: string, baseDir: string = dir): Disc
 
       results.push(...discoverProgrammeFiles(fullPath, baseDir));
     } else if (entry.isFile()) {
-      // Ignorer les sidecars d'extraction, les fichiers cachés et le README racine
-      if (entry.name.startsWith('.') || entry.name.endsWith('.extracted.txt')) {
+      // Ignorer les sidecars d'extraction / d'insights, les fichiers cachés et le README racine
+      if (
+        entry.name.startsWith('.') ||
+        entry.name.endsWith('.extracted.txt') ||
+        entry.name.endsWith('.insights.json')
+      ) {
         continue;
       }
       if (dir === baseDir && entry.name.toLowerCase() === 'readme.md') {
