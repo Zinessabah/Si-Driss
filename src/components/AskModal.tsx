@@ -1,7 +1,9 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
   AlertCircle,
+  Bookmark,
   BookOpen,
+  Check,
   CheckCircle2,
   FileText,
   Key,
@@ -15,6 +17,8 @@ import { MathView } from './MathView';
 import { useApiKey } from '../hooks/useApiKey';
 import { useBranch } from '../hooks/useBranch';
 import { useModalA11y } from '../hooks/useModalA11y';
+import { saveRevisionNote, deriveNoteTitle } from '../utils/revisionNotes';
+import { detectChapterTagFromText } from '../utils/studentMemory';
 
 interface AskModalProps {
   isOpen: boolean;
@@ -69,6 +73,7 @@ export const AskModal: React.FC<AskModalProps> = ({
   const [modelUsed, setModelUsed] = useState<string>('');
   const [error, setError] = useState<string | null>(null);
   const [errorCode, setErrorCode] = useState<string | null>(null);
+  const [noteSaved, setNoteSaved] = useState<boolean>(false);
   const abortRef = useRef<AbortController | null>(null);
 
   const dialogRef = useModalA11y(isOpen, () => {
@@ -99,6 +104,30 @@ export const AskModal: React.FC<AskModalProps> = ({
     setModelUsed('');
     setError(null);
     setErrorCode(null);
+    setNoteSaved(false);
+  };
+
+  const handleSaveAskNote = async () => {
+    if (!finalAnswer.trim() || noteSaved) return;
+    try {
+      const chapterId = detectChapterTagFromText(`${question}\n${finalAnswer}`, branch);
+      const cleanQuestion = question.trim();
+      await saveRevisionNote({
+        title: deriveNoteTitle(cleanQuestion || finalAnswer),
+        content: cleanQuestion ? `**Question :** ${cleanQuestion}\n\n${finalAnswer}` : finalAnswer,
+        source: 'ask',
+        branch,
+        chapterId: chapterId || null,
+        sources: sources.map((s) => ({
+          key: s.key,
+          docName: s.docName,
+          pages: s.pages,
+          exerciseNumber: s.exerciseNumber,
+          title: s.title,
+        })),
+      });
+      setNoteSaved(true);
+    } catch {}
   };
 
   const handleStop = () => {
@@ -385,12 +414,24 @@ export const AskModal: React.FC<AskModalProps> = ({
 
           {finalAnswer && (
             <div className="rounded-xl border border-sky-500/25 bg-slate-950/70 p-4 space-y-3">
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center justify-between gap-2 flex-wrap">
                 <h3 className="text-xs font-bold text-sky-300 flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4" />
                   Réponse finale
                 </h3>
-                {modelUsed && <span className="text-[10px] text-slate-500 font-mono">{modelUsed}</span>}
+                <div className="flex items-center gap-2">
+                  {modelUsed && <span className="text-[10px] text-slate-500 font-mono">{modelUsed}</span>}
+                  <button
+                    type="button"
+                    onClick={handleSaveAskNote}
+                    disabled={noteSaved}
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-purple-500/15 hover:bg-purple-500/25 text-purple-200 border border-purple-500/30 text-[11px] font-semibold transition disabled:opacity-70 disabled:cursor-default"
+                    title={noteSaved ? 'Note de révision enregistrée' : 'Enregistrer cette réponse comme note de révision'}
+                  >
+                    {noteSaved ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Bookmark className="w-3.5 h-3.5" />}
+                    <span>{noteSaved ? 'Note enregistrée' : 'Enregistrer en note'}</span>
+                  </button>
+                </div>
               </div>
               <MathView content={finalAnswer} className="text-sm leading-relaxed" />
 

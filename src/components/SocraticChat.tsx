@@ -37,6 +37,8 @@ import { extractClientPdfText, hasMeaningfulPdfText } from '../utils/pdfClientEx
 import { useModalA11y } from '../hooks/useModalA11y';
 import { ExercisePickerModal } from './ExercisePickerModal';
 import { AskModal } from './AskModal';
+import { RevisionNotesPanel } from './RevisionNotesPanel';
+import { saveRevisionNote, deriveNoteTitle } from '../utils/revisionNotes';
 import { GraphicsGalleryModal } from './GraphicsGalleryModal';
 import { ExportResponseButtons } from './ExportResponseButtons';
 import { useApiKey } from '../hooks/useApiKey';
@@ -140,6 +142,8 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
   // Sauts de page demandés par les citations [p.N] de chaque message (clé = id du message).
   const [viewerJumps, setViewerJumps] = useState<Record<string, { page: number; nonce: number }>>({});
   const [isAskOpen, setIsAskOpen] = useState<boolean>(false);
+  const [isNotesOpen, setIsNotesOpen] = useState<boolean>(false);
+  const [noteSavedIds, setNoteSavedIds] = useState<Record<string, boolean>>({});
   // Niveau de contexte des documents officiels : texte intégral (full) ou résumés précalculés (summary).
   const [contextLevel, setContextLevel] = useState<'full' | 'summary'>(() => {
     try {
@@ -1205,6 +1209,30 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
     }
   };
 
+  const handleSaveAnswerAsNote = async (msg: ChatMessage) => {
+    if (!msg.content?.trim() || noteSavedIds[msg.id]) return;
+    try {
+      const chapterId = detectChapterTagFromText(msg.content, branch);
+      await saveRevisionNote({
+        title: deriveNoteTitle(msg.content),
+        content: msg.content,
+        source: 'chat',
+        branch,
+        chapterId: chapterId || null,
+        sources: msg.officialSource
+          ? [
+              {
+                docName: msg.officialSource.name,
+                pages: msg.officialSource.pages,
+                title: msg.officialSource.topic || undefined,
+              },
+            ]
+          : undefined,
+      });
+      setNoteSavedIds((prev) => ({ ...prev, [msg.id]: true }));
+    } catch {}
+  };
+
   const copyToClipboard = (text: string, id: string) => {
     try {
       navigator.clipboard.writeText(text);
@@ -1550,6 +1578,31 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
                         <Volume2 className="w-3.5 h-3.5" />
                       )}
                       <span>{speakingMessageId === msg.id ? 'Couper' : 'Écouter'}</span>
+                    </button>
+
+                    {/* Enregistrer la réponse comme note de révision locale */}
+                    <button
+                      type="button"
+                      onClick={() => handleSaveAnswerAsNote(msg)}
+                      disabled={Boolean(noteSavedIds[msg.id])}
+                      className="p-1.5 rounded-lg hover:bg-[#1e1f20] hover:text-[#e3e3e3] transition flex items-center gap-1 text-[11px] disabled:opacity-70 disabled:cursor-default"
+                      title={
+                        noteSavedIds[msg.id]
+                          ? 'Note de révision enregistrée'
+                          : 'Enregistrer cette réponse comme note de révision'
+                      }
+                    >
+                      {noteSavedIds[msg.id] ? (
+                        <>
+                          <Check className="w-3.5 h-3.5 text-emerald-400" />
+                          <span className="text-emerald-400">Note enregistrée</span>
+                        </>
+                      ) : (
+                        <>
+                          <Bookmark className="w-3.5 h-3.5" />
+                          <span>Note</span>
+                        </>
+                      )}
                     </button>
 
                     <div className="h-3 w-px bg-[#3c4043] mx-1" />
@@ -1954,6 +2007,17 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
                   <span className="hidden md:inline">Recherche</span>
                 </button>
 
+                {/* NOTES DE RÉVISION BUTTON */}
+                <button
+                  type="button"
+                  onClick={() => setIsNotesOpen(true)}
+                  className="px-2 py-1 rounded-full hover:bg-[#282a2c] text-[#8e918f] hover:text-purple-300 transition flex items-center gap-1 text-xs font-semibold"
+                  title="Notes de révision (stockage local du navigateur)"
+                >
+                  <Bookmark className="w-3.5 h-3.5 text-purple-400" />
+                  <span className="hidden md:inline">Notes</span>
+                </button>
+
                 {/* USER.md / MEMORY.md PROFILE & MEMORY BUTTON */}
                 <button
                   type="button"
@@ -2041,6 +2105,7 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
           setIsApiKeyModalOpen(true);
         }}
       />
+      <RevisionNotesPanel isOpen={isNotesOpen} onClose={() => setIsNotesOpen(false)} />
       <ExercisePickerModal
         isOpen={isExercisePickerOpen}
         onClose={() => setIsExercisePickerOpen(false)}
