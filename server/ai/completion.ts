@@ -13,6 +13,8 @@ import {
   type ClientMessage,
 } from './adapters';
 import { pipeSseEvents, sseWrite } from './sse';
+import { ThinkingFilter, stripThinkingTags } from './thinkingFilter';
+import { isTruncatedFinishReason } from './finishReason';
 
 export function trimUpstreamError(text: string, max = 300): string {
   const clean = String(text || '').replace(/\s+/g, ' ').trim();
@@ -211,13 +213,17 @@ export async function streamUnifiedChat(
     );
 
     console.log(`[Stream] Provider: gemini | Model: ${usedModel}`);
+    const thinkFilter = new ThinkingFilter();
     for await (const chunk of streamResult) {
       if (res.writableEnded || res.destroyed) break;
       const text = chunk.text;
       if (text) {
-        sseWrite(res, { text });
+        const clean = thinkFilter.feed(text);
+        if (clean) sseWrite(res, { text: clean });
       }
     }
+    const tail = thinkFilter.flush();
+    if (tail) sseWrite(res, { text: tail });
     return;
   }
 
@@ -255,14 +261,18 @@ export async function streamUnifiedChat(
     if (!apiRes.body) throw new Error('Corps de réponse Anthropic vide.');
 
     // (Architecture) Parser SSE partagé — plus de boucle de lecture dupliquée
+    const thinkFilter = new ThinkingFilter();
     await pipeSseEvents(apiRes.body, {
       shouldStop: () => res.writableEnded || res.destroyed,
       onEvent: (parsed) => {
         if (parsed.type === 'content_block_delta' && parsed.delta?.text) {
-          sseWrite(res, { text: parsed.delta.text });
+          const clean = thinkFilter.feed(parsed.delta.text);
+          if (clean) sseWrite(res, { text: clean });
         }
       },
     });
+    const tail = thinkFilter.flush();
+    if (tail) sseWrite(res, { text: tail });
     return;
   }
 
@@ -312,15 +322,19 @@ export async function streamUnifiedChat(
   if (!apiRes.body) throw new Error('Corps de flux vide.');
 
   // (Architecture) Parser SSE partagé — plus de boucle de lecture dupliquée
+  const thinkFilter = new ThinkingFilter();
   await pipeSseEvents(apiRes.body, {
     shouldStop: () => res.writableEnded || res.destroyed,
     onEvent: (parsed) => {
       const chunkText = parsed.choices?.[0]?.delta?.content || '';
       if (chunkText) {
-        sseWrite(res, { text: chunkText });
+        const clean = thinkFilter.feed(chunkText);
+        if (clean) sseWrite(res, { text: clean });
       }
     },
   });
+  const tail = thinkFilter.flush();
+  if (tail) sseWrite(res, { text: tail });
 }
 
 export async function generateUnifiedCompletion(
@@ -356,7 +370,7 @@ export async function generateUnifiedCompletion(
         }),
       'Gemini Complete'
     );
-    return { text: response.text || '', model: usedModel };
+    return { text: stripThinkingTags(response.text || ''), model: usedModel };
   }
 
   if (provider === 'anthropic') {
@@ -389,7 +403,7 @@ export async function generateUnifiedCompletion(
     }
 
     const data: any = await apiRes.json();
-    const text = data.content?.[0]?.text || '';
+    const text = stripThinkingTags(data.content?.[0]?.text || '');
     return { text, model };
   }
 
@@ -450,7 +464,7 @@ export async function generateUnifiedCompletion(
       });
       if (retryRes.ok) {
         const retryData: any = await retryRes.json();
-        return { text: retryData.choices?.[0]?.message?.content || '', model };
+        return { text: stripThinkingTags(retryData.choices?.[0]?.message?.content || ''), model };
       }
     }
 
@@ -459,6 +473,6 @@ export async function generateUnifiedCompletion(
   }
 
   const data: any = await apiRes.json();
-  const text = data.choices?.[0]?.message?.content || '';
+  const text = stripThinkingTags(data.choices?.[0]?.message?.content || '');
   return { text, model };
 }
