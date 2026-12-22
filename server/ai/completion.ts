@@ -54,6 +54,20 @@ function isFatalClientError(err: any): boolean {
   );
 }
 
+/**
+ * Quota journalier/crédit épuisé pour CE modèle (et non une simple limite
+ * par minute). Ces erreurs ne doivent pas masquer une erreur transitoire
+ * (503 haute demande) rencontrée sur le modèle principal.
+ */
+function isGeminiQuotaExhaustedError(err: any): boolean {
+  const msg = String(err?.message || err || '').toLowerCase();
+  return (
+    msg.includes('exceeded your current quota') ||
+    msg.includes('insufficient_quota') ||
+    msg.includes('billing details')
+  );
+}
+
 function sleepWithSignal(ms: number, signal?: AbortSignal): Promise<void> {
   if (signal?.aborted) return Promise.resolve();
   return new Promise((resolve) => {
@@ -76,13 +90,16 @@ async function runGeminiWithFailover<T>(
   signal?: AbortSignal
 ): Promise<{ result: T; model: string }> {
   let lastError: any = null;
+  let transientError: any = null;
+  let quotaError: any = null;
+  let otherError: any = null;
   let sawTransient = false;
 
   for (let round = 0; round < 2; round++) {
     const models = round === 0 ? candidateModels : candidateModels.slice(0, Math.min(2, candidateModels.length));
     for (let i = 0; i < models.length; i++) {
       if (signal?.aborted) {
-        throw lastError || new Error('Requête annulée par le client.');
+        throw transientError || quotaError || otherError || lastError || new Error('Requête annulée par le client.');
       }
       const mod = models[i];
       try {
@@ -94,11 +111,20 @@ async function runGeminiWithFailover<T>(
         if (isFatalClientError(err) || signal?.aborted) {
           throw err;
         }
+        if (isGeminiQuotaExhaustedError(err)) {
+          // Quota d'un modèle de repli : on continue vers le suivant sans
+          // écraser une éventuelle erreur transitoire du modèle principal.
+          quotaError = quotaError || err;
+          continue;
+        }
         if (isTransientUpstreamError(err)) {
+          transientError = transientError || err;
           sawTransient = true;
           if (i < models.length - 1) {
             await sleepWithSignal(600 + Math.floor(Math.random() * 400), signal);
           }
+        } else {
+          otherError = err;
         }
       }
     }
@@ -107,7 +133,7 @@ async function runGeminiWithFailover<T>(
     await sleepWithSignal(1800 + Math.floor(Math.random() * 500), signal);
   }
 
-  throw lastError || new Error('Erreur de connexion Gemini.');
+  throw transientError || quotaError || otherError || lastError || new Error('Erreur de connexion Gemini.');
 }
 
 async function fetchWithTransientRetry(
