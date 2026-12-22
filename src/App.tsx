@@ -360,7 +360,7 @@ export default function App() {
               { id: 'waves' as const, label: 'Ondes (Propagation)', subject: 'physique' as const, icon: Waves, color: 'text-sky-400' },
               { id: 'diffraction' as const, label: 'Diffraction (Cuve & Laser)', subject: 'physique' as const, icon: Maximize2, color: 'text-cyan-400' },
               { id: 'dispersion' as const, label: 'Dispersion (Prisme & Eau)', subject: 'physique' as const, icon: Palette, color: 'text-amber-400' },
-              { id: 'rlc' as const, label: 'RC & RLC', subject: 'physique' as const, icon: Zap, color: 'text-blue-400' },
+              { id: 'rlc' as const, label: 'RL · RC · RLC', subject: 'physique' as const, icon: Zap, color: 'text-blue-400' },
               { id: 'rc-exao' as const, label: 'RC ExAO (Charge & Décharge)', subject: 'physique' as const, icon: Activity, color: 'text-rose-400' },
               { id: 'am' as const, label: 'Modulation AM (PC)', subject: 'physique' as const, icon: Radio, color: 'text-emerald-400' },
               { id: 'mechanics' as const, label: 'Chute & Euler', subject: 'physique' as const, icon: Compass, color: 'text-sky-400' },
