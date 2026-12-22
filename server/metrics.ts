@@ -13,6 +13,30 @@ export interface MetricEvent {
   detail: string;
   ai: string;
   rag: string;
+  /** Profil inscrit à l'origine de l'événement (si authentifié). */
+  userId?: string;
+  userRole?: 'student' | 'teacher' | 'unknown';
+  lycee?: string;
+  ville?: string;
+}
+
+export interface RequestProfile {
+  userId?: string;
+  role: 'student' | 'teacher' | 'unknown';
+  lycee?: string;
+  ville?: string;
+}
+
+/** Extrait le profil inscrit rattaché à la requête (req.user posé par requireAuth). */
+export function getRequestProfile(req: Request): RequestProfile {
+  const user = (req as any)?.user;
+  const role = user?.role === 'student' || user?.role === 'teacher' ? user.role : 'unknown';
+  return {
+    ...(typeof user?.id === 'string' && user.id ? { userId: user.id } : {}),
+    role,
+    ...(typeof user?.lycee === 'string' && user.lycee.trim() ? { lycee: user.lycee.trim() } : {}),
+    ...(typeof user?.ville === 'string' && user.ville.trim() ? { ville: user.ville.trim() } : {}),
+  };
 }
 
 export interface MetricsState {
@@ -28,6 +52,10 @@ export interface MetricsState {
   aiProviders: Record<string, number>;
   regions: Record<string, number>;
   isps: Record<string, number>;
+  /** Activité rattachée aux profils inscrits (rôle, lycée, ville). */
+  userActivityByRole: { student: number; teacher: number; unknown: number };
+  userActivityByLycee: Record<string, number>;
+  userActivityByVille: Record<string, number>;
   recentEvents: MetricEvent[];
   startedAt: string;
   lastUpdatedAt: string;
@@ -69,6 +97,9 @@ function createEmptyState(): MetricsState {
     aiProviders: {},
     regions: {},
     isps: {},
+    userActivityByRole: { student: 0, teacher: 0, unknown: 0 },
+    userActivityByLycee: {},
+    userActivityByVille: {},
     recentEvents: [],
     startedAt: now,
     lastUpdatedAt: now,
@@ -125,6 +156,9 @@ function createDemoState(): MetricsState {
       "Orange Maroc": 18,
       "Réseau Établissement": 4,
     },
+    userActivityByRole: { student: 0, teacher: 0, unknown: 0 },
+    userActivityByLycee: {},
+    userActivityByVille: {},
     recentEvents: [],
     startedAt: new Date().toISOString(),
     lastUpdatedAt: new Date().toISOString(),
@@ -154,6 +188,9 @@ function loadMetrics(): MetricsState {
         aiProviders: { ...(parsed.aiProviders || {}) },
         regions: { ...(parsed.regions || {}) },
         isps: { ...(parsed.isps || {}) },
+        userActivityByRole: { student: 0, teacher: 0, unknown: 0, ...(parsed.userActivityByRole || {}) },
+        userActivityByLycee: { ...(parsed.userActivityByLycee || {}) },
+        userActivityByVille: { ...(parsed.userActivityByVille || {}) },
       };
     }
   } catch (err) {
@@ -259,6 +296,7 @@ export function recordChatEvent(
   const region = detectRegionFromReq(req);
   const provider = normalizeProviderName(options.provider);
   const chapter = detectChapterFromText(options.userText);
+  const profile = getRequestProfile(req);
 
   // Incrémentation des compteurs
   inMemoryState.totalQuestions += 1;
@@ -266,6 +304,15 @@ export function recordChatEvent(
   inMemoryState.chapters[chapter.name] = (inMemoryState.chapters[chapter.name] || 0) + 1;
   inMemoryState.aiProviders[provider] = (inMemoryState.aiProviders[provider] || 0) + 1;
   inMemoryState.regions[region] = (inMemoryState.regions[region] || 0) + 1;
+  inMemoryState.userActivityByRole[profile.role] = (inMemoryState.userActivityByRole[profile.role] || 0) + 1;
+  if (profile.lycee) {
+    inMemoryState.userActivityByLycee[profile.lycee] =
+      (inMemoryState.userActivityByLycee[profile.lycee] || 0) + 1;
+  }
+  if (profile.ville) {
+    inMemoryState.userActivityByVille[profile.ville] =
+      (inMemoryState.userActivityByVille[profile.ville] || 0) + 1;
+  }
 
   // Visiteur quotidien anonyme (SHA-256 sans stockage d'IP)
   const today = new Date().toISOString().slice(0, 10);
@@ -289,6 +336,10 @@ export function recordChatEvent(
     detail: (options.userText || '').slice(0, 75).trim() || chapter.name,
     ai: options.provider || 'Gemini',
     rag: options.ragStatus || 'Vérifié RAG',
+    ...(profile.userId ? { userId: profile.userId } : {}),
+    userRole: profile.role,
+    ...(profile.lycee ? { lycee: profile.lycee } : {}),
+    ...(profile.ville ? { ville: profile.ville } : {}),
   };
 
   inMemoryState.recentEvents.unshift(newEvent);
@@ -313,9 +364,19 @@ export function recordSimulationEvent(
 ): void {
   const branch = options.branch === 'SM' ? 'SM' : 'PC';
   const region = detectRegionFromReq(req);
+  const profile = getRequestProfile(req);
 
   inMemoryState.totalSimulations += 1;
   inMemoryState.regions[region] = (inMemoryState.regions[region] || 0) + 1;
+  inMemoryState.userActivityByRole[profile.role] = (inMemoryState.userActivityByRole[profile.role] || 0) + 1;
+  if (profile.lycee) {
+    inMemoryState.userActivityByLycee[profile.lycee] =
+      (inMemoryState.userActivityByLycee[profile.lycee] || 0) + 1;
+  }
+  if (profile.ville) {
+    inMemoryState.userActivityByVille[profile.ville] =
+      (inMemoryState.userActivityByVille[profile.ville] || 0) + 1;
+  }
 
   const newEvent: MetricEvent = {
     id: `ev-sim-${Date.now()}`,
@@ -326,6 +387,10 @@ export function recordSimulationEvent(
     detail: options.detail || options.simulatorName,
     ai: 'Simulateur ExAO',
     rag: 'Pasco / ExAO',
+    ...(profile.userId ? { userId: profile.userId } : {}),
+    userRole: profile.role,
+    ...(profile.lycee ? { lycee: profile.lycee } : {}),
+    ...(profile.ville ? { ville: profile.ville } : {}),
   };
 
   inMemoryState.recentEvents.unshift(newEvent);
@@ -456,6 +521,13 @@ export function getAggregatedMetrics(filterBranch?: string, period?: string) {
   const todayUnique = (inMemoryState.uniqueDailyVisitors[today] || []).length;
   const estimatedTotalUnique = Object.values(inMemoryState.uniqueDailyVisitors).reduce((acc, v) => acc + v.length, 0);
 
+  // Activité rattachée aux profils inscrits (rôle, lycée, ville)
+  const serializeActivity = (record: Record<string, number>) =>
+    Object.entries(record)
+      .filter(([, count]) => count > 0)
+      .map(([name, count]) => ({ name, count }))
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+
   return {
     kpis: {
       uniqueStudents: estimatedTotalUnique,
@@ -471,6 +543,11 @@ export function getAggregatedMetrics(filterBranch?: string, period?: string) {
     isps: ispSummary,
     chapters: chaptersSummary,
     aiProviders: aiSummary,
+    userActivity: {
+      byRole: { ...inMemoryState.userActivityByRole },
+      byLycee: serializeActivity(inMemoryState.userActivityByLycee),
+      byVille: serializeActivity(inMemoryState.userActivityByVille),
+    },
     recentEvents: inMemoryState.recentEvents,
     server: {
       uptimeSeconds: Math.round(process.uptime()),

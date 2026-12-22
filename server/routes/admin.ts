@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { requireAdmin, adminLimiter } from '../security';
 import { getAggregatedMetrics, recordSimulationEvent, resetMetrics, seedDemoMetrics } from '../metrics';
+import { getAuthStore } from '../auth/instance';
 
 export function createAdminRouter(): Router {
   const router = Router();
@@ -36,15 +37,34 @@ export function createAdminRouter(): Router {
    * Renvoie l'intégralité des indicateurs, compteurs et journaux d'activité en temps réel.
    * Protégé par x-admin-token.
    */
-  router.get('/admin/metrics', adminLimiter, requireAdmin, (req, res) => {
+  router.get('/admin/metrics', adminLimiter, requireAdmin, async (req, res) => {
     try {
       const branchFilter = typeof req.query.branch === 'string' ? req.query.branch : undefined;
       const period = typeof req.query.period === 'string' ? req.query.period : undefined;
       const metrics = getAggregatedMetrics(branchFilter, period);
-      return res.json(metrics);
+      // Agrégats des comptes inscrits (élèves / professeurs par lycée et ville),
+      // ajoutés au format existant pour le dashboard analytics externe.
+      let registrations;
+      try {
+        registrations = await getAuthStore().getRegistrationSummary();
+      } catch (regErr: any) {
+        console.warn('[Admin] Agrégats inscriptions indisponibles :', regErr?.message || regErr);
+      }
+      return res.json({ ...metrics, ...(registrations ? { registrations } : {}) });
     } catch (err: any) {
       console.error('[Admin] Erreur lors de la récupération des métriques:', err);
       return res.status(500).json({ error: 'Erreur interne de télémétrie.' });
+    }
+  });
+
+  /** Agrégats anonymisés des comptes inscrits (pour le dashboard externe). */
+  router.get('/admin/registrations', adminLimiter, requireAdmin, async (_req, res) => {
+    try {
+      const summary = await getAuthStore().getRegistrationSummary();
+      return res.json(summary);
+    } catch (err: any) {
+      console.error('[Admin] Erreur agrégats inscriptions :', err?.message || err);
+      return res.status(500).json({ error: 'Erreur interne des inscriptions.' });
     }
   });
 

@@ -190,6 +190,46 @@ export class AuthStore {
     return user ? toPublicUser(user) : null;
   }
 
+  async listPublicUsers(): Promise<PublicUser[]> {
+    await this.waitForWrites();
+    return this.readUsers().map(toPublicUser);
+  }
+
+  /** Agrégats pour le dashboard analytics externe (jamais d'email ni de hash). */
+  async getRegistrationSummary(): Promise<{
+    total: number;
+    students: number;
+    teachers: number;
+    byLycee: { name: string; count: number }[];
+    byVille: { name: string; count: number }[];
+  }> {
+    await this.waitForWrites();
+    const users = this.readUsers();
+    const byLycee: Record<string, number> = {};
+    const byVille: Record<string, number> = {};
+    let students = 0;
+    let teachers = 0;
+    for (const user of users) {
+      if (user.role === 'teacher') teachers++;
+      else students++;
+      const lycee = String(user.lycee || '').trim() || 'Non renseigné';
+      const ville = String(user.ville || '').trim() || 'Non renseignée';
+      byLycee[lycee] = (byLycee[lycee] || 0) + 1;
+      byVille[ville] = (byVille[ville] || 0) + 1;
+    }
+    const toSorted = (record: Record<string, number>) =>
+      Object.entries(record)
+        .map(([name, count]) => ({ name, count }))
+        .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+    return {
+      total: users.length,
+      students,
+      teachers,
+      byLycee: toSorted(byLycee),
+      byVille: toSorted(byVille),
+    };
+  }
+
   /** Crée une session et retourne le jeton brut (à placer dans le cookie HttpOnly). */
   async createSession(userId: string, ttlDays: number = SESSION_TTL_DAYS): Promise<CreatedSession> {
     const token = crypto.randomBytes(32).toString('base64url');

@@ -136,6 +136,54 @@ test('AuthStore : sessions (création, lecture, révocation, expiration, purge)'
   }
 });
 
+test('AuthStore : agrégats d’inscriptions par rôle, lycée et ville (sans données sensibles)', async () => {
+  const { dir, store } = makeStore();
+  try {
+    await store.createUser({
+      email: 'e1@exemple.ma',
+      passwordHash: 'h',
+      role: 'student',
+      lycee: 'Lycée Ibn Sina',
+      ville: 'Rabat',
+    });
+    await store.createUser({
+      email: 'e2@exemple.ma',
+      passwordHash: 'h',
+      role: 'student',
+      lycee: 'Lycée Ibn Sina',
+      ville: 'Salé',
+    });
+    await store.createUser({
+      email: 'p1@exemple.ma',
+      passwordHash: 'h',
+      role: 'teacher',
+      lycee: 'Lycée Al Massira',
+      ville: 'Casablanca',
+    });
+
+    const summary = await store.getRegistrationSummary();
+    assert.equal(summary.total, 3);
+    assert.equal(summary.students, 2);
+    assert.equal(summary.teachers, 1);
+    assert.deepEqual(summary.byLycee, [
+      { name: 'Lycée Ibn Sina', count: 2 },
+      { name: 'Lycée Al Massira', count: 1 },
+    ]);
+    assert.deepEqual(summary.byVille, [
+      { name: 'Casablanca', count: 1 },
+      { name: 'Rabat', count: 1 },
+      { name: 'Salé', count: 1 },
+    ]);
+    assert.equal(JSON.stringify(summary).includes('exemple.ma'), false);
+
+    const users = await store.listPublicUsers();
+    assert.equal(users.length, 3);
+    assert.equal(users.every((u) => !('passwordHash' in u)), true);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test('AuthStore : données invalides refusées', async () => {
   const { dir, store } = makeStore();
   try {
