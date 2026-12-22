@@ -10,6 +10,7 @@ import {
 import { getAuthStore } from './instance';
 import { hashPassword, validatePassword, verifyPassword } from './passwords';
 import { clearSessionCookie, getSessionTokenFromRequest, setSessionCookie } from './cookies';
+import { recordAuthEvent, type AuthEventPayload } from '../metrics';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const MAX_EMAIL_LENGTH = 254;
@@ -63,12 +64,28 @@ function getDummyHash(): Promise<string> {
   return dummyHashPromise;
 }
 
+export interface AuthRouterOptions {
+  /** Hook d'observabilité (par défaut : enregistrement dans les métriques). */
+  onAuthEvent?: (req: any, payload: AuthEventPayload) => void;
+}
+
 /**
  * Routes d'inscription / connexion (élèves et professeurs).
  * POST /api/auth/register, /api/auth/login, /api/auth/logout ; GET /api/auth/me.
  */
-export function createAuthRouter(store: AuthStore = getAuthStore()): Router {
+export function createAuthRouter(
+  store: AuthStore = getAuthStore(),
+  options: AuthRouterOptions = {}
+): Router {
   const router = Router();
+  const notifyAuthEvent = options.onAuthEvent || recordAuthEvent;
+  const emitAuthEvent = (req: any, payload: AuthEventPayload) => {
+    try {
+      notifyAuthEvent(req, payload);
+    } catch (err: any) {
+      console.warn('[Auth] Impossible d’enregistrer l’événement de compte :', err?.message || err);
+    }
+  };
 
   const noStore = (_req: any, res: any, next: any) => {
     res.setHeader('Cache-Control', 'no-store');
@@ -87,6 +104,10 @@ export function createAuthRouter(store: AuthStore = getAuthStore()): Router {
       const user = await store.createUser({ email, passwordHash, role, lycee, ville });
       const session = await store.createSession(user.id);
       setSessionCookie(res, session.token, session.expiresAt);
+      emitAuthEvent(req, {
+        action: 'register',
+        user: { id: user.id, role: user.role, lycee: user.lycee, ville: user.ville },
+      });
       return res.status(201).json({ user });
     } catch (err: any) {
       if (err instanceof AuthStoreError && err.code === 'EMAIL_TAKEN') {
@@ -123,7 +144,17 @@ export function createAuthRouter(store: AuthStore = getAuthStore()): Router {
 
       const session = await store.createSession(userRecord.id);
       setSessionCookie(res, session.token, session.expiresAt);
-      return res.json({ user: toPublicUser(userRecord) });
+      const publicUser = toPublicUser(userRecord);
+      emitAuthEvent(req, {
+        action: 'login',
+        user: {
+          id: publicUser.id,
+          role: publicUser.role,
+          lycee: publicUser.lycee,
+          ville: publicUser.ville,
+        },
+      });
+      return res.json({ user: publicUser });
     } catch (err: any) {
       console.error('[Auth] Erreur connexion :', err?.message || err);
       return res.status(500).json({ error: 'AUTH_ERROR', message: 'Erreur lors de la connexion.' });

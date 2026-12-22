@@ -42,15 +42,22 @@ export function createAdminRouter(): Router {
       const branchFilter = typeof req.query.branch === 'string' ? req.query.branch : undefined;
       const period = typeof req.query.period === 'string' ? req.query.period : undefined;
       const metrics = getAggregatedMetrics(branchFilter, period);
-      // Agrégats des comptes inscrits (élèves / professeurs par lycée et ville),
-      // ajoutés au format existant pour le dashboard analytics externe.
+      // Agrégats des comptes inscrits (élèves / professeurs par lycée et ville)
+      // et des sessions actives, ajoutés au format existant pour le dashboard externe.
       let registrations;
+      let sessions;
       try {
-        registrations = await getAuthStore().getRegistrationSummary();
+        const authStore = getAuthStore();
+        registrations = await authStore.getRegistrationSummary();
+        sessions = await authStore.getActiveSessionSummary();
       } catch (regErr: any) {
         console.warn('[Admin] Agrégats inscriptions indisponibles :', regErr?.message || regErr);
       }
-      return res.json({ ...metrics, ...(registrations ? { registrations } : {}) });
+      return res.json({
+        ...metrics,
+        ...(registrations ? { registrations } : {}),
+        ...(sessions ? { sessions } : {}),
+      });
     } catch (err: any) {
       console.error('[Admin] Erreur lors de la récupération des métriques:', err);
       return res.status(500).json({ error: 'Erreur interne de télémétrie.' });
@@ -73,11 +80,27 @@ export function createAdminRouter(): Router {
    * Réinitialise les compteurs à 0 (ou restaure la démo si seedDemo=true).
    * Protégé par x-admin-token.
    */
-  router.post('/admin/metrics/reset', adminLimiter, requireAdmin, (req, res) => {
+  router.post('/admin/metrics/reset', adminLimiter, requireAdmin, async (req, res) => {
     try {
       const seedDemo = Boolean(req.body?.seedDemo);
       const metrics = seedDemo ? seedDemoMetrics() : resetMetrics(true);
-      return res.json({ ok: true, metrics: getAggregatedMetrics() });
+      let registrations;
+      let sessions;
+      try {
+        const authStore = getAuthStore();
+        registrations = await authStore.getRegistrationSummary();
+        sessions = await authStore.getActiveSessionSummary();
+      } catch (regErr: any) {
+        console.warn('[Admin] Agrégats comptes indisponibles après reset :', regErr?.message || regErr);
+      }
+      return res.json({
+        ok: true,
+        metrics: {
+          ...getAggregatedMetrics(),
+          ...(registrations ? { registrations } : {}),
+          ...(sessions ? { sessions } : {}),
+        },
+      });
     } catch (err: any) {
       console.error('[Admin] Erreur lors de la réinitialisation des métriques:', err);
       return res.status(500).json({ error: 'Erreur lors de la réinitialisation.' });

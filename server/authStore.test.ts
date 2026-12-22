@@ -184,6 +184,55 @@ test('AuthStore : agrégats d’inscriptions par rôle, lycée et ville (sans do
   }
 });
 
+test('AuthStore : résumé des sessions actives (rôle, lycée, ville, sans email)', async () => {
+  const { dir, store } = makeStore();
+  try {
+    const student = await store.createUser({
+      email: 'e1@exemple.ma',
+      passwordHash: 'h',
+      role: 'student',
+      lycee: 'Lycée Ibn Sina',
+      ville: 'Rabat',
+    });
+    const teacher = await store.createUser({
+      email: 'p1@exemple.ma',
+      passwordHash: 'h',
+      role: 'teacher',
+      lycee: 'Lycée Al Massira',
+      ville: 'Casablanca',
+    });
+    const studentSession = await store.createSession(student.id);
+    const teacherSession = await store.createSession(teacher.id);
+    await store.createSession(student.id, -1); // session expirée
+
+    const summary = await store.getActiveSessionSummary();
+    assert.equal(summary.activeSessions, 2);
+    assert.equal(summary.activeUsers, 2);
+    assert.deepEqual(summary.byRole, { student: 1, teacher: 1 });
+    assert.deepEqual(summary.byLycee, [
+      { name: 'Lycée Al Massira', count: 1 },
+      { name: 'Lycée Ibn Sina', count: 1 },
+    ]);
+    assert.deepEqual(summary.byVille, [
+      { name: 'Casablanca', count: 1 },
+      { name: 'Rabat', count: 1 },
+    ]);
+    assert.equal(summary.recent.length, 2);
+    assert.equal(summary.recent.some((r) => r.role === 'teacher'), true);
+    assert.equal(JSON.stringify(summary).includes('exemple.ma'), false);
+
+    // Après révocation, la session n'est plus comptée
+    await store.revokeSession(teacherSession.token);
+    const afterRevoke = await store.getActiveSessionSummary();
+    assert.equal(afterRevoke.activeSessions, 1);
+    assert.equal(afterRevoke.activeUsers, 1);
+    assert.equal(afterRevoke.byRole.teacher, 0);
+    assert.ok(studentSession.token);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test('AuthStore : données invalides refusées', async () => {
   const { dir, store } = makeStore();
   try {

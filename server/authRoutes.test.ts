@@ -8,21 +8,24 @@ import http from 'node:http';
 import { AuthStore } from './auth/store';
 import { createAuthRouter } from './auth/routes';
 import { createRequireAuth } from './auth/middleware';
+import type { AuthEventPayload } from './metrics';
 
 interface TestServer {
   baseUrl: string;
   close: () => Promise<void>;
   store: AuthStore;
   dir: string;
+  authEvents: AuthEventPayload[];
 }
 
 async function startTestServer(): Promise<TestServer> {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sidriss-authroutes-'));
   const store = new AuthStore(dir);
+  const authEvents: AuthEventPayload[] = [];
   const app = express();
   app.use(express.json());
   app.use('/api', createRequireAuth(store));
-  app.use('/api', createAuthRouter(store));
+  app.use('/api', createAuthRouter(store, { onAuthEvent: (_req, event) => authEvents.push(event) }));
   app.get('/api/ai-status', (_req, res) => res.json({ ok: true }));
   app.post('/api/protected', (req, res) => res.json({ user: req.user }));
   // Simule une route admin protégée par jeton (bypass session)
@@ -36,6 +39,7 @@ async function startTestServer(): Promise<TestServer> {
     baseUrl: `http://127.0.0.1:${port}`,
     store,
     dir,
+    authEvents,
     close: () =>
       new Promise<void>((resolve) => {
         server.close(() => {
@@ -206,6 +210,60 @@ test('login / logout : erreurs génériques, session révoquée', async () => {
 
     const meAfter = await fetch(`${srv.baseUrl}/api/auth/me`, { headers: { Cookie: cookie } });
     assert.equal(meAfter.status, 401);
+  } finally {
+    await srv.close();
+  }
+});
+
+test('événements d’inscription et de connexion émis pour le dashboard (profil sans email)', async () => {
+  const srv = await startTestServer();
+  try {
+    const teacher = {
+      ...VALID_REGISTER,
+      role: 'teacher',
+      email: 'prof@exemple.ma',
+      lycee: 'Lycée Al Massira',
+      ville: 'Casablanca',
+    };
+    const reg = await fetch(`${srv.baseUrl}/api/auth/register`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(teacher),
+    });
+    assert.equal(reg.status, 201);
+    const regBody = await reg.json();
+    assert.equal(srv.authEvents.length, 1);
+    assert.deepEqual(srv.authEvents[0], {
+      action: 'register',
+      user: {
+        id: regBody.user.id,
+        role: 'teacher',
+        lycee: 'Lycée Al Massira',
+        ville: 'Casablanca',
+      },
+    });
+
+    // Échec de connexion : aucun événement
+    const failed = await fetch(`${srv.baseUrl}/api/auth/login`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: teacher.email, password: 'MauvaisMotDePasse' }),
+    });
+    assert.equal(failed.status, 401);
+    assert.equal(srv.authEvents.length, 1);
+
+    // Connexion réussie : événement login
+    const login = await fetch(`${srv.baseUrl}/api/auth/login`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: teacher.email, password: teacher.password }),
+    });
+    assert.equal(login.status, 200);
+    assert.equal(srv.authEvents.length, 2);
+    assert.equal(srv.authEvents[1].action, 'login');
+    assert.equal(srv.authEvents[1].user.role, 'teacher');
+    assert.equal(JSON.stringify(srv.authEvents).includes('prof@exemple.ma'), false);
+    assert.equal(JSON.stringify(srv.authEvents).includes(teacher.password), false);
   } finally {
     await srv.close();
   }

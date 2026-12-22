@@ -230,6 +230,67 @@ export class AuthStore {
     };
   }
 
+  /**
+   * Agrégats des sessions actuellement valides (comptes connectés), sans email
+   * ni jeton. Sert au dashboard analytics pour afficher les connexions sans
+   * attendre un nouvel événement.
+   */
+  async getActiveSessionSummary(): Promise<{
+    activeSessions: number;
+    activeUsers: number;
+    byRole: { student: number; teacher: number };
+    byLycee: { name: string; count: number }[];
+    byVille: { name: string; count: number }[];
+    recent: { createdAt: string; role: UserRole; lycee: string; ville: string }[];
+  }> {
+    await this.waitForWrites();
+    const now = Date.now();
+    const users = this.readUsers();
+    const usersById = new Map(users.map((u) => [u.id, u]));
+    const activeSessions = this.readSessions()
+      .filter((s) => {
+        const exp = Date.parse(s.expiresAt);
+        return Number.isFinite(exp) && exp > now && usersById.has(s.userId);
+      })
+      .sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt));
+
+    const uniqueUserIds = new Set(activeSessions.map((s) => s.userId));
+    const byLycee: Record<string, number> = {};
+    const byVille: Record<string, number> = {};
+    let students = 0;
+    let teachers = 0;
+    for (const userId of uniqueUserIds) {
+      const user = usersById.get(userId)!;
+      if (user.role === 'teacher') teachers++;
+      else students++;
+      const lycee = String(user.lycee || '').trim() || 'Non renseigné';
+      const ville = String(user.ville || '').trim() || 'Non renseignée';
+      byLycee[lycee] = (byLycee[lycee] || 0) + 1;
+      byVille[ville] = (byVille[ville] || 0) + 1;
+    }
+    const toSorted = (record: Record<string, number>) =>
+      Object.entries(record)
+        .map(([name, count]) => ({ name, count }))
+        .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+
+    return {
+      activeSessions: activeSessions.length,
+      activeUsers: uniqueUserIds.size,
+      byRole: { student: students, teacher: teachers },
+      byLycee: toSorted(byLycee),
+      byVille: toSorted(byVille),
+      recent: activeSessions.slice(0, 10).map((s) => {
+        const user = usersById.get(s.userId)!;
+        return {
+          createdAt: s.createdAt,
+          role: user.role,
+          lycee: String(user.lycee || '').trim() || 'Non renseigné',
+          ville: String(user.ville || '').trim() || 'Non renseignée',
+        };
+      }),
+    };
+  }
+
   /** Crée une session et retourne le jeton brut (à placer dans le cookie HttpOnly). */
   async createSession(userId: string, ttlDays: number = SESSION_TTL_DAYS): Promise<CreatedSession> {
     const token = crypto.randomBytes(32).toString('base64url');

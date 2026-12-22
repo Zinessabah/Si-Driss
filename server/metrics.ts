@@ -7,12 +7,14 @@ import { ROOT_DIR } from './config';
 export interface MetricEvent {
   id: string;
   timestamp: string;
-  branch: 'PC' | 'SM';
+  branch: 'PC' | 'SM' | 'AUTH';
   region: string;
   module: string;
   detail: string;
   ai: string;
   rag: string;
+  /** Nature de l'événement (utile au dashboard pour distinguer les connexions). */
+  kind?: 'chat' | 'simulation' | 'auth';
   /** Profil inscrit à l'origine de l'événement (si authentifié). */
   userId?: string;
   userRole?: 'student' | 'teacher' | 'unknown';
@@ -56,12 +58,22 @@ export interface MetricsState {
   userActivityByRole: { student: number; teacher: number; unknown: number };
   userActivityByLycee: Record<string, number>;
   userActivityByVille: Record<string, number>;
+  /** Connexions réussies (événements de login, pas les inscriptions). */
+  connections: {
+    total: number;
+    byRole: { student: number; teacher: number; unknown: number };
+    byLycee: Record<string, number>;
+    byVille: Record<string, number>;
+    byDay: Record<string, number>;
+  };
   recentEvents: MetricEvent[];
   startedAt: string;
   lastUpdatedAt: string;
 }
 
-const DATA_DIR = path.resolve(ROOT_DIR, 'data');
+const DATA_DIR = process.env.SI_DRISS_METRICS_DIR
+  ? path.resolve(process.env.SI_DRISS_METRICS_DIR)
+  : path.resolve(ROOT_DIR, 'data');
 const METRICS_FILE = path.resolve(DATA_DIR, 'metrics.json');
 
 /**
@@ -100,6 +112,13 @@ function createEmptyState(): MetricsState {
     userActivityByRole: { student: 0, teacher: 0, unknown: 0 },
     userActivityByLycee: {},
     userActivityByVille: {},
+    connections: {
+      total: 0,
+      byRole: { student: 0, teacher: 0, unknown: 0 },
+      byLycee: {},
+      byVille: {},
+      byDay: {},
+    },
     recentEvents: [],
     startedAt: now,
     lastUpdatedAt: now,
@@ -159,6 +178,13 @@ function createDemoState(): MetricsState {
     userActivityByRole: { student: 0, teacher: 0, unknown: 0 },
     userActivityByLycee: {},
     userActivityByVille: {},
+    connections: {
+      total: 0,
+      byRole: { student: 0, teacher: 0, unknown: 0 },
+      byLycee: {},
+      byVille: {},
+      byDay: {},
+    },
     recentEvents: [],
     startedAt: new Date().toISOString(),
     lastUpdatedAt: new Date().toISOString(),
@@ -191,6 +217,13 @@ function loadMetrics(): MetricsState {
         userActivityByRole: { student: 0, teacher: 0, unknown: 0, ...(parsed.userActivityByRole || {}) },
         userActivityByLycee: { ...(parsed.userActivityByLycee || {}) },
         userActivityByVille: { ...(parsed.userActivityByVille || {}) },
+        connections: {
+          total: Number(parsed.connections?.total) || 0,
+          byRole: { student: 0, teacher: 0, unknown: 0, ...(parsed.connections?.byRole || {}) },
+          byLycee: { ...(parsed.connections?.byLycee || {}) },
+          byVille: { ...(parsed.connections?.byVille || {}) },
+          byDay: { ...(parsed.connections?.byDay || {}) },
+        },
       };
     }
   } catch (err) {
@@ -333,6 +366,7 @@ export function recordChatEvent(
     branch,
     region,
     module: options.mode ? `Mode ${options.mode}` : 'Chat Socratique',
+    kind: 'chat',
     detail: (options.userText || '').slice(0, 75).trim() || chapter.name,
     ai: options.provider || 'Gemini',
     rag: options.ragStatus || 'Vérifié RAG',
@@ -384,6 +418,7 @@ export function recordSimulationEvent(
     branch,
     region,
     module: 'Laboratoire Virtuel',
+    kind: 'simulation',
     detail: options.detail || options.simulatorName,
     ai: 'Simulateur ExAO',
     rag: 'Pasco / ExAO',
@@ -391,6 +426,70 @@ export function recordSimulationEvent(
     userRole: profile.role,
     ...(profile.lycee ? { lycee: profile.lycee } : {}),
     ...(profile.ville ? { ville: profile.ville } : {}),
+  };
+
+  inMemoryState.recentEvents.unshift(newEvent);
+  if (inMemoryState.recentEvents.length > 20) {
+    inMemoryState.recentEvents.pop();
+  }
+
+  inMemoryState.lastUpdatedAt = new Date().toISOString();
+  scheduleSave();
+}
+
+export interface AuthEventPayload {
+  action: 'login' | 'register';
+  user: {
+    id: string;
+    role: 'student' | 'teacher';
+    lycee: string;
+    ville: string;
+  };
+}
+
+/**
+ * Enregistre une inscription ou une connexion réussie dans les métriques.
+ * - Les connexions alimentent les compteurs dédiés (`connections`).
+ * - Les inscriptions et connexions apparaissent dans le flux récent.
+ * Aucun email ni mot de passe n'est enregistré ici.
+ */
+export function recordAuthEvent(req: Request, payload: AuthEventPayload): void {
+  const role: 'student' | 'teacher' | 'unknown' =
+    payload.user.role === 'teacher' || payload.user.role === 'student' ? payload.user.role : 'unknown';
+  const lycee = String(payload.user.lycee || '').trim();
+  const ville = String(payload.user.ville || '').trim();
+  const region = detectRegionFromReq(req);
+  const today = new Date().toISOString().slice(0, 10);
+
+  if (payload.action === 'login') {
+    inMemoryState.connections.total += 1;
+    inMemoryState.connections.byRole[role] = (inMemoryState.connections.byRole[role] || 0) + 1;
+    if (lycee) {
+      inMemoryState.connections.byLycee[lycee] = (inMemoryState.connections.byLycee[lycee] || 0) + 1;
+    }
+    if (ville) {
+      inMemoryState.connections.byVille[ville] = (inMemoryState.connections.byVille[ville] || 0) + 1;
+    }
+    inMemoryState.connections.byDay[today] = (inMemoryState.connections.byDay[today] || 0) + 1;
+  }
+
+  const roleLabel = role === 'teacher' ? 'Professeur' : role === 'student' ? 'Élève' : 'Utilisateur';
+  const detail = [roleLabel, lycee, ville].filter(Boolean).join(' · ');
+
+  const newEvent: MetricEvent = {
+    id: `ev-auth-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+    timestamp: new Date().toLocaleTimeString('fr-FR'),
+    branch: 'AUTH',
+    region,
+    module: payload.action === 'login' ? 'Connexion' : 'Inscription',
+    kind: 'auth',
+    detail,
+    ai: 'Compte',
+    rag: 'Session',
+    ...(payload.user.id ? { userId: payload.user.id } : {}),
+    userRole: role,
+    ...(lycee ? { lycee } : {}),
+    ...(ville ? { ville } : {}),
   };
 
   inMemoryState.recentEvents.unshift(newEvent);
@@ -547,6 +646,13 @@ export function getAggregatedMetrics(filterBranch?: string, period?: string) {
       byRole: { ...inMemoryState.userActivityByRole },
       byLycee: serializeActivity(inMemoryState.userActivityByLycee),
       byVille: serializeActivity(inMemoryState.userActivityByVille),
+    },
+    connections: {
+      total: inMemoryState.connections.total,
+      today: inMemoryState.connections.byDay[today] || 0,
+      byRole: { ...inMemoryState.connections.byRole },
+      byLycee: serializeActivity(inMemoryState.connections.byLycee),
+      byVille: serializeActivity(inMemoryState.connections.byVille),
     },
     recentEvents: inMemoryState.recentEvents,
     server: {

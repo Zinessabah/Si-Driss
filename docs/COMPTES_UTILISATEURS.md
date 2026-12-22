@@ -19,7 +19,7 @@ pour utiliser Si Driss (élèves et professeurs).
 | `POST /api/auth/login` | public | Connexion par email + mot de passe |
 | `POST /api/auth/logout` | public | Révoque la session et efface le cookie |
 | `GET /api/auth/me` | session | Retourne l'utilisateur connecté |
-| `GET /api/admin/metrics` | `x-admin-token` | Métriques existantes + `registrations` + `userActivity` |
+| `GET /api/admin/metrics` | `x-admin-token` | Métriques existantes + `registrations` + `sessions` + `connections` + `userActivity` |
 | `GET /api/admin/registrations` | `x-admin-token` | Agrégats anonymisés des comptes (rôle, lycée, ville) |
 
 - Routes publiques sans session : `/api/auth/*`, `/api/ai-status`, `/api/contact`.
@@ -45,8 +45,11 @@ pour utiliser Si Driss (élèves et professeurs).
 ## 5. Analytics
 
 - Chaque événement chat/simulation enregistre le profil connecté (`userRole`, `lycee`, `ville`, `userId`).
+- Chaque **inscription** et **connexion réussie** ajoute un événement `Inscription` / `Connexion` au flux récent (`recentEvents`, `branch: "AUTH"`), avec le rôle, le lycée et la ville (jamais l'email ni le mot de passe). Seules les connexions alimentent les compteurs `connections`.
 - `/api/admin/metrics` expose en plus :
   - `registrations` : `total`, `students`, `teachers`, `byLycee`, `byVille` ;
+  - `sessions` : sessions actuellement valides (`activeSessions`, `activeUsers`, `byRole`, `byLycee`, `byVille`, `recent`) pour voir les comptes connectés sans attendre un nouvel événement ;
+  - `connections` : `total`, `today`, `byRole`, `byLycee`, `byVille` ;
   - `userActivity` : `byRole`, `byLycee`, `byVille`.
 - Ces champs sont **additifs** : le format existant du dashboard externe reste compatible.
 
