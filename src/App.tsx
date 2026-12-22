@@ -10,6 +10,8 @@ import { ChapterInfo } from './data/curriculum';
 import { TrapItem } from './data/pitfalls';
 import { useBranch } from './hooks/useBranch';
 import { useApiKey, setAccessToken, setAdminToken } from './hooks/useApiKey';
+import { useAuth } from './hooks/useAuth';
+import { AuthScreen } from './components/AuthScreen';
 import { useTheme } from './hooks/useTheme';
 import { BranchSelectorModal } from './components/BranchSelectorModal';
 import { GeminiSidebar } from './components/GeminiSidebar';
@@ -63,7 +65,7 @@ const TabSuspenseFallback = () => (
   </div>
 );
 
-export default function App() {
+function AuthenticatedApp() {
   const { branch, hasSelectedBranch, isSM } = useBranch();
   const { hasApiKey } = useApiKey();
   const { theme, toggleTheme } = useTheme();
@@ -540,4 +542,22 @@ export default function App() {
       />
     </div>
   );
+}
+
+function AuthLoadingScreen() {
+  return (
+    <div className="min-h-full w-full bg-[#131314] text-[#e3e3e3] flex items-center justify-center p-6">
+      <div className="flex items-center gap-3 text-sm text-[#8e918f]">
+        <SiDrissLogo size="md" />
+        <span>Chargement de Si Driss…</span>
+      </div>
+    </div>
+  );
+}
+
+export default function App() {
+  const { user, loading } = useAuth();
+  if (loading) return <AuthLoadingScreen />;
+  if (!user) return <AuthScreen />;
+  return <AuthenticatedApp key={user.id} />;
 }

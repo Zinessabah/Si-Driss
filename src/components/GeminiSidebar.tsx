@@ -17,10 +17,12 @@ import {
   Pencil,
   Check,
   Search,
+  LogOut,
 } from 'lucide-react';
 import { SavedSession } from '../types/chat';
 import { ContactModal } from './ContactModal';
 import { useApiKey } from '../hooks/useApiKey';
+import { useAuth } from '../hooks/useAuth';
 import { getProviderDef } from '../types/aiProviders';
 
 interface GeminiSidebarProps {
@@ -60,6 +62,7 @@ export const GeminiSidebar: React.FC<GeminiSidebarProps> = ({
 }) => {
   const { provider } = useApiKey();
   const providerDef = getProviderDef(provider);
+  const { user, logout } = useAuth();
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [editingSessionId, setEditingSessionId] = useState<string | null>(null);
   const [editTitle, setEditTitle] = useState<string>('');
@@ -425,6 +428,37 @@ export const GeminiSidebar: React.FC<GeminiSidebarProps> = ({
 
         {/* Footer: Filière Switcher & API Key */}
         <div className="p-3 border-t border-[#282a2c]/60 space-y-2 bg-[#17181c]">
+          {/* Compte connecté + déconnexion */}
+          {user && (
+            <div className="p-2.5 rounded-xl bg-[#202124] border border-[#282a2c] space-y-2">
+              <div className="flex items-center gap-2 min-w-0">
+                <span className="w-7 h-7 rounded-full bg-[#8ab4f8]/15 text-[#8ab4f8] flex items-center justify-center text-xs font-bold shrink-0">
+                  {user.email.slice(0, 1).toUpperCase()}
+                </span>
+                <div className="min-w-0 flex-1">
+                  <div className="text-[11px] text-slate-100 truncate" title={user.email}>
+                    {user.email}
+                  </div>
+                  <div className="text-[10px] text-[#8e918f] truncate" title={`${user.lycee} · ${user.ville}`}>
+                    {user.role === 'teacher' ? 'Professeur' : 'Élève'} · {user.lycee} · {user.ville}
+                  </div>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  void logout();
+                  if (window.innerWidth < 768) onClose();
+                }}
+                className="w-full flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[#282a2c] hover:bg-rose-500/15 text-[#c4c7c5] hover:text-rose-300 border border-[#3c4043] hover:border-rose-500/30 text-[11px] font-semibold transition"
+                title="Se déconnecter de ce compte"
+              >
+                <LogOut className="w-3.5 h-3.5" />
+                <span>Se déconnecter</span>
+              </button>
+            </div>
+          )}
+
           {/* Filière Switcher */}
           <button
             type="button"
