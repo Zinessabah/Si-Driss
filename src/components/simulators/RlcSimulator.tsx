@@ -454,6 +454,218 @@ const CircuitSchematic: React.FC<SchematicProps> = ({ mode, params, metrics, sta
 };
 
 /* -------------------------------------------------------------------------- */
+/*  Animation énergétique (réservoirs d'énergie + flux animés)                 */
+/* -------------------------------------------------------------------------- */
+
+interface EnergyFlowDiagramProps {
+  mode: CircuitMode;
+  params: CircuitParams;
+  metrics: CircuitMetrics;
+  state: CircuitState;
+  endState: CircuitState;
+  energyFlowOffset: number;
+  lossFlowOffset: number;
+}
+
+const EnergyFlowDiagram: React.FC<EnergyFlowDiagramProps> = ({
+  mode,
+  metrics,
+  state,
+  endState,
+  energyFlowOffset,
+  lossFlowOffset,
+}) => {
+  const pref = Math.max(metrics.E * metrics.Iref, 1e-12);
+  const pjNorm = clamp(Math.abs(metrics.R * state.i * state.i) / pref, 0, 1);
+  const pStoreRaw =
+    mode === 'RL'
+      ? Math.abs(state.uL * state.i)
+      : mode === 'RC'
+      ? Math.abs(state.uC * state.i)
+      : Math.abs(state.uC * state.i);
+  const pStoreNorm = clamp(pStoreRaw / pref, 0, 1);
+  const pct = (value: number, ref: number) => clamp((value / Math.max(ref, 1e-12)) * 100, 0, 100);
+
+  const storageMax =
+    mode === 'RL'
+      ? Math.max(0.5 * metrics.L * metrics.Iref * metrics.Iref, 1e-12)
+      : mode === 'RC'
+      ? Math.max(0.5 * metrics.C_F * metrics.E * metrics.E, 1e-12)
+      : Math.max(metrics.E0, 1e-12);
+
+  interface EnergyNode {
+    cx: number;
+    title: string;
+    sub: string;
+    value: number;
+    fill: number;
+    color: string;
+  }
+  interface EnergyLink {
+    x1: number;
+    x2: number;
+    y: number;
+    opacity: number;
+    offset: number;
+    color: string;
+    bidirectional?: boolean;
+    label?: string;
+  }
+
+  let nodes: EnergyNode[];
+  let links: EnergyLink[];
+
+  if (mode === 'RLC') {
+    const E0 = Math.max(metrics.E0, 1e-12);
+    nodes = [
+      { cx: 120, title: 'Condensateur', sub: 'E_e', value: state.Ee, fill: pct(state.Ee, E0), color: '#38bdf8' },
+      { cx: 360, title: 'Bobine', sub: 'E_m', value: state.Em, fill: pct(state.Em, E0), color: '#f59e0b' },
+      { cx: 600, title: 'Résistance', sub: 'E_J', value: state.Ediss, fill: pct(state.Ediss, E0), color: '#fb7185' },
+    ];
+    links = [
+      {
+        x1: 198,
+        x2: 282,
+        y: 66,
+        opacity: 0.15 + 0.75 * pStoreNorm,
+        offset: energyFlowOffset,
+        color: '#38bdf8',
+        bidirectional: true,
+        label: 'échange E_e ⇄ E_m',
+      },
+      {
+        x1: 438,
+        x2: 522,
+        y: 66,
+        opacity: 0.15 + 0.75 * pjNorm,
+        offset: lossFlowOffset,
+        color: '#fb7185',
+        label: 'pertes Joule',
+      },
+    ];
+  } else {
+    const storageValue = mode === 'RL' ? state.Em : state.Ee;
+    const sourceEnd = Math.max(endState.Esource, 1e-12);
+    nodes = [
+      { cx: 120, title: 'Générateur', sub: 'E', value: state.Esource, fill: pct(state.Esource, sourceEnd), color: '#34d399' },
+      {
+        cx: 360,
+        title: mode === 'RL' ? 'Bobine' : 'Condensateur',
+        sub: mode === 'RL' ? 'E_m' : 'E_e',
+        value: storageValue,
+        fill: pct(storageValue, storageMax),
+        color: mode === 'RL' ? '#f59e0b' : '#38bdf8',
+      },
+      { cx: 600, title: 'Résistance', sub: 'E_J', value: state.Ediss, fill: pct(state.Ediss, sourceEnd), color: '#fb7185' },
+    ];
+    links = [
+      {
+        x1: 198,
+        x2: 282,
+        y: 66,
+        opacity: 0.15 + 0.75 * pStoreNorm,
+        offset: energyFlowOffset,
+        color: nodes[1].color,
+        label: 'énergie stockée',
+      },
+      {
+        x1: 438,
+        x2: 522,
+        y: 66,
+        opacity: 0.15 + 0.75 * pjNorm,
+        offset: lossFlowOffset,
+        color: '#fb7185',
+        label: 'pertes Joule',
+      },
+    ];
+  }
+
+  return (
+    <svg
+      viewBox="0 0 720 140"
+      className="w-full h-auto block"
+      role="img"
+      aria-label="Animation énergétique du circuit"
+    >
+      {/* Liens animés entre réservoirs d'énergie */}
+      {links.map((link, idx) => {
+        const opacity = clamp(link.opacity, 0, 1);
+        const dash = 18;
+        return (
+          <g key={idx}>
+            <line x1={link.x1} y1={link.y} x2={link.x2} y2={link.y} stroke="#334155" strokeWidth={3} />
+            <line
+              x1={link.x1}
+              y1={link.y}
+              x2={link.x2}
+              y2={link.y}
+              stroke={link.color}
+              strokeWidth={3.6}
+              strokeLinecap="round"
+              strokeDasharray="7 11"
+              strokeDashoffset={-(((link.offset % dash) + dash) % dash)}
+              opacity={opacity}
+            />
+            {!link.bidirectional && (
+              <polygon
+                points={`${link.x2 - 3},${link.y} ${link.x2 - 12},${link.y - 6} ${link.x2 - 12},${link.y + 6}`}
+                fill={link.color}
+                opacity={0.25 + 0.65 * opacity}
+              />
+            )}
+            {link.label && (
+              <text
+                x={(link.x1 + link.x2) / 2}
+                y={link.y - 10}
+                textAnchor="middle"
+                fill="#94a3b8"
+                fontSize={9}
+                fontFamily="monospace"
+              >
+                {link.label}
+              </text>
+            )}
+          </g>
+        );
+      })}
+
+      {/* Réservoirs d'énergie */}
+      {nodes.map((node) => {
+        const width = 156;
+        const barWidth = 128;
+        const fillWidth = Math.max(0, (barWidth * node.fill) / 100);
+        return (
+          <g key={node.title}>
+            <rect x={node.cx - width / 2} y={30} width={width} height={98} rx={14} fill="#0b1220" stroke="#1e293b" />
+            <text x={node.cx} y={49} textAnchor="middle" fill={node.color} fontSize={11} fontWeight="bold">
+              {node.title}
+            </text>
+            <text x={node.cx} y={65} textAnchor="middle" fill="#cbd5e1" fontSize={9.5} fontFamily="monospace">
+              {node.sub} = {formatEngineering(node.value, 'J', 2)}
+            </text>
+            <rect x={node.cx - barWidth / 2} y={76} width={barWidth} height={16} rx={8} fill="#1e293b" />
+            {fillWidth > 0 && (
+              <rect
+                x={node.cx - barWidth / 2}
+                y={76}
+                width={fillWidth}
+                height={16}
+                rx={8}
+                fill={node.color}
+                opacity={0.85}
+              />
+            )}
+            <text x={node.cx} y={112} textAnchor="middle" fill="#94a3b8" fontSize={9} fontFamily="monospace">
+              {node.fill.toFixed(0)} %
+            </text>
+          </g>
+        );
+      })}
+    </svg>
+  );
+};
+
+/* -------------------------------------------------------------------------- */
 /*  Scène animée (horloge, oscilloscope, schéma, mesures)                      */
 /* -------------------------------------------------------------------------- */
 
@@ -468,9 +680,13 @@ const CircuitLabStage: React.FC<StageProps> = ({ mode, params, metrics }) => {
   const [speed, setSpeed] = useState<number>(1);
   const [progress, setProgress] = useState<number>(0);
   const [flowOffset, setFlowOffset] = useState<number>(0);
+  const [energyFlowOffset, setEnergyFlowOffset] = useState<number>(0);
+  const [lossFlowOffset, setLossFlowOffset] = useState<number>(0);
 
   const progressRef = useRef<number>(0);
   const flowRef = useRef<number>(0);
+  const energyFlowRef = useRef<number>(0);
+  const lossFlowRef = useRef<number>(0);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const ANIMATION_CYCLE_SECONDS = 7;
 
@@ -478,8 +694,12 @@ const CircuitLabStage: React.FC<StageProps> = ({ mode, params, metrics }) => {
   useEffect(() => {
     progressRef.current = 0;
     flowRef.current = 0;
+    energyFlowRef.current = 0;
+    lossFlowRef.current = 0;
     setProgress(0);
     setFlowOffset(0);
+    setEnergyFlowOffset(0);
+    setLossFlowOffset(0);
     setIsPlaying(true);
   }, [mode, params.R, params.L, params.C_uF, params.E]);
 
@@ -502,14 +722,28 @@ const CircuitLabStage: React.FC<StageProps> = ({ mode, params, metrics }) => {
       const tNow = progressRef.current * metrics.duration;
       const st = computeCircuitState(params, tNow, metrics);
       const iNorm = clamp(st.i / Math.max(metrics.Iref, 1e-9), -1, 1);
+      const pref = Math.max(metrics.E * metrics.Iref, 1e-12);
+      const pJoule = Math.abs(metrics.R * st.i * st.i);
+      const pStore = mode === 'RL' ? Math.abs(st.uL * st.i) : Math.abs(st.uC * st.i);
 
       progressRef.current = Math.min(1, progressRef.current + (dt * speed) / ANIMATION_CYCLE_SECONDS);
       flowRef.current += dt * speed * iNorm * 190;
+      if (mode === 'RLC') {
+        // Sens d'échange entre condensateur et bobine : dE_e/dt = -u_C·i
+        const exchangeSign = st.uC * st.i >= 0 ? -1 : 1;
+        energyFlowRef.current +=
+          dt * speed * exchangeSign * clamp(pStore / pref, 0, 1) * 220;
+      } else {
+        energyFlowRef.current += dt * speed * clamp(pStore / pref, 0, 1) * 220;
+      }
+      lossFlowRef.current += dt * speed * clamp(pJoule / pref, 0, 1) * 220;
 
       if (now - lastPaint >= 32 || progressRef.current >= 1) {
         lastPaint = now;
         setProgress(progressRef.current);
         setFlowOffset(flowRef.current);
+        setEnergyFlowOffset(energyFlowRef.current);
+        setLossFlowOffset(lossFlowRef.current);
       }
 
       if (progressRef.current >= 1) {
@@ -532,10 +766,7 @@ const CircuitLabStage: React.FC<StageProps> = ({ mode, params, metrics }) => {
 
   const tCur = progress * metrics.duration;
   const state = computeCircuitState(params, tCur, metrics);
-  const E0Safe = Math.max(metrics.E0, 1e-12);
-  const eEPercent = clamp((state.Ee / E0Safe) * 100, 0, 100);
-  const eMPercent = clamp((state.Em / E0Safe) * 100, 0, 100);
-  const eDissPercent = clamp((state.Ediss / E0Safe) * 100, 0, 100);
+  const endState = computeCircuitState(params, metrics.duration, metrics);
 
   const regimeLabel =
     mode === 'RLC'
@@ -547,8 +778,12 @@ const CircuitLabStage: React.FC<StageProps> = ({ mode, params, metrics }) => {
   const restart = () => {
     progressRef.current = 0;
     flowRef.current = 0;
+    energyFlowRef.current = 0;
+    lossFlowRef.current = 0;
     setProgress(0);
     setFlowOffset(0);
+    setEnergyFlowOffset(0);
+    setLossFlowOffset(0);
     setIsPlaying(true);
   };
 
@@ -614,6 +849,30 @@ const CircuitLabStage: React.FC<StageProps> = ({ mode, params, metrics }) => {
         <CircuitSchematic mode={mode} params={params} metrics={metrics} state={state} flowOffset={flowOffset} />
       </div>
 
+      {/* Animation énergétique */}
+      <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-3 space-y-1.5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="text-xs font-semibold text-slate-200 flex items-center gap-1.5">
+            <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+            Animation énergétique
+          </span>
+          <span className="text-[10px] font-mono text-slate-500">
+            {mode === 'RLC'
+              ? 'E_e ⇄ E_m → pertes Joule'
+              : 'Générateur → énergie stockée / pertes Joule'}
+          </span>
+        </div>
+        <EnergyFlowDiagram
+          mode={mode}
+          params={params}
+          metrics={metrics}
+          state={state}
+          endState={endState}
+          energyFlowOffset={energyFlowOffset}
+          lossFlowOffset={lossFlowOffset}
+        />
+      </div>
+
       {/* Mesures instantanées */}
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 text-[11px] font-mono">
         <div className="bg-slate-950/70 border border-slate-800 rounded-lg px-3 py-2">
@@ -674,38 +933,6 @@ const CircuitLabStage: React.FC<StageProps> = ({ mode, params, metrics }) => {
         )}
       </div>
 
-      {/* Barres d'énergie (RLC) */}
-      {mode === 'RLC' && (
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-[11px] font-mono">
-          <div className="space-y-1">
-            <div className="flex justify-between text-sky-300">
-              <span>Énergie électrique E_e</span>
-              <span>{eEPercent.toFixed(0)} %</span>
-            </div>
-            <div className="h-2 rounded-full bg-slate-800 overflow-hidden">
-              <div className="h-full bg-sky-400 transition-none" style={{ width: `${eEPercent}%` }} />
-            </div>
-          </div>
-          <div className="space-y-1">
-            <div className="flex justify-between text-amber-300">
-              <span>Énergie magnétique E_m</span>
-              <span>{eMPercent.toFixed(0)} %</span>
-            </div>
-            <div className="h-2 rounded-full bg-slate-800 overflow-hidden">
-              <div className="h-full bg-amber-400 transition-none" style={{ width: `${eMPercent}%` }} />
-            </div>
-          </div>
-          <div className="space-y-1">
-            <div className="flex justify-between text-rose-300">
-              <span>Dissipée par effet Joule</span>
-              <span>{eDissPercent.toFixed(0)} %</span>
-            </div>
-            <div className="h-2 rounded-full bg-slate-800 overflow-hidden">
-              <div className="h-full bg-rose-400 transition-none" style={{ width: `${eDissPercent}%` }} />
-            </div>
-          </div>
-        </div>
-      )}
     </div>
   );
 };

@@ -56,6 +56,8 @@ export interface CircuitState {
   Em: number;
   /** Énergie totale stockée (J). */
   Etot: number;
+  /** Énergie fournie par le générateur depuis t = 0 (J) — RL et RC. */
+  Esource: number;
   /** Énergie dissipée par effet Joule depuis t = 0 (J). */
   Ediss: number;
 }
@@ -145,7 +147,10 @@ export function computeCircuitState(
     const uL = E * exp;
     const uR = R * i;
     const Em = 0.5 * L * i * i;
-    return { i, uR, uL, uC: 0, Ee: 0, Em, Etot: Em, Ediss: 0 };
+    // Énergie fournie par le générateur : ∫ E·i dt
+    const Esource = (E * E / R) * (time - tau * (1 - exp));
+    const Ediss = Math.max(0, Esource - Em);
+    return { i, uR, uL, uC: 0, Ee: 0, Em, Etot: Em, Esource, Ediss };
   }
 
   if (params.mode === 'RC') {
@@ -155,7 +160,10 @@ export function computeCircuitState(
     const i = (E / R) * exp;
     const uR = R * i;
     const Ee = 0.5 * C_F * uC * uC;
-    return { i, uR, uL: 0, uC, Ee, Em: 0, Etot: Ee, Ediss: 0 };
+    // Énergie fournie par le générateur : ∫ E·i dt = E·q = E·C·u_C
+    const Esource = E * C_F * uC;
+    const Ediss = Math.max(0, Esource - Ee);
+    return { i, uR, uL: 0, uC, Ee, Em: 0, Etot: Ee, Esource, Ediss };
   }
 
   // RLC série libre : condensateur chargé à u_C(0) = E, i(0) = 0.
@@ -196,7 +204,7 @@ export function computeCircuitState(
   const Etot = Ee + Em;
   const Ediss = Math.max(0, m.E0 - Etot);
 
-  return { i, uR, uL, uC, Ee, Em, Etot, Ediss };
+  return { i, uR, uL, uC, Ee, Em, Etot, Esource: 0, Ediss };
 }
 
 /** Formate une durée en s / ms / µs de façon lisible. */

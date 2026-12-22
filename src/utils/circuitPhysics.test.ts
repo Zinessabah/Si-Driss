@@ -33,6 +33,12 @@ test('RL : établissement du courant, tau = L/R, uL(0) = E et i(∞) = E/R', () 
   const sInf = computeCircuitState(RL, 10, m);
   assert.ok(Math.abs(sInf.i - 6 / 20) < 1e-3);
   assert.ok(Math.abs(sInf.uL) < 1e-3);
+
+  // Bilan énergétique : énergie fournie = énergie stockée + énergie dissipée
+  const sEnd = computeCircuitState(RL, m.duration, m);
+  assert.ok(sEnd.Esource > 0);
+  assert.ok(sEnd.Ediss > 0);
+  assert.ok(Math.abs(sEnd.Esource - sEnd.Em - sEnd.Ediss) < 1e-12);
 });
 
 test('RC : charge du condensateur, uC(tau) = 0,63 E, i décroît', () => {
@@ -47,6 +53,15 @@ test('RC : charge du condensateur, uC(tau) = 0,63 E, i décroît', () => {
   assert.ok(Math.abs(sTau.Ee - 0.5 * m.C_F * sTau.uC * sTau.uC) < 1e-12);
   const sInf = computeCircuitState(RC, 20 * m.tauRC, m);
   assert.ok(Math.abs(sInf.uC - 6) < 1e-3);
+  const r0 = computeCircuitState(RC, 0, m);
+  assert.ok(Math.abs(r0.Esource) < 1e-12);
+  // Énergie fournie par le générateur = énergie stockée + énergie dissipée
+  const rTau = computeCircuitState(RC, m.tauRC, m);
+  assert.ok(Math.abs(rTau.Esource - rTau.Ee - rTau.Ediss) < 1e-12);
+  // À régime permanent : la moitié de l'énergie fournie est dissipée dans R
+  const rInf = computeCircuitState(RC, 30 * m.tauRC, m);
+  assert.ok(Math.abs(rInf.Esource - m.C_F * 36) < 1e-4);
+  assert.ok(Math.abs(rInf.Ediss - 0.5 * m.C_F * 36) < 1e-4);
 });
 
 test('RLC : conditions initiales uC(0)=E, i(0)=0 et conservation de l’énergie si R=0', () => {
