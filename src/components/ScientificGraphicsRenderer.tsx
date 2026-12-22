@@ -739,13 +739,18 @@ export const ScientificCurveChart: React.FC<{ spec: CurveChartSpec }> = ({ spec 
   };
 
   const handleCopySpec = () => {
-    navigator.clipboard.writeText(JSON.stringify(spec, null, 2));
+    // Bloc clôturé pour être collé directement dans une note / le chat
+    // et rester rendu comme graphique par MathView.
+    navigator.clipboard.writeText('```json\n' + JSON.stringify(spec, null, 2) + '\n```');
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
 
   return (
-    <div className="my-3 rounded-2xl bg-slate-900/90 border border-slate-800 shadow-xl overflow-hidden backdrop-blur-md">
+    <div
+      className="my-3 rounded-2xl bg-slate-900/90 border border-slate-800 shadow-xl overflow-hidden backdrop-blur-md"
+      data-graphic-spec={JSON.stringify(spec)}
+    >
       {/* En-tête du graphique */}
       <div className="flex items-center justify-between px-4 py-3 bg-slate-950/60 border-b border-slate-800">
         <div className="flex items-center gap-2.5">
@@ -1154,7 +1159,7 @@ export const ScientificMindMap: React.FC<{ spec: MindMapSpec }> = ({ spec }) => 
   const root = spec.root;
 
   const handleCopySpec = () => {
-    navigator.clipboard.writeText(JSON.stringify(spec, null, 2));
+    navigator.clipboard.writeText('```json\n' + JSON.stringify(spec, null, 2) + '\n```');
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -1207,7 +1212,10 @@ export const ScientificMindMap: React.FC<{ spec: MindMapSpec }> = ({ spec }) => 
   };
 
   return (
-    <div className="my-3 rounded-2xl bg-slate-900/90 border border-slate-800 shadow-xl overflow-hidden backdrop-blur-md">
+    <div
+      className="my-3 rounded-2xl bg-slate-900/90 border border-slate-800 shadow-xl overflow-hidden backdrop-blur-md"
+      data-graphic-spec={JSON.stringify(spec)}
+    >
       <div className="flex items-center justify-between px-4 py-3 bg-slate-950/60 border-b border-slate-800">
         <div className="flex items-center gap-2.5">
           <div className="w-7 h-7 rounded-lg bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
@@ -1287,7 +1295,7 @@ export const ScientificSvgCard: React.FC<{ svgCode: string; title?: string }> = 
 
   const handleCopySvg = () => {
     try {
-      navigator.clipboard.writeText(sanitizedSvg);
+      navigator.clipboard.writeText('```svg\n' + sanitizedSvg + '\n```');
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {}
@@ -1306,7 +1314,10 @@ export const ScientificSvgCard: React.FC<{ svgCode: string; title?: string }> = 
   };
 
   return (
-    <div className="my-3 rounded-2xl bg-slate-900/90 border border-slate-800 shadow-xl overflow-hidden backdrop-blur-md">
+    <div
+      className="my-3 rounded-2xl bg-slate-900/90 border border-slate-800 shadow-xl overflow-hidden backdrop-blur-md"
+      data-graphic-svg={sanitizedSvg}
+    >
       <div className="flex items-center justify-between px-4 py-2.5 bg-slate-950/60 border-b border-slate-800">
         <div className="flex items-center gap-2 min-w-0">
           <div className="w-7 h-7 rounded-lg bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 shrink-0">

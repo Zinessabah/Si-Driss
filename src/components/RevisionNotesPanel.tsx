@@ -56,7 +56,7 @@ export const RevisionNotesPanel: React.FC<RevisionNotesPanelProps> = ({ isOpen, 
   const [filter, setFilter] = useState<string>('');
   const [message, setMessage] = useState<string | null>(null);
   const [saving, setSaving] = useState<boolean>(false);
-  const [editorPreview, setEditorPreview] = useState<boolean>(false);
+  const [editorPreview, setEditorPreview] = useState<boolean>(true);
 
   const dialogRef = useModalA11y(isOpen, onClose);
 
@@ -92,13 +92,13 @@ export const RevisionNotesPanel: React.FC<RevisionNotesPanelProps> = ({ isOpen, 
 
   const openNewNote = () => {
     setMessage(null);
-    setEditorPreview(false);
+    setEditorPreview(true);
     setDraft({ ...EMPTY_DRAFT, branch });
   };
 
   const openEdit = (note: RevisionNote) => {
     setMessage(null);
-    setEditorPreview(false);
+    setEditorPreview(true);
     setDraft({
       id: note.id,
       title: note.title,

@@ -39,14 +39,35 @@ function elementDepth(el: Element): number {
  */
 export function katexHtmlToMarkdown(html: string): string | null {
   if (!html || typeof DOMParser === 'undefined') return null;
-  if (!/katex|<math[\s>]/i.test(html)) return null;
+  const hasMath = /katex|<math[\s>]/i.test(html);
+  const hasGraphic = /data-graphic-spec|data-graphic-svg/i.test(html);
+  if (!hasMath && !hasGraphic) return null;
 
   const doc = new DOMParser().parseFromString(html, 'text/html');
+  let converted = 0;
+
+  // Graphiques rendus (courbe, carte mentale, SVG) : on restitue le bloc
+  // Markdown clôturé que MathView sait réafficher dans les notes.
+  const graphicEls = Array.from(
+    doc.querySelectorAll('[data-graphic-spec], [data-graphic-svg]')
+  ).sort((a, b) => elementDepth(b) - elementDepth(a));
+  for (const el of graphicEls) {
+    if (!el.isConnected) continue;
+    const spec = el.getAttribute('data-graphic-spec');
+    const svg = el.getAttribute('data-graphic-svg');
+    if (spec) {
+      el.replaceWith(doc.createTextNode(`\n\`\`\`json\n${spec}\n\`\`\`\n`));
+      converted++;
+    } else if (svg) {
+      el.replaceWith(doc.createTextNode(`\n\`\`\`svg\n${svg}\n\`\`\`\n`));
+      converted++;
+    }
+  }
+
   const katexEls = Array.from(doc.querySelectorAll('.katex')).sort(
     (a, b) => elementDepth(b) - elementDepth(a)
   );
 
-  let converted = 0;
   for (const el of katexEls) {
     if (!el.isConnected) continue;
     // 1) source LaTeX conservée par MathView (DOMPurify retire <annotation>)
@@ -128,6 +149,9 @@ function expandRangeToFullKatex(range: Range): Range {
     const displayBlock = katexEl.closest('.katex-display');
     targets.add(displayBlock || katexEl);
   });
+  document.querySelectorAll('[data-graphic-spec], [data-graphic-svg]').forEach((card) => {
+    if (range.intersectsNode(card)) targets.add(card);
+  });
 
   for (const target of targets) {
     try {
@@ -158,7 +182,7 @@ export function handleRichMathCopy(event: CopyEventLike): void {
   const container = document.createElement('div');
   container.appendChild(expandedRange.cloneContents());
   const html = container.innerHTML;
-  if (!/katex|<math[\s>]/i.test(html)) return;
+  if (!/katex|<math[\s>]|data-graphic-spec|data-graphic-svg/i.test(html)) return;
 
   const markdown = katexHtmlToMarkdown(html);
   if (!markdown) return;

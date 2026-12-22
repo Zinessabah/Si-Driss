@@ -731,6 +731,18 @@ const MathViewCore: React.FC<MathViewProps> = React.memo(function MathViewCore({
   // Un tableau LaTeX doit passer par le rendu HTML (KaTeX ne gère pas \multicolumn).
   const containsLatexTable = /\\begin\{(?:array|tabular)\}/.test(content);
 
+  // Cas 0 : JSON de graphique collé sans fence (ex. bouton « Copier » d'une courbe/carte)
+  if (trimmed.startsWith('{') && /"(root|type|function|curves)"/.test(trimmed)) {
+    const rawSpec = tryParseGraphicSpec(trimmed);
+    if (rawSpec) {
+      return (
+        <div className={`leading-relaxed ${className}`}>
+          <ScientificGraphicsRenderer spec={rawSpec} />
+        </div>
+      );
+    }
+  }
+
   // Cas 1 : La chaîne entière est une formule unique encadrée par $...$ ou $$...$$
   if (
     !containsLatexTable &&
