@@ -221,3 +221,61 @@ V. Suivi temporel d’une transformation chimique par mesure de pression.
 -- 8 of 8 --
 2. Réponse :
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma du montage de dosage par titrage (Page 2)] ---
+- **Contexte de l'exercice** : Chimie (Techniques du suivi temporel - Dosage par titrage)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Une potence supportant une burette graduée contenant la "Solution titrante", un bécher placé en dessous contenant la "Solution à titrer", un barreau aimanté à l'intérieur du bécher, et un agitateur magnétique sous le bécher.
+  * Branchements & oscilloscope : Non applicable (montage chimique de verrerie et d'agitation).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma de montage).
+- **Formules et équations exploitables déduites de la figure** : Représentation visuelle standard d'un dispositif de titrage direct.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe d'avancement $x = f(t)$ (Page 3 & Page 4)] ---
+- **Contexte de l'exercice** : Chimie (Suivi temporel d'une transformation chimique - Oxydation des ions iodures par l'eau oxygénée)
+- **Description du dispositif ou montage** : Représentation graphique de l'avancement $x$ en fonction du temps $t$ pour l'oxydation des ions iodures par l'eau oxygénée.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Avancement $x$ en $\text{mmol}$. Échelle : 1 grand carreau vertical = $0,5\text{ mmol}$ (valeurs indiquées : 0, 0,5, 1, 1,5, 2, 2,5, 3).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en $\text{min}$. Échelle : 1 grand carreau horizontal = $10\text{ min}$ (valeurs indiquées : 0, 10, 20, 30, 40, 50, 60, 70).
+  * Allure de la courbe : Courbe croissante en $S$ (allure cinétique classique) s'incurvant progressivement pour atteindre un palier horizontal.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $x(0) = 0\text{ mmol}$.
+    - Asymptote / Valeur finale en régime permanent : $x_{\text{max}} \approx 2,7\text{ mmol}$ (le palier est atteint vers $t \approx 50\text{ min}$).
+    - Tangente à l'origine ($t = 0$) : Tracée en orange, passant par $(0,0)$ et permettant de déterminer la vitesse initiale.
+    - Temps de demi-réaction $t_{1/2}$ : Calculable à partir de $x(t_{1/2}) = \frac{x_{\text{max}}}{2} \approx \frac{2,7}{2} = 1,35\text{ mmol}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $v(t) = \frac{1}{V} \frac{dx}{dt}$ (vitesse volumique de la réaction).
+  * À $t = t_{1/2}$, $x(t_{1/2}) = \frac{x_{\text{max}}}{2}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe de conductance $G = f(t)$ (Page 6)] ---
+- **Contexte de l'exercice** : Chimie (Suivi temporel d'une transformation chimique par conductimétrie - Hydrolyse du 2-bromo-2-méthylpropane)
+- **Description du dispositif ou montage** : Suivi de la réaction entre le $RBr$ et l'eau par mesure de la conductance $G$ du milieu réactionnel au cours du temps.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Conductance $G$ en $\text{mS}$ (ou $\mu\text{S}$ selon l'échelle, ici noté $G(\text{ms})$). Valeurs indiquées : 0, 100, 200, 300, 400, 500, 600, 700. Échelle : 1 grand carreau vertical = $100\text{ mS}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en $\text{min}$. Valeurs indiquées : 0, 20, 40, 60, 80, 100, 120, 140. Échelle : 1 grand carreau horizontal = $20\text{ min}$ (chaque division intermédiaire représente $5\text{ min}$).
+  * Allure de la courbe : Courbe croissante avec points expérimentaux mesurés, tendant vers une valeur limite horizontale en régime permanent.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $G(0) = 0\text{ mS}$.
+    - Asymptote / Valeur finale en régime permanent : $G_{\text{max}} \approx 640\text{ mS}$ (atteint vers $t \approx 100\text{ min}$).
+    - Tangentes tracées : Une tangente à l'origine ($t = 0$) en orange et une tangente à un instant donné (ex. $t_1 = 40\text{ min}$) pour le calcul graphique des vitesses volumiques.
+- **Formules et équations exploitables déduites de la figure** :
+  * $v(t) = 9,9 \cdot 10^{-2} \frac{dG(t)}{dt}$ avec $G(t)$ en $\text{mS}$, $t$ en $\text{min}$ et $v(t)$ en $\text{mmol}\cdot\text{L}^{-1}\cdot\text{min}^{-1}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe de variation de pression $\Delta P = f(t)$ (Page 8)] ---
+- **Contexte de l'exercice** : Chimie (Suivi temporel d'une transformation chimique par mesure de pression - Action de l'acide sulfurique sur le zinc)
+- **Description du dispositif ou montage** : Suivi cinétique basé sur la mesure de la surpression $\Delta P = P - P_{\text{atm}}$ engendrée par le dégagement de dihydrogène $H_2(g)$ dans un ballon fermé.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : $\Delta P$ en $\text{hPa}$. Valeurs indiquées : 0, 200, 400, 600. Échelle : 1 grand carreau vertical = $200\text{ hPa}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en $\text{min}$. Valeurs indiquées : 0, 50, 100, 150, 200, 250. Échelle : 1 grand carreau horizontal = $50\text{ min}$.
+  * Allure de la courbe : Courbe croissante s'incurvant progressivement pour atteindre un palier constant.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t = 0$ : $\Delta P(0) = 0\text{ hPa}$.
+    - Asymptote / Valeur finale en régime permanent : $\Delta P_{\text{max}} \approx 700\text{ hPa}$ (atteint vers $t \approx 150\text{ min}$).
+    - Temps de demi-réaction $t_{1/2}$ : Déterminé graphiquement par la relation $\Delta P(t_{1/2}) = \frac{\Delta P_{\text{max}}}{2} = \frac{700}{2} = 350\text{ hPa}$. En projetant $350\text{ hPa}$ sur la courbe puis sur l'axe des temps, on lit $t_{1/2} \approx 38\text{ min}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $x(t) = x_{\text{max}} \cdot \frac{\Delta P(t)}{\Delta P_{\text{max}}}$
+  * À $t = t_{1/2} \implies \Delta P(t_{1/2}) = \frac{\Delta P_{\text{max}}}{2}$

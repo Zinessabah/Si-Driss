@@ -189,3 +189,48 @@ IV. Quelques applications des facteurs
 
                                                                          PAGE 4
 
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma de l'activité d'oxydoréduction - Lame de cuivre et solution de nitrate d'argent (Page 2)] ---
+- **Contexte de l'exercice** : Chimie (Oxydoréduction, transformations chimiques)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un bécher contenant une solution aqueuse de nitrate d'argent ($\text{Ag}^+ + \text{NO}_3^-$), une lame de cuivre ($\text{Cu}$). Une seconde illustration montre le résultat après un certain temps : la lame se recouvre d'un dépôt d'argent métallique grisâtre/argenté (« argent naissant »), et la solution prend progressivement une coloration bleue due aux ions cuivre $\text{Cu}^{2+}$.
+  * Test caractéristique : Ajout de quelques gouttes de solution d'hydroxyde de sodium ($\text{Na}^+ + \text{OH}^-$) pour former un précipité bleu foncé d'hydroxyde de cuivre $\text{Cu(OH)}_2$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : *Non applicable (Schéma expérimental qualitatif)*
+- **Formules et équations exploitables déduites de la figure** :
+  * Demi-équation de la réduction : $\text{Ag}^+ + 1\text{e}^- \rightleftharpoons \text{Ag}$
+  * Demi-équation de l'oxydation : $\text{Cu} \rightleftharpoons \text{Cu}^{2+} + 2\text{e}^-$
+  * Équation bilan d'oxydoréduction : $2\text{Ag}^+ + \text{Cu} \rightarrow 2\text{Ag} + \text{Cu}^{2+}$
+  * Équation de précipitation : $\text{Cu}^{2+} + 2\text{OH}^- \rightarrow \text{Cu(OH)}_2$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Évolution temporelle de l'oxydation des ions iodures par l'eau oxygénée (Page 4)] ---
+- **Contexte de l'exercice** : Chimie (Cinétique chimique, réaction lente, coloration progressive)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Trois béchers successifs représentant l'évolution au cours du temps d'un mélange réactionnel contenant une solution d'iodure de potassium ($\text{I}^- + \text{K}^+$) et une solution acidifiée d'eau oxygénée ($\text{H}_2\text{O}_2$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Allure visuelle : Coloration initiale incolore (ou très faiblement jaune pâle) qui s'intensifie progressivement pour devenir jaune/brun de plus en plus foncé en raison de la formation progressive du diiode ($\text{I}_2$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Couples redox participants : $\text{H}_2\text{O}_2 / \text{H}_2\text{O}$ et $\text{I}_2 / \text{I}^-$
+  * Demi-équation (oxydant) : $\text{H}_2\text{O}_2 + 2\text{H}^+ + 2\text{e}^- \rightleftharpoons 2\text{H}_2\text{O}$
+  * Demi-équation (réducteur) : $2\text{I}^- \rightleftharpoons \text{I}_2 + 2\text{e}^-$
+  * Équation bilan : $\text{H}_2\text{O}_2 + 2\text{H}^+ + 2\text{I}^- \rightarrow 2\text{H}_2\text{O} + \text{I}_2$
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Dispositif expérimental - Influence de la température sur la vitesse de réaction (Page 4)] ---
+- **Contexte de l'exercice** : Chimie (Cinétique chimique, Facteur cinétique : Température)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Deux erlenmeyers ou béchers placés dans des conditions thermiques différentes.
+  * Réactifs : Deux volumes égaux extraits du même mélange aqueux de permanganate de potassium ($\text{K}^+ + \text{MnO}_4^-$) et d'acide oxalique ($\text{C}_2\text{O}_4\text{H}_2$).
+  * Conditions thermiques :
+    - Récipient de gauche chauffé : Température $T_1 = 60\,^\circ\text{C}$ (placé sur un chauffe-ballon ou bain-marie).
+    - Récipient de droite à température ambiante : Température $T_2 = 20\,^\circ\text{C}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Observation expérimentale : La décoloration de la solution violacée (disparition des ions $\text{MnO}_4^-$) est beaucoup plus rapide dans le récipient à $T_1 = 60\,^\circ\text{C}$ que dans celui à $T_2 = 20\,^\circ\text{C}$.
+  * Conclusion cinétique : L'élévation de la température augmente la vitesse de la réaction chimique (la température est un facteur cinétique).

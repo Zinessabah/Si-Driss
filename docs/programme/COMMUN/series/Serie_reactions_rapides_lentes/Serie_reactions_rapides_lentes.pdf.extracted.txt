@@ -1,0 +1,56 @@
+Série 1 : Réactions rapides et réactions lentes
+EXERCICE 1
+1. Écrire la demi-équation électronique du couple ClO-/Cl2 dans un milieu basique
+2. Les ions hypochlorite ClO- réagissent avec les ions chlorure Cl- du couple
+d'oxydoréduction Cl2/Cl- en milieu basique. Écrire l'équation d'oxydoréduction entre les
+deux espèces (eau de javel).
+EXERCICE 2
+On ajoute des morceaux d’aluminium métallique Al(s) au dibrome pur Br2(l) liquide. Une
+réaction violente se produit. On constate la formation d’un solide ionique blanc : le
+bromure d’aluminium AlBr3(s) constitué d’ions Al3+ et Br-.
+1. Écrire les couples d’oxydoréduction intervenant dans cette réaction.
+2. Écrire l’équation d’oxydoréduction qui a lieu entre Al(s) et Br2(l).
+3. Calculer la masse maximale d’aluminium qui réagira avec 4mL de dibrome.
+On donne : la densité du dibrome par rapport à l’eau d=3,1 ; la masse volumique de
+l’eau ρeau=1g.L-1. Les masses molaires de Br et Al : M(Br)=79,9g.mol-1 ; M(Al)=27
+g.mol-1
+EXERCICE 3
+Étude d'une transformation lente
+On prépare deux mélanges de compositions suivantes :
+➢ Mélange 1: V=10mL d'eau oxygénée de concentration C=0,5 mol.L-1 et
+V’=20mL d'une solution d'iodure de potassium acidifiée de concentration
+C’=1,0mol.L-1
+➢ Mélange 2 : V=10mL d'eau oxygénée de concentration C= 0,50 mol.L-1 et V" =
+20mL de solution d'iodure de potassium de concentration C’’= 0,50 mol.L-1. La
+température des solutions est de 200C. Une coloration brune apparaît au cours du
+temps dans chaque mélange, plus rapidement dans le premier que dans le
+second.
+1. Indiquer l'espèce chimique oxydante et l'espèce chimique réductrice.
+2. Écrire l'équation de la réaction d'oxydoréduction qui se produit dans chaque
+mélange.
+3. Calculer les concentrations initiales en réactif dans chaque mélange.
+4. Interpréter les observations expérimentales.
+5. Si, à un moment donné ; on avait versé de l'eau glacée dans le mélange 1
+qu'aurait-on observé ? comment s'appelle un tel procédé ?
+Données : couples oxydant/réducteur : I2/I- et H2O2/H2O , le diiode en solution aqueuse
+est de couleur brune.
+
+-- 1 of 1 --
+
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Aucun schéma, graphe ou dispositif visuel présent] ---
+- **Contexte de l'exercice** : Chimie (Série 1 : Réactions rapides et réactions lentes - Exercices de cinétique chimique et d'oxydoréduction).
+- **Description du dispositif ou montage** :
+  * Composants & notations : Aucun circuit électrique, montage de titrage, dispositif mécanique ou graphique n'est inclus dans ce document textuel. Le fichier comporte exclusivement des énoncés littéraires d'exercices de chimie (demi-équations, bilans de matière, concentrations, volumes et données massiques/volumiques).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * *Non applicable.* Le document ne contient aucune représentation graphique, courbe expérimentale, oscillogramme ou schéma de montage.
+- **Formules et équations exploitables déduites de la figure** :
+  * *Non applicable (absence de support graphique).* Les seules relations exploitables pour Si Driss dans cette série proviennent des données textuelles de l'énoncé :
+    - Calcul de quantité de matière : $n = \frac{m}{M}$ ou $n = C \cdot V$.
+    - Calcul de masse volumique et de volume du dibrome : $m_{\text{dibrome}} = \rho_{\text{dibrome}} \cdot V_{\text{dibrome}}$, avec $\rho_{\text{dibrome}} = d \cdot \rho_{\text{eau}}$.
+--------------------------------------------------------------------------------

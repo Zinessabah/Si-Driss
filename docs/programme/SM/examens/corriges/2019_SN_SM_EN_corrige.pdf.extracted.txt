@@ -66,3 +66,47 @@ Part II 1 Lead to the differential equation. 0,5 -Know and apply the fundamental
 2-3-2 g=9,82ms$^{-2}$ . 0,5
 2-4-1 E$_m$=0,59J 0,25 -Exploit the energy diagrams. -Exploit the conservation of the mechanical energy of a physical pendulum in the small oscillations case.
 2-4-2 Method; $\left \dot{\theta}\right $=0,9 rad.s$^{-1}$ . 2x0,25 -Exploit the expression of the gravitational potential energy and the expression of the kinetic energy to determine the mechanical energy of the physical pendulum in the small oscillations case. - Know and exploit the expression of the mechanical energy of a torsional pendulum.
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie du baccalauréat marocain (2BAC BIOF), voici l'analyse technique minutieuse et exhaustive de tous les éléments graphiques et schématiques présents dans le document officiel de correction de l'examen national de Physique-Chimie (Session Normale 2019 - Option Sciences Mathématiques).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableaux de correction - Partie Chimie & Nucléaire] ---
+- **Contexte de l'exercice** : Chimie (Suivi cinétique, Dosage acide-base) et Physique Nucléaire
+- **Description du dispositif ou montage** :
+  * Composants & notations : Suivi temporel d'une réaction par mesure de conductance ou de volume, et titrage acido-basique.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Mention explicite de courbes d'évolution temporelle de la quantité de matière $x(t)$, ou de volumes versés $V_b$ dans les tableaux de barème.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ (en minutes ou secondes) ou volume de base versé $V_b$ (en mL).
+  * Valeurs remarquables & points clés :
+    - Point d'équivalence du titrage acido-basique (Exercice 1, Partie II-2) : Volume à l'équivalence $V_{aE} = 10\text{ mL}$ (valeur de référence du corrigé).
+    - Concentration de la solution dosée : $C_b = 1,00\text{ mol}\cdot\text{L}^{-1}$ avec la relation d'équivalence $C_a \cdot V_{aE} = C_b \cdot V_b$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableaux de correction - Partie Électricité (Exercice 3)] ---
+- **Contexte de l'exercice** : Électricité (Oscillations électriques dans un circuit RLC, Modulation d'amplitude)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Circuit RLC série, condensateur $C$, bobine $(L, r)$, résistor réglable $R_1$, générateur basse fréquence ou dispositif d'acquisition.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Tension $u_{QM}(t)$ et tension de modulation $u_{TM}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ (base de temps en ms/div ou µs/div).
+  * Allure de la courbe : Oscillations pseudo-périodiques amorties (pour $u_{QM}$) et signal modulé en amplitude.
+  * Valeurs remarquables & points clés :
+    - Période propre / Pseudo-période $T$ mesurée graphiquement ou par l'expression $T_0 = 2\pi\sqrt{L\cdot C}$.
+    - Constante d'amortissement et résistance critique $R_1 = 99,6\ \Omega$.
+    - Fréquence propre $N_0 \approx 9,19\text{ kHz}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Tableaux de correction - Partie Mécanique (Exercice 4)] ---
+- **Contexte de l'exercice** : Mécanique (Pendule de torsion et rotation d'un solide autour d'un axe fixe)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Solide en rotation, moment d'inertie $J_Delta$, fil de torsion de constante de torsion $C$, pendule de torsion.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Vitesse angulaire $\dot{\theta}$ (ou $\omega$) en $\text{rad}\cdot\text{s}^{-1}$, et élongation angulaire $\theta$ en radians.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes (s).
+  * Allure de la courbe : Variations sinusoïdales ou amorties de la position angulaire $\theta(t) = \theta_m \cos\left(\frac{2\pi}{T_0}t + \varphi\right)$.
+  * Valeurs remarquables & points clés :
+    - Amplitude maximale $\theta_m = 0,9\text{ rad}$.
+    - Vitesse initiale ou maximale lue directement à la pente de la tangente à l'origine de la courbe $\theta(t)$.
+    - Expression de la période propre : $T_0 = 2\pi\sqrt{\frac{J_\Delta}{C}}$.

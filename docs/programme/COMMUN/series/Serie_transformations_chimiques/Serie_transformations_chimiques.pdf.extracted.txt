@@ -1,0 +1,167 @@
+TRANSFORMATIONS CHIMIQUES DANS DEUX SENS — ÉQUILIBRE CHIMIQUE
+Les transformations chimiques s’effectuant dans deux sens
+Chimie en solution aqueuse — Rappels de cours, outils mathématiques, série d’exercices et éléments
+de correction
+Ce document rassemble les notions fondamentales relatives aux transformations chimiques
+limitées, les outils de calcul associés au et à la conductimétrie, ainsi que cinq exercices	𝑝𝐻
+progressifs d’application.
+1. Rappels théoriques : réactions acido-basiques et 𝑝𝐻
+• Acide de Brønsted : toute espèce chimique capable de céder un proton au cours d’une	𝐻+
+transformation chimique.
+• Base de Brønsted : toute espèce chimique capable de capter un proton au cours d’une	𝐻+
+transformation chimique.
+• Couple acide/base ( 	) : les deux espèces conjuguées sont reliées par la demi-	𝐴𝐻/𝐴−
+équation protonique :
+𝐴𝐻⇌𝐴− + 𝐻+
+• Réaction acido-basique : échange de proton entre l’acide 	d’un couple 	et	𝐻+ 𝐴1𝐻 	𝐴1𝐻/𝐴1
+−
+la base d’un autre couple 	:	𝐴2
+− 𝐴2𝐻/𝐴2
+−
+𝐴1𝐻 + 𝐴2
+−⇌𝐴1
+− + 𝐴2𝐻
+• 	d’une solution aqueuse : pour une solution aqueuse diluée, le est défini par :	𝑝𝐻 	𝑝𝐻
+𝑝𝐻 =− 𝑙𝑜𝑔[𝐻3𝑂+] ⇔ [𝐻3𝑂+] = 10−𝑝𝐻 (𝑒𝑛 𝑚𝑜𝑙 · 𝐿−1)
+2. Outils mathématiques : fonction logarithme décimal ( )	𝑙𝑜𝑔
+La fonction logarithme décimal, réciproque de la fonction 	sur , vérifie les propriétés	𝑥↦10𝑥 𝑅+
+*
+suivantes (pour 	, 	, 	et 	) :	𝑎 > 0 𝑏 > 0 𝑥 > 0 𝑛 ∈ 𝑅
+Propriété 	Expression mathématique
+Valeurs particulières 	;	𝑙𝑜𝑔 1	( ) = 0 𝑙𝑜𝑔 10	( ) = 1
+Puissance 	𝑙𝑜𝑔 𝑥𝑛
+( ) = 𝑛 𝑙𝑜𝑔𝑥
+Produit 	𝑙𝑜𝑔 𝑎 × 𝑏	( 	) = 𝑙𝑜𝑔𝑎 + 𝑙𝑜𝑔𝑏
+Quotient et inverse 	;	𝑙𝑜𝑔 𝑎
+𝑏	( ) = 𝑙𝑜𝑔𝑎 − 𝑙𝑜𝑔𝑏
+𝑙𝑜𝑔 1
+𝑎	( ) =− 𝑙𝑜𝑔𝑎
+Fonctions réciproques 	;	𝑙𝑜𝑔 10𝑥
+( ) = 𝑥 10𝑙𝑜𝑔𝑥 = 𝑥
+Page 1 sur 4
+
+-- 1 of 4 --
+
+TRANSFORMATIONS CHIMIQUES DANS DEUX SENS — ÉQUILIBRE CHIMIQUE
+3. Avancement final, taux d’avancement final ( ) et suivi expérimental	τ
+• Avancement final ( ) : avancement correspondant à l’état final d’une transformation	𝑥𝑓
+chimique, qu’elle soit totale ou limitée.
+• Taux d’avancement final ( ) : grandeur sans dimension comprise entre et :	τ 	0 1
+τ = 𝑥𝑓
+𝑥𝑚𝑎𝑥
+𝑎𝑣𝑒𝑐 0 ≤ τ ≤ 1
+• 	(soit 	) : la transformation est totale.	τ = 1 	100 %
+• 	: la transformation est limitée (l’état final est un état d’équilibre chimique).	0 < τ < 1
+• 	: la réaction n’a pas lieu.	τ = 0
+Pour un acide 	de concentration apportée dans l’eau (solvant en excès) :	𝐴𝐻 	𝐶
+• Par pH-métrie :
+τ = 10−𝑝𝐻𝑓
+𝐶 (𝑎𝑣𝑒𝑐 𝐶 𝑒𝑛 𝑚𝑜𝑙 · 𝐿−1)
+• Par conductimétrie (exemple de l’acide éthanoïque 	) :	𝐶𝐻3𝐶𝑂𝑂𝐻
+τ = σ𝑓
+𝐶·(λ𝐻3𝑂++λ𝐶𝐻3𝐶𝑂𝑂−)
+avec exprimée en 	( 	), en 	et en	𝐶 	𝑚𝑜𝑙 · 𝑚−3 1 𝑚𝑜𝑙 · 𝐿−1 = 103 𝑚𝑜𝑙 · 𝑚−3 σ𝑓 𝑆 · 𝑚−1 λ𝑖
+.	𝑆 · 𝑚2 · 𝑚𝑜𝑙−1
+4. Exercice d’application : dissociation de l’acide benzoïque ( 	)	𝐶6𝐻5𝐶𝑂𝑂𝐻
+On considère une solution d’acide benzoïque de volume 	et de concentration initiale	𝑆 	𝑉 = 50 𝑚𝐿
+. L’équation de sa réaction avec l’eau s’écrit :	𝐶
+𝐶6𝐻5𝐶𝑂𝑂𝐻 𝑎𝑞	( ) + 𝐻2𝑂 ℓ	( )⇌𝐶6𝐻5𝐶𝑂𝑂 𝑎𝑞	( )
+− + 𝐻3𝑂 𝑎𝑞	( )
++
+La mesure de la conductivité de la solution à l’état final donne 	.	σ = 36, 1 𝑚𝑆 · 𝑚−1
+Données : 	; 	;	λ𝐻3𝑂+ = 35 𝑚𝑆 · 𝑚2 · 𝑚𝑜𝑙−1 λ𝐶6𝐻5𝐶𝑂𝑂− = 3, 23 𝑚𝑆 · 𝑚2 · 𝑚𝑜𝑙−1
+.	𝐶 = 1, 18 × 10−2 𝑚𝑜𝑙 · 𝐿−1
+1. Compléter le tableau d’avancement de la réaction.
+2. Donner l’expression de la conductivité du mélange réactionnel en fonction de 	,	σ 	λ𝐻3𝑂+
+, du volume de la solution et de l’avancement final .	λ𝐶6𝐻5𝐶𝑂𝑂− 	𝑉 	𝑥𝑓
+Page 2 sur 4
+État du
+système 	Avancement
+État initial 0
+En cours 	𝑥
+État final 𝑥𝑓
+
+-- 2 of 4 --
+
+TRANSFORMATIONS CHIMIQUES DANS DEUX SENS — ÉQUILIBRE CHIMIQUE
+3. Déterminer la valeur de l’avancement final de la dissociation de l’acide benzoïque dans	𝑥𝑓
+l’eau.
+4. En déduire les concentrations molaires finales 	et 	.	[𝐻3𝑂+]𝑓 [𝐶6𝐻5𝐶𝑂𝑂−]𝑓
+5. Calculer le de la solution obtenue.	𝑝𝐻
+6. Déterminer le taux d'avancement final de la réaction sachant que la concentration initiale
+de la solution est 	et conclure sur le caractère limité ou total de	𝐶 = 1, 18 × 10−2 𝑚𝑜𝑙 · 𝐿−1
+la réaction.
+5. Série d’exercices d’application
+Exercice 1 — Synthèse de l’ammoniac ( 	)	𝑁𝐻3
+Le gaz d’ammoniac ( 	) est préparé à partir de diazote ( ) et de dihydrogène ( ) gazeux.	𝑁𝐻3 𝑁2 𝐻2
+1. Écrire l’équation de la réaction mise en jeu.
+2. Un mélange initial contient 	de diazote et 	de	𝑛0 𝑁2	( ) = 0, 10 𝑚𝑜𝑙 	𝑛0 𝐻2	( ) = 0, 30 𝑚𝑜𝑙
+dihydrogène. Calculer l’avancement maximal 	de cette réaction.	𝑥𝑚𝑎𝑥
+3. En réalité, l’avancement final est égal à 	. La réaction est-elle totale ?	𝑥𝑓 = 0, 040 𝑚𝑜𝑙
+Déterminer le taux d’avancement final .	τ
+4. Déterminer la composition du mélange à l’état final. Expliquer pourquoi on appelle cet état
+final un état d’équilibre.
+Exercice 2 — Acide propanoïque et effet de la dilution
+On considère une solution aqueuse d’acide propanoïque ( 	) dont la concentration du	𝑆 	𝐶2𝐻5𝐶𝑂𝑂𝐻
+soluté utilisé est 	. Le de cette solution est égal à 	.	𝐶 = 10−3 𝑚𝑜𝑙 · 𝐿−1 𝑝𝐻 	3, 90
+1. Écrire l’équation de la réaction entre l’acide propanoïque et l’eau.
+2. Déterminer le taux d’avancement final de cette réaction. Est-ce une réaction totale ?	τ
+3. En diluant la solution , on obtient une solution d’acide propanoïque de concentration	𝑆 	𝑆′
+. La valeur finale du taux d’avancement est donnée égale à 	.	𝐶′ = 10−4 𝑚𝑜𝑙 · 𝐿−1 τ′ = 0, 4
+– 3.1. Dans quel sens la réaction a-t-elle évolué lors de la dilution ?
+– 3.2. Calculer le de la solution .	𝑝𝐻 	𝑆′
+Exercice 3 — Acide lactique ( 	) à partir d’une solution commerciale	𝐶3𝐻6𝑂3
+L’acide lactique, de formule 	(noté ), est utilisé en solution pour ses propriétés	𝐶3𝐻6𝑂3 𝐻𝐴
+bactéricides. On dispose d’une solution commerciale de pourcentage massique 	et de	𝑆0 𝑃 = 85 %
+masse volumique 	. À partir de , on prépare une solution de	ρ = 1, 20 × 103 𝑔 · 𝐿−1 𝑆0 𝑆
+concentration apportée et de volume 	en introduisant 	de dans	𝐶 	𝑉 = 1, 00 𝐿 	𝑉0 = 5, 0 𝑚𝐿 𝑆0
+environ 	d’eau distillée contenus dans une fiole jaugée de 	, puis en complétant	200 𝑚𝐿 	1, 00 𝐿
+jusqu’au trait de jauge.
+Donnée : 	.	𝑀 𝐶3𝐻6𝑂3	( 	) = 90 𝑔 · 𝑚𝑜𝑙−1
+1. Montrer que la concentration commerciale de la solution est donnée par 	.	𝐶0 𝑆0 𝐶0 = 𝑃·ρ
+𝑀
+Calculer sa valeur numérique.
+Page 3 sur 4
+
+-- 3 of 4 --
+
+TRANSFORMATIONS CHIMIQUES DANS DEUX SENS — ÉQUILIBRE CHIMIQUE
+2. Calculer la concentration de la solution .	𝐶 	𝑆
+3. Écrire l’équation de la réaction de l’acide lactique avec l’eau.
+4. On verse un volume de solution dans un bécher et on mesure 	.	𝑉1 𝑆 	𝑝𝐻 = 2, 57
+– 4.1. Montrer que le taux d’avancement final est indépendant du volume .	τ 	𝑉1
+– 4.2. Calculer la valeur de . La réaction est-elle totale ?	τ
+Exercice 4 — Étude de l’aspirine ( 	)	𝐶9𝐻8𝑂4
+L’aspirine, de formule 	, contient comme principe actif l’acide acétylsalicylique, noté	𝐶9𝐻8𝑂4 𝐴𝐻
+(base conjuguée ). On prépare un volume 	d’une solution aqueuse 	de	𝐴− 𝑉𝑆 = 500 𝑚𝐿 	𝑆	( )
+concentration 	en dissolvant une masse d’acide 	pur dans l’eau.	𝐶𝑆 = 5, 55 × 10−3 𝑚𝑜𝑙 · 𝐿−1 𝑚 	𝐴𝐻
+À 	, la mesure du donne 	.	25 ◦𝐶 	𝑝𝐻 	𝑝𝐻 = 2, 9
+Données : 	; 	;	𝑀 𝐴𝐻	( ) = 180 𝑔 · 𝑚𝑜𝑙−1 λ1 = λ𝐻3𝑂+ = 35 × 10−3 𝑆 · 𝑚2 · 𝑚𝑜𝑙−1
+.	λ2 = λ𝐴− = 3, 6 × 10−3 𝑆 · 𝑚2 · 𝑚𝑜𝑙−1
+1. À l’état final, déterminer la concentration des ions oxonium 	dans la solution	[𝐻3𝑂+]𝑓
+préparée.
+2. Écrire l’équation de la réaction de l’acide 	avec l’eau.	𝐴𝐻
+3. Trouver l’avancement final de la réaction à l’aide du tableau d’avancement.	𝑥𝑓
+4. Déterminer l’avancement maximal 	de la réaction.	𝑥𝑚𝑎𝑥
+5. Calculer la valeur du taux d’avancement final de la réaction. Conclure.	τ
+On mesure ensuite la conductivité de la solution 	à 	et on trouve 	.	σ 	𝑆	( ) 25 ◦𝐶 	σ = 48, 6 𝑚𝑆 · 𝑚−1
+6. Exprimer l’avancement final en fonction de , , et du volume . Calculer sa valeur.	𝑥𝑓 σ λ1 λ2 𝑉𝑆
+7. Calculer les concentrations molaires finales des espèces , et 	.	𝐴𝐻 𝐴− 𝐻3𝑂+
+Note méthodologique : Dans les exercices de conductimétrie (Application et Exercice 4), la
+relation 	impose d’exprimer les concentrations molaires en 	(ou le volume	σ = ∑λ𝑖 𝑋𝑖	[ ] 	𝑚𝑜𝑙 · 𝑚−3 𝑉
+en avec 	) lorsque est en 	et en 	.	𝑚3 1 𝐿 = 10−3 𝑚3 σ 	𝑆 · 𝑚−1 λ𝑖 𝑆 · 𝑚2 · 𝑚𝑜𝑙−1
+Page 4 sur 4
+
+-- 4 of 4 --
+
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+En tant que professeur agrégé et inspecteur national de Physique-Chimie du système marocain (2BAC BIOF), j'ai examiné minutieusement l'ensemble des pages du document fourni. 
+
+Après une analyse exhaustive de ce support pédagogique (Rappels de cours, outils mathématiques et exercices d'application sur les transformations chimiques dans deux sens et l'équilibre chimique), je constate qu'**aucun schéma de montage, circuit électrique, oscillogramme ou graphe expérimental (courbe pH-métrique ou conductimétrique)** n'est présent dans ce document textuel et numérique. Le document comporte uniquement des tableaux de données (tableau d'avancement) et des expressions mathématiques littérales.
+
+Par conséquent, aucun bloc d'analyse visuelle n'est requis pour ce document spécifique. Si Driss dispose ainsi d'un cours textuel et d'exercices reposant exclusivement sur des données numériques et textuelles pour ses applications sur l'équilibre chimique.

@@ -1,0 +1,179 @@
+Série 2: Suivi temporel d’une transformation chimique
+Exercice 1 :
+A l’instant t=0 on mélange un volume V1= 40 mL d’une solution aqueuse (S1) d’iodure de potassium (K+ + I-) de
+concentration C1=0,5 mol.L-1 avec un volume V2=10 mL d’une solution aqueuse (S2) de peroxodisulfate de
+potassium (2K+ + S2O82-) de concentration C2=0,05 mol.L-1
+Les couples redox mis en jeu sont : I2 / I- et S2O82-/SO42-
+1- Écrire l’équation chimique qui symbolise la réaction modélisant la transformation chimique.
+2- Calculer les quantités de matière des réactifs à l’état initial : ni(S2O82-) et ni(I-).
+3- Dresser le tableau descriptif d’évolution du système chimique étudié. On considère que la transformation est
+totale.
+4- Une étude expérimentale permet de tracer la courbe de l’évolution de l’avancement en fonction du temps
+x=f(t).
+4-1 Déterminer graphiquement l’avancement final xf et le temps du demi-réaction t½
+4-2 Préciser le réactif limitant et déterminer la composition du mélange à l’état final.
+Exercice 2 :
+Une quantité de matière de 0,1mol du 2-chloro 2-méthyl
+propane réagit avec une quantité en excès d’un mélange
+d’eau et d’alcool de volume Vs selon l’équation suivante :
+𝐶4𝐻9𝐶𝑙(𝑙) + 2𝐻2𝑂(𝑙) → 𝐶4𝐻9𝑂𝐻(𝑙) + 𝐻3𝑂(𝑎𝑞)
++ + 𝐶𝑙(𝑎𝑞)
+−
+Le mesure de la conductivité du milieu réactionnel a
+permis de tracer le graphe en dessous.
+1- Préciser les entités chimiques qui influencent la
+conductivité de la solution.
+2- Dresser le tableau d’avancement de cette réaction. En
+déduire l’avancement maximal xmax.
+3- Trouver l’expression de la conductivité σ en fonction
+de 𝜆𝐻3𝑂+ et 𝜆𝐶𝑙− et [H3O+].
+4- Écrire l’expression de la conductivité σF à la fin de la
+réaction.
+5- Montrer que la conductivité du mélange peut s’écrire sous la forme :
+σ(t) = σ𝐹. 𝑥(𝑡)
+𝑥𝑚𝑎𝑥
+6- Indiquer la conductivité du mélange à l’instant t=13s.
+7- Définir le temps de la demi-réaction et calculer sa valeur pour cette réaction.
+8- Définir la vitesse de la réaction et montrer qu’elle peut s’écrire sous la forme : 𝑣(𝑡) = 𝑥𝑚𝑎𝑥
+𝑉𝑠.σ𝐹
+𝑑σ(t)
+𝑑𝑡
+9- En déduire comment varie la vitesse de la réaction avec l’avancement du temps et qu’elle est la cause de
+cette variation ?
+
+-- 1 of 2 --
+
+Exercice 3 :
+Étude de l’évolution temporel de l’action du diiode sur le zinc :
+Données : les couples oxydant réducteur agissant dans cette réaction : I2(aq)/I-(aq) et Zn2+(aq)/Zn(s).
+La masse molaire du zinc : M(Zn) = 65,4g.mol-1
+A l’instant t=0 et à une température T=20°C, on introduit
+une masse m=327mg de zinc dans un ballon contenant un
+volume V0=100mL du diiode de concentration C0=2.10-2
+mol.L-1.
+Le suivi temporel de cette réaction a permis de tracer la
+courbe ci-contre :
+Elle représente la variation de la concentration du diiode
+dans le mélange en fonction du temps.
+1- Écrire les deux demi-équations de cette réaction et
+en déduire l’équation bilan.
+2- Dresser le tableau d’avancement de cette réaction et
+préciser l’avancement maximal.
+3- Montrer que la vitesse de la réaction peut s’écrire
+sous la forme suivante : 𝑣(𝑡) = − 𝑑[𝐼2]
+𝑑𝑡 .
+4- Calculer la valeur de la vitesse à l’instant t=0.
+5- Déterminer la concentration du diiode [𝐼2]½ à
+l’instant t½ temps de la demi-réaction.
+Exercice 4 :
+On verse dans un becher contenant 2g de carbonate de calcium CaCO3(s) un volume Vs= 100mL d’une
+solution d’acide chloridrique de concentration C=100mmol.L-1. Une réaction se déclenche selon l’équation
+suivante : 𝐶𝑎𝐶𝑂3(𝑠) + 2𝐻3𝑂(𝑎𝑞)
++ → 𝐶𝑎(𝑎𝑞)
+2+ + 𝐶𝑂2(𝑔) + 3𝐻2𝑂(𝑙)
+On mesure le volume du dioxyde de carbone 𝑉(𝐶𝑂2) résultant de la réaction à la température
+T=20°C et
+sous pression P=1013hPa. La courbe en dessous représente la variation du 𝑉(𝐶𝑂2) en fonction du temps
+1- Calculer les quantités de matière initiales des ions oxonium 𝐻3𝑂(𝑎𝑞)
++ et du carbonate de calcium
+𝐶𝑎𝐶𝑂3(𝑠).
+2- Dresser le tableau d’avancement de la réaction
+et calculer l’avancement maximal.
+3- Exprimer 𝑉(𝐶𝑂2) en fonction de l’avancement
+x(t), la température T, la pression P et la
+constante des gaz parfaits R.
+4- En déduire l’expression de la vitesse de la
+réaction en fonction de 𝑉(𝐶𝑂2), puis calculer sa
+valeur à l’instant t=0.
+5- Préciser le temps de la demi-réaction.
+6- Calculer la concentration des ions Ca2+(aq) à la
+fin de la réaction.
+On donne :
+R=8,314 J.(mol.K)-1 ,
+M(𝐶𝑎𝐶𝑂3(𝑠)) = 100𝑔. 𝑚𝑜𝑙−1 la masse molaire
+du 𝐶𝑎𝐶𝑂3(𝑠)
+
+-- 2 of 2 --
+
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe de l'exercice 1 - Évolution de l'avancement $x=f(t)$] ---
+- **Contexte de l'exercice** : Chimie (Suivi cinétique d'une transformation chimique par méthode chimique/titrage ou physique)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Graphe représentant l'avancement $x$ en fonction du temps $t$ pour une réaction entre les ions iodure $\text{I}^-$ et les ions peroxodisulfate $\text{S}_2\text{O}_8^{2-}$.
+  * Branchements & oscilloscope : Non applicable (suivi temporel graphique).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Avancement $x$ en exprimé en $10^{-4}\text{ mol}$. 
+    - Échelle : Entre 0 et 1, il y a 5 divisions (carreaux). Donc chaque division verticale représente $\frac{1}{5} \times 10^{-4}\text{ mol} = 0{,}2 \times 10^{-4}\text{ mol}$ (ou $2 \times 10^{-5}\text{ mol/div}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en minutes ($\text{min}$).
+    - Échelle : Entre 0 et 4, il y a 4 divisions (carreaux). Donc chaque division horizontale représente $\frac{4}{4} = 1\text{ min/div}$. Les graduations majeures sont 0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40 min.
+  * Allure de la courbe : Courbe croissante, concave vers le bas, s'aplanissant progressivement pour atteindre un palier horizontal (régime permanent).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à t=0 : $x(0) = 0\text{ mol}$.
+    - Asymptote / Valeur finale en régime permanent : $x_f$ se stabilise à la graduation 5 en ordonnée, soit $x_f = 5 \times 10^{-4}\text{ mol}$.
+    - Temps de demi-réaction $t_{1/2}$ : Déterminé par l'abscisse correspondant à $x(t_{1/2}) = \frac{x_f}{2} = \frac{5 \times 10^{-4}}{2} = 2{,}5 \times 10^{-4}\text{ mol}$ (soit 2,5 divisions verticales). Par projection sur la courbe puis sur l'axe des abscisses, on lit $t_{1/2} \approx 4\text{ min}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $x(t_{1/2}) = \frac{x_f}{2}$
+  * Vitesse volumique ou vitesse de la réaction à un instant $t$ : $v(t) = \frac{dx}{dt}$ (correspond à la pente de la tangente à la courbe à l'instant $t$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe de l'exercice 2 - Évolution de la conductivité $\sigma(t)$] ---
+- **Contexte de l'exercice** : Chimie (Suivi cinétique par conductimétrie de l'hydrolyse du 2-chloro-2-méthylpropane)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Graphe représentant la conductivité $\sigma$ du milieu réactionnel en fonction du temps $t$.
+  * Branchements & oscilloscope : Cellule conductimétrique reliée à un dispositif d'acquisition (conductimètre).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Conductivité $\sigma$ en $\text{S/m}$ (ou unité indiquée par l'axe $\sigma(\text{S/m})$).
+    - Échelle : Valeurs repérées 0, 1, 2, 3, 4, 5. Entre 0 et 1, il y a 5 carreaux $\implies 0{,}2\text{ S/m per division}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$).
+    - Échelle : Valeurs repérées 0, 5, 10, 15, 20, 25, 30. Entre 0 et 5, il y a 5 carreaux $\implies 1\text{ s par division}$.
+  * Allure de la courbe : Courbe croissante, d'allure exponentielle ou sigmoïde atténuée, tendant vers une asymptote horizontale maximale $\sigma_F$.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à t=0 : $\sigma(0) = 0\text{ S/m}$.
+    - Asymptote / Valeur finale en régime permanent : $\sigma_F$ atteint un palier proche de $4{,}4\text{ S/m}$ (légèrement au-dessus de 4, à 2,2 divisions au-dessus de 4).
+    - Temps de demi-réaction $t_{1/2}$ : Correspond à $\sigma(t_{1/2}) = \frac{\sigma_F}{2} \approx \frac{4{,}4}{2} = 2{,}2\text{ S/m}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $\sigma(t) = \sigma_F \cdot \frac{x(t)}{x_{max}}$
+  * $v(t) = \frac{x_{max}}{V_s \cdot \sigma_F} \cdot \frac{d\sigma(t)}{dt}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe de l'exercice 3 - Évolution de la concentration en diiode $[\text{I}_2](t)$] ---
+- **Contexte de l'exercice** : Chimie (Cinétique chimique de l'action du diiode sur le zinc)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Suivi temporel de la concentration effective en diiode restants $[\text{I}_2]$ en fonction du temps.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Concentration en diiode $[\text{I}_2]$ en $\text{mmol/L}$ (ou $\text{mmol}\cdot\text{L}^{-1}$).
+    - Valeur maximale indiquée en haut : $20\text{ mmol/L}$.
+    - Échelle : Gradué de 0 à 20, avec une subdivision claire. Entre 0 et 10, il y a 5 carreaux $\implies 2\text{ mmol/L par division}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$).
+    - Valeur repérée : $200\text{ s}$. 
+    - Échelle : L'axe est gradué avec un repère à 200 s.
+  * Allure de la courbe : Courbe décroissante (le diiode est un réactif consommé), tendant vers une valeur limite (zéro ou un réactif limitant).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à t=0 : $[\text{I}_2]_0 = 20\text{ mmol/L}$.
+    - Vitesse de réaction liée à la pente : $v(t) = -\frac{d[\text{I}_2]}{dt}$ (pour un volume constant $V_0$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $v(t) = -\frac{d[\text{I}_2]}{dt}$
+  * À $t=0$, la vitesse initiale s'obtient graphiquement par l'opposé de la pente de la tangente à l'origine.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe de l'exercice 4 - Variation du volume de dioxyde de carbone $V(\text{CO}_2)(t)$] ---
+- **Contexte de l'exercice** : Chimie (Cinétique de la réaction entre le carbonate de calcium $\text{CaCO}_3$ et l'acide chlorhydrique)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Suivi volumétrique par mesure du volume de $\text{CO}_2$ dégagé au cours du temps.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Volume de $\text{CO}_2$ dégagé, $V(\text{CO}_2)$, en millilitres ($\text{mL}$).
+    - Repères sur l'axe : 0, 10, 50...
+    - Échelle : Entre 0 et 50, il y a 5 grands carreaux $\implies 10\text{ mL par division}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$).
+    - Repères : 0, 50, 100...
+    - Échelle : Entre 0 et 50, il y a 5 carreaux $\implies 10\text{ s par division}$.
+  * Allure de la courbe : Courbe croissante, concave vers le bas au début, puis tendant vers une droite horizontale (palier final correspondant au dégagement maximal de $\text{CO}_2$).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à t=0 : $V(\text{CO}_2)(0) = 0\text{ mL}$.
+    - Valeur finale (asymptote) : Déterminée par le niveau du palier horizontal en fin de réaction.
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi des gaz parfaits appliquée au $\text{CO}_2(g)$ : $P \cdot V(\text{CO}_2)(t) = n(\text{CO}_2) \cdot R \cdot T = x(t) \cdot R \cdot T$
+  * Expression de l'avancement : $x(t) = \frac{P \cdot V(\text{CO}_2)(t)}{R \cdot T}$
+  * Vitesse de la réaction : $v(t) = \frac{dx}{dt} = \frac{P}{R \cdot T} \cdot \frac{dV(\text{CO}_2)}{dt}$
