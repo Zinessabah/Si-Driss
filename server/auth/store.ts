@@ -1,0 +1,257 @@
+/**
+ * Stockage des comptes (élèves / professeurs) et des sessions.
+ *
+ * Fichiers JSON locaux dans AUTH_DATA_DIR (défaut : data/auth/) :
+ * - users.json     : comptes (mot de passe haché, jamais exposé)
+ * - sessions.json  : sessions (jeton stocké haché SHA-256)
+ *
+ * Écritures atomiques (fichier temporaire + rename) et sérialisées.
+ */
+
+import fs from 'fs';
+import path from 'path';
+import crypto from 'crypto';
+import { ROOT_DIR } from '../config';
+
+export type UserRole = 'student' | 'teacher';
+
+export interface UserRecord {
+  id: string;
+  email: string;
+  role: UserRole;
+  lycee: string;
+  ville: string;
+  passwordHash: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export type PublicUser = Omit<UserRecord, 'passwordHash'>;
+
+export interface SessionRecord {
+  tokenHash: string;
+  userId: string;
+  createdAt: string;
+  expiresAt: string;
+}
+
+export interface CreatedSession {
+  token: string;
+  expiresAt: string;
+}
+
+export class AuthStoreError extends Error {
+  code: 'EMAIL_TAKEN' | 'INVALID_DATA' | 'USER_NOT_FOUND';
+
+  constructor(code: AuthStoreError['code'], message: string) {
+    super(message);
+    this.name = 'AuthStoreError';
+    this.code = code;
+  }
+}
+
+export const SESSION_TTL_DAYS = 30;
+
+export function normalizeEmail(raw: string): string {
+  return String(raw || '').trim().toLowerCase();
+}
+
+export function getDefaultAuthDir(): string {
+  const custom = String(process.env.AUTH_DATA_DIR || '').trim();
+  return custom ? path.resolve(custom) : path.join(ROOT_DIR, 'data', 'auth');
+}
+
+function toPublicUser(user: UserRecord): PublicUser {
+  const { passwordHash: _passwordHash, ...publicUser } = user;
+  return publicUser;
+}
+
+function hashSessionToken(token: string): string {
+  return crypto.createHash('sha256').update(token, 'utf8').digest('hex');
+}
+
+export class AuthStore {
+  private readonly dir: string;
+  private writeChain: Promise<void> = Promise.resolve();
+
+  constructor(dir: string = getDefaultAuthDir()) {
+    this.dir = path.resolve(dir);
+  }
+
+  private usersPath(): string {
+    return path.join(this.dir, 'users.json');
+  }
+
+  private sessionsPath(): string {
+    return path.join(this.dir, 'sessions.json');
+  }
+
+  private ensureDir(): void {
+    fs.mkdirSync(this.dir, { recursive: true, mode: 0o700 });
+  }
+
+  private readUsers(): UserRecord[] {
+    try {
+      if (!fs.existsSync(this.usersPath())) return [];
+      const parsed = JSON.parse(fs.readFileSync(this.usersPath(), 'utf-8'));
+      const users = Array.isArray(parsed?.users) ? parsed.users : [];
+      return users.filter((u: any) => u && typeof u.id === 'string' && typeof u.email === 'string');
+    } catch {
+      return [];
+    }
+  }
+
+  private readSessions(): SessionRecord[] {
+    try {
+      if (!fs.existsSync(this.sessionsPath())) return [];
+      const parsed = JSON.parse(fs.readFileSync(this.sessionsPath(), 'utf-8'));
+      const sessions = Array.isArray(parsed?.sessions) ? parsed.sessions : [];
+      return sessions.filter(
+        (s: any) => s && typeof s.tokenHash === 'string' && typeof s.userId === 'string'
+      );
+    } catch {
+      return [];
+    }
+  }
+
+  private writeJsonAtomic(filePath: string, payload: unknown): void {
+    this.ensureDir();
+    const tmp = `${filePath}.tmp-${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
+    fs.writeFileSync(tmp, JSON.stringify(payload, null, 2), { encoding: 'utf-8', mode: 0o600 });
+    fs.renameSync(tmp, filePath);
+  }
+
+  private enqueueWrite<T>(task: () => T | Promise<T>): Promise<T> {
+    const run = this.writeChain.then(task, task);
+    this.writeChain = run.then(
+      () => undefined,
+      () => undefined
+    );
+    return run;
+  }
+
+  private async waitForWrites(): Promise<void> {
+    await this.writeChain;
+  }
+
+  async createUser(input: {
+    email: string;
+    passwordHash: string;
+    role: UserRole;
+    lycee: string;
+    ville: string;
+  }): Promise<PublicUser> {
+    const email = normalizeEmail(input.email);
+    const lycee = String(input.lycee || '').trim();
+    const ville = String(input.ville || '').trim();
+    if (!email || !lycee || !ville || !input.passwordHash) {
+      throw new AuthStoreError('INVALID_DATA', 'Informations d’inscription incomplètes.');
+    }
+    if (input.role !== 'student' && input.role !== 'teacher') {
+      throw new AuthStoreError('INVALID_DATA', 'Rôle invalide.');
+    }
+
+    return this.enqueueWrite(() => {
+      const users = this.readUsers();
+      if (users.some((u) => u.email === email)) {
+        throw new AuthStoreError('EMAIL_TAKEN', 'Cet email est déjà enregistré.');
+      }
+      const now = new Date().toISOString();
+      const user: UserRecord = {
+        id: crypto.randomUUID(),
+        email,
+        role: input.role,
+        lycee,
+        ville,
+        passwordHash: input.passwordHash,
+        createdAt: now,
+        updatedAt: now,
+      };
+      this.writeJsonAtomic(this.usersPath(), { version: 1, users: [...users, user] });
+      return toPublicUser(user);
+    });
+  }
+
+  async findUserByEmail(emailRaw: string): Promise<UserRecord | null> {
+    await this.waitForWrites();
+    const email = normalizeEmail(emailRaw);
+    if (!email) return null;
+    return this.readUsers().find((u) => u.email === email) || null;
+  }
+
+  async findUserById(id: string): Promise<UserRecord | null> {
+    await this.waitForWrites();
+    if (!id) return null;
+    return this.readUsers().find((u) => u.id === id) || null;
+  }
+
+  async getPublicUser(id: string): Promise<PublicUser | null> {
+    const user = await this.findUserById(id);
+    return user ? toPublicUser(user) : null;
+  }
+
+  /** Crée une session et retourne le jeton brut (à placer dans le cookie HttpOnly). */
+  async createSession(userId: string, ttlDays: number = SESSION_TTL_DAYS): Promise<CreatedSession> {
+    const token = crypto.randomBytes(32).toString('base64url');
+    const tokenHash = hashSessionToken(token);
+    const now = Date.now();
+    const expiresAt = new Date(now + ttlDays * 24 * 60 * 60 * 1000).toISOString();
+
+    await this.enqueueWrite(() => {
+      const sessions = this.readSessions().filter((s) => {
+        const exp = Date.parse(s.expiresAt);
+        return Number.isFinite(exp) && exp > now;
+      });
+      sessions.push({
+        tokenHash,
+        userId,
+        createdAt: new Date(now).toISOString(),
+        expiresAt,
+      });
+      this.writeJsonAtomic(this.sessionsPath(), { version: 1, sessions });
+    });
+
+    return { token, expiresAt };
+  }
+
+  /** Retourne l'utilisateur associé à un jeton de session valide, sinon null. */
+  async getUserBySessionToken(tokenRaw: string): Promise<PublicUser | null> {
+    if (!tokenRaw) return null;
+    await this.waitForWrites();
+    const tokenHash = hashSessionToken(tokenRaw);
+    const now = Date.now();
+    const sessions = this.readSessions();
+    const session = sessions.find((s) => s.tokenHash === tokenHash);
+    if (!session) return null;
+    const exp = Date.parse(session.expiresAt);
+    if (!Number.isFinite(exp) || exp <= now) return null;
+    const user = this.readUsers().find((u) => u.id === session.userId);
+    return user ? toPublicUser(user) : null;
+  }
+
+  async revokeSession(tokenRaw: string): Promise<void> {
+    if (!tokenRaw) return;
+    const tokenHash = hashSessionToken(tokenRaw);
+    await this.enqueueWrite(() => {
+      const sessions = this.readSessions().filter((s) => s.tokenHash !== tokenHash);
+      this.writeJsonAtomic(this.sessionsPath(), { version: 1, sessions });
+    });
+  }
+
+  /** Supprime les sessions expirées ; retourne le nombre supprimé. */
+  async purgeExpiredSessions(): Promise<number> {
+    const now = Date.now();
+    return this.enqueueWrite(() => {
+      const sessions = this.readSessions();
+      const active = sessions.filter((s) => {
+        const exp = Date.parse(s.expiresAt);
+        return Number.isFinite(exp) && exp > now;
+      });
+      const removed = sessions.length - active.length;
+      if (removed > 0) {
+        this.writeJsonAtomic(this.sessionsPath(), { version: 1, sessions: active });
+      }
+      return removed;
+    });
+  }
+}
