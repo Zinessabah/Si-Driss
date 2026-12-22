@@ -61,7 +61,7 @@ export function getDefaultAuthDir(): string {
   return custom ? path.resolve(custom) : path.join(ROOT_DIR, 'data', 'auth');
 }
 
-function toPublicUser(user: UserRecord): PublicUser {
+export function toPublicUser(user: UserRecord): PublicUser {
   const { passwordHash: _passwordHash, ...publicUser } = user;
   return publicUser;
 }

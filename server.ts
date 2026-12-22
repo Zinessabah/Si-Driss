@@ -4,7 +4,9 @@ dns.setDefaultResultOrder('ipv4first');
 import express from 'express';
 import path from 'path';
 import { PORT, ROOT_DIR, DOCS_DIR } from './server/config';
-import { apiLimiter, accessGate } from './server/security';
+import { apiLimiter } from './server/security';
+import { createAuthRouter } from './server/auth/routes';
+import { createRequireAuth } from './server/auth/middleware';
 import { createAiRouter } from './server/routes/ai';
 import { createDocumentsRouter } from './server/routes/documents';
 import { createAdminRouter } from './server/routes/admin';
@@ -72,11 +74,12 @@ app.use('/api/', (req, res, next) => {
 
 app.use(express.json({ limit: '25mb' }));
 
-// Rate limiting global puis mot de passe de classe optionnel sur toutes les routes /api/*
+// Rate limiting global puis authentification obligatoire (comptes élèves / professeurs) sur /api/*
 app.use('/api/', apiLimiter);
-app.use('/api/', accessGate);
+app.use('/api/', createRequireAuth());
 
 // Routes API
+app.use('/api', createAuthRouter());
 app.use('/api', createAiRouter());
 app.use('/api', createDocumentsRouter());
 app.use('/api', createAdminRouter());

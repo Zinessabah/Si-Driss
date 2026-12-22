@@ -101,6 +101,18 @@ export const adminLimiter = rateLimit({
   message: RATE_LIMIT_MSG,
 });
 
+/** Limiteur dédié à l'inscription et à la connexion (anti-bruteforce). */
+export const authLimiter = rateLimit({
+  windowMs: 10 * 60_000,
+  limit: 30,
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: {
+    error: 'TOO_MANY_AUTH_ATTEMPTS',
+    message: 'Trop de tentatives de connexion. Réessaie dans quelques minutes.',
+  },
+});
+
 /**
  * Mot de passe de classe optionnel : toutes les routes /api/* exigent l'en-tête
  * x-access-token quand SI_DRISS_ACCESS_TOKEN est défini.
