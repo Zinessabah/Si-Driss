@@ -39,8 +39,23 @@ pour utiliser Si Driss (élèves et professeurs).
 - Comptes : `data/auth/users.json` — sessions : `data/auth/sessions.json` (écritures atomiques, permissions `600`).
 - Dossier configurable via `AUTH_DATA_DIR` (défaut `data/auth/`). `data/` est ignoré par git.
 - **Docker** : volume `./data:/app/data` déjà configuré dans `docker-compose.yml`.
-- **Render / cloud** : sans disque persistant monté sur `/app/data`, les comptes et sessions sont perdus à chaque redéploiement. Monter un disque persistant ou définir `AUTH_DATA_DIR` vers un volume.
+- **Render / cloud** : sans disque persistant monté sur `/app/data`, les comptes et sessions sont perdus à chaque redéploiement. Monter un disque persistant, définir `AUTH_DATA_DIR` vers un volume, ou activer le stockage GitHub ci-dessous.
 - `ADMIN_TOKEN` dans `.env` reste nécessaire pour les routes d'administration et le dashboard externe.
+
+### Stockage chiffré sur une branche GitHub (sans disque persistant)
+
+Les comptes (`auth/users.enc`) et sessions (`auth/sessions.enc`) peuvent être conservés sur une branche GitHub dédiée, **sans jamais toucher à `main`** :
+
+- **Chiffrement** : AES-256-GCM côté serveur avant chaque commit. La branche peut être publique, son contenu reste illisible sans la clé.
+- **Variables d'environnement serveur** :
+  - `GITHUB_DATA_TOKEN` : fine-grained PAT avec le droit **Contents: Read and write** sur le dépôt ;
+  - `DATA_ENCRYPTION_KEY` : 32 octets en base64 (`openssl rand -base64 32`) ou 64 caractères hexadécimaux ;
+  - `GITHUB_DATA_BRANCH` : branche de données (défaut `runtime-data`, **interdit : `main`**) ;
+  - `GITHUB_DATA_REPO` : dépôt cible (défaut `Zinessabah/Si-Driss`) ; un dépôt **privé** dédié est encore plus sûr ;
+  - `GITHUB_DATA_BASE_BRANCH` : branche de base pour créer la branche si absente (défaut `main`).
+- **Fonctionnement** : au démarrage, le serveur crée la branche si besoin puis télécharge et déchiffre les fichiers dans le dossier local éphémère. Chaque inscription, connexion, déconnexion ou purge de session commit le fichier chiffré mis à jour sur la branche. Un échec GitHub bloque l'opération sans écraser l'état local. Si la branche est vide et qu'un fichier local existe, il est migré automatiquement.
+- **Limites** : en cas de perte de `DATA_ENCRYPTION_KEY`, les données de la branche sont irrécupérables. Chaque écriture crée un commit (adapté à un trafic modéré). Les métriques (`metrics.json`), embeddings et insights ne sont pas encore synchronisés sur cette branche.
+- Sans `GITHUB_DATA_TOKEN` et `DATA_ENCRYPTION_KEY`, le stockage reste local (`data/auth/`).
 
 ## 5. Analytics
 

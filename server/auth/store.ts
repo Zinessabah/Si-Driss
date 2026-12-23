@@ -12,6 +12,7 @@ import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
 import { ROOT_DIR } from '../config';
+import type { GitHubDataStore } from '../githubDataStore';
 
 export type UserRole = 'student' | 'teacher';
 
@@ -70,12 +71,75 @@ function hashSessionToken(token: string): string {
   return crypto.createHash('sha256').update(token, 'utf8').digest('hex');
 }
 
+export interface AuthStoreOptions {
+  /** Stockage distant chiffré sur une branche GitHub (optionnel). */
+  remote?: GitHubDataStore;
+}
+
 export class AuthStore {
   private readonly dir: string;
+  private readonly remote?: GitHubDataStore;
+  private hydrationError: Error | null = null;
   private writeChain: Promise<void> = Promise.resolve();
 
-  constructor(dir: string = getDefaultAuthDir()) {
+  constructor(dir: string = getDefaultAuthDir(), options: AuthStoreOptions = {}) {
     this.dir = path.resolve(dir);
+    this.remote = options.remote;
+    if (this.remote) {
+      this.writeChain = this.hydrateFromRemote();
+    }
+  }
+
+  private writeLocalText(filePath: string, text: string): void {
+    this.ensureDir();
+    const tmp = `${filePath}.tmp-${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
+    fs.writeFileSync(tmp, text, { encoding: 'utf-8', mode: 0o600 });
+    fs.renameSync(tmp, filePath);
+  }
+
+  private async hydrateFile(localName: string, remotePath: string, message: string): Promise<void> {
+    if (!this.remote) return;
+    const localPath = path.join(this.dir, localName);
+    const remoteJson = await this.remote.loadJsonString(remotePath);
+    if (remoteJson === null) {
+      // Première activation : migrer un éventuel fichier local existant vers la branche.
+      if (fs.existsSync(localPath)) {
+        const localJson = fs.readFileSync(localPath, 'utf-8');
+        JSON.parse(localJson);
+        await this.remote.saveJsonString(remotePath, localJson, message);
+      }
+      return;
+    }
+    JSON.parse(remoteJson);
+    this.writeLocalText(localPath, remoteJson);
+  }
+
+  private async hydrateFromRemote(): Promise<void> {
+    if (!this.remote) return;
+    try {
+      await this.remote.ensureBranch();
+      await this.hydrateFile('users.json', 'auth/users.enc', 'auth: initialisation des comptes');
+      await this.hydrateFile('sessions.json', 'auth/sessions.enc', 'auth: initialisation des sessions');
+    } catch (err) {
+      const error = err instanceof Error ? err : new Error(String(err));
+      this.hydrationError = error;
+      console.error('[Auth] Stockage GitHub indisponible :', error.message);
+      throw error;
+    }
+  }
+
+  private async persistJson(
+    localPath: string,
+    remotePath: string,
+    payload: unknown,
+    message: string
+  ): Promise<void> {
+    const text = JSON.stringify(payload, null, 2);
+    if (this.remote) {
+      // Écriture distante d'abord : en cas d'échec, l'état local ne diverge pas.
+      await this.remote.saveJsonString(remotePath, text, message);
+    }
+    this.writeLocalText(localPath, text);
   }
 
   private usersPath(): string {
@@ -114,15 +178,16 @@ export class AuthStore {
     }
   }
 
-  private writeJsonAtomic(filePath: string, payload: unknown): void {
-    this.ensureDir();
-    const tmp = `${filePath}.tmp-${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
-    fs.writeFileSync(tmp, JSON.stringify(payload, null, 2), { encoding: 'utf-8', mode: 0o600 });
-    fs.renameSync(tmp, filePath);
-  }
-
   private enqueueWrite<T>(task: () => T | Promise<T>): Promise<T> {
-    const run = this.writeChain.then(task, task);
+    const run = this.writeChain.then(
+      () => {
+        if (this.hydrationError) throw this.hydrationError;
+        return task();
+      },
+      (err) => {
+        throw err;
+      }
+    );
     this.writeChain = run.then(
       () => undefined,
       () => undefined
@@ -131,7 +196,12 @@ export class AuthStore {
   }
 
   private async waitForWrites(): Promise<void> {
-    await this.writeChain;
+    try {
+      await this.writeChain;
+    } catch {
+      // L'erreur d'hydratation est conservée dans hydrationError et relancée ci-dessous.
+    }
+    if (this.hydrationError) throw this.hydrationError;
   }
 
   async createUser(input: {
@@ -151,7 +221,7 @@ export class AuthStore {
       throw new AuthStoreError('INVALID_DATA', 'Rôle invalide.');
     }
 
-    return this.enqueueWrite(() => {
+    return this.enqueueWrite(async () => {
       const users = this.readUsers();
       if (users.some((u) => u.email === email)) {
         throw new AuthStoreError('EMAIL_TAKEN', 'Cet email est déjà enregistré.');
@@ -167,7 +237,12 @@ export class AuthStore {
         createdAt: now,
         updatedAt: now,
       };
-      this.writeJsonAtomic(this.usersPath(), { version: 1, users: [...users, user] });
+      await this.persistJson(
+        this.usersPath(),
+        'auth/users.enc',
+        { version: 1, users: [...users, user] },
+        'auth: inscription d’un compte'
+      );
       return toPublicUser(user);
     });
   }
@@ -298,7 +373,7 @@ export class AuthStore {
     const now = Date.now();
     const expiresAt = new Date(now + ttlDays * 24 * 60 * 60 * 1000).toISOString();
 
-    await this.enqueueWrite(() => {
+    await this.enqueueWrite(async () => {
       const sessions = this.readSessions().filter((s) => {
         const exp = Date.parse(s.expiresAt);
         return Number.isFinite(exp) && exp > now;
@@ -309,7 +384,12 @@ export class AuthStore {
         createdAt: new Date(now).toISOString(),
         expiresAt,
       });
-      this.writeJsonAtomic(this.sessionsPath(), { version: 1, sessions });
+      await this.persistJson(
+        this.sessionsPath(),
+        'auth/sessions.enc',
+        { version: 1, sessions },
+        'auth: nouvelle session'
+      );
     });
 
     return { token, expiresAt };
@@ -333,16 +413,23 @@ export class AuthStore {
   async revokeSession(tokenRaw: string): Promise<void> {
     if (!tokenRaw) return;
     const tokenHash = hashSessionToken(tokenRaw);
-    await this.enqueueWrite(() => {
-      const sessions = this.readSessions().filter((s) => s.tokenHash !== tokenHash);
-      this.writeJsonAtomic(this.sessionsPath(), { version: 1, sessions });
+    await this.enqueueWrite(async () => {
+      const sessions = this.readSessions();
+      const next = sessions.filter((s) => s.tokenHash !== tokenHash);
+      if (next.length === sessions.length) return;
+      await this.persistJson(
+        this.sessionsPath(),
+        'auth/sessions.enc',
+        { version: 1, sessions: next },
+        'auth: révocation de session'
+      );
     });
   }
 
   /** Supprime les sessions expirées ; retourne le nombre supprimé. */
   async purgeExpiredSessions(): Promise<number> {
     const now = Date.now();
-    return this.enqueueWrite(() => {
+    return this.enqueueWrite(async () => {
       const sessions = this.readSessions();
       const active = sessions.filter((s) => {
         const exp = Date.parse(s.expiresAt);
@@ -350,7 +437,12 @@ export class AuthStore {
       });
       const removed = sessions.length - active.length;
       if (removed > 0) {
-        this.writeJsonAtomic(this.sessionsPath(), { version: 1, sessions: active });
+        await this.persistJson(
+          this.sessionsPath(),
+          'auth/sessions.enc',
+          { version: 1, sessions: active },
+          'auth: purge des sessions expirées'
+        );
       }
       return removed;
     });
