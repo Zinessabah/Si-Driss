@@ -1,0 +1,175 @@
+# Corrigé détaillé — Examen National 2021 SN — Épreuve adaptée (2PC, aménagements santé)
+
+## Corrigé — Exercice I (7 points) [ID: BAC-2021-SN-EX1]
+
+- **Référence énoncé :** `2021_SN_PC_A.pdf` $\rightarrow$ `[ID: BAC-2021-SN-EX1]`
+- **Compétences évaluées :** courbes d'évolution cinétique, tableau d'avancement, vitesse volumique et $t_{1/2}$ ; équation de dosage, point d'équivalence, $\tau$, $Q_r$, $K_A$ et $\text{p}K_A$, espèce prédominante.
+
+### Partie 1 : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1) a-` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `1) b-` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.1)` | **Faux** | $0{,}25$ |
+| `2.2)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.3)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.4)` | **C** | $0{,}5$ |
+
+### Partie 1 : Justifications détaillées
+- **`1) a-` (Faux) :** D'après l'énoncé, c'est l'**éthanoate d'éthyle** ($\text{CH}_3\text{COOC}_2\text{H}_5$) qui est introduit **en excès**, et les ions hydroxyde $\text{HO}^-$ sont introduits avec la quantité initiale $n_0(\text{HO}^-) = 10^{-3}\ \text{mol}$ (réactif limitant). Le tableau proposé a inversé les colonnes : $\text{CH}_3\text{COOC}_2\text{H}_5$ doit porter la mention *excès*, tandis que $\text{HO}^-$ vaut $n_0$ à $t=0$ et $n_0 - x$ à l'instant $t$.
+- **`1) b-` / `2.2)` / `2.3)` :** *(Les pages 3–4 de `2021_SN_PC_A.pdf` contenant les courbes et valeurs numériques de la conductivité ne figurent pas dans les extraits PDF. Méthode officielle : la vitesse volumique est $v(t) = \dfrac{1}{V_0}\dfrac{dx}{dt}$, proportionnelle à $-\dfrac{d\sigma}{dt}$ ; elle diminue au cours du temps car la concentration des réactifs diminue ; le temps de demi-réaction $t_{1/2}$ correspond à $\sigma(t_{1/2}) = \dfrac{\sigma_0 + \sigma_f}{2}$.)*
+
+### Partie 2 : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.1)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `1.2)` | **B** | $0{,}5$ |
+| `1.3)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.1)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.2)` | **D** | $0{,}5$ |
+| `2.3) a-` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.3) b-` | **Vrai** | $0{,}25$ |
+| `2.4)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `3)` | **Vrai** + Justification | $0{,}25 + 0{,}5$ |
+
+### Partie 2 : Justifications détaillées
+- **`1.3)` (Vrai) :** À l'équivalence du dosage acido-basique, $C_a V_a = C_b V_{bE}$, d'où $C_a = \dfrac{C_b V_{bE}}{V_a} = 10^{-1}\ \text{mol}\cdot\text{L}^{-1}$.
+- **`2.1)` (Faux) :** La réaction d'un acide carboxylique faible $\text{AH}$ avec l'eau est une **réaction limitée** (équilibrée). Elle s'écrit avec une **double flèche** ($\rightleftharpoons$) et non une flèche simple ($\longrightarrow$) :
+  $$\text{AH}_{(aq)} + \text{H}_2\text{O}_{(l)} \rightleftharpoons \text{A}^-_{(aq)} + \text{H}_3\text{O}^+_{(aq)}$$
+- **`2.2)` (D) :** Avec $C_a = 10^{-1}\ \text{mol}\cdot\text{L}^{-1}$ et $\text{pH} = 2{,}88$ :
+  $$\tau = \frac{[\text{H}_3\text{O}^+]_{\text{éq}}}{C_a} = \frac{10^{-\text{pH}}}{C_a} = \frac{10^{-2{,}88}}{10^{-1}} = 10^{-1{,}88} \approx 1{,}32 \times 10^{-2} = 1{,}32\,\%$$
+- **`2.3) a-` (Vrai) :** À l'équilibre, $[\text{A}^-]_{\text{éq}} = [\text{H}_3\text{O}^+]_{\text{éq}} = C_a \tau$ et $[\text{AH}]_{\text{éq}} = C_a(1 - \tau)$. Ainsi :
+  $$Q_{r,\text{éq}} = \frac{[\text{A}^-]_{\text{éq}} \cdot [\text{H}_3\text{O}^+]_{\text{éq}}}{[\text{AH}]_{\text{éq}}} = \frac{(C_a \tau)^2}{C_a(1 - \tau)} = \frac{C_a \cdot \tau^2}{1 - \tau}$$
+- **`2.3) b-` (Vrai) :** Numériquement : $Q_{r,\text{éq}} = \dfrac{0{,}1 \times (0{,}0132)^2}{1 - 0{,}0132} \approx 1{,}77 \times 10^{-5}$.
+- **`2.4)` (Faux) :** Pour la réaction d'un acide avec l'eau, $K_A = Q_{r,\text{éq}} \approx 1{,}77 \times 10^{-5}$, d'où :
+  $$\text{p}K_A = -\log(K_A) = -\log(1{,}77 \times 10^{-5}) \approx 4{,}75$$
+  D'après le tableau des $\text{p}K_A$, l'acide étudié est l'**acide éthanoïque ($\text{CH}_3\text{COOH}$)** et non l'acide méthanoïque ($\text{HCOOH}$, dont le $\text{p}K_A$ vaut $3{,}75$).
+- **`3)` (Vrai) :** Au cours du dosage avant l'équivalence ($V_{b1} < V_{bE}$), les ions $\text{HO}^-$ versés sont limitants :
+  $$n(\text{A}^-) = C_b V_{b1} \quad \text{et} \quad n(\text{AH}) = C_a V_a - C_b V_{b1} = C_b(V_{bE} - V_{b1})$$
+  D'où :
+  $$\frac{[\text{AH}]}{[\text{A}^-]} = \frac{n(\text{AH})}{n(\text{A}^-)} = \frac{V_{bE} - V_{b1}}{V_{b1}} = 2{,}24 \implies V_{bE} = 3{,}24\,V_{b1}$$
+  On en déduit $V_{b1} = \dfrac{V_{bE}}{3{,}24}$ (soit $6\ \text{mL}$ pour le volume équivalent du sujet).
+
+---
+
+## Corrigé — Exercice II (3 points) [ID: BAC-2021-SN-EX2]
+
+- **Référence énoncé :** `2021_SN_PC_A.pdf` $\rightarrow$ `[ID: BAC-2021-SN-EX2]`
+- **Compétences évaluées :** lumière monochromatique/polychromatique, $\lambda = c/\nu$, $n = c/v$, diffraction ($\theta = \lambda/a$).
+
+### Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1)` | **C** | $0{,}25$ |
+| `2.1)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.2)` | **C** | $0{,}5$ |
+| `2.3)` | **Faux** | $0{,}25$ |
+| `3.1)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `3.2)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `3.3)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+
+### Justifications détaillées
+- **`2.1)` (Vrai) :** La fréquence d'une radiation ne dépend pas du milieu de propagation. Dans le vide :
+  $$\nu_j = \frac{c}{\lambda_{0j}} = \frac{3 \times 10^8}{589 \times 10^{-9}} \approx 5{,}09 \times 10^{14}\ \text{Hz}$$
+- **`2.2)` (C) :** Dans le prisme :
+  $$v_r = \lambda_r \cdot \nu_r = 474 \times 10^{-9} \times 3{,}91 \times 10^{14} \approx 1{,}85 \times 10^8\ \text{m}\cdot\text{s}^{-1}$$
+  $$v_j = \lambda_j \cdot \nu_j = 355 \times 10^{-9} \times 5{,}09 \times 10^{14} \approx 1{,}81 \times 10^8\ \text{m}\cdot\text{s}^{-1}$$
+- **`3.1)` (Faux) :** Pour une fente de largeur $a$, l'écart angulaire est $\theta = \dfrac{\lambda}{a}$ et géométriquement $\tan\theta = \dfrac{L}{2D}$. Pour $\theta$ petit ($\tan\theta \approx \theta$) :
+  $$\frac{L}{2D} = \frac{\lambda}{a} \implies L = \frac{2\lambda D}{a} \quad \left(\text{et non } \frac{\lambda D}{2a}\right)$$
+- **`3.2)` (Vrai) :** La pente de la droite $L = f(D)$ vaut $k = \dfrac{L}{D} = \dfrac{3{,}0 \times 10^{-2}}{1{,}50} = 2{,}0 \times 10^{-2}$. Or $k = \dfrac{2\lambda}{a}$, donc :
+  $$\lambda = \frac{k \cdot a}{2} = \frac{2{,}0 \times 10^{-2} \times 0{,}06 \times 10^{-3}}{2} = 6{,}0 \times 10^{-7}\ \text{m} = 600\ \text{nm}$$
+- **`3.3)` (Faux) :** Avec $D_1 = 2\ \text{m}$, $L_1 = 3\ \text{cm} = 3 \times 10^{-2}\ \text{m}$ et $\lambda = 600\ \text{nm}$ :
+  $$d = \frac{2\lambda D_1}{L_1} = \frac{2 \times 600 \times 10^{-9} \times 2}{3 \times 10^{-2}} = 8{,}0 \times 10^{-5}\ \text{m} = 0{,}08\ \text{mm} \neq 0{,}06\ \text{mm}$$
+
+---
+
+## Corrigé — Exercice III (2,5 points) [ID: BAC-2021-SN-EX3]
+
+- **Référence énoncé :** `2021_SN_PC_A.pdf` $\rightarrow$ `[ID: BAC-2021-SN-EX3]`
+- **Compétences évaluées :** symbole $^A_Z X$, radioactivités $\alpha, \beta^+, \beta^-, \gamma$, lois de conservation, $\lambda, t_{1/2}, \tau$, loi de décroissance.
+
+### Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1) a-` | **Vrai** | $0{,}25$ |
+| `1) b-` | **Faux** | $0{,}25$ |
+| `2.1)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.2)` | **A** | $0{,}5$ |
+| `2.3)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `3)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+
+### Justifications détaillées
+- **`2.1)` (Faux) :** Graphiquement, $t_{1/2}$ est la durée au bout de laquelle l'activité est divisée par deux : $a(t_{1/2}) = \dfrac{a_0}{2} = 5 \times 10^{10}\ \text{Bq}$, ce qui correspond sur l'axe des temps à $t_{1/2} \approx 88\ \text{ans}$ (et non $5 \times 10^{10}\ \text{ans}$, qui est l'ordonnée $a_0/2$ lue à tort comme abscisse).
+- **`2.2)` (A) :** $\lambda = \dfrac{\ln 2}{t_{1/2}} = \dfrac{\ln 2}{88} \approx 7{,}88 \times 10^{-3}\ \text{ans}^{-1}$.
+- **`2.3)` (Faux) :** Avec $a_0 = \lambda N_0$ et $\lambda$ exprimée en $\text{s}^{-1}$ ($\lambda = \dfrac{7{,}88 \times 10^{-3}}{365 \times 86400} \approx 2{,}50 \times 10^{-10}\ \text{s}^{-1}$) :
+  $$N_0 = \frac{a_0}{\lambda} = \frac{10^{11}}{2{,}50 \times 10^{-10}} \approx 4{,}0 \times 10^{20}\ \text{noyaux} \neq 2{,}3 \times 10^9$$
+- **`3)` (Vrai) :** Si $30\,\%$ des noyaux se sont désintégrés, il reste $N(t_{\max}) = 0{,}70\,N_0$. D'après la loi de décroissance $N(t) = N_0 e^{-\lambda t}$ :
+  $$e^{-\lambda t_{\max}} = 0{,}70 \implies t_{\max} = -\frac{\ln(0{,}70)}{\lambda} = -\frac{\ln(0{,}70)}{7{,}88 \times 10^{-3}} \approx 45{,}26\ \text{ans}$$
+
+---
+
+## Corrigé — Exercice IV (4,75 points) [ID: BAC-2021-SN-EX4]
+
+- **Référence énoncé :** `2021_SN_PC_A.pdf` $\rightarrow$ `[ID: BAC-2021-SN-EX4]`
+- **Compétences évaluées :** dipôle $RC$ ($i = \frac{dq}{dt}$, $q = C u$), oscillations libres $LC$, modulation d'amplitude.
+
+### Barème officiel
+| Partie | Question | Élément de réponse | Barème |
+| :--- | :--- | :--- | :---: |
+| **I-** | `1)` | **C** | $0{,}5$ |
+| **I-** | `2)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| **II-** | `1)` | **C** | $0{,}25$ |
+| **II-** | `2)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| **II-** | `3)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| **II-** | `4)` | **Vrai** | $0{,}25$ |
+| **II-** | `5)` | **B** | $0{,}5$ |
+| **III-** | `1)` | **Vrai** | $0{,}25$ |
+| **III-** | `2.1)` | **A** | $0{,}5$ |
+| **III-** | `2.2)` | **C** | $0{,}5$ |
+| **III-** | `3)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+
+### Justifications détaillées
+- **Partie I `2)` (Vrai) :** *(L'équation de la courbe de décharge ou de charge en dipôle $RC$ donne $\tau = RC$, d'où la valeur numérique vérifiée à partir de la tangente à l'origine.)*
+- **Partie II `2)` (Vrai) :** D'après la loi d'additivité des tensions dans le circuit $LC$ idéal :
+  $$u_C + u_L = 0 \implies \frac{q}{C} + L \frac{di}{dt} = 0$$
+  Comme $i = \dfrac{dq}{dt}$, on a $\dfrac{di}{dt} = \dfrac{d^2 q}{dt^2}$, d'où :
+  $$\frac{d^2 q}{dt^2} + \frac{1}{LC} q = 0$$
+- **Partie II `3)` (Faux) :** En dérivant $q(t) = Q_m \cos\left(\dfrac{2\pi}{T_0}t\right)$ deux fois : $\dfrac{d^2 q}{dt^2} = -\left(\dfrac{2\pi}{T_0}\right)^2 q(t)$. En reportant dans l'équation différentielle :
+  $$\left[-\left(\frac{2\pi}{T_0}\right)^2 + \frac{1}{LC}\right] q(t) = 0 \implies T_0 = 2\pi\sqrt{LC} \quad \left(\text{et non } 2\pi C\sqrt{L}\right)$$
+- **Partie II `5)` (B) :** Avec $T_0 = 21\ \text{ms}$ et $\pi^2 = 10$, $L = \dfrac{T_0^2}{4\pi^2 C} \approx 0{,}92\ \text{H}$.
+- **Partie III `3)` (Vrai) :** Une modulation d'amplitude est de bonne qualité si deux conditions sont réunies :
+  1. Le taux de modulation vérifie $m < 1$ : ici $m = \dfrac{S_m}{U_0} = \dfrac{0{,}5}{1{,}5} \approx 0{,}33 < 1$ (pas de surmodulation).
+  2. La fréquence de la porteuse est très supérieure à celle du signal modulant ($F_p \gg f_s$) : ici $F_p = 1500\ \text{Hz} > 10\,f_s$ ($f_s = 125\ \text{Hz}$).
+
+---
+
+## Corrigé — Exercice V (2,75 points) [ID: BAC-2021-SN-EX5]
+
+- **Référence énoncé :** `2021_SN_PC_A.pdf` $\rightarrow$ `[ID: BAC-2021-SN-EX5]`
+- **Compétences évaluées :** chute libre verticale, 2e loi de Newton, frottement fluide $\vec{F} = -k v^2 \vec{i}$, vitesse limite $v_\ell$.
+
+### Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.1)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `1.2)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.1)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.2)` | **B** | $0{,}25$ |
+| `2.3)` | **C** | $0{,}25$ |
+| `2.4)` | **B** | $0{,}25$ |
+| `3)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+
+### Justifications détaillées
+- **`1.1)` (Vrai) :** La trajectoire est rectiligne (verticale) et la courbe $v(t)$ est une droite passant par l'origine : l'accélération $a_z = \dfrac{dv}{dt} = \dfrac{40 - 0}{4 - 0} = 10\ \text{m}\cdot\text{s}^{-2}$ est constante et positive. Le mouvement est donc **rectiligne uniformément accéléré**.
+- **`1.2)` (Vrai) :** L'accélération mesurée vaut $a_z = 10\ \text{m}\cdot\text{s}^{-2} = g$. Le parachutiste n'est donc soumis qu'à son poids $\vec{P}$ : il s'agit bien d'une **chute libre**.
+- **`2.1)` (Vrai) :** En appliquant la deuxième loi de Newton dans le référentiel terrestre galiléen : $\vec{P} + \vec{F} = m\vec{a}$. En projetant sur l'axe vertical descendant $(O, \vec{k})$ :
+  $$mg - \alpha v^2 = m\frac{dv}{dt} \implies \frac{dv}{dt} + \frac{\alpha}{m} v^2 = g$$
+- **`2.2)` (B) & `2.4)` (B) :** En régime permanent, $v = v_\ell = \text{cte}$ donc $\dfrac{dv}{dt} = 0$, soit $v_\ell = \sqrt{\dfrac{mg}{\alpha}}$. Avec $v_\ell = 5\ \text{m}\cdot\text{s}^{-1}$, $\alpha = \dfrac{mg}{v_\ell^2} = \dfrac{100 \times 10}{5^2} = 40\ \text{kg}\cdot\text{m}^{-1}$.
+- **`3)` (Faux) :**
+  - Distance parcourue en phase 1 ($t \in [0\,;\,4\ \text{s}]$) : $d_1 = \dfrac{1}{2} g \Delta t_1^2 = \dfrac{1}{2} \times 10 \times 4^2 = 80\ \text{m}$.
+  - En phase 2, le régime initial dure jusqu'à $t = 30\ \text{s}$ ($\Delta t_{\text{init}} = 30\ \text{s}$), et le régime permanent dure $\Delta t_{\text{perm}} = 70 - 4 - 30 = 36\ \text{s}$ à vitesse constante $v_\ell = 5\ \text{m}\cdot\text{s}^{-1}$, soit $d_3 = v_\ell \cdot \Delta t_{\text{perm}} = 5 \times 36 = 180\ \text{m}$.
+  - La distance en régime initial de phase 2 vaut donc :
+    $$d = h - d_1 - d_3 = 660 - 80 - 180 = 400\ \text{m} \neq 180\ \text{m}$$
+    *(180 m correspond à la distance parcourue en régime permanent et non en régime initial.)*
+
+---

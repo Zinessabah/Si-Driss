@@ -1,0 +1,43 @@
+{
+  "id": "2021_SN_PC_A",
+  "branche": "PC",
+  "categorie": "examens",
+  "adapte": true,
+  "annee": 2021,
+  "session": "SN",
+  "titre": "Examen National 2021 SN — Épreuve adaptée (2PC, aménagements santé)",
+  "pdf": "2021_SN_PC_A.pdf",
+  "pages": 15,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice I (7 points)",
+      "points": 7.0
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercice II (3 points) — Propagation des ondes lumineuses",
+      "points": 3.0
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice III (2,5 points) — Désintégration du plutonium 238",
+      "points": 2.5
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercice IV (4,75 points) — Électricité et modulation d'amplitude",
+      "points": 4.75
+    },
+    {
+      "numero": 5,
+      "fichier": "exercice-05.md",
+      "titre": "Exercice V (2,75 points) — Mouvement d'un parachutiste",
+      "points": 2.75
+    }
+  ]
+}

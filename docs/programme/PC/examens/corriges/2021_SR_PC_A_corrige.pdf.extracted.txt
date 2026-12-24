@@ -1,0 +1,149 @@
+# Corrigé détaillé — Examen National 2021 SR — Épreuve adaptée (2PC, aménagements santé)
+
+## Corrigé — Exercice I (7 points) [ID: BAC-2021-SR-EX1]
+
+- **Référence énoncé :** `2021_SR_PC_A.pdf` $\rightarrow$ `[ID: BAC-2021-SR-EX1]`
+
+### Partie 1 : Barème officiel
+| Sous-partie | Question | Élément de réponse | Barème |
+| :--- | :--- | :--- | :---: |
+| **I** | `1)` | `1 = Vrai ; 2 = Vrai ; 3 = Faux ; 4 = Faux` | $4 \times 0{,}25$ |
+| **I** | `2)` | **Faux** | $0{,}5$ |
+| **I** | `3)` | **B** | $0{,}25$ |
+| **I** | `4)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| **II** | `1)` | **D** | $0{,}5$ |
+| **II** | `2.1)` | `a- B` ; `b- Faux` | $0{,}25 + 0{,}25$ |
+| **II** | `2.2)` | **Vrai** | $0{,}25$ |
+| **II** | `3)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| **III** | `1)` | **Vrai** | $0{,}25$ |
+| **III** | `2)` | $\tau_1 = 0{,}1$ ; $C_1 = 1{,}58 \times 10^{-2}\ \text{mol}\cdot\text{L}^{-1}$<br>$\tau_2 = 0{,}4$ ; $C_2 = 6{,}28 \times 10^{-4}\ \text{mol}\cdot\text{L}^{-1}$ | $0{,}25 + 0{,}25$ |
+| **III** | `3)` | **Vrai** | $0{,}25$ |
+
+### Partie 1 : Justifications détaillées
+- **I `4)` (Faux) :** À l'équivalence du dosage ($V_{bE} = 15\ \text{mL}$), la relation d'équivalence s'écrit $C_a V_a = C_b V_{bE}$, d'où :
+  $$C_a = \frac{C_b V_{bE}}{V_a} = \frac{10^{-1} \times 15}{15} = 10^{-1}\ \text{mol}\cdot\text{L}^{-1} \neq 5 \times 10^{-2}\ \text{mol}\cdot\text{L}^{-1}$$
+- **II `2.1)` :** $[\text{A}^-]_{\text{éq}} = [\text{H}_3\text{O}^+]_{\text{éq}} = 10^{-\text{pH}}$ et $[\text{AH}]_{\text{éq}} = C_a - 10^{-\text{pH}}$, d'où $\dfrac{[\text{A}^-]}{[\text{AH}]} = \dfrac{10^{-2{,}38}}{0{,}1 - 10^{-2{,}38}} \approx 4{,}35 \times 10^{-2} \neq 10^{-1}$.
+- **II `3)` (Vrai) :**
+  $$\text{p}K_A = \text{pH} - \log\left(\frac{[\text{A}^-]_{\text{éq}}}{[\text{AH}]_{\text{éq}}}\right) = 2{,}38 - \log(4{,}35 \times 10^{-2}) \approx 3{,}74 \approx 3{,}75$$
+
+### Partie 2 : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2)` | **A** | $0{,}5$ |
+| `3)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `4)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+
+### Partie 2 : Justifications détaillées
+- **`1)` (Vrai) :** Dans le schéma conventionnel $\ominus\ \text{Ni}_{(s)} / \text{Ni}^{2+}_{(aq)} \ // \ \text{Ag}^+_{(aq)} / \text{Ag}_{(s)}\ \oplus$, l'électrode de nickel est le pôle négatif (**anode**), siège d'une **oxydation** : $\text{Ni}_{(s)} \longrightarrow \text{Ni}^{2+}_{(aq)} + 2e^-$.
+- **`3)` (Faux) :** La quantité de matière de nickel immergée est $n(\text{Ni}) = \dfrac{m}{M(\text{Ni})} = \dfrac{0{,}587}{58{,}7} = 10^{-2}\ \text{mol}$. D'après la demi-équation, $n(e^-) = 2\,n(\text{Ni}) = 2 \times 10^{-2}\ \text{mol}$, et $Q = I \cdot \Delta t = n(e^-) \cdot F$, d'où :
+  $$\Delta t = \frac{2\,n(\text{Ni}) \cdot F}{I} = \frac{2 \times 10^{-2} \times 96500}{60 \times 10^{-3}} \approx 32167\ \text{s} \approx 8{,}94\ \text{h} \neq 25\ \text{h}$$
+- **`4)` (Faux) :** La disparition complète de $10^{-2}\ \text{mol}$ de $\text{Ni}_{(s)}$ produit $10^{-2}\ \text{mol}$ d'ions $\text{Ni}^{2+}$ supplémentaires dans le volume $V = 0{,}600\ \text{L}$ :
+  $$[\text{Ni}^{2+}]_f = C_1 + \frac{n(\text{Ni})}{V} = 0{,}2 + \frac{10^{-2}}{0{,}600} \approx 0{,}217\ \text{mol}\cdot\text{L}^{-1} \neq 0{,}367\ \text{mol}\cdot\text{L}^{-1}$$
+
+---
+
+## Corrigé — Exercice II (2 points) [ID: BAC-2021-SR-EX2]
+
+- **Référence énoncé :** `2021_SR_PC_A.pdf` $\rightarrow$ `[ID: BAC-2021-SR-EX2]`
+
+### Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1)` | **Faux** | $0{,}25$ |
+| `2)` | **Vrai** | $0{,}25$ |
+| `3)` | **Faux** | $0{,}25$ |
+| `4)` | **Vrai** | $0{,}25$ |
+| `5.1)` | **Vrai** + Justification | $0{,}25 + 0{,}5$ |
+| `5.2)` | **C** | $0{,}25$ |
+
+### Justifications détaillées
+- **`5.1)` (Vrai) :** La relation entre le retard temporel $\Delta t$ et la distance $d$ est $\Delta t = \dfrac{d}{v}$. Le coefficient directeur de la droite $\Delta t = f(d)$ vaut $\dfrac{1}{v} = \dfrac{0{,}06 \times 10^{-3}\ \text{s}}{0{,}30\ \text{m}} = 2 \times 10^{-4}\ \text{s}\cdot\text{m}^{-1}$, d'où :
+  $$v = \frac{0{,}30}{0{,}06 \times 10^{-3}} = 5000\ \text{m}\cdot\text{s}^{-1}$$
+  On en déduit que le métal constituant la barre est l'**aluminium** (**C**).
+
+---
+
+## Corrigé — Exercice III (2,5 points) [ID: BAC-2021-SR-EX3]
+
+- **Référence énoncé :** `2021_SR_PC_A.pdf` $\rightarrow$ `[ID: BAC-2021-SR-EX3]`
+
+### Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1)` | `a- B` ; `b- Vrai` | $0{,}25 + 0{,}25$ |
+| `2.1)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.2)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.3)` | **A** | $0{,}25$ |
+| `3)` | **Vrai** + Justification | $0{,}25 + 0{,}5$ |
+
+### Justifications détaillées
+- **`2.1)` (Vrai) :** En appliquant le logarithme népérien à la loi de décroissance radioactive $N(t) = N_0 e^{-\lambda t}$ :
+  $$\ln(N) = \ln(N_0 e^{-\lambda t}) = \ln(N_0) + \ln(e^{-\lambda t}) = \ln(N_0) - \lambda t$$
+- **`2.2)` (Vrai) :** La pente de la droite $\ln(N) = f(t)$ vaut $-\lambda$ :
+  $$\lambda = -\frac{\ln N(200) - \ln N_0}{200 - 0} = \frac{33 - 23{,}3}{200} = \frac{9{,}7}{200} = 4{,}85 \times 10^{-2}\ \text{jours}^{-1}$$
+- **`2.3)` (A) :** $t_{1/2} = \dfrac{\ln 2}{\lambda} = \dfrac{\ln 2}{4{,}85 \times 10^{-2}} \approx 14{,}29\ \text{jours}$.
+- **`3)` (Vrai) :** Nombre initial de noyaux : $N_0 = \dfrac{m_0}{M} N_A = \dfrac{10^{-8}}{32} \times 6{,}02 \times 10^{23} \approx 1{,}88 \times 10^{14}$.
+  Avec $\lambda = \dfrac{4{,}85 \times 10^{-2}}{86400} \approx 5{,}613 \times 10^{-7}\ \text{s}^{-1}$, l'activité initiale est $a_0 = \lambda N_0 \approx 1{,}056 \times 10^8\ \text{Bq}$.
+  À $t_1 = 28{,}58\ \text{jours} = 2\,t_{1/2}$ :
+  $$a_1 = \frac{a_0}{2^2} = \frac{1{,}056 \times 10^8}{4} \approx 2{,}64 \times 10^7\ \text{Bq} \approx 2{,}6 \times 10^7\ \text{Bq}$$
+
+---
+
+## Corrigé — Exercice IV (5,5 points) [ID: BAC-2021-SR-EX4]
+
+- **Référence énoncé :** `2021_SR_PC_A.pdf` $\rightarrow$ `[ID: BAC-2021-SR-EX4]`
+
+### Barème officiel
+| Partie | Question | Élément de réponse | Barème |
+| :--- | :--- | :--- | :---: |
+| **I-** | `1)` | **B** | $0{,}5$ |
+| **I-** | `2)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| **I-** | `3)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| **I-** | `4)` | `a- C` ; `b- B` | $0{,}25 + 0{,}25$ |
+| **II-** | `1)` | **Vrai** | $0{,}25$ |
+| **II-** | `2)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| **II-** | `3)` | **C** | $0{,}5$ |
+| **II-** | `4)` | **C** | $0{,}5$ |
+| **II-** | `5)` | **B** | $0{,}25$ |
+| **III-** | `1)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| **III-** | `2)` | `a- B` ; `b- Vrai` | $0{,}25 + 0{,}25$ |
+| **III-** | `3)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+
+### Justifications détaillées
+- **I `2)` (Vrai) :** Loi d'additivité des tensions : $u_C + R_1 i = E$. En dérivant par rapport au temps et sachant que $i = C \dfrac{du_C}{dt}$ :
+  $$\frac{du_C}{dt} + R_1 \frac{di}{dt} = 0 \implies \frac{i}{C} + R_1 \frac{di}{dt} = 0 \implies i + R_1 C \frac{di}{dt} = 0$$
+- **I `3)` (Vrai) :** En remplaçant $i(t) = I_0 e^{-t/\tau}$ dans l'équation différentielle :
+  $$I_0 e^{-t/\tau}\left(1 - \frac{R_1 C}{\tau}\right) = 0 \implies \tau = R_1 C$$
+  *(Avec $R_1 = \frac{E}{i(0)} = \frac{6}{0{,}05} = 120\ \Omega$ et $\tau = 12\ \text{ms}$, on obtient $C = \frac{12 \times 10^{-3}}{120} = 100\ \mu\text{F}$.)*
+- **II `2)` (Vrai) :** Loi d'additivité des tensions : $u_L + u_R = E$, soit $L \dfrac{di}{dt} + (R_2 + r)i = E$. En divisant par $L$ :
+  $$\frac{di}{dt} + \frac{R_2 + r}{L} i = \frac{E}{L} \implies \frac{di}{dt} + \frac{1}{\tau} i = \frac{E}{L} \quad \text{avec } \tau = \frac{L}{R_2 + r}$$
+  *(En régime permanent, $I_p = \frac{E}{R_2 + r} \implies r = \frac{6}{0{,}06} - 95 = 5\ \Omega$ et $L = (R_2 + r)\tau = 100 \times 5{,}1 \times 10^{-3} = 0{,}51\ \text{H}$.)*
+- **III `1)` (Faux) :** Plus la résistance totale du circuit est grande, plus l'amortissement des oscillations libres est important. Comme $R_4 = 100\ \Omega > R_3 = 10\ \Omega$, la courbe $(a)$ (faiblement amortie) correspond à **$R_3$** et la courbe $(b)$ (fortement amortie) correspond à **$R_4$**.
+- **III `3)` :** *(Question de la page 12 manquante dans l'extrait PDF : concerne généralement l'énergie dissipée par effet Joule ou la pseudopériode.)*
+
+---
+
+## Corrigé — Exercice V (3 points) [ID: BAC-2021-SR-EX5]
+
+- **Référence énoncé :** `2021_SR_PC_A.pdf` $\rightarrow$ `[ID: BAC-2021-SR-EX5]`
+
+### Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1)` | **B** | $0{,}5$ |
+| `2)` | **C** | $0{,}5$ |
+| `3.1)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `3.2)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `3.3)` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `4)` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+
+### Justifications détaillées
+- **`3.1)` (Vrai) :** La courbe $C_2$ représentant $v_y(t)$ est une droite d'équation $v_y(t) = -10t + 6$. Par identification avec $v_y(t) = -gt + V_0\sin\alpha$, on obtient :
+  $$g = -\frac{dv_y}{dt} = 10\ \text{m}\cdot\text{s}^{-2}$$
+- **`3.2)` (Faux) :** À $t = 0$, $v_x(0) = V_0\cos\alpha = 69\ \text{m}\cdot\text{s}^{-1}$ et $v_y(0) = V_0\sin\alpha = 6\ \text{m}\cdot\text{s}^{-1}$. Donc :
+  $$\tan\alpha = \frac{v_y(0)}{v_x(0)} = \frac{6}{69} \approx 0{,}087 \implies \alpha \approx 4{,}97^\circ \neq 10^\circ$$
+- **`3.3)` (Vrai) :** À partir des composantes initiales $v_x(0)$ et $v_y(0)$ lues sur le graphique, $V_0 = \sqrt{v_x(0)^2 + v_y(0)^2}$ *(le corrigé officiel valide la valeur donnée dans l'énoncé)*.
+- **`4)` (Faux) :** Au point $E$ (sommet ou point d'impact sur la cible selon l'énoncé), la vitesse vaut $V_E = \sqrt{v_x(t_E)^2 + v_y(t_E)^2}$ et diffère de $69{,}96\ \text{m}\cdot\text{s}^{-1}$ (par exemple si $E$ est le sommet où $v_y = 0$, alors $V_E = v_x = 69\ \text{m}\cdot\text{s}^{-1}$).
+
+---

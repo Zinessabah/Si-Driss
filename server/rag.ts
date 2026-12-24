@@ -86,6 +86,8 @@ export interface StructuredExamManifest {
   annee?: number;
   session?: 'SN' | 'SR' | null;
   titre?: string;
+  /** Sujet adapté (ex. élèves 2PC avec difficultés de santé / aménagements). */
+  adapte?: boolean;
   pdf: string;
   pages: number;
   exercices: StructuredExercise[];
@@ -302,11 +304,15 @@ export function parseExamQuery(query: string): ParsedExamQuery {
   // IMPORTANT : Les termes génériques isolés ("sujet", "epreuve", "exercice") seuls NE DOIVENT PAS suffire,
   // car l'élève les emploie couramment pour son propre devoir ou un exercice uploadé.
   const hasNationalOrExamQualifier = /\b(national|nationaux|officiel|officielle|annale|annales|du\s*bac|d'examen)\b/i.test(q);
+  const isAdaptedExamRequest =
+    /\b(?:adapte|adaptes|adaptee|adaptees|amenage|amenages|amenagee|amenagees)\b/i.test(q) &&
+    /\b(?:examen|examen\s+national|sujet|epreuve|annale|bac)\b/i.test(q);
   const isExplicitExamPaperRequest =
     (/\b(?:sujet|epreuve|annale|examen)\s+(?:du\s*national|d'examen|du\s*bac|officiel)\b/i.test(q) ||
      /\b(?:exercice\s+(?:du\s*national|du\s*bac|d'examen\s*national))\b/i.test(q) ||
      /\b(?:examen\s+national|bac\s+national|annale\s+du\s+bac)\b/i.test(q) ||
-     (/\b(?:affiche|ouvre|montre|consulter|voir|resoudre)\s+(?:le|l'|un)?\s*(?:sujet|epreuve|examen|annale)\b/i.test(q) && hasNationalOrExamQualifier));
+     (/\b(?:affiche|ouvre|montre|consulter|voir|resoudre)\s+(?:le|l'|un)?\s*(?:sujet|epreuve|examen|annale)\b/i.test(q) && hasNationalOrExamQualifier) ||
+     isAdaptedExamRequest);
 
   // Une requête est qualifiée d'examen (recherche d'un PDF d'annale officiel) uniquement si :
   // - Elle n'est PAS une requête de définition / théorie / piège / cadre sans année explicite,
@@ -2179,12 +2185,52 @@ function buildOfficialCourseResponse(
   return { contextText, officialSource, isScannedPdf };
 }
 
+function normalizeIntentText(value: string): string {
+  return (value || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+}
+
+/** Vrai si la requête demande explicitement un sujet adapté (aménagements santé, 2PC…). */
+function queryRequestsAdaptedExam(query: string): boolean {
+  const q = normalizeIntentText(query);
+  return (
+    /\b(?:adapte|adaptes|adaptee|adaptees|amenage|amenages|amenagee|amenagees|amenagements?|tiers[ -]?temps|difficulte|difficultes|sante|handicap)\b/.test(
+      q
+    ) ||
+    /\b(?:sn|sr)\s+a\b/.test(q) ||
+    /_a(?:[_\s.]|$)/.test(q)
+  );
+}
+
+function isAdaptedStructuredDoc(doc: CachedDoc): boolean {
+  const manifest = doc.structured?.manifest;
+  if (!manifest) return false;
+  if (manifest.adapte === true) return true;
+  const id = (manifest.id || '').toLowerCase();
+  const hay = normalizeIntentText(`${manifest.id || ''} ${manifest.titre || ''} ${doc.relativePath || ''}`);
+  return (
+    /(?:^|[_\s-])a(?:$|[_\s.-])/.test(id) ||
+    /\b(?:adapte|adaptes|adaptee|adaptees|amenage|amenages|amenagee|amenagees)\b/.test(hay)
+  );
+}
+
+function isAdaptedCorrigeDoc(doc: CachedDoc): boolean {
+  const stem = normalizeIntentText(path.basename(doc.name, path.extname(doc.name)));
+  if (/(?:^|[_\s-])a(?:$|[_\s.-])/.test(stem)) return true;
+  if (/\b(?:adapte|adaptes|adaptee|adaptees|amenage|amenages|amenagee|amenagees)\b/.test(stem)) return true;
+  const head = normalizeIntentText(doc.sections[0]?.raw?.slice(0, 400) || '');
+  return /\b(?:adapte|adaptes|adaptee|adaptees|amenage|amenages|amenagee|amenagees)\b/.test(head);
+}
+
 function findStructuredExam(
   query: string,
   branchUpper: 'PC' | 'SM',
   parsed: ParsedExamQuery
 ): CachedDoc | null {
   const q = query.toLowerCase();
+  const wantsAdapted = queryRequestsAdaptedExam(query);
   let best: CachedDoc | null = null;
   let bestScore = 0;
 
@@ -2199,6 +2245,14 @@ function findStructuredExam(
     if (q.includes(manifest.id.toLowerCase()) || q.includes(doc.name.toLowerCase())) score += 100;
     if (parsed.year && manifest.annee === parsed.year) score += 20;
     if (parsed.session && manifest.session === parsed.session) score += 10;
+    const adapted = isAdaptedStructuredDoc(doc);
+    if (wantsAdapted) {
+      // Requête « adapté » : privilégier fortement les sujets adaptés
+      score += adapted ? 60 : -60;
+    } else if (adapted) {
+      // Requête standard : ne pas laisser un sujet adapté masquer le sujet officiel classique
+      score -= 35;
+    }
     if (score > bestScore) {
       bestScore = score;
       best = doc;
@@ -2294,7 +2348,11 @@ function buildStructuredExamResponse(
   const contextText =
     `[Cadre Officiel 2BAC ${branchUpper} - Épreuve Nationale du Baccalauréat marocain]\n` +
     `Document officiel : ${doc.name} | ${sessionLabel} ${manifest.annee || ''} | ` +
-    `${requestedLabel} | Page(s) PDF ciblée(s) : ${effectivePages.join(', ')}/${totalPages}\n` +
+    `${requestedLabel} | Page(s) PDF ciblée(s) : ${effectivePages.join(', ')}/${totalPages}` +
+    (isAdaptedStructuredDoc(doc)
+      ? ' | SUJET ADAPTÉ (2PC — élèves avec difficultés de santé / aménagements)'
+      : '') +
+    `\n` +
     (parsed.topic ? `Discipline / Thème : ${parsed.topic.toUpperCase()}\n` : '') +
     (missing.length > 0
       ? `[Attention : exercice(s) ${missing.join(', ')} non trouvé(s) dans ce document. ` +
@@ -2355,6 +2413,7 @@ function findExplicitOfficialPdfByName(
 /** Corrigé correspondant à une demande explicite de solution. */
 function findCorrigeByTheme(query: string, branchUpper: 'PC' | 'SM'): CachedDoc | null {
   const qNorm = normalizeCourseText(query);
+  const wantsAdapted = queryRequestsAdaptedExam(query);
   const tokens = qNorm
     .split(/\s+/)
     .filter(
@@ -2370,12 +2429,19 @@ function findCorrigeByTheme(query: string, branchUpper: 'PC' | 'SM'): CachedDoc 
   for (const doc of documentsCache) {
     if (doc.branch !== 'ALL' && doc.branch !== branchUpper) continue;
     if (doc.category !== 'corriges') continue;
+    const adaptedCorrige = isAdaptedCorrigeDoc(doc);
+    if (wantsAdapted && !adaptedCorrige) continue;
     const hay = `${normalizeCourseText(path.basename(doc.name, path.extname(doc.name)))} ${normalizeCourseText(
       doc.sections[0]?.raw?.slice(0, 600) || ''
     )}`;
     let score = 0;
     for (const token of tokens) {
       if (token.length <= 3 ? hay.split(/\s+/).includes(token) : tokenMatchesText(token, hay)) score += 10;
+    }
+    if (wantsAdapted) {
+      score += adaptedCorrige ? 25 : -25;
+    } else if (adaptedCorrige) {
+      score -= 10;
     }
     if (score > bestScore) {
       best = doc;

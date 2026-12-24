@@ -1,0 +1,43 @@
+{
+  "id": "2021_SR_PC_A",
+  "branche": "PC",
+  "categorie": "examens",
+  "adapte": true,
+  "annee": 2021,
+  "session": "SR",
+  "titre": "Examen National 2021 SR — Épreuve adaptée (2PC, aménagements santé)",
+  "pdf": "2021_SR_PC_A.pdf",
+  "pages": 14,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice 1 (7 points)",
+      "points": 7.0
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercice 2 (2 points) — Les ondes sonores",
+      "points": 2.0
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice 3 (2,5 points) — Désintégration du phosphore 32",
+      "points": 2.5
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercice 4 (5,5 points) — Dipôles RC, RL et circuit RLC",
+      "points": 5.5
+    },
+    {
+      "numero": 5,
+      "fichier": "exercice-05.md",
+      "titre": "Exercice 5 (3 points) — Mouvement d'un projectile",
+      "points": 3.0
+    }
+  ]
+}

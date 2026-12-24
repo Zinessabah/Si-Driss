@@ -1,0 +1,204 @@
+# # Session 1 : Examen National 2021 — Session Normale (`2021_SN_PC_A.pdf`, Code : SH NS 28F)
+
+## Exercice I (7 points) [ID: BAC-2021-SN-EX1]
+
+- **ID :** `BAC-2021-SN-EX1`
+- **Corrigé associé :** `2021_SN_PC_A_corrige.pdf` $\rightarrow$ `[ID: BAC-2021-SN-EX1]`
+- **Mots-clés :** cinétique chimique, conductimétrie, saponification, éthanoate d'éthyle, acide carboxylique, $\text{pH}$, taux d'avancement $\tau$, quotient de réaction $Q_{r,\text{éq}}$, $\text{p}K_A$
+
+*Les parties 1 et 2 sont indépendantes.*
+
+### Partie 1 : Étude cinétique d'une réaction chimique
+
+L'une des plus anciennes réactions de synthèse est la fabrication du savon. Le savon est un produit composé de molécules obtenues par réaction chimique entre un composé organique et une solution aqueuse d'hydroxyde de sodium.
+
+Cette partie de l'exercice se propose d'étudier, par conductimétrie, la cinétique de la réaction de synthèse d'un savon. Cette réaction se produit entre l'éthanoate d'éthyle de formule $\text{CH}_3\text{COOC}_2\text{H}_5$ et une solution aqueuse d'hydroxyde de sodium $\text{Na}^+_{(aq)} + \text{HO}^-_{(aq)}$.
+
+À un instant choisi comme origine des dates $t = 0$, on introduit, en excès, l'éthanoate d'éthyle dans un ballon contenant une quantité de matière $n_0(\text{HO}^-) = 10^{-3}\ \text{mol}$ d'ions hydroxyde. On obtient un mélange réactionnel ayant un volume $V_0 = 100\ \text{mL}$.
+
+Il se produit, sous une température constante, une réaction totale modélisée par l'équation chimique suivante :
+
+$$\text{CH}_3\text{COOC}_2\text{H}_{5(aq)} + \text{HO}^-_{(aq)} \longrightarrow \text{CH}_3\text{COO}^-_{(aq)} + \text{C}_2\text{H}_5\text{OH}_{(aq)}$$
+
+- **1) a-** *(0,5 pt)* Le tableau d'avancement de cette réaction est :
+
+| Équation chimique | Avancement | $\text{CH}_3\text{COOC}_2\text{H}_{5(aq)}$ | $\text{HO}^-_{(aq)}$ | $\text{CH}_3\text{COO}^-_{(aq)}$ | $\text{C}_2\text{H}_5\text{OH}_{(aq)}$ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| $t = 0$ | $0$ | $n_0$ | excès | $0$ | $0$ |
+| $t$ | $x$ | $n_0 - x$ | excès | $x$ | $x$ |
+
+  $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+*(Note : les pages 3 et 4 de `2021_SN_PC_A.pdf` — questions 1.b, 2.1 à 2.4 de la Partie 1 et début de la Partie 2 — ne figurent pas dans les extraits récupérés ; leurs réponses officielles figurent dans `2021_SN_PC_A_corrige.pdf`.)*
+
+### Partie 2 : Dosage et identification d'un acide carboxylique
+
+- **1.3)** *(0,5 pt)* La valeur de la concentration $C_a$ est : $C_a = 10^{-1}\ \text{mol}\cdot\text{L}^{-1}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+**2) Identification de l'acide carboxylique**
+
+La solution $S_a$ est préparée par dissolution de l'acide $\text{AH}$ dans l'eau. La mesure du $\text{pH}$ de la solution $S_a$ donne : $\text{pH} = 2{,}88$.
+
+- **2.1)** *(0,5 pt)* L'équation de la réaction de l'acide $\text{AH}$ avec l'eau est :
+
+$$\text{AH}_{(aq)} + \text{H}_2\text{O}_{(l)} \longrightarrow \text{A}^-_{(aq)} + \text{H}_3\text{O}^+_{(aq)}$$
+
+  $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+- **2.2)** *(0,5 pt)* La valeur du taux d'avancement final $\tau$ de la réaction est :
+  - **A :** $\tau = 100\,\%$ | **B :** $\tau = 13{,}1\,\%$ | **C :** $\tau = 2{,}88\,\%$ | **D :** $\tau = 1{,}32\,\%$
+
+- **2.3) a-** *(0,5 pt)* Le quotient de la réaction à l'équilibre s'écrit sous la forme : $Q_{r,\text{éq}} = \dfrac{C_a \cdot \tau^2}{1 - \tau}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+- **2.3) b-** *(0,25 pt)* Sa valeur est : $Q_{r,\text{éq}} \approx 1{,}77 \times 10^{-5}$. $\square$ Vrai $\quad \square$ Faux
+
+- **2.4)** *(0,5 pt)* À partir des valeurs des $\text{p}K_A$ du tableau ci-dessous :
+
+| Couple acide/base | Valeur de $\text{p}K_A$ |
+| :--- | :---: |
+| $\text{HCOOH} / \text{HCOO}^-$ | $3{,}75$ |
+| $\text{C}_6\text{H}_5\text{COOH} / \text{C}_6\text{H}_5\text{COO}^-$ | $4{,}2$ |
+| $\text{CH}_3\text{COOH} / \text{CH}_3\text{COO}^-$ | $4{,}75$ |
+| $\text{CH}_3\text{CH}_2\text{COOH} / \text{CH}_3\text{CH}_2\text{COO}^-$ | $4{,}9$ |
+
+  On déduit que l'acide carboxylique $\text{AH}$ étudié est : $\text{HCOOH}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+- **3)** *(0,75 pt)* On trouve que le volume de la solution $S_b$ versée, au cours du dosage, pour que $\dfrac{[\text{AH}_{(aq)}]}{[\text{A}^-_{(aq)}]} = 2{,}24$ est : $V_{b1} = 6\ \text{mL}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+---
+
+## Exercice II (3 points) — Propagation des ondes lumineuses [ID: BAC-2021-SN-EX2]
+
+- **ID :** `BAC-2021-SN-EX2`
+- **Corrigé associé :** `2021_SN_PC_A_corrige.pdf` $\rightarrow$ `[ID: BAC-2021-SN-EX2]`
+- **Mots-clés :** ondes lumineuses, prisme, dispersion, lumière polychromatique, diffraction, fente, longueur d'onde
+
+**1)** Un faisceau cylindrique de lumière blanche, émis par une source $S$, arrive perpendiculairement à la face d'un prisme $(P)$ en verre. Le faisceau lumineux issu du prisme arrive sur un écran $(E)$. On observe alors sur cet écran un spectre lumineux.
+
+- *(0,25 pt)* L'expérience précédente montre que la lumière blanche :
+  - **A :** est monochromatique | **B :** n'est formée que de deux radiations différentes | **C :** est polychromatique
+
+**2)** On éclaire le prisme $(P)$ successivement par deux radiations lumineuses : l'une est rouge et l'autre est jaune.
+
+- **Données :**
+  - Célérité de la lumière dans le vide : $c = 3 \times 10^8\ \text{m}\cdot\text{s}^{-1}$
+  - Longueur d'onde de la radiation rouge dans le prisme : $\lambda_r = 474\ \text{nm}$
+  - Fréquence de la radiation rouge : $\nu_r = 3{,}91 \times 10^{14}\ \text{Hz}$
+  - Longueurs d'onde de la radiation jaune : $\lambda_{0j} = 589\ \text{nm}$ dans le vide et $\lambda_j = 355\ \text{nm}$ dans le prisme $(P)$.
+
+- **2.1)** *(0,5 pt)* La fréquence $\nu_j$ de la radiation jaune est : $\nu_j = 5{,}09 \times 10^{14}\ \text{Hz}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+- **2.2)** *(0,5 pt)* Les valeurs des célérités $v_j$ et $v_r$ des radiations jaune et rouge dans le prisme sont :
+  - **A :** $v_r = 1{,}81 \times 10^8\ \text{m}\cdot\text{s}^{-1}$ et $v_j = 1{,}81 \times 10^8\ \text{m}\cdot\text{s}^{-1}$
+  - **B :** $v_r = 1{,}81 \times 10^8\ \text{m}\cdot\text{s}^{-1}$ et $v_j = 1{,}85 \times 10^8\ \text{m}\cdot\text{s}^{-1}$
+  - **C :** $v_r = 1{,}85 \times 10^8\ \text{m}\cdot\text{s}^{-1}$ et $v_j = 1{,}81 \times 10^8\ \text{m}\cdot\text{s}^{-1}$
+  - **D :** $v_r = 1{,}85 \times 10^8\ \text{m}\cdot\text{s}^{-1}$ et $v_j = 1{,}85 \times 10^8\ \text{m}\cdot\text{s}^{-1}$
+- **2.3)** *(0,25 pt)* La propriété du prisme mise en évidence par les résultats de la question 2.2 s'appelle la diffraction. $\square$ Vrai $\quad \square$ Faux
+
+**3)** On éclaire, avec une radiation laser de longueur d'onde $\lambda$, une fente fine horizontale de largeur $a = 0{,}06\ \text{mm}$. On observe sur un écran, placé à une distance $D$ de la fente, un ensemble de taches de direction verticale. La tache centrale a une largeur $L$. La courbe de la figure 3 donne les variations de $L$ en fonction de $D$ : $L = f(D)$ (droite passant par $(0, 0)$ et $(D = 150\ \text{cm}, L = 3{,}0\ \text{cm})$).
+
+- **3.1)** *(0,5 pt)* $\theta$ étant petit, en prenant $\tan\theta \approx \theta$, l'expression de $L$ est alors : $L = \dfrac{\lambda D}{2a}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+- **3.2)** *(0,5 pt)* La valeur de $\lambda$, déterminée en exploitant la courbe $L = f(D)$, est : $\lambda = 600\ \text{nm}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+- **3.3)** *(0,5 pt)* On fixe l'écran à une distance $D_1 = 2\ \text{m}$ de la fente, et on remplace la fente par un cheveu fin de diamètre $d$. On obtient alors, avec la même radiation de longueur d'onde $\lambda$, une tache centrale de largeur $L_1 = 3\ \text{cm}$. Le diamètre $d$ du cheveu est : $d = 0{,}06\ \text{mm}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+---
+
+## Exercice III (2,5 points) — Désintégration du plutonium 238 [ID: BAC-2021-SN-EX3]
+
+- **ID :** `BAC-2021-SN-EX3`
+- **Corrigé associé :** `2021_SN_PC_A_corrige.pdf` $\rightarrow$ `[ID: BAC-2021-SN-EX3]`
+- **Mots-clés :** radioactivité alpha, plutonium 238, stimulateur cardiaque, demi-vie, constante radioactive, loi de décroissance
+
+Le stimulateur cardiaque (pacemaker) est un dispositif qui, une fois implanté dans l'organisme, fournit des impulsions électriques destinées à stimuler les muscles cardiaques. Certains stimulateurs cardiaques fonctionnent à partir de l'énergie libérée lors de la désintégration alpha des noyaux du plutonium $238$.
+
+- **Données :**
+
+| Noyau | Protactinium 238 | Uranium 234 | Uranium 238 | Neptunium 238 | Plutonium 238 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Symbole** | $^{238}_{91}\text{Pa}$ | $^{234}_{92}\text{U}$ | $^{238}_{92}\text{U}$ | $^{238}_{93}\text{Np}$ | $^{238}_{94}\text{Pu}$ |
+
+- **1) a-** *(0,25 pt)* L'équation de désintégration alpha du plutonium $238$ est :
+
+$$^{238}_{94}\text{Pu} \longrightarrow {}^{4}_{2}\text{He} + {}^{234}_{92}\text{U}$$
+
+  $\square$ Vrai $\quad \square$ Faux
+
+- **1) b-** *(0,25 pt)* Le noyau fils est : $^{4}_{2}\text{He}$. $\square$ Vrai $\quad \square$ Faux
+
+**2)** La courbe représente l'évolution de l'activité $a(t)$ d'un échantillon de plutonium $238$ présent dans un stimulateur cardiaque ($a(0) = 10^{11}\ \text{Bq}$).
+
+- **2.1)** *(0,5 pt)* La demi-vie $t_{1/2}$ du plutonium $238$, déterminée graphiquement, est : $t_{1/2} = 5 \times 10^{10}\ \text{ans}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+- **2.2)** *(0,5 pt)* La valeur de la constante radioactive $\lambda$ est :
+  - **A :** $\lambda = 7{,}88 \times 10^{-3}\ \text{ans}^{-1}$ | **B :** $\lambda = 3{,}42 \times 10^{-3}\ \text{ans}^{-1}$ | **C :** $\lambda = 126{,}96\ \text{ans}^{-1}$ | **D :** $\lambda = 292{,}33\ \text{ans}^{-1}$
+- **2.3)** *(0,5 pt)* Le nombre $N_0$ de noyaux de plutonium $238$, présents à $t = 0$, dans ce stimulateur cardiaque est : $N_0 = 2{,}3 \times 10^9$ *(on prend $1\ \text{an} = 365\ \text{jours}$)*. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+- **3)** *(0,5 pt)* On considère que ce stimulateur fonctionne de façon efficace lorsque le nombre de noyaux de plutonium $238$ qui se désintègrent ne dépasse pas $30\,\%$ du nombre de noyaux présents dans l'échantillon à $t = 0$. La durée maximale $t_{\max}$ du fonctionnement efficace du stimulateur cardiaque est : $t_{\max} = 45{,}26\ \text{ans}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+---
+
+## Exercice IV (4,75 points) — Électricité et modulation d'amplitude [ID: BAC-2021-SN-EX4]
+
+- **ID :** `BAC-2021-SN-EX4`
+- **Corrigé associé :** `2021_SN_PC_A_corrige.pdf` $\rightarrow$ `[ID: BAC-2021-SN-EX4]`
+- **Mots-clés :** dipôle $RC$, oscillations libres $LC$, période propre, modulation d'amplitude, taux de modulation
+
+*(Note : la page 10 de `2021_SN_PC_A.pdf` — Partie I : réponse d'un dipôle $RC$ à un échelon de tension — ne figure pas dans les extraits récupérés ; les réponses officielles figurent dans `2021_SN_PC_A_corrige.pdf`.)*
+
+### II- Oscillations électriques non amorties dans un circuit $LC$
+
+La figure 4 donne l'évolution de la charge $q(t)$ du condensateur (oscillations sinusoïdales entre $+72\ \mu\text{C}$ et $-72\ \mu\text{C}$, de période $14\ \text{ms}$).
+
+- **1)** *(0,25 pt)* Le régime d'oscillations mis en évidence par la courbe de la figure 4 est :
+  - **A :** pseudopériodique | **B :** apériodique | **C :** périodique
+- **2)** *(0,5 pt)* L'équation différentielle vérifiée par la charge $q(t)$ du condensateur est :
+
+$$\frac{d^2 q}{dt^2} + \frac{1}{LC} q = 0$$
+
+  $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+- **3)** *(0,5 pt)* L'expression de la période propre $T_0$ de l'oscillateur, pour que l'équation différentielle ait comme solution $q(t) = Q_m \cos\left(\dfrac{2\pi}{T_0}t\right)$, est : $T_0 = 2\pi C \sqrt{L}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+- **4)** *(0,25 pt)* La valeur de $T_0$, déterminée graphiquement, est : $T_0 = 21\ \text{ms}$. $\square$ Vrai $\quad \square$ Faux
+- **5)** *(0,5 pt)* En prenant $\pi^2 = 10$, on trouve que la valeur de $L$ est :
+  - **A :** $L \approx 1{,}92\ \text{H}$ | **B :** $L \approx 0{,}92\ \text{H}$ | **C :** $L \approx 0{,}092\ \text{H}$ | **D :** $L \approx 0{,}5\ \text{H}$
+
+### III- Modulation d'amplitude d'un signal
+
+On réalise le montage à multiplieur $X$ (entrées $E_1$ et $E_2$, sortie $S$). On applique :
+- sur $E_1$ : $u_1(t) = P_m \cos(2\pi F_p t)$ ;
+- sur $E_2$ : $u_2(t) = U_0 + s(t)$ où $s(t) = S_m \cos(2\pi f_s t)$ est la tension modulante et $U_0$ la composante continue.
+
+Données de l'oscillogramme (figure 6) : sensibilité verticale $1\ \text{V/div}$ ; sensibilité horizontale $2\ \text{ms/div}$.
+
+- **1)** *(0,25 pt)* La modulation d'amplitude est de rendre l'amplitude modulée $U_m(t)$ sous forme d'une fonction affine de la tension modulante $s(t)$. $\square$ Vrai $\quad \square$ Faux
+- **2) 2.1)** *(0,5 pt)* On trouve graphiquement que les valeurs de $F_p$ et $f_s$ sont :
+  - **A :** $F_p = 1500\ \text{Hz}$ ; $f_s = 125\ \text{Hz}$ | **B :** $F_p = 0{,}666\ \text{Hz}$ ; $f_s = 8\ \text{Hz}$
+  - **C :** $F_p = 125\ \text{Hz}$ ; $f_s = 1500\ \text{Hz}$ | **D :** $F_p = 8\ \text{Hz}$ ; $f_s = 0{,}666\ \text{Hz}$
+- **2) 2.2)** *(0,5 pt)* $S_m$ et $U_0$ sont :
+  - **A :** $S_m = 0{,}5\ \text{V}$ ; $U_0 = 1\ \text{V}$ | **B :** $S_m = 1\ \text{V}$ ; $U_0 = 1{,}5\ \text{V}$
+  - **C :** $S_m = 0{,}5\ \text{V}$ ; $U_0 = 1{,}5\ \text{V}$ | **D :** $S_m = 2\ \text{V}$ ; $U_0 = 1\ \text{V}$
+- **3)** *(0,5 pt)* La modulation réalisée dans ce cas sera de bonne qualité. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+---
+
+## Exercice V (2,75 points) — Mouvement d'un parachutiste [ID: BAC-2021-SN-EX5]
+
+- **ID :** `BAC-2021-SN-EX5`
+- **Corrigé associé :** `2021_SN_PC_A_corrige.pdf` $\rightarrow$ `[ID: BAC-2021-SN-EX5]`
+- **Mots-clés :** chute verticale, parachutiste, chute libre, frottements quadratiques, vitesse limite
+
+On étudie le mouvement du centre d'inertie $G$ du système $(S)$ constitué d'un parachutiste équipé de son parachute dans le repère $(O, \vec{k})$ vertical descendant lié à un référentiel terrestre galiléen.
+
+- **Données :** $m = 100\ \text{kg}$ ; $g = 10\ \text{m}\cdot\text{s}^{-2}$ ; hauteur $h = 660\ \text{m}$.
+
+**1) Phase 1 : parachute fermé** (chute sans vitesse initiale à $t = 0$ ; courbe $v(t)$ linéaire atteignant $40\ \text{m}\cdot\text{s}^{-1}$ à $t = 4\ \text{s}$).
+- **1.1)** *(0,5 pt)* Le mouvement de $G$ est rectiligne uniformément accéléré. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+- **1.2)** *(0,5 pt)* Le mouvement du parachutiste, durant cette phase, est une chute libre. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+**2) Phase 2 : parachute ouvert** ($\Delta t_1 = 4\ \text{s}$, nouvelle origine des dates ; force de frottement $\vec{F} = -\alpha v^2 \vec{k}$ avec $\alpha > 0$ ; vitesse limite graphique $v_\ell = 5\ \text{m}\cdot\text{s}^{-1}$ atteinte en régime permanent à $t = 30\ \text{s}$).
+- **2.1)** *(0,5 pt)* L'équation différentielle vérifiée par la vitesse $v$ s'écrit : $\dfrac{dv}{dt} + \dfrac{\alpha}{m} v^2 = g$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+- **2.2)** *(0,25 pt)* L'expression de la vitesse limite $v_\ell$ du mouvement est :
+  - **A :** $v_\ell = \sqrt{\dfrac{m}{\alpha g}}$ | **B :** $v_\ell = \sqrt{\dfrac{m g}{\alpha}}$ | **C :** $v_\ell = \sqrt{\dfrac{g}{m \alpha}}$ | **D :** $v_\ell = \sqrt{\dfrac{m \alpha}{g}}$
+- **2.3)** *(0,25 pt)* La valeur de $v_\ell$ déterminée graphiquement est :
+  - **A :** $v_\ell = 40\ \text{m}\cdot\text{s}^{-1}$ | **B :** $v_\ell = 30\ \text{m}\cdot\text{s}^{-1}$ | **C :** $v_\ell = 5\ \text{m}\cdot\text{s}^{-1}$ | **D :** $v_\ell = 20\ \text{m}\cdot\text{s}^{-1}$
+- **2.4)** *(0,25 pt)* La valeur de $\alpha$ dans le système international d'unités est :
+  - **A :** $\alpha = 10$ | **B :** $\alpha = 40$ | **C :** $\alpha = 20$ | **D :** $\alpha = 5$
+- **3)** *(0,5 pt)* Sachant que la durée totale du mouvement de $G$ depuis le début de la chute jusqu'à l'arrivée au sol est $\Delta t = 70\ \text{s}$, la distance $d$ parcourue par $G$ durant le régime initial de la phase 2 est : $d = 180\ \text{m}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+---

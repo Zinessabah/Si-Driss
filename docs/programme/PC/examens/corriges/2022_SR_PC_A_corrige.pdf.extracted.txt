@@ -1,0 +1,146 @@
+# Corrigé détaillé — Examen National 2022 SR — Épreuve adaptée (2PC, aménagements santé)
+
+## Corrigé — Exercice 1 (7 points) [ID: BAC-2022-SR-EX1]
+
+- **Référence énoncé :** `2022_SR_PC_A.pdf` $\rightarrow$ `[ID: BAC-2022-SR-EX1]`
+
+### Partie 1 (Électrolyse chlorure d'or III) : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.a` | **Vrai** | $0{,}25$ |
+| `1.b` | **Vrai** | $0{,}25$ |
+| `1.c` | **Faux** | $0{,}25$ |
+| `2.a` | **Faux** | $0{,}25$ |
+| `2.b` | **Vrai** | $0{,}25$ |
+| `2.c` | **Vrai** | $0{,}25$ |
+| `3.` | **Faux** + Justification | $0{,}25 + 0{,}5$ |
+
+### Partie 1 : Justifications détaillées
+- **`3.` (Faux) :** D'après la demi-équation $\text{Au}^{3+}_{(aq)} + 3e^- \rightleftharpoons \text{Au}_{(s)}$, on a $n(e^-) = 3\,n(\text{Au}) = 3\,\dfrac{m(\text{Au})}{M(\text{Au})}$ et $Q = I \cdot \Delta t = n(e^-) \cdot F$, d'où :
+  $$\Delta t = \frac{3\,m(\text{Au}) \cdot F}{M(\text{Au}) \cdot I} = \frac{3 \times 0{,}031 \times 9{,}65 \times 10^4}{197 \times 50 \times 10^{-3}} \approx 911{,}1\ \text{s} \approx 15{,}2\ \text{min} \neq 120\ \text{min}$$
+
+### Partie 2 (Méthylamine) : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.1.` | **A** | $0{,}25$ |
+| `1.2.` | **Vrai** | $0{,}25$ |
+| `1.3.a` | **B** | $0{,}25$ |
+| `1.3.b` | **Faux** | $0{,}25$ |
+| `1.4.a` | **D** | $0{,}25$ |
+| `1.4.b` | **C** | $0{,}25$ |
+| `1.5.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.1.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.2.a` | **Vrai** | $0{,}25$ |
+| `2.2.b` | **C** | $0{,}25$ |
+| `2.3.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.4.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.5.a` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.5.b` | **Faux** | $0{,}25$ |
+
+### Partie 2 : Justifications détaillées
+- **`1.5.` (Faux) :** Pour la réaction de la méthylamine avec l'eau :
+  $$Q_{r,\text{éq}} = \frac{[\text{CH}_3\text{NH}_3^+]_{\text{éq}} \cdot [\text{HO}^-]_{\text{éq}}}{[\text{CH}_3\text{NH}_2]_{\text{éq}}} = \frac{[\text{CH}_3\text{NH}_3^+]_{\text{éq}}}{[\text{CH}_3\text{NH}_2]_{\text{éq}} \cdot [\text{H}_3\text{O}^+]_{\text{éq}}} \cdot K_e = \frac{K_e}{K_A}$$
+  On en déduit :
+  $$K_A = \frac{K_e}{Q_{r,\text{éq}}} \quad \left(\text{et non } Q_{r,\text{éq}} \cdot K_e\right)$$
+- **`2.1.` (Faux) :** La réaction de dosage est **totale** et doit s'écrire avec une **flèche simple** ($\longrightarrow$) :
+  $$\text{CH}_3\text{NH}_{2(aq)} + \text{H}_3\text{O}^+_{(aq)} \longrightarrow \text{CH}_3\text{NH}^+_{3(aq)} + \text{H}_2\text{O}_{(l)}$$
+- **`2.3.` (Vrai) :** À l'équivalence ($V_{aE} = 15\ \text{mL}$), $C_b = \dfrac{C_a V_{aE}}{V_b} = \dfrac{10^{-2} \times 15}{15} = 10^{-2}\ \text{mol}\cdot\text{L}^{-1}$.
+- **`2.4.` (Faux) :** Le $\text{pH}$ à l'équivalence vaut $\text{pH}_E = 6{,}5$. Cette valeur appartient à la zone de virage du **bleu de bromothymol ($6{,}0 - 7{,}6$)** et non à celle de la phénolphtaléine ($8{,}2 - 10{,}0$).
+- **`2.5.a` (Faux) :** Pour $V_{a1} = 20{,}4\ \text{mL} > V_{aE} = 15\ \text{mL}$, les ions $\text{H}_3\text{O}^+$ sont en excès :
+  $$[\text{H}_3\text{O}^+] = \frac{C_a(V_{a1} - V_{aE})}{V_b + V_{a1}} = \frac{10^{-2} \times (20{,}4 - 15)}{15 + 20{,}4} \approx 1{,}53 \times 10^{-3}\ \text{mol}\cdot\text{L}^{-1} \implies \text{pH} \approx 2{,}82$$
+  Ainsi :
+  $$\frac{[\text{CH}_3\text{NH}_2]}{[\text{CH}_3\text{NH}_3^+]} = 10^{\text{pH} - \text{p}K_A} = 10^{2{,}82 - 10{,}7} \approx 1{,}3 \times 10^{-8} \neq 1{,}26 \times 10^8$$
+  *(L'espèce prédominante est donc la forme acide $\text{CH}_3\text{NH}_3^+$, ce qui justifie aussi **Faux** en 2.5.b.)*
+
+---
+
+## Corrigé — Exercice 2 (3,5 points) [ID: BAC-2022-SR-EX2]
+
+- **Référence énoncé :** `2022_SR_PC_A.pdf` $\rightarrow$ `[ID: BAC-2022-SR-EX2]`
+
+### Barème officiel
+| Partie | Question | Élément de réponse | Barème |
+| :--- | :--- | :--- | :---: |
+| **Onde mécanique** | `1.` | **B** | $0{,}5$ |
+| **Onde mécanique** | `2.` | **C** | $0{,}5$ |
+| **Onde mécanique** | `3.` | **A** | $0{,}5$ |
+| **Onde mécanique** | `4.` | **A** | $0{,}5$ |
+| **Carbone 14** | `1.` | **C** | $0{,}25$ |
+| **Carbone 14** | `2.` | **B** | $0{,}25$ |
+| **Carbone 14** | `3.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| **Carbone 14** | `4.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+
+### Justifications détaillées
+- **Carbone 14 `3.` (Faux) :** Le noyau $^{14}_6\text{C}$ contient $Z = 6$ protons et $N = 14 - 6 = 8$ neutrons. Son énergie de liaison vaut :
+  $$E_\ell = \left[6 m_p + 8 m_n - m(^{14}_6\text{C})\right] c^2 = (6 \times 1{,}00728 + 8 \times 1{,}00866 - 13{,}99995) \times 931{,}5 \approx 105{,}27\ \text{MeV}$$
+  *(La valeur $7{,}52\ \text{MeV}$ correspond à l'énergie de liaison **par nucléon** $\frac{E_\ell}{A} = \frac{105{,}27}{14} \approx 7{,}52\ \text{MeV/nucléon}$, et non à $E_\ell$.)*
+- **Carbone 14 `4.` (Vrai) :** D'après $a_1 = a_0 e^{-\lambda t_1}$ avec $\lambda = \dfrac{\ln 2}{t_{1/2}}$ :
+  $$t_1 = \frac{t_{1/2}}{\ln 2} \ln\left(\frac{a_0}{a_1}\right) = \frac{5730}{\ln 2} \ln\left(\frac{418}{318}\right) \approx 2260{,}3\ \text{ans}$$
+
+---
+
+## Corrigé — Exercice 3 (4,5 points) [ID: BAC-2022-SR-EX3]
+
+- **Référence énoncé :** `2022_SR_PC_A.pdf` $\rightarrow$ `[ID: BAC-2022-SR-EX3]`
+
+### Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.1.` | **Faux** | $0{,}25$ |
+| `1.2.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `1.3.` | **B** | $0{,}25$ |
+| `1.4.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `1.5.` | **B** | $0{,}25$ |
+| `1.6.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.1.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.2.` | **Vrai** + Justification | $0{,}25 + 0{,}5$ |
+| `3.1.a-` | **B** | $0{,}25$ |
+| `3.1.b-` | **A** | $0{,}25$ |
+| `3.2.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+
+### Justifications détaillées
+- **`1.2.` (Vrai) :** Loi d'additivité des tensions : $u_L + u_R = E$, soit $L_0 \dfrac{di}{dt} + (R + r)i = E$. En remplaçant $i = \dfrac{u_R}{R}$ et en divisant par $\dfrac{L_0}{R}$ :
+  $$\frac{du_R}{dt} + \frac{R + r}{L_0} u_R = \frac{E R}{L_0}$$
+- **`1.4.` (Vrai) :** En régime permanent ($U_0 = 9{,}8\ \text{V}$), $\dfrac{du_R}{dt} = 0$, donc $U_0 = \dfrac{E R}{R + r}$, d'où :
+  $$r = R\left(\frac{E}{U_0} - 1\right) = 490\left(\frac{10}{9{,}8} - 1\right) = 10\ \Omega$$
+  *(Et pour 1.5 : $L_0 = (R + r)\tau = (490 + 10) \times 10^{-3} = 0{,}5\ \text{H}$.)*
+- **`1.6.` (Vrai) :** Si $L_1 = 2L_0$, alors la constante de temps $\tau_1 = \dfrac{L_1}{R + r} = 2\tau$ double (régime permanent atteint plus lentement), tout en conservant la même asymptote $U_0 = 9{,}8\ \text{V}$ : c'est donc la courbe $C_2$.
+- **`2.1.` (Faux) :** Loi d'additivité des tensions dans le circuit $RLC$ série ($R_{\text{tot}} = r$) : $u_C + u_L = 0 \implies \dfrac{q}{C} + L\dfrac{d^2 q}{dt^2} + r\dfrac{dq}{dt} = 0$, d'où :
+  $$\frac{d^2 q}{dt^2} + \frac{r}{L} \frac{dq}{dt} + \frac{1}{LC} q = 0 \quad \left(\text{signe } + \text{ devant } \frac{r}{L}\frac{dq}{dt}\right)$$
+- **`2.2.` (Vrai) :** En prenant $T \approx T_0 = 2\pi\sqrt{LC}$ avec $T = 0{,}1\ \text{s}$, $L = 1\ \text{H}$ et $\pi^2 = 10$ :
+  $$C = \frac{T^2}{4\pi^2 L} = \frac{(0{,}1)^2}{4 \times 10 \times 1} = \frac{10^{-2}}{40} = 2{,}5 \times 10^{-4}\ \text{F} = 250\ \mu\text{F}$$
+- **`3.2.` (Faux) :** À la résonance sur $f_0 = 171\ \text{kHz}$ avec $C_1 = 85{,}4\ \text{pF}$ et $\pi^2 = 10$ :
+  $$L = \frac{1}{4\pi^2 f_0^2 C_1} = \frac{1}{4 \times 10 \times (171 \times 10^3)^2 \times 85{,}4 \times 10^{-12}} \approx 1{,}00 \times 10^{-2}\ \text{H} = 0{,}01\ \text{H} \neq 0{,}1\ \text{H}$$
+
+---
+
+## Corrigé — Exercice 4 (5 points) [ID: BAC-2022-SR-EX4]
+
+- **Référence énoncé :** `2022_SR_PC_A.pdf` $\rightarrow$ `[ID: BAC-2022-SR-EX4]`
+
+### Partie 1 (Plan incliné) : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.1.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `1.2.1` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `1.2.2` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `1.2.3` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.1.` | **C** | $0{,}5$ |
+| `2.2.` | **Vrai** + Justification | $0{,}25 + 0{,}5$ |
+
+### Partie 1 : Justifications détaillées
+- **`1.2.1` (Vrai) :** Le mouvement étant rectiligne uniformément varié sans vitesse initiale, $x(t) = \dfrac{1}{2} a_{1x} t^2$. La pente de la droite $x = f(t^2)$ vaut $\dfrac{4 - 0}{4 - 0} = 1\ \text{m}\cdot\text{s}^{-2} = \dfrac{1}{2} a_{1x}$, d'où $a_{1x} = 2\ \text{m}\cdot\text{s}^{-2}$.
+- **`1.2.2` (Vrai) :** D'après la 2e loi de Newton en projection sur l'axe du plan incliné : $F - mg\sin\alpha - f = m a_{1x}$, ce qui donne $F = m(a_{1x} + g\sin\alpha) + f \approx 12\ \text{N}$.
+- **`1.2.3` (Faux) :** La vitesse en $A$ vaut $V_A = a_{1x} \cdot t_A$ (et $V_A^2 = 2\,a_{1x}\,OA = 2 \times 2 \times 4 = 16 \implies V_A = 4\ \text{m}\cdot\text{s}^{-1} \neq 2\ \text{m}\cdot\text{s}^{-1}$).
+- **`2.2.` (Vrai) :** Entre $A$ et $B$, $V_B^2 - V_A^2 = 2\,a_{2x}\,AB$ avec $V_B = 0$, $V_A = 4\ \text{m}\cdot\text{s}^{-1}$ et $a_{2x} = -4\ \text{m}\cdot\text{s}^{-2}$ :
+  $$AB = \frac{-V_A^2}{2\,a_{2x}} = \frac{-16}{2 \times (-4)} = 2\ \text{m}$$
+
+### Partie 2 (Oscillateur mécanique) : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.` | **Vrai** | $0{,}25$ |
+| `2.` | **Faux** + Justification | $0{,}25 + 0{,}5$ |
+| `3.` | **Vrai** + Justification | $0{,}25 + 0{,}5$ |
+
+### Partie 2 : Justifications détaillées
+- **`2.` & `3.` :** *(Les questions 2 et 3 ne figurant pas dans les extraits PDF de l'énoncé, rappel des formules officielles : $T_0 = 2\pi\sqrt{\dfrac{m}{k}} \implies k = \dfrac{4\pi^2 m}{T_0^2} = \dfrac{4 \times 10 \times 0{,}5}{1^2} = 20\ \text{N}\cdot\text{m}^{-1}$ ; énergie mécanique $E_m = \dfrac{1}{2}k X_m^2 = \dfrac{1}{2} \times 20 \times (0{,}04)^2 = 1{,}6 \times 10^{-2}\ \text{J}$.)*

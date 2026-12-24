@@ -1,0 +1,37 @@
+{
+  "id": "2022_SN_PC_A",
+  "branche": "PC",
+  "categorie": "examens",
+  "adapte": true,
+  "annee": 2022,
+  "session": "SN",
+  "titre": "Examen National 2022 SN — Épreuve adaptée (2PC, aménagements santé)",
+  "pdf": "2022_SN_PC_A.pdf",
+  "pages": 15,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice 1 (7 points)",
+      "points": 7.0
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercice 2 (3,5 points) — Ondes sonores et iode 131",
+      "points": 3.5
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice 3 (4,5 points) — Dipôle RC et circuit RLC",
+      "points": 4.5
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercice 4 (5 points) — Chute visqueuse et satellite artificiel",
+      "points": 5.0
+    }
+  ]
+}

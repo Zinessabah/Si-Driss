@@ -243,3 +243,42 @@ test('assertSafeRemoteBaseUrl refuse loopback, privé, link-local et HTTP', asyn
   }
   await assert.doesNotReject(() => assertSafeRemoteBaseUrl('https://8.8.8.8/v1'));
 });
+
+test('parseExamQuery reconnaît une demande d’examen adapté', () => {
+  const parsed = parseExamQuery('affiche-moi l’examen adapté 2021 SN');
+  assert.equal(parsed.isExamQuery, true);
+  assert.equal(parsed.year, 2021);
+  assert.equal(parsed.session, 'SN');
+});
+
+test('la recherche d’un examen adapté sélectionne le sujet adapté 2PC', async () => {
+  const query = 'examen adapté 2021 SN PC';
+  const result = await searchLocalDocumentsDetailed(query, 'PC', {
+    latestUserText: query,
+    explicitOfficialRequested: true,
+    explicitExamRequested: true,
+  });
+  assert.equal(result.officialSource?.name, '2021_SN_PC_A.pdf');
+  assert.match(result.contextText, /SUJET ADAPTÉ/);
+  assert.match(result.contextText, /--- EXERCICE I ---/);
+});
+
+test('la recherche d’un examen standard n’est pas masquée par le sujet adapté', async () => {
+  const query = 'sujet 2021 SN PC';
+  const result = await searchLocalDocumentsDetailed(query, 'PC', {
+    latestUserText: query,
+    explicitOfficialRequested: true,
+    explicitExamRequested: true,
+  });
+  assert.equal(result.officialSource?.name, '2021_SN_PC.pdf');
+});
+
+test('la demande de corrigé adapté renvoie le corrigé adapté', async () => {
+  const query = 'corrigé de l’examen adapté 2021 SN PC';
+  const result = await searchLocalDocumentsDetailed(query, 'PC', {
+    latestUserText: query,
+    explicitOfficialRequested: true,
+    explicitExamRequested: true,
+  });
+  assert.equal(result.officialSource?.name, '2021_SN_PC_A_corrige.pdf');
+});

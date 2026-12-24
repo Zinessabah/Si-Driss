@@ -1,0 +1,147 @@
+# Corrigé détaillé — Examen National 2022 SN — Épreuve adaptée (2PC, aménagements santé)
+
+## Corrigé — Exercice 1 (7 points) [ID: BAC-2022-SN-EX1]
+
+- **Référence énoncé :** `2022_SN_PC_A.pdf` $\rightarrow$ `[ID: BAC-2022-SN-EX1]`
+
+### Partie 1 (Électrolyse) : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.` | **A** | $0{,}5$ |
+| `3.` | **B** | $0{,}5$ |
+| `4.1.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `4.2.` | **B** | $0{,}25$ |
+
+### Partie 1 : Justifications détaillées
+- **`1.` (Vrai) :** On observe un dépôt de chrome métallique $\text{Cr}_{(s)}$ sur la plaque d'acier selon la **réduction** $\text{Cr}^{3+}_{(aq)} + 3e^- \rightleftharpoons \text{Cr}_{(s)}$. Comme toute réduction a lieu à la **cathode**, la plaque d'acier joue le rôle de cathode.
+- **`4.1)` (Faux) :** D'après l'équation de réduction $\text{Cr}^{3+} + 3e^- \rightleftharpoons \text{Cr}$, la quantité d'électrons échangés vérifie $n(e^-) = 3\,n(\text{Cr}) = 3\,\dfrac{m(\text{Cr})}{M(\text{Cr})}$. Or $Q = I \cdot \Delta t = n(e^-) \cdot F$, d'où :
+  $$m(\text{Cr}) = \frac{I \cdot \Delta t \cdot M(\text{Cr})}{3 F} \quad \left(\text{le facteur } 3 \text{ est au dénominateur}\right)$$
+  *(Numériquement : $m(\text{Cr}) = \dfrac{2 \times 7200 \times 52}{3 \times 96500} \approx 2{,}59\ \text{g}$, réponse **B** à la question 4.2.)*
+
+### Partie 2 (Acide propanoïque) : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.1.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `1.2.a-` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `1.2.b-` | **Vrai** | $0{,}25$ |
+| `1.3.a-` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `1.3.b-` | **A** | $0{,}25$ |
+| `1.4.` | **B** | $0{,}5$ |
+| `2.1.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.2.` | **B** | $0{,}25$ |
+| `2.3.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.4.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.5.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+
+### Partie 2 : Justifications détaillées
+- **`1.1.` (Faux) :** L'acide propanoïque cède un proton $\text{H}^+$ à l'eau pour former des ions oxonium $\text{H}_3\text{O}^+$ (et non $\text{HO}^-$) :
+  $$\text{C}_2\text{H}_5\text{COOH}_{(aq)} + \text{H}_2\text{O}_{(l)} \rightleftharpoons \text{C}_2\text{H}_5\text{COO}^-_{(aq)} + \text{H}_3\text{O}^+_{(aq)}$$
+- **`1.2.a-` (Faux) :**
+  $$\tau = \frac{[\text{H}_3\text{O}^+]_{\text{éq}}}{C_a} = \frac{10^{-\text{pH}}}{C_a} = \frac{10^{-3{,}1}}{5 \times 10^{-2}} \approx 1{,}59 \times 10^{-2} = 1{,}59\,\% \neq 16\,\%$$
+- **`1.3.a-` (Faux) :** Comme $[\text{C}_2\text{H}_5\text{COO}^-]_{\text{éq}} = [\text{H}_3\text{O}^+]_{\text{éq}}$, le numérateur comporte un carré :
+  $$Q_{r,\text{éq}} = \frac{[\text{C}_2\text{H}_5\text{COO}^-]_{\text{éq}} \cdot [\text{H}_3\text{O}^+]_{\text{éq}}}{[\text{C}_2\text{H}_5\text{COOH}]_{\text{éq}}} = \frac{[\text{H}_3\text{O}^+]_{\text{éq}}^2}{C_a - [\text{H}_3\text{O}^+]_{\text{éq}}}$$
+  *(Numériquement : $Q_{r,\text{éq}} \approx 1{,}28 \times 10^{-5}$, réponse **A** en 1.3.b ; $\text{p}K_A = -\log(Q_{r,\text{éq}}) \approx 4{,}89$, réponse **B** en 1.4.)*
+- **`2.1.` (Faux) :** Une réaction de dosage est **totale** et s'écrit avec une **flèche simple** ($\longrightarrow$) :
+  $$\text{C}_2\text{H}_5\text{COOH}_{(aq)} + \text{HO}^-_{(aq)} \longrightarrow \text{C}_2\text{H}_5\text{COO}^-_{(aq)} + \text{H}_2\text{O}_{(l)}$$
+- **`2.3.` (Vrai) :** À l'équivalence ($V_{bE} = 20\ \text{mL}$), $C_a = \dfrac{C_b V_{bE}}{V_a} = \dfrac{5 \times 10^{-2} \times 20}{20} = 5 \times 10^{-2}\ \text{mol}\cdot\text{L}^{-1}$.
+- **`2.4.` (Faux) :** La solution $S_0$ étant $10$ fois plus concentrée que $S_a$, on a $C_0 = 10\,C_a = 0{,}5\ \text{mol}\cdot\text{L}^{-1}$. Pour $V = 1\ \text{L}$ :
+  $$m = C_0 \cdot V \cdot M = 0{,}5 \times 1 \times 74 = 37\ \text{g} \neq 37\ \text{mg}$$
+- **`2.5.` (Vrai) :** Pour $V_b = 5\ \text{mL} < V_{bE} = 20\ \text{mL}$, $n(\text{AH}) = C_b(V_{bE} - V_b)$ et $n_{\text{tot}} = C_a V_a = C_b V_{bE}$, d'où :
+  $$\%(\text{C}_2\text{H}_5\text{COOH}) = \frac{V_{bE} - V_b}{V_{bE}} \times 100 = \frac{20 - 5}{20} \times 100 = 75\,\%$$
+
+---
+
+## Corrigé — Exercice 2 (3,5 points) [ID: BAC-2022-SN-EX2]
+
+- **Référence énoncé :** `2022_SN_PC_A.pdf` $\rightarrow$ `[ID: BAC-2022-SN-EX2]`
+
+### Barème officiel
+| Partie | Question | Élément de réponse | Barème |
+| :--- | :--- | :--- | :---: |
+| **Ondes sonores** | `1.` | **Faux** | $0{,}25$ |
+| **Ondes sonores** | `2.` | **Vrai** | $0{,}25$ |
+| **Ondes sonores** | `3.` | **Faux** | $0{,}25$ |
+| **Ondes sonores** | `4.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| **Iode 131** | `1.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| **Iode 131** | `2.` | **A** | $0{,}5$ |
+| **Iode 131** | `3.1.` | **D** | $0{,}25$ |
+| **Iode 131** | `3.2.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| **Iode 131** | `3.3.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+
+### Justifications détaillées
+- **Ondes sonores `4.` (Vrai) :** $v = \dfrac{d}{\Delta t} = 340\ \text{m}\cdot\text{s}^{-1}$ (à partir de la distance $d$ entre émetteur et récepteur et du retard $\Delta t$ lu sur l'oscillogramme).
+- **Iode 131 `1.` (Faux) :** Lors d'une désintégration $\beta^-$, l'équation s'écrit $^{131}_{53}\text{I} \longrightarrow {}^{0}_{-1}e + {}^{A}_{Z}\text{X}$. Par conservation de $A$ et de $Z$ (lois de Soddy) : $A = 131$ et $53 = -1 + Z \implies Z = 54$. Le noyau fils est le **xénon $^{131}_{54}\text{Xe}$** (et non $^{131}_{52}\text{Te}$).
+- **Iode 131 `2.` (A) :** $\Delta E = \left[m(^{131}_{53}\text{I}) - m(^{131}_{54}\text{Xe}) - m(\beta^-)\right] c^2 = \left[130{,}906125 - 130{,}905082 - 5{,}48580 \times 10^{-4}\right] \times 931{,}5 \approx 0{,}46\ \text{MeV}$.
+- **Iode 131 `3.2.` (Vrai) :** Avec $t_{1/2} = 8\ \text{jours}$, $\lambda = \dfrac{\ln 2}{8 \times 86400} \approx 1{,}003 \times 10^{-6}\ \text{s}^{-1}$ :
+  $$N_0 = \frac{a_0}{\lambda} = \frac{4 \times 10^6}{1{,}003 \times 10^{-6}} \approx 3{,}99 \times 10^{12} \approx 4 \times 10^{12}\ \text{noyaux}$$
+- **Iode 131 `3.3.` (Faux) :** Si $95\,\%$ des noyaux se sont désintégrés, il reste $5\,\%$ des noyaux initiaux : $N(t_1) = 0{,}05\,N_0 = N_0 e^{-\lambda t_1}$, d'où :
+  $$t_1 = -\frac{\ln(0{,}05)}{\lambda} = -\frac{t_{1/2} \ln(0{,}05)}{\ln 2} = -\frac{8 \times \ln(0{,}05)}{\ln 2} \approx 34{,}58\ \text{jours} \neq 0{,}59\ \text{jours}$$
+
+---
+
+## Corrigé — Exercice 3 (4,5 points) [ID: BAC-2022-SN-EX3]
+
+- **Référence énoncé :** `2022_SN_PC_A.pdf` $\rightarrow$ `[ID: BAC-2022-SN-EX3]`
+
+### Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.1.` | **C** | $0{,}25$ |
+| `1.2.1` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `1.2.2` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `1.2.3` | **A** | $0{,}25$ |
+| `2.1.1` | **B** | $0{,}25$ |
+| `2.1.2` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.1.3.a-` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.1.3.b-` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.2.1` | **C** | $0{,}5$ |
+| `2.2.2.` | **Faux** + Justification | $0{,}25 + 0{,}5$ |
+
+### Justifications détaillées
+- **`1.2.1` (Faux) :** Pour $u_C(t) = E(1 - e^{-t/RC})$, l'intensité vaut :
+  $$i(t) = C \frac{du_C}{dt} = C \cdot \frac{E}{RC} e^{-t/RC} = +\frac{E}{R} e^{-t/RC} \quad \left(\text{signe } + \text{ et non } -\right)$$
+- **`2.1.2` (Faux) :** Le circuit étant idéal ($r = 0$), l'énergie totale se conserve : la courbe représentant $u_C(t)$ est sinusoïdale **non amortie** (et non la courbe $(C_3)$).
+- **`2.1.3.a-` (Faux) :** En reportant $u_C(t) = U_0 \cos\left(\dfrac{2\pi}{T_0}t\right)$ dans $\dfrac{d^2 u_C}{dt^2} + \dfrac{1}{LC} u_C = 0$, on obtient $\left(\dfrac{2\pi}{T_0}\right)^2 = \dfrac{1}{LC}$, soit :
+  $$T_0 = 2\pi\sqrt{LC} \quad \left(\text{et non } \frac{2\pi}{\sqrt{LC}}\right)$$
+- **`2.1.3.b-` (Vrai) :** Avec $T_0 = 10\ \text{ms}$, $C = 50\ \mu\text{F}$ et $\pi^2 = 10$ :
+  $$L = \frac{T_0^2}{4\pi^2 C} = \frac{(10^{-2})^2}{4 \times 10 \times 50 \times 10^{-6}} = \frac{10^{-4}}{2 \times 10^{-3}} = 0{,}05\ \text{H}$$
+- **`2.2.2.` (Faux) :** L'énergie dissipée par effet Joule entre $t_0$ et $t_1$ est $E_{\text{diss}} = -\Delta E_t = E_t(t_0) - E_t(t_1) > 0$ (elle est positive, tandis que $\Delta E_t = E_t(t_1) - E_t(t_0)$ est négative et sa valeur numérique dépend des amplitudes lues sur la figure 4).
+
+---
+
+## Corrigé — Exercice 4 (5 points) [ID: BAC-2022-SN-EX4]
+
+- **Référence énoncé :** `2022_SN_PC_A.pdf` $\rightarrow$ `[ID: BAC-2022-SN-EX4]`
+
+### Partie 1 (Chute visqueuse) : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.a-` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `2.b-` | **C** | $0{,}25$ |
+| `3.1.a-` | **A** | $0{,}25$ |
+| `3.1.b-` | **B** | $0{,}25$ |
+| `3.2.` | **C** | $0{,}25$ |
+| `4.a-` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `4.b-` | **B** | $0{,}25$ |
+
+### Partie 1 : Justifications détaillées
+- **`2.a-` (Vrai) :** Par la 2e loi de Newton sur l'axe vertical descendant : $P - F_a - kv = m\dfrac{dv}{dt}$, soit $\dfrac{dv}{dt} + \dfrac{k}{m}v = g\left(1 - \dfrac{\rho_r}{\rho_a}\right)$, de temps caractéristique $\tau = \dfrac{m}{k}$.
+- **`4.a-` (Vrai) :** En régime permanent, $\dfrac{dv}{dt} = 0$, donc $\dfrac{v_\ell}{\tau} = g\left(1 - \dfrac{\rho_r}{\rho_a}\right)$, d'où :
+  $$\frac{\rho_r}{\rho_a} = 1 - \frac{v_\ell}{g\tau} \implies \rho_r = \rho_a\left(1 - \frac{v_\ell}{g\tau}\right)$$
+
+### Partie 2 (Satellite artificiel) : Barème officiel
+| Question | Élément de réponse | Barème |
+| :--- | :--- | :---: |
+| `1.1.` | **B** | $0{,}5$ |
+| `1.2.` | **Vrai** + Justification | $0{,}25 + 0{,}25$ |
+| `1.3.` | **Faux** + Justification | $0{,}25 + 0{,}25$ |
+| `2.` | **Vrai** + Justification | $0{,}25 + 0{,}5$ |
+
+### Partie 2 : Justifications détaillées
+- **`1.2.` (Vrai) :** Dans le référentiel géocentrique supposé galiléen, le satellite décrit un mouvement circulaire uniforme de rayon $r = R_T + h_1$ sous la seule action de la force gravitationnelle $\vec{F}_{T/S}$. En projetant la 2e loi de Newton sur le vecteur unitaire normal $\vec{n}$ :
+  $$\frac{G M_T m_S}{(R_T + h_1)^2} = m_S \frac{v^2}{R_T + h_1} \implies v = \sqrt{\frac{G M_T}{R_T + h_1}}$$
+- **`1.3.` (Faux) :** La période de révolution est donnée par $T_1 = \dfrac{2\pi(R_T + h_1)}{v} = 2\pi\sqrt{\dfrac{(R_T + h_1)^3}{G M_T}}$, ce qui donne une valeur différente de $17{,}5\ \text{h}$.
+
+---

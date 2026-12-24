@@ -1,0 +1,37 @@
+{
+  "id": "2022_SR_PC_A",
+  "branche": "PC",
+  "categorie": "examens",
+  "adapte": true,
+  "annee": 2022,
+  "session": "SR",
+  "titre": "Examen National 2022 SR — Épreuve adaptée (2PC, aménagements santé)",
+  "pdf": "2022_SR_PC_A.pdf",
+  "pages": 13,
+  "exercices": [
+    {
+      "numero": 1,
+      "fichier": "exercice-01.md",
+      "titre": "Exercice 1 (7 points)",
+      "points": 7.0
+    },
+    {
+      "numero": 2,
+      "fichier": "exercice-02.md",
+      "titre": "Exercice 2 (3,5 points) — Onde mécanique et datation au carbone 14",
+      "points": 3.5
+    },
+    {
+      "numero": 3,
+      "fichier": "exercice-03.md",
+      "titre": "Exercice 3 (4,5 points) — Dipôle RL, circuit RLC et réception AM",
+      "points": 4.5
+    },
+    {
+      "numero": 4,
+      "fichier": "exercice-04.md",
+      "titre": "Exercice 4 (5 points) — Plan incliné et oscillateur mécanique",
+      "points": 5.0
+    }
+  ]
+}
