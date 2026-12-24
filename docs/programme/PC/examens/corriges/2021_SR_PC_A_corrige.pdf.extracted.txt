@@ -147,3 +147,173 @@
 - **`4)` (Faux) :** Au point $E$ (sommet ou point d'impact sur la cible selon l'énoncé), la vitesse vaut $V_E = \sqrt{v_x(t_E)^2 + v_y(t_E)^2}$ et diffère de $69{,}96\ \text{m}\cdot\text{s}^{-1}$ (par exemple si $E$ est le sommet où $v_y = 0$, alors $V_E = v_x = 69\ \text{m}\cdot\text{s}^{-1}$).
 
 ---
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici l'analyse méthodique et exhaustive de l'ensemble des montages, dispositifs expérimentaux, oscillogrammes et graphiques du sujet et corrigé officiel de l'**Examen National du Baccalauréat 2021 (Session de Rattrapage - Option PC / Fr)**.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE I - PARTIE 1 : Dosage pH-métrique et Titrage Acide-Base] ---
+- **Contexte de l'exercice** : Chimie aqueuse – Titrage pH-métrique d'une solution acide par une base forte ($HO^-$ / $Na^+ + HO^-$) et étude de solutions d'acide faible.
+- **Description du dispositif ou montage** :
+  * **Composants & montage de titrage** :
+    - Burette graduée contenant la solution titrante (base forte $B$, concentrée à $C_b$).
+    - Bécher contenant le volume $V_A$ d'acide $AH$ titré.
+    - pH-mètre étalonné muni de son électrode combinée plongeant dans le bécher.
+    - Agitateur magnétique et barreau aimanté.
+- **Analyse détaillée du graphe / de la courbe de titrage $pH = f(V_b)$** :
+  * **Grandeur en ordonnée (Axe Y)** : $pH$ (sans unité, échelle typique 0 à 14).
+  * **Grandeur en abscisse (Axe X)** : Volume de base versé $V_b$ (en $\text{mL}$).
+  * **Allure de la courbe** : Courbe sigmoïde (en S) présentant un saut de $pH$ très marqué à l'équivalence.
+  * **Valeurs remarquables & points clés** :
+    - **Point d'équivalence $E(V_{bE}, pH_E)$** : Déterminé par la méthode des tangentes parallèles ou par le maximum de la dérivée $\frac{dpH}{dV_b}$.
+    - **À la demi-équivalence ($V_b = \frac{V_{bE}}{2}$)** : $pH = pK_A$ du couple acide/base titré ($AH/A^-$).
+    - **Taux d'avancement final $\tau$** (déduit des concentrations de deux solutions d'acides $S_1$ et $S_2$) :
+      - Pour $C_1 = 1,58 \cdot 10^{-2} \text{ mol}\cdot\text{L}^{-1} \implies \tau_1 = 0,1$ (10%).
+      - Pour $C_2 = 6,28 \cdot 10^{-4} \text{ mol}\cdot\text{L}^{-1} \implies \tau_2 = 0,4$ (40%).
+      - *Conclusion expérimentale* : Plus la solution est diluée ($C \searrow$), plus le taux d'avancement final augmente ($\tau \nearrow$).
+- **Formules et équations exploitables** :
+  * Relation d'équivalence : $C_A \cdot V_A = C_b \cdot V_{bE} \implies C_A = \frac{C_b \cdot V_{bE}}{V_A}$.
+  * Relation du $pK_A$ : $pK_A = -\log K_A \iff K_A = 10^{-pK_A}$.
+  * Taux d'avancement final : $\tau = \frac{\left[H_3O^+\right]_{éq}}{C} = \frac{10^{-pH}}{C}$.
+  * Domaine de prédominance : Si $pH < pK_A \implies [AH] > [A^-]$ (espèce acide prédomine) ; Si $pH > pK_A \implies [A^-] > [AH]$ (espèce basique prédomine).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE I - PARTIE 2 : Schéma Conventionnel de la Pile Électrochimique] ---
+- **Contexte de l'exercice** : Chimie – Oxydoréduction, transformation spontanée et fonctionnement d'une pile électrochimique.
+- **Description du dispositif ou montage** :
+  * **Schéma conventionnel de la pile** : $\ominus \text{ Électrode 1 (Anode)} \mid \text{Cation 1} \;||\; \text{Cation 2} \mid \text{Électrode 2 (Cathode)} \oplus$.
+  * **Composants** :
+    - Deux demi-piles (lames métalliques plongeant dans leurs solutions électrolytiques respectives).
+    - Pont salin (jonction électrolytique contenant des ions inertes $K^+, Cl^-$ ou $NH_4^+, NO_3^-$) assurant l'électroneutralité des solutions et la fermeture du circuit.
+    - Circuit extérieur comportant un conducteur ohmique (ou ampèremètre) et un interrupteur.
+  * **Polarité et déplacement des porteurs de charge** :
+    - **Anode (borne $-$)** : Lieu de l'oxydation. Les électrons sont libérés et circulent dans le circuit extérieur vers la cathode.
+    - **Cathode (borne $+$)** : Lieu de la réduction.
+    - **Dans le circuit extérieur** : Les électrons circulent du pôle $\ominus$ vers le pôle $\oplus$ ($I$ circule du pôle $\oplus$ vers le pôle $\ominus$).
+    - **Dans le pont salin** : Les cations migrent vers la cathode ($\oplus$) et les anions vers l'anode ($\ominus$).
+- **Formules et équations exploitables** :
+  * Quantité d'électricité maximale : $Q_{max} = I \cdot \Delta t_{max} = n(e^-)_{échangés} \cdot F$.
+  * Avancement $x_{max}$ relié à la masse de métal consommée ou déposée : $\Delta m = |x_{max}| \cdot M$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE II : Propagation d'une Onde Mécanique] ---
+- **Contexte de l'exercice** : Physique des Ondes – Ondes mécaniques progressives (à 1D sur une corde/ressort ou à 2D dans une cuve à ondes).
+- **Description du dispositif ou montage** :
+  * Source d'onde $S$, récepteurs (ou positions de la corde/surface de l'eau) séparés d'une distance $d$.
+- **Analyse détaillée des représentations expérimentales (Graphes ou Télectro-oscillogrammes)** :
+  * **Grandeur en ordonnée (Axe Y)** : Élongation $y_S(t)$ ou $y_M(t)$ (en $\text{mm}$ ou $\text{cm}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ (en $\text{ms}$) ou Distance $x$ (en $\text{cm}$).
+  * **Paramètres mesurés** :
+    - **Retard temporel $\tau$** : Décalage temporel entre l'arrivée du signal à la source $S$ et au point $M$ (ou entre deux récepteurs $R_1$ et $R_2$).
+    - **Longueur d'onde $\lambda$** (si onde périodique) : Périodicité spatiale lue directement entre deux crêtes successives.
+- **Formules et équations exploitables** :
+  * Célérité de l'onde : $v = \frac{d}{\tau} = \frac{\lambda}{T} = \lambda \cdot f$.
+  * Relation entre les élongations : $y_M(t) = y_S(t - \tau)$ pour $t \ge \tau$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE III : Décroissance Radioactive et Noyaux] ---
+- **Contexte de l'exercice** : Physique Nucléaire – Décroissance radioactive d'un échantillon d'isotope instable.
+- **Analyse détaillée de la courbe de décroissance $N(t)$ ou $A(t)$** :
+  * **Grandeur en ordonnée (Axe Y)** : Nombre de noyaux radioactifs $N(t)$ ou Activité $A(t)$ (en $\text{Bq}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ (en s, min, h ou ans).
+  * **Allure de la courbe** : Exponentielle décroissante stricte tend vers $0$ quand $t \to \infty$.
+  * **Point d'intersection & Constantes caractéristiques** :
+    - **À $t = 0$** : $N(0) = N_0$ ou $A(0) = A_0$.
+    - **À la demi-vie $t = t_{1/2}$** : $N(t_{1/2}) = \frac{N_0}{2}$ ou $A(t_{1/2}) = \frac{A_0}{2}$.
+    - **Tangente à l'origine ($t=0$)** : Coupe l'axe des temps au point d'abscisse $t = \tau$ (constante de temps).
+- **Formules et équations exploitables** :
+  * Loi de décroissance radioactive : $N(t) = N_0 \cdot e^{-\lambda t}$.
+  * Activité : $A(t) = \lambda \cdot N(t) = A_0 \cdot e^{-\lambda t}$.
+  * Relation entre la demi-vie, la constante de temps et la constante radioactive : $t_{1/2} = \tau \cdot \ln(2) = \frac{\ln(2)}{\lambda}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE IV - PARTIE I : Circuit RC (Réponse à un échelon de tension)] ---
+- **Contexte de l'exercice** : Électricité – Charge et décharge d'un condensateur de capacité $C$ à travers un conducteur ohmique $R$.
+- **Description du dispositif & branchements oscilloscope** :
+  * Circuit série comprenant : Générateur idéal de tension $E$, interrupteur $K$, conducteur ohmique $R$, condensateur $C$.
+  * **Branchements oscilloscope** :
+    - Voie $Y_1$ ou $Y_A$ reliée à la borne positive du condensateur pour visualiser $u_C(t)$.
+    - Voie $Y_2$ ou $Y_B$ visualisant la tension $u_R(t)$ (image du courant $i(t)$ car $u_R = R \cdot i$).
+    - Masse connectée entre le condensateur et la résistance.
+- **Analyse de la courbe $u_C(t)$** :
+  * **Grandeur en ordonnée (Axe Y)** : Tension $u_C$ (en Volts $\text{V}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ (en $\text{ms}$).
+  * **Allure** : Exponentielle croissante lors de la charge.
+  * **Points clés** :
+    - À $t=0$ : $u_C(0) = 0\text{ V}$.
+    - Asymptote horizontale : $u_C(\infty) = E$.
+    - Constante de temps $\tau = R \cdot C$ : Déterminée par l'intersection de la tangente à l'origine avec l'asymptote $u_C = E$.
+    - À $t = \tau$ : $u_C(\tau) = 0,63 \cdot E$.
+- **Formules et équations exploitables** :
+  * Équation différentielle : $u_C(t) + R C \frac{du_C}{dt} = E$.
+  * Solution : $u_C(t) = E \left(1 - e^{-t/\tau}\right)$ avec $\tau = R C$.
+  * Courant : $i(t) = \frac{dq}{dt} = C \frac{du_C}{dt} = \frac{E}{R} e^{-t/\tau}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE IV - PARTIE II : Circuit RL (Réponse d'une bobine à un échelon de tension)] ---
+- **Contexte de l'exercice** : Électricité – Établissement du courant dans un dipôle RL.
+- **Description du dispositif** :
+  * Circuit contenant une bobine d'inductance $L$ et de résistance interne $r$, un conducteur ohmique de résistance $R$, et un générateur $E$.
+- **Analyse du graphe de la tension ou de l'intensité $i(t)$** :
+  * **Grandeur en ordonnée (Axe Y)** : Intensité du courant $i(t)$ (en $\text{mA}$) ou tension $u_b(t)$ aux bornes de la bobine (en $\text{V}$).
+  * **Allure de $i(t)$** : Exponentielle croissante amortie par le phénomène d'auto-induction.
+  * **Points clés** :
+    - En régime permanent ($t \gg \tau$) : L'intensité atteint sa valeur maximale $I_0 = \frac{E}{R + r}$.
+    - La tension aux bornes de la bobine tend vers $u_b(\infty) = r \cdot I_0$.
+    - Constante de temps $\tau = \frac{L}{R_{tot}} = \frac{L}{R + r}$.
+- **Formules et équations exploitables** :
+  * Tension aux bornes de la bobine (en convention récepteur) : $u_b(t) = r \cdot i(t) + L \frac{di}{dt}$.
+  * Équation différentielle : $L \frac{di}{dt} + (R+r) i = E$.
+  * Solution : $i(t) = I_0 \left(1 - e^{-t/\tau}\right)$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE IV - PARTIE III : Circuit RLC Libre Amorti (Oscillations Électriques)] ---
+- **Contexte de l'exercice** : Électricité – Décharge d'un condensateur dans une bobine $(L,r)$.
+- **Analyse de l'oscillogramme $u_C(t)$** :
+  * **Grandeur en ordonnée (Axe Y)** : Tension $u_C(t)$ (en Volts $\text{V}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ (en $\text{ms}$).
+  * **Allure de la courbe** : Oscillations sinusoïdales amorties (Régime pseudo-périodique).
+  * **Régimes observés** :
+    - **Régime pseudo-périodique** (faible résistance $R_{tot}$) : Oscillations de période $T \approx T_0$.
+    - **Régime apériodique** (forte résistance $R_{tot}$) : Retour à l'équilibre sans oscillation.
+  * **Pseudo-période $T$** : Durée entre deux maxima successifs de $u_C(t)$. Pour un amortissement faible, $T \approx T_0 = 2\pi\sqrt{LC}$.
+- **Formules et équations exploitables** :
+  * Période propre : $T_0 = 2\pi \sqrt{L \cdot C} \implies L = \frac{T_0^2}{4\pi^2 C}$.
+  * Énergie totale du circuit : $\mathcal{E}_T(t) = \mathcal{E}_e + \mathcal{E}_m = \frac{1}{2} C u_C^2 + \frac{1}{2} L i^2$ (décroît au cours du temps à cause de l'effet Joule dans $r$).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : EXERCICE V : Mécanique - Mouvement d'un Projectile dans $(O, \vec{i}, \vec{j})$] ---
+- **Contexte de l'exercice** : Mécanique du point – Trajectoire d'un projectile dans un champ de pesanteur uniforme $\vec{g}$.
+- **Description du dispositif & Repère d'espace** :
+  * Origine des coordonnées $O(0,0)$ ou point de lancement $G_0(x_0, y_0)$.
+  * Vecteur vitesse initiale $\vec{v}_0$ faisant un angle d'inclinaison $\alpha$ avec l'horizontale ($Ox$).
+  * Vecteur champ de pesanteur $\vec{g} = -g \vec{j}$ dirigé verticalement vers le bas.
+- **Analyse détaillée du graphe de la vitesse $v_G = f(t)$ ou de la trajectoire $y = f(x)$** :
+  * **Trajectoire $y(x)$** : Parabole orientée vers le bas.
+    - **Flèche (Sommet $S$)** : Point le plus haut atteint par le projectile où $v_y(t_S) = 0$.
+    - **Portée (Point d'impact $P$)** : Abscisse $x_P$ pour laquelle le projectile retombe au sol ($y = 0$).
+  * **Graphe de la vitesse $v_G(t)$** :
+    - Représente le module du vecteur vitesse $v_G(t) = \sqrt{v_x^2 + v_y(t)^2}$.
+    - Diminue jusqu'au sommet $S$ (où $v_G(t_S) = v_{0x} = v_0 \cos\alpha$), puis réaugmente lors de la descente.
+- **Formules et équations exploitables** :
+  * Deuxième loi de Newton : $\sum \vec{F}_{ext} = m \vec{a}_G \implies m \vec{g} = m \vec{a}_G \iff \vec{a}_G = \vec{g}$.
+  * Équations horaires de l'accélération : $a_x = 0$ et $a_y = -g$.
+  * Équations horaires de la vitesse :
+    - $v_x(t) = v_0 \cos\alpha = \text{Cte}$
+    - $v_y(t) = -g \cdot t + v_0 \sin\alpha$
+  * Équations horaires de la position :
+    - $x(t) = (v_0 \cos\alpha) \cdot t$
+    - $y(t) = -\frac{1}{2} g t^2 + (v_0 \sin\alpha) \cdot t + y_0$
+  * Équation de la trajectoire : $y(x) = -\frac{g}{2 v_0^2 \cos^2\alpha} x^2 + (\tan\alpha) \cdot x + y_0$.

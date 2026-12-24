@@ -160,6 +160,8 @@ export interface SearchVectorChunksOptions {
    * false : désactive le vectoriel pour cet appel.
    */
   useVector?: boolean;
+  /** 'only' = uniquement les sujets/corrigés adaptés ; 'exclude' = jamais les adaptés. */
+  adapteFilter?: 'only' | 'exclude';
   env?: NodeJS.ProcessEnv;
   indexDir?: string;
   embedFn?: (config: EmbeddingConfig, text: string) => Promise<number[] | null>;
@@ -234,6 +236,7 @@ export async function searchVectorChunks(
     branch,
     topK: options.candidateK ?? settings.candidateK,
     minScore: options.minScore ?? settings.minScore,
+    adapteFilter: options.adapteFilter,
   });
 
   return { hits, index, config, settings };

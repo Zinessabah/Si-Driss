@@ -10,6 +10,7 @@ import type { ResolvedAIConfig } from './ai/providers';
 import { generateUnifiedCompletion } from './ai/completion';
 import { searchVectorChunks } from './ragVector';
 import type { VectorSearchHit } from './vectorStore';
+import { isAdaptedChunkInfo, resolveAdaptedExamFilter } from './adaptedExam';
 import {
   FINAL_ANSWER_SYSTEM_PROMPT,
   PARTIAL_ANSWER_SYSTEM_PROMPT,
@@ -44,6 +45,8 @@ export interface AskSource {
   pages: number[];
   exerciseNumber?: number;
   title?: string;
+  /** Sujet/corrigé adapté (2PC — aménagements santé). */
+  adapte?: boolean;
 }
 
 export type AskEvent =
@@ -57,7 +60,11 @@ export interface AskPipelineOptions {
   branch: 'PC' | 'SM';
   aiConfig: ResolvedAIConfig;
   /** Injectable pour les tests ; par défaut recherche vectorielle réelle. */
-  retrieve?: (term: string, branch: 'PC' | 'SM') => Promise<{ hits: VectorSearchHit[] } | null>;
+  retrieve?: (
+    term: string,
+    branch: 'PC' | 'SM',
+    options?: { adapteFilter?: 'only' | 'exclude' }
+  ) => Promise<{ hits: VectorSearchHit[] } | null>;
   onEvent?: (event: AskEvent) => void;
   maxSearches?: number;
   maxHitsPerSearch?: number;
@@ -119,6 +126,7 @@ function formatExcerpts(hits: VectorSearchHit[], sourceKeyById: Map<string, stri
       const key = sourceKeyById.get(hit.chunk.id) || 'S?';
       const pages = chunkPages(hit);
       const details: string[] = [];
+      if (isAdaptedChunkInfo(hit.chunk)) details.push('SUJET ADAPTÉ (2PC — aménagements santé)');
       if (pages.length > 0) details.push(`page(s) ${pages.join(', ')}`);
       if (hit.chunk.exerciseNumber != null) details.push(`exercice ${hit.chunk.exerciseNumber}`);
       if (hit.chunk.title) details.push(hit.chunk.title);
@@ -128,8 +136,16 @@ function formatExcerpts(hits: VectorSearchHit[], sourceKeyById: Map<string, stri
     .join('\n\n---\n\n');
 }
 
-async function defaultRetrieve(term: string, branch: 'PC' | 'SM'): Promise<{ hits: VectorSearchHit[] } | null> {
-  const res = await searchVectorChunks(term, branch, { useVector: true, candidateK: 8 });
+async function defaultRetrieve(
+  term: string,
+  branch: 'PC' | 'SM',
+  options?: { adapteFilter?: 'only' | 'exclude' }
+): Promise<{ hits: VectorSearchHit[] } | null> {
+  const res = await searchVectorChunks(term, branch, {
+    useVector: true,
+    candidateK: 8,
+    adapteFilter: options?.adapteFilter,
+  });
   return res ? { hits: res.hits } : null;
 }
 
@@ -177,9 +193,12 @@ export async function runAskPipeline(options: AskPipelineOptions): Promise<AskPi
   const sourceKeyById = new Map<string, string>();
   const partialAnswers: { term: string; instructions: string; content: string }[] = [];
   let lastModel = strategyResult.model;
+  // Détecté sur la question d'origine (et non sur les termes reformulés par le modèle)
+  // pour ne jamais mélanger sujets standard et sujets adaptés.
+  const adapteFilter = resolveAdaptedExamFilter(question);
 
   for (const search of searches) {
-    const retrieved = await retrieve(search.term, branch);
+    const retrieved = await retrieve(search.term, branch, { adapteFilter });
     if (!retrieved) {
       throw new AskError(
         'VECTOR_UNAVAILABLE',
@@ -207,6 +226,7 @@ export async function runAskPipeline(options: AskPipelineOptions): Promise<AskPi
         pages: chunkPages(hit),
         ...(chunk.exerciseNumber != null ? { exerciseNumber: chunk.exerciseNumber } : {}),
         ...(chunk.title ? { title: chunk.title } : {}),
+        ...(isAdaptedChunkInfo(chunk) ? { adapte: true } : {}),
       });
     }
 
@@ -270,6 +290,7 @@ export async function runAskPipeline(options: AskPipelineOptions): Promise<AskPi
       pages: s.pages,
       exerciseNumber: s.exerciseNumber,
       title: s.title,
+      ...(s.adapte ? { adapte: true } : {}),
     })),
   });
   const finalResult = await generateUnifiedCompletion(

@@ -185,3 +185,30 @@ test('runAskPipeline : aucun extrait trouvé → réponse honnête sans appel IA
     mock.restore();
   }
 });
+
+test('runAskPipeline : une question « examen adapté » filtre la recherche sur les sujets adaptés', async () => {
+  const mock = installMockAI(
+    JSON.stringify({
+      reasoning: 'Rechercher le sujet adapté 2021.',
+      searches: [{ term: 'examen national 2021 SN', instructions: 'Sujet adapté' }],
+    })
+  );
+  try {
+    const adaptedHit = makeHit('a', '2021_SN_PC_A.pdf', 'Énoncé du sujet adapté 2021 SN.', [1], 1);
+    adaptedHit.chunk.adapte = true;
+    const filters: Array<'only' | 'exclude' | undefined> = [];
+    const result = await runAskPipeline({
+      question: 'Donne-moi l’examen adapté 2021 SN PC',
+      branch: 'PC',
+      aiConfig: CONFIG,
+      retrieve: async (_term, _branch, options) => {
+        filters.push(options?.adapteFilter);
+        return { hits: [adaptedHit] };
+      },
+    });
+    assert.deepEqual(filters, ['only']);
+    assert.equal(result.sources[0].adapte, true);
+  } finally {
+    mock.restore();
+  }
+});

@@ -173,3 +173,16 @@
     *(180 m correspond à la distance parcourue en régime permanent et non en régime initial.)*
 
 ---
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Après une inspection minutieuse de l'ensemble des pages du document (pages 1 à 4), il apparaît qu'il s'agit du **corrigé officiel et barème de notation** (*عناصر الإجابة*) de la session normale 2021 (Sujet adapté – 2BAC BIOF – SP).
+
+Ce document est constitué **exclusivement de tableaux de correction** (Questions, Éléments de réponse de type QCM/Vrai-Faux avec justifications, Barème et Références aux cadres de référence officiels). 
+
+**Aucune figure, aucun schéma de montage électrique, oscillogramme, tracé de courbe expérimentale ou schéma mécanique n'est présent dans ce document.**
+
+*(Les courbes et figures originales se trouvent uniquement dans le livret d'énoncé de l'épreuve correspondante).*

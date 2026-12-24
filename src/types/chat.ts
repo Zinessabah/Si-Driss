@@ -28,6 +28,8 @@ export interface OfficialSourceRef {
   pages: number[];
   totalPages: number;
   isPdf: boolean;
+  /** Sujet/corrigé adapté (2PC — aménagements santé). */
+  adapte?: boolean;
 }
 
 export interface ChatMessage {

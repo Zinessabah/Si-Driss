@@ -62,7 +62,14 @@ export function buildFinalUserMessage(params: {
   reasoning: string;
   searches: { term: string; instructions: string }[];
   partialAnswers: { term: string; content: string }[];
-  sources: { key: string; docName: string; pages: number[]; exerciseNumber?: number; title?: string }[];
+  sources: {
+    key: string;
+    docName: string;
+    pages: number[];
+    exerciseNumber?: number;
+    title?: string;
+    adapte?: boolean;
+  }[];
 }): string {
   const searchLines = params.searches
     .map((s, i) => `${i + 1}. ${s.term} — ${s.instructions || ''}`)
@@ -73,6 +80,7 @@ export function buildFinalUserMessage(params: {
   const sourceLines = params.sources
     .map((s) => {
       const details: string[] = [];
+      if (s.adapte) details.push('SUJET ADAPTÉ (2PC — aménagements santé)');
       if (s.pages.length > 0) details.push(`page(s) ${s.pages.join(', ')}`);
       if (s.exerciseNumber != null) details.push(`exercice ${s.exerciseNumber}`);
       if (s.title) details.push(s.title);

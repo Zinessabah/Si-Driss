@@ -145,3 +145,35 @@
 - **`1.3.` (Faux) :** La période de révolution est donnée par $T_1 = \dfrac{2\pi(R_T + h_1)}{v} = 2\pi\sqrt{\dfrac{(R_T + h_1)^3}{G M_T}}$, ce qui donne une valeur différente de $17{,}5\ \text{h}$.
 
 ---
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+En tant que professeur agrégé et inspecteur de Physique-Chimie, après un examen minutieux des quatre pages du document fourni :
+
+### Constat d'analyse :
+Le document fourni correspond exclusivement aux **éléments de réponse officiels (corrigé / barème / cadre de référence)** de la session normale 2022 de l'examen national du baccalauréat marocain (Sujets adaptés - SH NR 28F - Filière Sciences Expérimentales, option Sciences Physiques BIOF).
+
+Ce document est composé **exclusivement de grilles et de tableaux d'évaluation textuels** (Colonnes : *Question*, *Éléments de réponse*, *Barème*, *Référence de la question dans le cadre de référence*). 
+
+**Aucune figure, aucun schéma de circuit électrique, aucun oscillogramme, ni aucun graphe expérimental n'est présent dans ces pages** (ceux-ci figurent uniquement sur le fascicule du sujet d'énoncé distribué aux candidats).
+
+---
+
+### Synthèse des supports graphiques et expérimentaux mentionnés dans les libellés de compétences (faisant référence au sujet d'énoncé non joint) :
+
+Bien que les tracés ne soient pas reproduits dans ce barème, les compétences listées dans la colonne « Cadre de référence » indiquent la présence, dans le sujet initial, des éléments visuels suivants :
+1. **Exercice 1 (Chimie)** :
+   * Courbe de dosage acido-basique $\text{pH} = f(V_B)$ (avec exploitation du saut de pH et du point d'équivalence $E(V_{bE}, \text{pH}_E)$).
+2. **Exercice 2 (Ondes & Nucléaire)** :
+   * Enregistrement/chronogramme temporel pour la mesure du retard $\tau$ et de la célérité $v$.
+   * Courbe de décroissance radioactive (activité $A(t)$ ou nombre de noyaux $N(t)$) avec exploitation de $t_{1/2}$ et de la constante de temps $\tau$.
+3. **Exercice 3 (Électricité - RC et RLC)** :
+   * Courbe de charge d'un dipôle RC : $u_C(t)$ avec tracé de la tangente à l'origine ($t=0$) pour la détermination de $\tau = R \cdot C$.
+   * Courbes d'oscillations libres (régimes pseudo-périodique, apériodique, critique) pour l'oscillateur RLC et exploitation énergétique.
+4. **Exercice 4 (Mécanique)** :
+   * Diagramme de la vitesse $v_G = f(t)$ en chute verticale avec frottement fluide (régime transitoire, vitesse limite $v_\ell$, temps caractéristique $\tau$).
+
+*(Pour obtenir le décodage graphique précis point par point, veuillez soumettre les pages du sujet d'examen contenant les figures correspondantes).*

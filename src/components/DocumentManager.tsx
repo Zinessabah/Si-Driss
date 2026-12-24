@@ -109,7 +109,7 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
   const [officialDocs, setOfficialDocs] = useState<OfficialDoc[]>([]);
   const [isSyncingOfficial, setIsSyncingOfficial] = useState<boolean>(false);
   const [showOfficialList, setShowOfficialList] = useState<boolean>(false);
-  const [officialCategoryFilter, setOfficialCategoryFilter] = useState<'all' | 'examens' | 'series' | 'corriges' | 'cours' | 'cadres'>('all');
+  const [officialCategoryFilter, setOfficialCategoryFilter] = useState<'all' | 'examens' | 'adaptes' | 'series' | 'corriges' | 'cours' | 'cadres'>('all');
 
   const importLocalFileInputRef = useRef<HTMLInputElement | null>(null);
   const localFileInputRef = useRef<HTMLInputElement | null>(null);
@@ -633,6 +633,7 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
                 {[
                   { id: 'all', label: 'Tous', count: officialDocs.length },
                   { id: 'examens', label: 'Examens Nationaux', count: officialDocs.filter((d) => d.category === 'examens').length },
+                  { id: 'adaptes', label: 'Sujets adaptés (2PC)', count: officialDocs.filter((d) => d.adapte).length },
                   { id: 'series', label: 'Séries (Énoncés)', count: officialDocs.filter((d) => d.category === 'series').length },
                   { id: 'corriges', label: 'Corrigés & Solutions', count: officialDocs.filter((d) => d.category === 'corriges').length },
                   { id: 'cours', label: 'Cours & Fiches', count: officialDocs.filter((d) => d.category === 'cours').length },
@@ -661,6 +662,7 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
                 {officialDocs
                   .filter((doc) => {
                     if (officialCategoryFilter === 'all') return true;
+                    if (officialCategoryFilter === 'adaptes') return doc.adapte === true;
                     return doc.category === officialCategoryFilter;
                   })
                   .map((doc) => (
@@ -674,6 +676,14 @@ export const DocumentManager: React.FC<DocumentManagerProps> = ({ onAskQuestionA
                           {doc.name}
                         </span>
                         {/* Category badge */}
+                        {doc.adapte && (
+                          <span
+                            className="px-1.5 py-0.2 rounded bg-amber-500/15 text-amber-300 border border-amber-500/25 text-[9px] font-semibold shrink-0"
+                            title="Sujet adapté 2PC (élèves avec difficultés de santé / aménagements)"
+                          >
+                            Sujet adapté (2PC)
+                          </span>
+                        )}
                         {doc.category === 'examens' && (
                           <span className="px-1.5 py-0.2 rounded bg-blue-500/15 text-blue-300 border border-blue-500/20 text-[9px] font-semibold shrink-0">
                             Examen

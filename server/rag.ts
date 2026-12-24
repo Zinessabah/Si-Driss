@@ -10,6 +10,12 @@ import {
 } from './ragVector';
 import type { StoredChunk } from './vectorStore';
 import {
+  isAdaptedDocumentInfo,
+  normalizeIntentText,
+  queryRequestsAdaptedExam,
+  resolveAdaptedExamFilter,
+} from './adaptedExam';
+import {
   computeSourceHash,
   getFreshInsights,
   type InsightKind,
@@ -395,6 +401,8 @@ export interface OfficialSourceRef {
   pages: number[];
   totalPages: number;
   isPdf: boolean;
+  /** Sujet/corrigé adapté (2PC — aménagements santé). */
+  adapte?: boolean;
 }
 
 interface PageMarker {
@@ -2077,6 +2085,7 @@ function buildCorrigeResponse(
     pages: [1],
     totalPages: 1,
     isPdf: doc.name.toLowerCase().endsWith('.pdf'),
+    ...(isAdaptedCorrigeDoc(doc) ? { adapte: true } : {}),
   };
   const contextText =
     `[CORRIGÉ / SOLUTION OFFICIELLE - 2BAC ${branchUpper}]\n` +
@@ -2185,41 +2194,18 @@ function buildOfficialCourseResponse(
   return { contextText, officialSource, isScannedPdf };
 }
 
-function normalizeIntentText(value: string): string {
-  return (value || '')
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase();
-}
-
-/** Vrai si la requête demande explicitement un sujet adapté (aménagements santé, 2PC…). */
-function queryRequestsAdaptedExam(query: string): boolean {
-  const q = normalizeIntentText(query);
-  return (
-    /\b(?:adapte|adaptes|adaptee|adaptees|amenage|amenages|amenagee|amenagees|amenagements?|tiers[ -]?temps|difficulte|difficultes|sante|handicap)\b/.test(
-      q
-    ) ||
-    /\b(?:sn|sr)\s+a\b/.test(q) ||
-    /_a(?:[_\s.]|$)/.test(q)
-  );
-}
-
 function isAdaptedStructuredDoc(doc: CachedDoc): boolean {
-  const manifest = doc.structured?.manifest;
-  if (!manifest) return false;
-  if (manifest.adapte === true) return true;
-  const id = (manifest.id || '').toLowerCase();
-  const hay = normalizeIntentText(`${manifest.id || ''} ${manifest.titre || ''} ${doc.relativePath || ''}`);
-  return (
-    /(?:^|[_\s-])a(?:$|[_\s.-])/.test(id) ||
-    /\b(?:adapte|adaptes|adaptee|adaptees|amenage|amenages|amenagee|amenagees)\b/.test(hay)
-  );
+  return isAdaptedDocumentInfo({
+    name: doc.name,
+    relativePath: doc.relativePath,
+    id: doc.structured?.manifest.id,
+    titre: doc.structured?.manifest.titre,
+    adapte: doc.structured?.manifest.adapte,
+  });
 }
 
 function isAdaptedCorrigeDoc(doc: CachedDoc): boolean {
-  const stem = normalizeIntentText(path.basename(doc.name, path.extname(doc.name)));
-  if (/(?:^|[_\s-])a(?:$|[_\s.-])/.test(stem)) return true;
-  if (/\b(?:adapte|adaptes|adaptee|adaptees|amenage|amenages|amenagee|amenagees)\b/.test(stem)) return true;
+  if (isAdaptedDocumentInfo({ name: doc.name, relativePath: doc.relativePath })) return true;
   const head = normalizeIntentText(doc.sections[0]?.raw?.slice(0, 400) || '');
   return /\b(?:adapte|adaptes|adaptee|adaptees|amenage|amenages|amenagee|amenagees)\b/.test(head);
 }
@@ -2322,6 +2308,7 @@ function buildStructuredExamResponse(
     pages: effectivePages,
     totalPages,
     isPdf: doc.name.toLowerCase().endsWith('.pdf'),
+    ...(isAdaptedStructuredDoc(doc) ? { adapte: true } : {}),
   };
 
   const overview =
@@ -2585,6 +2572,7 @@ function buildVectorChunkHeader(chunk: StoredChunk, branchUpper: 'PC' | 'SM'): s
       base = `[Document Officiel 2BAC ${branchUpper} - ${chunk.docName}]`;
   }
   const details: string[] = [];
+  if (chunk.adapte) details.push('SUJET ADAPTÉ (2PC — aménagements santé)');
   if (chunk.exerciseNumber != null) {
     details.push(`Exercice ${chunk.exerciseNumber}${chunk.title ? ` : ${chunk.title}` : ''}`);
   }
@@ -2710,9 +2698,20 @@ function buildVectorRagResponse(
     if (doc.structured.manifest.session !== undefined) session = doc.structured.manifest.session;
   }
   const docName = doc?.name || topChunk.docName;
+  const docRelativePath = doc?.relativePath || topChunk.docRelativePath;
+  const isAdapted = Boolean(
+    topChunk.adapte ||
+      isAdaptedDocumentInfo({
+        name: docName,
+        relativePath: docRelativePath,
+        id: doc?.structured?.manifest.id,
+        titre: doc?.structured?.manifest.titre,
+        adapte: doc?.structured?.manifest.adapte,
+      })
+  );
   const officialSource: OfficialSourceRef = {
     name: docName,
-    relativePath: doc?.relativePath || topChunk.docRelativePath,
+    relativePath: docRelativePath,
     branch: doc?.branch || topChunk.branch,
     category: doc?.category || topChunk.category,
     year,
@@ -2721,6 +2720,7 @@ function buildVectorRagResponse(
     pages: pages.length > 0 ? pages : topChunk.page ? [topChunk.page] : [1],
     totalPages,
     isPdf: docName.toLowerCase().endsWith('.pdf'),
+    ...(isAdapted ? { adapte: true } : {}),
   };
 
   return { contextText, officialSource, isScannedPdf: false, vectorRagUsed: true };
@@ -2826,6 +2826,15 @@ async function searchLocalDocumentsDetailedCore(
             pages,
             totalPages,
             isPdf: explicitDoc.name.toLowerCase().endsWith('.pdf'),
+            ...(isAdaptedDocumentInfo({
+              name: explicitDoc.name,
+              relativePath: explicitDoc.relativePath,
+              id: explicitDoc.structured?.manifest.id,
+              titre: explicitDoc.structured?.manifest.titre,
+              adapte: explicitDoc.structured?.manifest.adapte,
+            })
+              ? { adapte: true }
+              : {}),
           };
 
           const contextText =
@@ -3147,6 +3156,7 @@ async function searchLocalDocumentsDetailedCore(
     try {
       const vectorResult = await searchVectorChunks(query, branchUpper, {
         useVector: options?.useVector,
+        adapteFilter: resolveAdaptedExamFilter(intentSource || query),
       });
       if (vectorResult && vectorResult.hits.length > 0) {
         const vectorResponse = buildVectorRagResponse(vectorResult, {

@@ -150,6 +150,7 @@ function chunkToStored(chunk: RagChunk): StoredChunk {
     pages: chunk.pages,
     ...(chunk.exerciseNumber != null ? { exerciseNumber: chunk.exerciseNumber } : {}),
     ...(chunk.title ? { title: chunk.title } : {}),
+    ...(chunk.adapte ? { adapte: true } : {}),
     text: chunk.text,
     charCount: chunk.charCount,
     row: 0,

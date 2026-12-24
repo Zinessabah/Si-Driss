@@ -136,3 +136,153 @@ Bille en acier de masse $m$ et masse volumique $\rho_a$, lâchée sans vitesse i
 *(Note : la question 2 ne figure pas dans les extraits récupérés ; voir `2022_SN_PC_A_corrige.pdf`.)*
 
 ---
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1, Figure 1] ---
+- **Contexte de l'exercice** : Chimie (Électrolyse - Chromage d'une plaque d'acier)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un générateur de courant $G$, un interrupteur $K$, une électrode en graphite immergée dans un bécher, une plaque d'acier (objet à chromer).
+  * Solution électrolytique : Solution aqueuse de chlorure de chrome(III) contenant les ions $Cr^{3+}_{(aq)}$ et $3Cl^-_{(aq)}$.
+  * Branchements : La plaque d'acier est reliée à l'un des pôles du générateur $G$, et l'électrode en graphite est reliée à l'autre pôle. Le courant d'intensité constante $I = 2\text{ A}$ circule.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Schéma purement qualitatif du montage d'électrolyse (pas de graphe).
+- **Formules et équations exploitables déduites de la figure** : 
+  * Quantité d'électricité : $Q = I \cdot \Delta t = n(e^-) \cdot F$
+  * Masse de dépôt : $m(\text{Cr}) = \frac{I \cdot \Delta t}{3 \cdot F} \cdot M(\text{Cr})$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1, Figure 2] ---
+- **Contexte de l'exercice** : Chimie (Dosage acido-basique pH-métrique de l'acide propanoïque par de la soude)
+- **Description du dispositif ou montage** : Dosage pH-métrique d'un volume $V_a = 20\text{ mL}$ d'une solution d'acide propanoïque $S_a$ par une solution d'hydroxyde de sodium $S_b$ de concentration $C_b = 5 \cdot 10^{-2}\text{ mol}\cdot\text{L}^{-1}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : 
+    - À gauche : pH de la solution, gradué de 0 à 14 (division de 2 unités par carreau vertical).
+    - En bas (pour la dérivée) : $\frac{dpH}{dV_b}$
+  * Grandeur en abscisse (Axe horizontal X) : Volume versé $V_b$ de la solution basique en $\text{mL}$, gradué de 0 à 25 mL (chaque grand carreau vertical représente 5 mL, et chaque petit carreau représente $1\text{ mL}$).
+  * Allure de la courbe : Courbe de pH croissante en forme de "S" avec un saut de pH net autour de $V_{bE} = 20\text{ mL}$. La courbe de la dérivée $\frac{dpH}{dV_b}$ présente un pic maximum exactement au point d'équivalence.
+  * Valeurs remarquables & points clés :
+    - pH initial à $V_b = 0\text{ mL}$ : environ 3,1.
+    - Volume à l'équivalence : $V_{bE} = 20\text{ mL}$ (lu directement sur l'abscisse du pic de la dérivée ou par la méthode des tangentes).
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence : $C_a \cdot V_a = C_b \cdot V_{bE}$
+  * À la demi-équivalence ($V_b = \frac{V_{bE}}{2} = 10\text{ mL}$) : $\text{pH} = \text{p}K_A$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2, Figure 1] ---
+- **Contexte de l'exercice** : Ondes (Propagation des ondes sonores dans l'air)
+- **Description du dispositif ou montage** : Dispositif de mesure de la célérité du son composé d'un émetteur $E$ et d'un récepteur $R$ d'ondes sonores distants de $L = 85\text{ cm} = 0,85\text{ m}$. Un système d'acquisition informatisé visualise simultanément le signal émis (a) et le signal reçu (b).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Voir Figure 2 de l'exercice 2.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2, Figure 2] ---
+- **Contexte de l'exercice** : Ondes (Oscillogrammes des signaux émis et reçus)
+- **Description du dispositif ou montage** : Oscillogramme comparant le signal (a) émis et le signal (b) reçu.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée : Tension électrique proportionnelle à l'amplitude de l'onde (unités arbitraires en divisions).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$.
+  * Échelle horizontale : Indiquée sous le graphe : $0,5\text{ ms/div}$ (chaque division horizontale représente $0,5\text{ ms}$).
+  * Allure de la courbe : Salves de signaux sinusoïdaux amortis. Le signal (b) est décalé vers la droite par rapport au signal (a) d'un retard temporel $\Delta t$.
+  * Valeurs remarquables & points clés :
+    - Retard temporel $\Delta t$ mesuré entre le début du signal émis et le début du signal reçu : décalage de 4 divisions horizontales $\rightarrow \Delta t = 4 \times 0,5\text{ ms} = 2\text{ ms}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Célérité du son : $v = \frac{L}{\Delta t} = \frac{0,85\text{ m}}{2 \cdot 10^{-3}\text{ s}} = 425\text{ m}\cdot\text{s}^{-1}$ (ou valeur lue selon les axes exacts du sujet).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 2, Figure 3] ---
+- **Contexte de l'exercice** : Physique Nucléaire (Décroissance radioactive de l'iode 131)
+- **Description du dispositif ou montage** : Suivi temporel de l'activité d'une source radioactive d'iode 131.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Activité $a(t)$ en Becquerels ($\text{Bq}$). Échelle : 
+    - 0 à $4 \cdot 10^6\text{ Bq}$. 
+    - Chaque grand carreau vertical représente $10^6\text{ Bq}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en jours ($\text{jour}$). Échelle : 
+    - 0 à 24 jours. 
+    - Chaque grand carreau vertical représente 8 jours.
+  * Allure de la courbe : Exonentielle décroissante.
+  * Valeurs remarquables & points clés :
+    - Activité initiale à $t = 0$ : $a(0) = a_0 = 4 \cdot 10^6\text{ Bq}$.
+    - Détermination graphique de la demi-vie $t_{1/2}$ : Temps au bout duquel l'activité est divisée par 2, soit $a(t_{1/2}) = \frac{a_0}{2} = 2 \cdot 10^6\text{ Bq}$. En projetant sur l'axe des abscisses, on lit $t_{1/2} = 8\text{ jours}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Loi de décroissance : $a(t) = a_0 \cdot e^{-\lambda \cdot t}$ avec $\lambda = \frac{\ln(2)}{t_{1/2}}$
+  * Nombre de noyaux à $t=0$ : $N_0 = \frac{a_0}{\lambda}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3, Figure 1] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RC et oscillations dans un circuit RLC)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un générateur idéal de tension de f.e.m $E$, un condensateur de capacité $C$ (initialement déchargé), une bobine d'inductance $L$ et de résistance $r$, un conducteur ohmique de résistance $R$, et un interrupteur $K$ à double position (position 1 pour la charge RC, position 2 pour les oscillations RLC).
+  * Branchements : L'interrupteur bascule entre la position (1) branchée sur le circuit RC avec $E$ et $R$, et la position (2) fermant le circuit LC/RLC.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Schéma de montage structurel.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3, Figure 2] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle RC à un échelon de tension)
+- **Description du dispositif ou montage** : Visualisation simultanée de la tension $u_C(t)$ aux bornes du condensateur et de l'intensité $i(t)$ du courant.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Graphe de gauche ($u_C$ en fonction du temps) :
+    - Ordonnée Y : Tension $u_C$ en Volts ($\text{V}$). Échelle : 0 à $15\text{ V}$ (graduations de 3 en 3 Volts par carreau).
+    - Abscisse X : Temps $t$ en millisecondes ($\text{ms}$). Échelle : de 0 à $200\text{ ms}$ (chaque division verticale correspond à $50\text{ ms}$).
+    - Courbe $(C_1)$ : Exponentielle croissante tendant vers une asymptote horizontale $E = 12\text{ V}$.
+    - Tangente à l'origine $(T)$ : Intersection avec l'asymptote $E$ donne la constante de temps $\tau = R \cdot C$.
+  * Graphe de droite ($i$ en fonction du temps) :
+    - Ordonnée Y : Intensité $i(t)$ en milliampères ($\text{mA}$). Échelle : 0 à $12\text{ mA}$ (divisions de $3\text{ mA}$ par carreau).
+    - Abscisse X : Temps $t$ en millisecondes ($\text{ms}$). Échelle : de 0 à $200\text{ ms}$ ($50\text{ ms}$ par division).
+    - Courbe $(C_2)$ : Exponentielle décroissante démarrant à $I_0 = \frac{E}{R} = 12\text{ mA}$ à $t = 0$.
+- **Formules et équations exploitables déduites de la figure** :
+  * À $t = 0$, $u_C(0) = 0\text{ V}$ et $i(0) = I_0 = 12\text{ mA}$.
+  * À l'asymptote ($t \rightarrow +\infty$), $u_C(+\infty) = E = 12\text{ V}$.
+  * Constante de temps $\tau$ lue graphiquement à l'intersection de la tangente $(T)$ à l'origine avec l'asymptote $u_C = 12\text{ V}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3, Figure 3] ---
+- **Contexte de l'exercice** : Électricité (Oscillations libres non amorties dans un circuit LC idéal)
+- **Description du dispositif ou montage** : Courbes d'évolution de la tension $u_C(t)$ pour le cas idéal ($r = 0$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Trois courbes comparatives $(C_1)$, $(C_2)$, $(C_3)$ représentant des variations de $u_C(t)$ sinusoïdales non amorties.
+  * Ordonnée Y : Tension $u_C$ en Volts ($\text{V}$). Amplitude maximale $U_0 = 12\text{ V}$ ou $10\text{ V}$ selon le graphe.
+  * Abscisse X : Temps $t$ en millisecondes ($\text{ms}$).
+  * Valeurs remarquables & points clés :
+    - Mesure de la période propre $T_0$ : Durée d'un motif complet (par exemple, 1 période complète ou plusieurs pour plus de précision). Sur le graphe $(C_3)$, 1 période correspond à $T_0 = 10\text{ ms}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Période propre : $T_0 = 2\pi\sqrt{L \cdot C}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 3, Figure 4] ---
+- **Contexte de l'exercice** : Électricité (Oscillations amorties dans un circuit RLC réel, $r \neq 0$)
+- **Description du dispositif ou montage** : Visualisation simultanée de l'intensité $i(t)$ (graphe de gauche) et de la tension $u_C(t)$ (graphe de droite) lors de la décharge oscillante amortie dans un circuit RLC.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Graphe de gauche $i(t)$ :
+    - Ordonnée Y : Intensité en $\text{mA}$ (de $-200\text{ mA}$ à $+200\text{ mA}$).
+    - Abscisse X : Temps $t$ en $\text{ms}$ (de 0 à $12,5\text{ ms}$).
+  * Graphe de droite $u_C(t)$ :
+    - Ordonnée Y : Tension $u_C$ en $\text{V}$ (de $-10\text{ V}$ à $+10\text{ V}$).
+    - Abscisse X : Temps $t$ en $\text{ms}$ (de 0 à $12,5\text{ ms}$).
+  * Allure générale : Oscillations pseudo-périodiques amorties (l'amplitude diminue au cours du temps à cause de la dissipation d'énergie par effet Joule dans la résistance totale du circuit $R + r$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Énergie totale du circuit : $E_t = \mathcal{E}_e + \mathcal{E}_m = \frac{1}{2} C \cdot u_C^2 + \frac{1}{2} L \cdot i^2$
+  * Variation d'énergie entre deux instants (dissipation d'énergie) : $\Delta E_t = E_t(t_1) - E_t(t_0)$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4, Partie 1, Figure 1] ---
+- **Contexte de l'exercice** : Mécanique (Chute verticale d'une bille dans un liquide visqueux)
+- **Description du dispositif ou montage** : Une éprouvette verticale remplie d'huile de ricin de masse volumique $\rho_r$. Une bille homogène de masse $m$, de volume $V$ et de masse volumique $\rho_a$ est lâchée sans vitesse initiale. Repère vertical $(O, \vec{k})$ orienté vers le bas. Bilan des 3 forces appliquées : Poids $\vec{P}$, Poussée d'Archimède $\vec{F}_a$, et force de frottement fluide $\vec{F}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Schéma cinématique et dynamique (pas de graphe).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4, Partie 1, Figure 2] ---
+- **Contexte de l'exercice** : Mécanique (Courbe d'évolution de la vitesse lors de la chute d'une bille)
+- **Description du dispositif ou montage** : Graphe donnant l'évolution de la vitesse $v(t)$ du centre d'inertie de la bille au cours du temps.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Vitesse $v$ en $\text{m}\cdot\text{s}^{-1}$. Échelle : 0 à $1\text{ m}\cdot\text{s}^{-1}$ (divisions de $0,2\text{ m}\cdot\text{s}^{-1}$ par carreau).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en secondes ($\text{s}$). Échelle : de 0 à $0,3\text{ s}$ (pour la zone initiale) et étendu jusqu'à des valeurs plus grandes pour le régime permanent.
+  * Allure de la courbe : Courbe croissante présentant deux zones distinctes :
+    - Zone 1 : Régime transitoire (la vitesse augmente rapidement, la pente diminue).
+    - Zone 2 : Régime permanent (la vitesse atteint une valeur limite constante).
+  * Tangente à l'origine $(T)$ : Sa pente à $t = 0$ permet de déterminer le temps caractéristique $\tau$ de la chute.
+  * Valeurs remarquables & points clés :
+    - Vitesse limite $v_{\ell}$ : Asymptote horizontale lue en régime permanent $\approx 0,84\text{ m}\cdot\text{s}^{-1}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation différentielle : $\frac{dv}{dt} + \frac{1}{\tau} \cdot v = g \left(1 - \frac{\rho_r}{\rho_a}\right)$
+  * Expression de la vitesse limite : $v_{\ell} = g \cdot \tau \left(1 - \frac{\rho_r}{\rho_a}\right)$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 4, Partie 2, Figure 3] ---
+- **Contexte de l'exercice** : Mécanique (Mouvement d'un satellite artificiel autour de la Terre)
+- **Description du dispositif ou montage** : Représentation schématique de la Terre de centre $O$ et de rayon $R_T$, et d'un satellite artificiel $S$ en orbite circulaire à une altitude $h_1$ (donc de rayon orbital r = $R_T + h_1$).
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Schéma géométrique orbital (pas de graphe cartésien).
+- **Formules et équations exploitables déduites de la figure** :
+  * Force de gravitation universelle : $\vec{F}_{T/S} = -G \cdot \frac{M_T \cdot m_s}{(R_T + h_1)^2} \cdot \vec{u}$
+  * Vitesse orbitale (par la 2ème loi de Newton) : $v = \sqrt{\frac{G \cdot M_T}{R_T + h_1}}$
+  * Troisième loi de Kepler : $\frac{T_1^2}{(R_T + h_1)^3} = \frac{4\pi^2}{G \cdot M_T}$

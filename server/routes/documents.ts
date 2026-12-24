@@ -25,6 +25,7 @@ import {
   isVisionCapableProvider,
 } from '../scannedPdfGuard';
 import { isLikelyGeminiKey } from '../visionExtractor';
+import { isAdaptedDocumentInfo } from '../adaptedExam';
 
 function resolveServerVisionKey(isAdminAuthorized: boolean): string {
   if (!isAdminAuthorized) return '';
@@ -155,6 +156,14 @@ export function createDocumentsRouter(): Router {
         const isPdf = doc.name.toLowerCase().endsWith('.pdf');
         const hasVisuals = isPdf ? hasVisualMarker(doc.absolutePath) : false;
 
+        const adapte = isAdaptedDocumentInfo({
+          name: doc.name,
+          relativePath: doc.relativePath,
+          id: doc.structured?.id,
+          titre: doc.structured?.titre,
+          adapte: doc.structured?.adapte,
+        });
+
         return {
           name: doc.name,
           relativePath: doc.relativePath,
@@ -163,6 +172,7 @@ export function createDocumentsRouter(): Router {
           size,
           isPdf,
           hasVisuals,
+          adapte,
         };
       });
 

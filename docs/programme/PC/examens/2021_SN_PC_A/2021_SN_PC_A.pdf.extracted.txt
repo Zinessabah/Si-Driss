@@ -202,3 +202,145 @@ On étudie le mouvement du centre d'inertie $G$ du système $(S)$ constitué d'u
 - **3)** *(0,5 pt)* Sachant que la durée totale du mouvement de $G$ depuis le début de la chute jusqu'à l'arrivée au sol est $\Delta t = 70\ \text{s}$, la distance $d$ parcourue par $G$ durant le régime initial de la phase 2 est : $d = 180\ \text{m}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
 
 ---
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice I (Page 3)] ---
+- **Contexte de l'exercice** : Chimie (Suivi cinétique par conductimétrie de la saponification de l'éthanoate d'éthyle)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Graphe de la conductivité $\sigma$ du mélange réactionnel en fonction du temps $t$. Tracé de la tangente $(T)$ à la courbe au point d'abscisse $t_1 = 4\text{ min}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Conductivité $\sigma$, exprimée en $\text{S.m}^{-1}$.
+    - Échelle : Entre $0$ et $0,05$, il y a $5$ divisions $\rightarrow 1\text{ div} = 0,01\text{ S.m}^{-1}$ (ou lecture directe : graduations principales tous les $0,05$ S.m$^{-1}$ avec intermédiaires). Valeur initiale $\sigma(0) \approx 0,25\text{ S.m}^{-1}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, exprimé en minutes ($\text{min}$).
+    - Échelle : $4\text{ min}$ par grand carreau (division majeure numérotée : $4, 8, 12, 16, 20$).
+  * Allure de la courbe : Courbe décroissante (diminution de la conductivité au cours du temps par consommation des ions $\text{HO}^-$).
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $t=0$ : $\sigma(0) = 0,25\text{ S.m}^{-1}$ (point d'intersection de la tangente $T$ ou extrapolation de la courbe).
+    - Tangente à l'origine / Tangente à $t_1 = 4\text{ min}$ : La droite $(T)$ passe par le point de la courbe d'abscisse $t_1 = 4\text{ min}$ (ordonnée $\sigma \approx 0,185\text{ S.m}^{-1}$) et coupe l'axe des ordonnées ou l'asymptote horizontale/oblique pour déterminer la pente $\frac{d\sigma}{dt}$ à cet instant.
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation théorique : $\sigma(t) = 0,25 - 160 \cdot x(t)$
+  * Vitesse volumique : $v = -\frac{1}{160 \cdot V_0} \cdot \frac{d\sigma}{dt}$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice I, Partie 2 (Page 4)] ---
+- **Contexte de l'exercice** : Chimie (Dosage pH-métrique d'un acide carboxylique par une solution d'hydroxyde de sodium)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Courbe de titrage pH-métrique représentant les variations du $\text{pH}$ du mélange réactionnel en fonction du volume $V_b$ de la solution basique versée.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : $\text{pH}$, sans unité.
+    - Échelle : Graduation de $0$ à $14$. Les divisions majeures sont espacées de $2$ unités ($\text{pH} = 0, 2, 4, 6, 8, 10, 12, 14$).
+  * Grandeur en abscisse (Axe horizontal X) : Volume de base versé $V_b$, exprimé en $\text{mL}$.
+    - Échelle : $5\text{ mL}$ par grande division ($\text{mL} = 0, 5, 10, 15, 20, 25$).
+  * Allure de la courbe : Courbe en "S" caractéristique d'un titrage acido-basique, présentant un saut de pH.
+  * Valeurs remarquables & points clés :
+    - Valeur initiale à $V_b = 0\text{ mL}$ : $\text{pH}_0 \approx 2,8$.
+    - Point d'équivalence $E$ : Obtenu par la méthode des tangentes (parallèles encadrant le saut de pH). On lit graphiquement :
+      * $V_{bE} = 20\text{ mL}$
+      * $\text{pH}_E \approx 8,8$
+    - Demi-équivalence ($V_{bE} / 2 = 10\text{ mL}$) : $\text{pH} = \text{p}K_a$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 - Exercice II (Page 6)] ---
+- **Contexte de l'exercice** : Ondes (Propagation des ondes lumineuses, dispersion de la lumière par un prisme)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source de lumière blanche $S$, prisme $(P)$ en verre à arête verticale, faisceau incident arrivant perpendiculairement à la face d'un prisme, et écran $(E)$ recevant le spectre lumineux.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Dispositif qualitatif : Décomposition de la lumière blanche en un spectre lumineux continu allant du rouge au violet (le violet étant le plus dévié).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 - Exercice II, Question 3 (Page 7)] ---
+- **Contexte de l'exercice** : Ondes (Phénomène de diffraction de la lumière par une fente fine)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Source laser émettant une radiation monochromatique de longueur d'onde $\lambda$, fente fine de largeur $a$, écran placé à une distance $D$ de la fente, tache centrale de largeur $L$, angle de diffraction $\theta$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation géométrique : $\tan(\theta) \approx \theta = \frac{L}{2D}$
+  * Relation de diffraction : $\theta = \frac{\lambda}{a}$ d'où $L = \frac{2\lambda D}{a}$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Exercice II (Page 7)] ---
+- **Contexte de l'exercice** : Ondes (Exploitation des mesures de diffraction, $L = f(D)$)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Largeur de la tache centrale $L$, exprimée en $\text{cm}$.
+    - Échelle : $0$ à $2,4\text{ cm}$. Chaque grande division de $0,8\text{ cm}$ contient $4$ petits carreaux $\rightarrow 1\text{ petit carreau} = 0,2\text{ cm}$. Point particulier : pour $D = 100\text{ cm} = 1\text{ m}$, $L = 2\text{ cm} = 0,02\text{ m}$.
+  * Grandeur en abscisse (Axe horizontal X) : Distance $D$, exprimée en $\text{cm}$.
+    - Échelle : $50\text{ cm}$ par grande division ($50, 100, 150$).
+  * Allure de la courbe : Droite passant par l'origine, traduisant la relation de proportionnalité $L = \frac{2\lambda}{a} \cdot D$.
+  * Pente de la droite : $k = \frac{\Delta L}{\Delta D} = \frac{2,4 - 0}{120 - 0} = \frac{2,4\text{ cm}}{120\text{ cm}} = 0,02$ (sans unité).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe $a(t)$ - Exercice III (Page 8)] ---
+- **Contexte de l'exercice** : Physique nucléaire (Décroissance radioactive du plutonium 238 dans un stimulateur cardiaque)
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Activité $a(t)$, exprimée en Becquerels ($\text{Bq}$) ou échelle logarithmique/décimale avec $10^{11}\text{ Bq}$ comme repère haut. Graduations : $2,5 \cdot 10^{10}$, $5 \cdot 10^{10}$, $7,5 \cdot 10^{10}$, $10^{11}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, exprimé en ans ($\text{ans}$).
+    - Échelle : $20\text{ ans}$ par grande division ($20, 40, 60, 80, 100$).
+  * Allure de la courbe : Décroissance exponentielle de l'activité au cours du temps.
+  * Valeurs remarquables & points clés :
+    - Activité initiale à $t = 0$ : $a(0) = 10^{11}\text{ Bq}$ (ou valeur lue à l'ordonnée à l'origine).
+    - Demi-vie $t_{1/2}$ : Temps au bout duquel l'activité est divisée par deux ($a(t_{1/2}) = \frac{a(0)}{2} = 0,5 \cdot 10^{11}\text{ Bq}$). Graphiquement, par projection sur l'axe des abscisses, on trouve environ $87$ à $88$ ans (ou valeur tabulée de référence du $^{238}\text{Pu} \approx 87,7$ ans).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 et Figure 2 - Exercice IV, Partie I (Page 10)] ---
+- **Contexte de l'exercice** : Électricité (Réponse d'un dipôle $RC$ à un échelon de tension)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Générateur idéal de tension de f.e.m $E$, résistor de résistance $R = 10^3\ \Omega$, condensateur $C$ initialement déchargé, interrupteur $K$.
+  * Branchements : Le schéma indique la flèche de tension aux bornes du condensateur $u_C$ et l'intensité $i$.
+- **Analyse détaillée du graphe / de la courbe (Figure 2)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Dérivée $\frac{du_C}{dt}$, exprimée en $\text{V.s}^{-1}$.
+    - Échelle : Graduations de $0$ à $1000$. Principales : $0, 500, 1000$.
+  * Grandeur en abscisse (Axe horizontal X) : Tension $u_C$, exprimée en Volts ($\text{V}$).
+    - Échelle : Graduations de $0$ à $12\text{ V}$ ($0, 6, 12$).
+  * Allure de la courbe : Droite affine descendante.
+  * Équation mathématique de la droite : $\frac{du_C}{dt} = -\frac{1}{RC} \cdot u_C + \frac{E}{RC}$.
+    - Ordonnée à l'origine : $\frac{E}{RC} = 1000\text{ V.s}^{-1}$ (pour $u_C = 0$).
+    - Intersection avec l'axe horizontal : Pour $\frac{du_C}{dt} = 0$, $u_C = E = 12\text{ V}$.
+    - Pente de la droite : Pente négative égale à $-\frac{1}{RC}$, permettant d'extraire la valeur de la capacité $C$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 et Figure 4 - Exercice IV, Partie II (Pages 10 & 11)] ---
+- **Contexte de l'exercice** : Électricité (Oscillations électriques non amorties dans un circuit $LC$ idéal)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Condensateur $D$ de capacité $C$ (initialement chargé), bobine $L$ d'inductance $L$ et de résistance négligeable ($r=0$).
+- **Analyse détaillée du graphe (Figure 4 - Évolution de la charge $q(t)$)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Charge $q(t)$, exprimée en microcoulombs ($\mu\text{C}$).
+    - Valeur maximale (amplitude) : $Q_m = 72\ \mu\text{C}$.
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, exprimé en millisecondes ($\text{ms}$).
+    - Échelle : Graduations marquées : $7, 14, 21, 28\text{ ms}$.
+  * Allure de la courbe : Oscillations sinusoïdales non amorties (régime périodique).
+  * Valeurs remarquables & points clés :
+    - Période propre $T_0$ : Mesurée sur la figure entre plusieurs motifs élémentaires (ex: durée de $1$ période complète ou $3$ périodes sur $21\text{ ms} \rightarrow T_0 = 7\text{ ms}$ ou sur $28\text{ ms}$ pour $4$ périodes, soit $T_0 = 7\text{ ms}$).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 5 et Figure 6 - Exercice IV, Partie III (Page 12)] ---
+- **Contexte de l'exercice** : Électricité (Modulation d'amplitude d'un signal)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Multiplieur $X$ possédant deux entrées $E_1$ (tension porteur $u_1(t) = P_m \cos(2\pi F_p t)$) et $E_2$ (tension modulante $u_2(t) = U_0 + s(t) = U_0 + S_m \cos(2\pi f_s t)$), et une sortie $S$ délivrant la tension modulée $u_s(t)$.
+- **Analyse détaillée du graphe (Figure 6 - Oscillogramme)** :
+  * Sensibilité verticale : $1\text{ V/div}$.
+  * Sensibilité horizontale : $2\text{ ms/div}$.
+  * Allure de l'oscillogramme : Enveloppe supérieure et inférieure modulées par le signal basse fréquence $s(t)$, portant la haute fréquence de la porteuse $u_1(t)$.
+  * Valeurs remarquables & points clés :
+    - Période de la haute fréquence $T_p$ et période de la basse fréquence $T_s$ lues directement via la sensibilité horizontale ($2\text{ ms/div}$).
+    - Tensions maximales et minimales de l'enveloppe ($U_{\max}$ et $U_{\min}$) lues via la sensibilité verticale ($1\text{ V/div}$) pour déterminer $S_m$ et $U_0$.
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 et Figure 2 - Exercice V, Partie 1 (Pages 13 & 14)] ---
+- **Contexte de l'exercice** : Mécanique (Chute verticale d'un parachutiste - Phase 1 : parachute fermé)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Repère $(O, \vec{k})$ vertical orienté vers le bas, système $S$ (parachutiste + équipement) de masse $m = 100\text{ kg}$, hauteur de chute $h = 660\text{ m}$.
+- **Analyse détaillée du graphe (Figure 2 - Évolution de la vitesse $v(t)$)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Vitesse $v$, exprimée en $\text{m.s}^{-1}$.
+    - Échelle : Graduations de $0$ à $40$ ($\text{m.s}^{-1}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$, exprimé en secondes ($\text{s}$).
+    - Échelle : $1\text{ s}$ par division ($1, 2, 3$).
+  * Allure de la courbe : Droite passant par l'origine (mouvement rectiligne uniformément accéléré).
+  * Valeurs remarquables & points clés :
+    - À $t = 3\text{ s}$, la vitesse atteint $v \approx 30\text{ m.s}^{-1}$.
+    - Pente de la droite = accélération $a = \frac{dv}{dt} \approx 10\text{ m.s}^{-2} = g$ (chute libre vérifiée lors de cette première phase courte sans frottements notables).
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 - Exercice V, Partie 2 (Page 14)] ---
+- **Contexte de l'exercice** : Mécanique (Chute verticale avec frottements - Phase 2 : parachute ouvert)
+- **Analyse détaillée du graphe (Figure 3 - Évolution de la vitesse $v(t)$)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Vitesse $v$, exprimée en $\text{m.s}^{-1}$.
+    - Échelle : Graduations $0, 10, 20, 30, 40\text{ m.s}^{-1}$.
+  * Grandeur en abscisse (X) : Temps $t$ (depuis la nouvelle origine), exprimé en secondes ($\text{s}$).
+    - Échelle : $10\text{ s}$ par grande division ($10, 20, 30, 40, 50$).
+  * Allure de la courbe : Courbe décroissante admettant une asymptote horizontale (régime permanent).
+  * Valeurs remarquables & points clés :
+    - Vitesse limite $V_{\ell}$ : Asymptote horizontale vers laquelle tend la vitesse pour $t \to +\infty$. Graphiquement, $V_{\ell} = 5\text{ m.s}^{-1}$ (la courbe se stabilise à la valeur $5$).
+    - Régime initial (fortes variations de vitesse) vs Régime permanent ($v = \text{cste} = V_{\ell}$).

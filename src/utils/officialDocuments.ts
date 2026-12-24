@@ -17,6 +17,8 @@ export interface OfficialDoc {
   category?: 'examens' | 'series' | 'corriges' | 'cours' | 'cadres' | 'autre';
   preview?: string;
   hasVisuals?: boolean;
+  /** Sujet/corrigé adapté (2PC — aménagements santé). */
+  adapte?: boolean;
 }
 
 export interface OfficialSyncJobStatus {
@@ -125,6 +127,7 @@ export async function fetchOfficialDocuments(branch?: 'PC' | 'SM'): Promise<Offi
         size: f.size,
         branch: (f.branch === 'SM' || f.branch === 'ALL' ? f.branch : 'PC') as 'PC' | 'SM' | 'ALL',
         hasVisuals: Boolean(f.hasVisuals),
+        adapte: Boolean(f.adapte),
         downloadUrl: `/api/documents/download?name=${encodeURIComponent(f.relativePath || f.name)}`,
       }));
   } catch (err) {

@@ -144,3 +144,16 @@
 
 ### Partie 2 : Justifications détaillées
 - **`2.` & `3.` :** *(Les questions 2 et 3 ne figurant pas dans les extraits PDF de l'énoncé, rappel des formules officielles : $T_0 = 2\pi\sqrt{\dfrac{m}{k}} \implies k = \dfrac{4\pi^2 m}{T_0^2} = \dfrac{4 \times 10 \times 0{,}5}{1^2} = 20\ \text{N}\cdot\text{m}^{-1}$ ; énergie mécanique $E_m = \dfrac{1}{2}k X_m^2 = \dfrac{1}{2} \times 20 \times (0{,}04)^2 = 1{,}6 \times 10^{-2}\ \text{J}$.)*
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Après une analyse minutieuse et exhaustive des 4 pages fournies, il apparaît que ce document officiel correspond exclusivement aux **éléments de réponse et barème de notation (corrigé officiel - session de rattrapage 2022, sujet adapté)** sous forme de tableaux structurés.
+
+### Constat d'analyse visuelle et graphique :
+* **Aucun schéma de circuit électrique**, aucun montage expérimental (cellule d'électrolyse, dipôle RL/RLC, démodulateur AM) n'est représenté sur ces pages.
+* **Aucun oscillogramme, ni graphe temporel**, ni courbe de titrage ($pH = f(V_b)$), ni courbe de décroissance radioactive, ni enregistrement mécanique ($x(t)$, $v(t)$, $a(t)$) n'est inséré dans ce document (seules figurent les réponses textuelles de type QCM « Vrai/Faux », lettres « A, B, C, D », et les descripteurs du cadre de référence).
+
+Par conséquent, **aucun bloc de décodage graphique ou schématique ne peut être extrait** de ce fichier de correction textuel.

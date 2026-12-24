@@ -40,6 +40,8 @@ export interface StoredChunk {
   pages: number[];
   exerciseNumber?: number;
   title?: string;
+  /** Sujet/corrigé adapté (2PC — aménagements santé). */
+  adapte?: boolean;
   text: string;
   charCount: number;
   /** Ligne dans vectors.bin. */
@@ -75,6 +77,8 @@ export interface VectorSearchOptions {
   categories?: DocumentCategory[];
   excludeCategories?: DocumentCategory[];
   kinds?: RagChunkKind[];
+  /** 'only' = uniquement les sujets/corrigés adaptés ; 'exclude' = jamais les adaptés. */
+  adapteFilter?: 'only' | 'exclude';
 }
 
 export interface VectorSearchHit {
@@ -282,6 +286,8 @@ export function searchVectorIndex(
       if (categories && !categories.has(chunk.category)) continue;
       if (excludeCategories && excludeCategories.has(chunk.category)) continue;
       if (kinds && !kinds.has(chunk.kind)) continue;
+      if (options.adapteFilter === 'only' && chunk.adapte !== true) continue;
+      if (options.adapteFilter === 'exclude' && chunk.adapte === true) continue;
 
       const offset = chunk.row * dim;
       if (offset < 0 || offset + dim > vectors.length) continue;

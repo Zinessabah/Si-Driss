@@ -17,8 +17,9 @@ import crypto from 'crypto';
 import type { DiscoveredFile, DocumentBranch, DocumentCategory } from './rag';
 import { splitPdfIntoPages } from './pdfPaging';
 import { SCIENTIFIC_VISION_MARKER } from './visionExtractor';
+import { isAdaptedDocumentInfo } from './adaptedExam';
 
-export const RAG_CHUNKER_VERSION = 1;
+export const RAG_CHUNKER_VERSION = 2;
 
 /** Taille cible d'un chunk en caractères (~400-500 tokens en français). */
 export const MAX_CHUNK_CHARS = 1800;
@@ -42,6 +43,8 @@ export interface RagChunk {
   pages: number[];
   exerciseNumber?: number;
   title?: string;
+  /** Document adapté (2PC — aménagements santé). */
+  adapte?: boolean;
   text: string;
   /** Texte enrichi (préfixe contextuel) réellement envoyé à l'embedding. */
   embedText: string;
@@ -253,6 +256,7 @@ function describeDocument(doc: {
   name: string;
   branch: DocumentBranch;
   category: DocumentCategory;
+  adapte?: boolean;
 }): string {
   const branchLabel = doc.branch === 'ALL' ? 'PC/SM (commun)' : doc.branch;
   const categoryLabels: Record<DocumentCategory, string> = {
@@ -263,7 +267,13 @@ function describeDocument(doc: {
     cadres: 'cadre de référence',
     autre: 'document',
   };
-  return `Document officiel 2BAC ${branchLabel} — ${categoryLabels[doc.category] || 'document'} : ${doc.name}`;
+  const adaptedLabel =
+    doc.adapte
+      ? doc.category === 'corriges'
+        ? 'corrigé ADAPTÉ (2PC — élèves avec difficultés de santé / aménagements)'
+        : 'examen national ADAPTÉ (sujet adapté 2PC — élèves avec difficultés de santé / aménagements)'
+      : categoryLabels[doc.category] || 'document';
+  return `Document officiel 2BAC ${branchLabel} — ${adaptedLabel} : ${doc.name}`;
 }
 
 export function buildEmbeddingText(params: {
@@ -274,11 +284,13 @@ export function buildEmbeddingText(params: {
   title?: string;
   exerciseNumber?: number;
   pages?: number[];
+  adapte?: boolean;
 }): string {
   const descriptor = describeDocument({
     name: params.docName,
     branch: params.branch,
     category: params.category,
+    adapte: params.adapte,
   });
   const parts = [descriptor];
   if (params.exerciseNumber != null) {
@@ -382,6 +394,13 @@ function makeChunk(
   }
 ): RagChunk {
   const pages = uniqueSortedPages(params.pages);
+  const adapte = isAdaptedDocumentInfo({
+    name: doc.name,
+    relativePath: doc.relativePath,
+    id: doc.structured?.id,
+    titre: doc.structured?.titre,
+    adapte: doc.structured?.adapte,
+  });
   const baseId = `${doc.relativePath}#${params.kind}`;
   const scope = params.exerciseNumber != null
     ? `ex${params.exerciseNumber}`
@@ -399,6 +418,7 @@ function makeChunk(
     pages,
     ...(params.exerciseNumber != null ? { exerciseNumber: params.exerciseNumber } : {}),
     ...(params.title ? { title: params.title } : {}),
+    ...(adapte ? { adapte: true } : {}),
     text: params.text,
     embedText: buildEmbeddingText({
       docName: doc.name,
@@ -408,6 +428,7 @@ function makeChunk(
       title: params.title,
       exerciseNumber: params.exerciseNumber,
       pages,
+      adapte,
     }),
     charCount: params.text.length,
   };

@@ -130,3 +130,20 @@ test('buildEmbeddingText inclut le contexte documentaire et la pagination', () =
   assert.match(text, /Exercice 2/);
   assert.match(text, /page\(s\) 4, 5/);
 });
+
+test('chunkDocumentFile marque les sujets adaptés et distingue leur embedText', () => {
+  const files = discoverProgrammeFiles(DOCS_DIR);
+  const adapted = files.find((f) => f.structured && f.relativePath.includes('2021_SN_PC_A'));
+  const normal = files.find((f) => f.structured && f.relativePath.includes('2021_SN_PC/'));
+  assert.ok(adapted, 'Examen adapté 2021_SN_PC_A introuvable');
+  assert.ok(normal, 'Examen standard 2021_SN_PC introuvable');
+
+  const adaptedChunks = chunkDocumentFile(adapted!)!.chunks;
+  const normalChunks = chunkDocumentFile(normal!)!.chunks;
+  assert.ok(adaptedChunks.length > 0);
+  assert.ok(normalChunks.length > 0);
+  assert.equal(adaptedChunks.every((c) => c.adapte === true), true);
+  assert.equal(normalChunks.every((c) => c.adapte !== true), true);
+  assert.match(adaptedChunks[0].embedText, /ADAPTÉ/i);
+  assert.doesNotMatch(normalChunks[0].embedText, /ADAPTÉ/i);
+});

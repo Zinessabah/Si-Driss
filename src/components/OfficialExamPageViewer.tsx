@@ -563,6 +563,11 @@ export const OfficialExamPageViewer: React.FC<OfficialExamPageViewerProps> = ({
               <span className="text-xs font-semibold text-[#e3e3e3] truncate max-w-[210px] sm:max-w-[300px]">
                 {headerTitlePrefix} : {source.name}
               </span>
+              {source.adapte && (
+                <span className="text-[10px] px-2 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 font-semibold">
+                  Sujet adapté (2PC)
+                </span>
+              )}
               {labelParts.length > 0 && (
                 <span className="text-[10px] px-2 py-0.5 rounded-full bg-sky-500/15 border border-sky-500/30 text-sky-300 font-medium">
                   {labelParts.join(' · ')}

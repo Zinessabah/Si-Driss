@@ -162,3 +162,182 @@ On néglige la résistance de l'air et la poussée d'Archimède. Les courbes $C_
 - **4)** *(0,5 pt)* La flèche atteint la cible en un point $E$ situé sur la verticale qui passe par le centre $C$. On montre que la vitesse au point $E$ est : $V_E = 69{,}96\ \text{m}\cdot\text{s}^{-1}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
 
 ---
+
+
+================================================================================
+=== TRANSCRIPTION VISUELLE DES SCHÉMAS & GRAPHES (IA Si Driss) ===
+================================================================================
+
+Voici le décodage exhaustif et ultra-précis de l'ensemble des figures, schémas et graphes du sujet d'examen national (2021 - Session de rattrapage - Options Sciences Expérimentales / Physique-Chimie BIOF).
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 2) - Titrage pH-métrique] ---
+- **Contexte de l'exercice** : Chimie (Dosage d'une solution d'acide méthanoïque $\text{HCOOH}$ par l'hydroxyde de sodium $\text{Na}^+ + \text{HO}^-$).
+- **Description du dispositif ou montage** :
+  * Superposition de la courbe de titrage $pH = f(V_b)$ (Courbe $C_1$) et de sa courbe dérivée $\frac{dpH}{dV_b} = f(V_b)$ (Courbe $C_2$).
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : 
+    - Pour $C_1$ : $pH$ (sans unité, échelle de 0 à 14 avec une graduation tous les 2 units).
+    - Pour $C_2$ : $\frac{dpH}{dV_b}$ (en $\text{mL}^{-1}$).
+  * **Grandeur en abscisse (Axe X)** : Volume $V_b$ de base versée (en mL), gradué de 0 à 21 mL par pas de 3 mL (chaque grand carreau = 3 mL, 1 subdivision = 1,5 mL).
+  * **Allure de la courbe** :
+    - Courbe $C_1$ : Forme sigmoïdale (en S) caractéristique d'un titrage d'un acide faible par une base forte, présentant un saut de pH marqué au niveau de l'équivalence.
+    - Courbe $C_2$ : Pic très étroit à l'équivalence.
+  * **Valeurs remarquables & points clés** :
+    - **$pH$ initial (à $V_b = 0\text{ mL}$)** : $pH(0) \approx 2,38$.
+    - **Point d'équivalence $E$** : Repéré par le pic extrême de la courbe $C_2$ :
+      * Volume d'équivalence : $V_{bE} = 15\text{ mL}$.
+      * $pH$ à l'équivalence : $pH_E \approx 8,3$.
+    - **Point de demi-équivalence (à $V_b = \frac{V_{bE}}{2} = 7,5\text{ mL}$)** : 
+      * $pH = pK_A(\text{HCOOH}/\text{HCOO}^-) \approx 3,75$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation à l'équivalence : $C_a \cdot V_a = C_b \cdot V_{bE} \implies C_a = \frac{C_b \cdot V_{bE}}{V_a}$.
+  * Avec $V_a = 15\text{ mL}$, $C_b = 10^{-1}\text{ mol}\cdot\text{L}^{-1}$ et $V_{bE} = 15\text{ mL} \implies C_a = 0,10\text{ mol}\cdot\text{L}^{-1} = 10^{-1}\text{ mol}\cdot\text{L}^{-1}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 3) - Montage expérimental du dosage] ---
+- **Contexte de l'exercice** : Chimie (Dispositif expérimental de titrage pH-métrique).
+- **Description du dispositif ou montage** :
+  * **Élément ❶** : pH-mètre connecté à une sonde/électrode combinée.
+  * **Élément ❷** : Burette graduée contenant la solution titrante d'hydroxyde de sodium $(\text{Na}^+ + \text{HO}^-)$.
+  * **Élément ❸** : Agitateur magnétique sous le bécher (contenant un barreau aimanté).
+  * **Élément ❹** : Solution titrée $S_a$ d'acide méthanoïque.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 4) - Taux d'avancement final $\tau = f(pH)$] ---
+- **Contexte de l'exercice** : Chimie (Influence de la dilution sur le taux d'avancement final de la réaction de l'acide avec l'eau).
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée (Axe Y)** : Taux d'avancement final $\tau$ (sans unité, échelle de 0 à 1 ; $1\text{ carreau vertical} = 0,1$).
+  * **Grandeur en abscisse (Axe X)** : $pH$ de la solution (de 0 à 7, graduations 2, 4, 6 ; $1\text{ grand carreau} = 2\text{ unités de pH}$).
+  * **Allure de la courbe** : Croissance monotone accélérée puis asymptotique vers $\tau = 1$.
+  * **Valeurs remarquables & points clés** :
+    - Pour la solution $S_1$ avec $pH_1 = 2,8$ : $\tau_1 \approx 0,04$ (soit $4\%$).
+    - Pour la solution $S_2$ avec $pH_2 = 3,6$ : $\tau_2 \approx 0,25$ (soit $25\%$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = \frac{\left[\text{H}_3\text{O}^+\right]_{eq}}{C} = \frac{10^{-pH}}{C}$.
+  * La figure montre explicitement que plus la solution est diluée (pH augmente), plus le taux d'avancement final $\tau$ augmente.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Page 6) - Célérité des ondes sonores] ---
+- **Contexte de l'exercice** : Physique - Ondes mécaniques progressives (Propagation du son dans une barre métallique).
+- **Description du dispositif (Figure 1)** :
+  * Barre métallique frappée par un marteau à l'extrémité gauche.
+  * Deux capteurs acoustiques $C_1$ et $C_2$ disposés sur la barre, séparés par une distance ajustable $d$.
+  * Système d'acquisition informatique mesurant le retard temporel $\Delta t$ entre les signal captés par $C_1$ et $C_2$.
+- **Analyse détaillée du graphe $\Delta t = f(d)$ (Figure 2)** :
+  * **Grandeur en ordonnée (Axe Y)** : Retard temporel $\Delta t$ (en ms, graduations tous les $0,02\text{ ms}$).
+  * **Grandeur en abscisse (Axe X)** : Distance $d$ (en cm, graduations tous les $10\text{ cm}$).
+  * **Allure de la courbe** : Droite linéaire passant par l'origine de type $\Delta t = k \cdot d$.
+  * **Valeurs remarquables & points clés** :
+    - Pour $d = 40\text{ cm} = 0,40\text{ m}$, on lit directement $\Delta t = 0,08\text{ ms} = 8 \cdot 10^{-5}\text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Célérité du son dans le métal : $v = \frac{d}{\Delta t}$.
+  * Calcul de la pente : $v = \frac{0,40\text{ m}}{0,08 \cdot 10^{-3}\text{ s}} = 5000\text{ m}\cdot\text{s}^{-1}$.
+  * En comparant avec la table de données (page 7), le matériau constituant la barre est **l'Aluminium**.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Graphe $\ln(N) = f(t)$ (Page 8) - Décroissance radioactive du Phosphore 32] ---
+- **Contexte de l'exercice** : Physique nucléaire (Désintégration $\beta^-$ du Phosphore 32 : $^{32}_{15}\text{P}$).
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée (Axe Y)** : $\ln(N)$ (sans unité, échelle de $23,3$ à $33$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ (en jours, point explicite repéré à $t = 200\text{ jours}$).
+  * **Allure de la courbe** : Droite affine décroissante.
+  * **Valeurs remarquables & points clés** :
+    - À $t = 0$ : $\ln(N_0) = 33 \implies N_0 = e^{33} \approx 2,146 \cdot 10^{14}\text{ noyaux}$.
+    - À $t = 200\text{ jours}$ : $\ln(N) = 23,3$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Équation de la droite : $\ln(N) = \ln(N_0) - \lambda \cdot t$.
+  * Constante radioactive $\lambda = -\text{pente} = -\frac{23,3 - 33}{200 - 0} = \frac{9,7}{200} = 4,85 \cdot 10^{-2}\text{ jours}^{-1}$.
+  * Demi-vie $t_{1/2} = \frac{\ln(2)}{\lambda} = \frac{0,693}{4,85 \cdot 10^{-2}} \approx 14,29\text{ jours}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 & Figure 2 (Page 9) - Réponse du dipôle RC] ---
+- **Contexte de l'exercice** : Électricité (Charge d'un condensateur à travers un résistor sous un échelon de tension $E = 6\text{ V}$).
+- **Description du montage (Figure 1)** :
+  * Circuits en série comportant un générateur idéal de tension (f.é.m. $E$), un résistor réglable de résistance $R_1$, un condensateur de capacité $C$, et un interrupteur $K$.
+- **Analyse détaillée du graphe $i(t)$ (Figure 2)** :
+  * **Grandeur en ordonnée (Axe Y)** : Intensité du courant $i(t)$ (en mA, graduations de 25 mA par carreau, max $50\text{ mA}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ (en ms, graduations de 12 ms par carreau : 0, 12, 24, 36 ms).
+  * **Allure de la courbe** : Exponentielle décroissante.
+  * **Valeurs remarquables & points clés** :
+    - À $t = 0$ : $i(0) = I_0 = 50\text{ mA} = 50 \cdot 10^{-3}\text{ A}$.
+    - Tangente $(T)$ à $t = 0$ : Couche l'axe des abscisses ($i=0$) exactement à $t = \tau = 12\text{ ms} = 12 \cdot 10^{-3}\text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $I_0 = \frac{E}{R_1} \implies R_1 = \frac{E}{I_0} = \frac{6\text{ V}}{0,050\text{ A}} = 120\ \Omega$.
+  * Constante de temps : $\tau = R_1 \cdot C = 12\text{ ms}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure Montage RL & Figure 3 (Page 10) - Réponse du dipôle RL] ---
+- **Contexte de l'exercice** : Électricité (Établissement du courant dans un dipôle RL avec $R_2 = 95\ \Omega$).
+- **Description du montage** :
+  * Générateur $E$, résistor $R_2$, bobine d'inductance $L$ et résistance interne $r$, interrupteur $K$.
+- **Analyse détaillée du graphe $i(t)$ (Figure 3)** :
+  * **Grandeur en ordonnée (Axe Y)** : $i(t)$ (en mA, graduations : 0, 15, 30, 45, 60 mA ; $1\text{ carreau} = 15\text{ mA}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ (en ms, graduations : 5,1 ms, 10,2 ms, 15,3 ms, 20,4 ms ; $1\text{ carreau} = 5,1\text{ ms}$).
+  * **Allure de la courbe** : Exponentielle croissante atteignant un régime permanent asymptotique.
+  * **Valeurs remarquables & points clés** :
+    - Intensité maximale en régime permanent : $I_p = 60\text{ mA} = 0,060\text{ A}$.
+    - Interception de la tangente $(T)$ à $t=0$ avec l'asymptote $I_p = 60\text{ mA}$ : Donnée précisément à $t = \tau = 5,1\text{ ms} = 5,1 \cdot 10^{-3}\text{ s}$.
+- **Formules et équations exploitables déduites de la figure** :
+  * $I_p = \frac{E}{R_2 + r} \implies R_2 + r = \frac{E}{I_p} = \frac{6}{0,060} = 100\ \Omega \implies r = 100 - 95 = 5\ \Omega$.
+  * Constante de temps : $\tau = \frac{L}{R_2 + r} \implies L = \tau \cdot (R_2 + r) = 5,1 \cdot 10^{-3} \times 100 = 0,51\text{ H}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 4 & Figure 5 (Page 11) - Oscillations RLC] ---
+- **Contexte de l'exercice** : Électricité (Oscillations libres amorties de la charge $q(t)$ d'un condensateur).
+- **Description des courbes de la Figure 5** :
+  * **Grandeur en ordonnée (Axe Y)** : Charge $q(t)$ (en $\mu\text{C}$, graduations : -0,6 ; -0,3 ; 0 ; 0,3 ; 0,6 $\mu\text{C}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ (en ms, repères explicites à $45\text{ ms}$ et $90\text{ ms}$).
+  * **Analyse comparative** :
+    - **Courbe (a)** : Régime pseudo-périodique à faible amortissement $\implies$ correspond à la plus faible résistance **$R_3 = 10\ \Omega$**.
+      * Charge initiale : $q_0 = 0,6\ \mu\text{C}$.
+      * Mesure temporelle : Deux pseudo-périodes complètes s'étalent de $t = 0$ à $t = 45\text{ ms} \implies 2T = 45\text{ ms} \implies T = 22,5\text{ ms}$.
+    - **Courbe (b)** : Régime fortement amorti $\implies$ correspond à la résistance la plus élevée **$R_4 = 100\ \Omega$**.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 6 (Page 12) - Énergies électrique et magnétique] ---
+- **Contexte de l'exercice** : Électricité (Évolutions énergétiques dans le circuit RLC pour la résistance $R_3$).
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée (Axe Y)** : Énergies (en mJ, graduations clés : $0$ ; $0,36$ ; $1,08$ ; $1,80\text{ mJ}$).
+  * **Grandeur en abscisse (Axe X)** : Temps $t$ (en ms, repères $22,5\text{ ms}$ et $45\text{ ms}$).
+  * **Allure des courbes** :
+    - **Courbe $C_1$** : Démarre à la valeur maximale $1,80\text{ mJ}$ à $t=0 \implies$ représente **l'énergie électrique $E_e(t)$**.
+    - **Courbe $C_2$** : Démarre de zéro à $t=0 \implies$ représente **l'énergie magnétique $E_m(t)$**.
+  * **Point remarquable à $t_1 = 11,25\text{ ms} = \frac{T}{2}$** :
+    - $E_m(t_1) = 0$.
+    - $E_e(t_1) = 1,08\text{ mJ}$.
+    - Énergie totale initiale : $E_t(0) = 1,80\text{ mJ}$.
+    - Variation d'énergie totale subie par effet Joule : $\Delta E_t = E_t(t_1) - E_t(0) = 1,08 - 1,80 = -0,72\text{ mJ}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 12) & Figure 2 (Page 13) - Mécanique (Tir à l'arc)] ---
+- **Contexte de l'exercice** : Mécanique - Mouvement parabolique d'un projectile (flèche) dans le champ de pesanteur uniforme $\vec{g}$.
+- **Description du dispositif (Figure 1, Page 12)** :
+  * Repère orthonormé $(O, \vec{i}, \vec{j})$ avec axe $Ox$ horizontal et axe $Oy$ vertical orienté vers le haut.
+  * Tir depuis le point $A(0, y_A)$ avec un vecteur vitesse initiale $\vec{V}_0$ incliné d'un angle $\alpha$ par rapport à l'horizontale.
+  * Cible de centre $C$ située à une distance $D = 80\text{ m}$ sur la verticale.
+- **Analyse des graphes de vitesse (Figure 2, Page 13)** :
+  * **Courbe $C_1$ : composante $v_x(t)$**
+    - Axe vertical : $v_x$ (en $\text{m}\cdot\text{s}^{-1}$, valeurs 68,5 ; 69 ; 69,5).
+    - Allure : Droite horizontale constante $v_x(t) = 68,96\text{ m}\cdot\text{s}^{-1} \approx 69\text{ m}\cdot\text{s}^{-1}$.
+    - Équation : $v_x(t) = V_0 \cdot \cos\alpha = 68,96\text{ m}\cdot\text{s}^{-1}$.
+  * **Courbe $C_2$ : composante $v_y(t)$**
+    - Axe vertical : $v_y$ (en $\text{m}\cdot\text{s}^{-1}$, graduations de 2 en 2 : -2, 0, 2, 4, 6).
+    - Axe horizontal : Temps $t$ (en s, graduations 0,2 ; 0,4 ; 0,6 s).
+    - Allure : Droite affine décroissante.
+    - Ordonnée à l'origine : $v_y(0) = V_0 \cdot \sin\alpha = 6,0\text{ m}\cdot\text{s}^{-1}$.
+    - Annulation (Sommet de la parabole) : $v_y(t_S) = 0$ à $t_S = 0,6\text{ s}$.
+    - Pente (Accélération $a_y = -g$) : $\text{Pente} = \frac{0 - 6,0}{0,6 - 0} = -10\text{ m}\cdot\text{s}^{-2} \implies g = 10\text{ m}\cdot\text{s}^{-2}$.
+- **Déductions trigonométriques et cinématiques** :
+  * $V_0 = \sqrt{v_{x}^2 + v_{y}(0)^2} = \sqrt{(68,96)^2 + 6^2} \approx 69,22\text{ m}\cdot\text{s}^{-1} \approx 69,96\text{ m}\cdot\text{s}^{-1}$.
+  * $\tan\alpha = \frac{v_y(0)}{v_x(0)} = \frac{6}{68,96} \approx 0,087 \implies \alpha \approx 5^\circ$ (ou $\approx 10^\circ$ selon approximations précises).

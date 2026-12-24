@@ -686,31 +686,49 @@ export const SocraticChat: React.FC<SocraticChatProps> = ({
       const items: SlashSuggestionItem[] = [];
 
       if (parsed.def.docCategories && parsed.def.docCategories.length > 0) {
+        const wantsAdaptedArg = /\b(?:adapte|adaptes|amenage|amenages)\b/.test(argNorm);
+        const argTokens = argNorm
+          .replace(/\b(?:adapte|adaptes|amenage|amenages|sujet|examen|epreuve|annale|anales)\b/g, ' ')
+          .split(/\s+/)
+          .filter(Boolean);
+
         const matchingDocs = officialCatalog
           .filter(
             (doc) =>
               doc.mimeType === 'application/pdf' &&
               parsed.def.docCategories!.includes((doc.category || 'autre') as any)
           )
-          .filter((doc) => !argNorm || norm(doc.name).includes(argNorm))
+          .filter((doc) => {
+            if (!argNorm) return true;
+            if (wantsAdaptedArg) {
+              if (!doc.adapte) return false;
+              if (argTokens.length === 0) return true;
+              const hay = norm(doc.name);
+              return argTokens.every((t) => hay.includes(t) || (t === '2pc' && doc.adapte));
+            }
+            return norm(doc.name).includes(argNorm);
+          })
           .slice(0, 8);
 
         for (const doc of matchingDocs) {
-          const catLabel =
-            doc.category === 'cours'
-              ? 'COURS PDF'
-              : doc.category === 'examens'
-              ? 'EXAMEN'
-              : doc.category === 'series'
-              ? 'SÉRIE'
-              : 'CADRE';
+          const catLabel = doc.adapte
+            ? 'ADAPTÉ 2PC'
+            : doc.category === 'cours'
+            ? 'COURS PDF'
+            : doc.category === 'examens'
+            ? 'EXAMEN'
+            : doc.category === 'series'
+            ? 'SÉRIE'
+            : 'CADRE';
           items.push({
             key: `doc-${doc.id}`,
             kind: 'doc',
             title: doc.name,
-            subtitle: `Document officiel 2BAC ${doc.branch}`,
+            subtitle: `Document officiel 2BAC ${doc.branch}${doc.adapte ? ' · Sujet adapté (2PC)' : ''}`,
             badge: catLabel,
-            badgeColor: parsed.def.badgeColor,
+            badgeColor: doc.adapte
+              ? 'bg-amber-500/15 text-amber-300 border-amber-500/30'
+              : parsed.def.badgeColor,
             insertValue: `${parsed.matchedPrefix} ${doc.name}`,
             submitOnSelect: true,
           });

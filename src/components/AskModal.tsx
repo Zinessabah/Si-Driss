@@ -44,6 +44,7 @@ interface AskSource {
   pages: number[];
   exerciseNumber?: number;
   title?: string;
+  adapte?: boolean;
 }
 
 interface PartialAnswer {
@@ -454,6 +455,11 @@ export const AskModal: React.FC<AskModalProps> = ({
                         </span>
                         <span>
                           <span className="font-semibold text-slate-200">{s.docName}</span>
+                          {s.adapte && (
+                            <span className="ml-1.5 px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30 text-[10px] font-semibold">
+                              Sujet adapté (2PC)
+                            </span>
+                          )}
                           {s.pages.length > 0 && <span className="text-slate-400"> — page(s) {s.pages.join(', ')}</span>}
                           {s.exerciseNumber != null && <span className="text-slate-400"> — exercice {s.exerciseNumber}</span>}
                           {s.title && <span className="text-slate-400"> — {s.title}</span>}

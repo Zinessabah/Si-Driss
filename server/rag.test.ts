@@ -259,6 +259,7 @@ test('la recherche d’un examen adapté sélectionne le sujet adapté 2PC', asy
     explicitExamRequested: true,
   });
   assert.equal(result.officialSource?.name, '2021_SN_PC_A.pdf');
+  assert.equal(result.officialSource?.adapte, true);
   assert.match(result.contextText, /SUJET ADAPTÉ/);
   assert.match(result.contextText, /--- EXERCICE I ---/);
 });
@@ -281,4 +282,5 @@ test('la demande de corrigé adapté renvoie le corrigé adapté', async () => {
     explicitExamRequested: true,
   });
   assert.equal(result.officialSource?.name, '2021_SN_PC_A_corrige.pdf');
+  assert.equal(result.officialSource?.adapte, true);
 });

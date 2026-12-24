@@ -199,3 +199,80 @@ test('normalizeVector produit bien un vecteur unitaire', () => {
   assert.ok(Math.abs(v[0] - 0.6) < 1e-6);
   assert.ok(Math.abs(v[1] - 0.8) < 1e-6);
 });
+
+test('searchVectorIndex : adapteFilter sépare sujets standards et adaptés', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sidriss-vec-adapted-'));
+  const manifest: VectorIndexManifest = {
+    version: VECTOR_INDEX_VERSION,
+    chunkerVersion: RAG_CHUNKER_VERSION,
+    provider: 'ollama',
+    model: 'nomic-embed-text',
+    dim: 2,
+    builtAt: new Date().toISOString(),
+    docs: {
+      'PC/examens/2021_SN_PC/2021_SN_PC.pdf': {
+        sourceHash: 'normal',
+        chunks: [
+          {
+            id: 'normal-1',
+            docRelativePath: 'PC/examens/2021_SN_PC/2021_SN_PC.pdf',
+            docName: '2021_SN_PC.pdf',
+            branch: 'PC',
+            category: 'examens',
+            kind: 'exercise',
+            page: 1,
+            pages: [1],
+            exerciseNumber: 1,
+            text: 'sujet officiel standard 2021 SN',
+            charCount: 30,
+            row: 0,
+          },
+        ],
+      },
+      'PC/examens/2021_SN_PC_A/2021_SN_PC_A.pdf': {
+        sourceHash: 'adapted',
+        chunks: [
+          {
+            id: 'adapted-1',
+            docRelativePath: 'PC/examens/2021_SN_PC_A/2021_SN_PC_A.pdf',
+            docName: '2021_SN_PC_A.pdf',
+            branch: 'PC',
+            category: 'examens',
+            kind: 'exercise',
+            page: 1,
+            pages: [1],
+            exerciseNumber: 1,
+            adapte: true,
+            text: 'sujet adapté 2021 SN',
+            charCount: 25,
+            row: 1,
+          },
+        ],
+      },
+    },
+  };
+  const vectors = new Float32Array([1, 0, 1, 0]);
+  writeIndex(manifest, vectors, dir);
+  const index = loadIndex(dir)!;
+
+  const all = searchVectorIndex(index, [1, 0], { branch: 'PC', topK: 10, minScore: 0 });
+  assert.deepEqual(all.map((h) => h.chunk.id).sort(), ['adapted-1', 'normal-1']);
+
+  const onlyAdapted = searchVectorIndex(index, [1, 0], {
+    branch: 'PC',
+    topK: 10,
+    minScore: 0,
+    adapteFilter: 'only',
+  });
+  assert.deepEqual(onlyAdapted.map((h) => h.chunk.id), ['adapted-1']);
+
+  const excludeAdapted = searchVectorIndex(index, [1, 0], {
+    branch: 'PC',
+    topK: 10,
+    minScore: 0,
+    adapteFilter: 'exclude',
+  });
+  assert.deepEqual(excludeAdapted.map((h) => h.chunk.id), ['normal-1']);
+
+  fs.rmSync(dir, { recursive: true, force: true });
+});
