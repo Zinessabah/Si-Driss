@@ -32,3 +32,20 @@ Désintégration $\beta^-$ de $^{14}_6\text{C}$. Données : $m(^{14}_6\text{C}) 
   - **A :** $^{14}_6\text{C} \to {}^0_{+1}e + {}^{14}_5\text{B}$ | **B :** $^{14}_6\text{C} \to {}^0_{-1}e + {}^{14}_7\text{N}$ | **C :** $^{14}_6\text{C} \to {}^4_2\text{He} + {}^{10}_4\text{Be}$ | **D :** $^{14}_6\text{C} + {}^0_{-1}e \to {}^{14}_5\text{B}$
 - **3.** *(0,5 pt)* L'énergie de liaison du noyau $^{14}_6\text{C}$ est : $E_\ell \approx 7{,}52\ \text{MeV}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
 - **4.** *(0,5 pt)* Activité d'un bois ancien $a_1 = 318\ \text{Bq}$ et d'un bois récent $a_0 = 418\ \text{Bq}$. L'âge approximatif est : $t_1 \approx 2260{,}3\ \text{ans}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+## Figures
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Oscillogramme d'onde mécanique - Page 6] ---
+- **Contexte de l'exercice** : Ondes (Partie 1 : Propagation d’une onde mécanique progressive sinusoïdale)
+- **Description du dispositif ou montage** : Variations de l'élongation $y_M(t)$ d'un point $M$ du milieu de propagation situé à une distance $L = 2,5\text{ cm}$ de la source $S$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : Élongation $y_M$ en $\text{mm}$ (Valeurs extrêmes : $+3\text{ mm}$ et $-3\text{ mm}$ ou $+6\text{ mm}$ / $-6\text{ mm}$ selon l'échelle graphique, amplitude $a = 6\text{ mm}$).
+  * Grandeur en abscisse (Axe horizontal X) : Temps $t$ en $\text{ms}$ (Repères indiqués : 10, 25, 35, 45 $\text{ms}$).
+  * Allure de la courbe : Sinusoïde amortie ou pure (onde sinusoïdale).
+  * Valeurs remarquables & points clés :
+    - Retard temporel $\tau$ : Date du début de la perturbation en $M$ (ici $\tau = 10\text{ ms}$).
+    - Période $T$ : Différence entre deux maxima consécutifs (ex: entre $25\text{ ms}$ et $45\text{ ms} \implies T = 20\text{ ms} = 20\cdot 10^{-3}\text{ s}$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Fréquence : $N = \frac{1}{T} = \frac{1}{20\cdot 10^{-3}} = 50\text{ Hz}$
+  * Célérité : $v = \frac{L}{\tau} = \frac{2,5\cdot 10^{-2}\text{ m}}{10\cdot 10^{-3}\text{ s}} = 2,5\text{ m}\cdot\text{s}^{-1}$
+  * Longueur d'onde : $\lambda = v \cdot T = \frac{v}{N}$

@@ -73,3 +73,55 @@ Volume de chaque solution : $V = 600\ \text{mL}$ ; $[\text{Ni}^{2+}_{(aq)}]_0 = 
   - **D :** $2\text{Ni}_{(s)} + \text{Ag}^+_{(aq)} \longrightarrow 2\text{Ni}^{2+}_{(aq)} + \text{Ag}_{(s)}$
 - **3)** *(0,5 pt)* La durée nécessaire pour que la partie immergée de l'électrode de nickel disparaisse totalement est : $\Delta t = 25\ \text{h}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
 - **4)** *(0,5 pt)* À la fin de la réaction, la concentration effective des ions $\text{Ni}^{2+}$ est : $[\text{Ni}^{2+}_{(aq)}] = 0{,}367\ \text{mol}\cdot\text{L}^{-1}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+## Figures
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 1 (Page 2) - Titrage pH-métrique] ---
+- **Contexte de l'exercice** : Chimie (Dosage d'une solution d'acide méthanoïque $\text{HCOOH}$ par l'hydroxyde de sodium $\text{Na}^+ + \text{HO}^-$).
+- **Description du dispositif ou montage** :
+  * Superposition de la courbe de titrage $pH = f(V_b)$ (Courbe $C_1$) et de sa courbe dérivée $\frac{dpH}{dV_b} = f(V_b)$ (Courbe $C_2$).
+- **Analyse détaillée du graphe / de la courbe** :
+  * **Grandeur en ordonnée (Axe Y)** : 
+    - Pour $C_1$ : $pH$ (sans unité, échelle de 0 à 14 avec une graduation tous les 2 units).
+    - Pour $C_2$ : $\frac{dpH}{dV_b}$ (en $\text{mL}^{-1}$).
+  * **Grandeur en abscisse (Axe X)** : Volume $V_b$ de base versée (en mL), gradué de 0 à 21 mL par pas de 3 mL (chaque grand carreau = 3 mL, 1 subdivision = 1,5 mL).
+  * **Allure de la courbe** :
+    - Courbe $C_1$ : Forme sigmoïdale (en S) caractéristique d'un titrage d'un acide faible par une base forte, présentant un saut de pH marqué au niveau de l'équivalence.
+    - Courbe $C_2$ : Pic très étroit à l'équivalence.
+  * **Valeurs remarquables & points clés** :
+    - **$pH$ initial (à $V_b = 0\text{ mL}$)** : $pH(0) \approx 2,38$.
+    - **Point d'équivalence $E$** : Repéré par le pic extrême de la courbe $C_2$ :
+      * Volume d'équivalence : $V_{bE} = 15\text{ mL}$.
+      * $pH$ à l'équivalence : $pH_E \approx 8,3$.
+    - **Point de demi-équivalence (à $V_b = \frac{V_{bE}}{2} = 7,5\text{ mL}$)** : 
+      * $pH = pK_A(\text{HCOOH}/\text{HCOO}^-) \approx 3,75$.
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation à l'équivalence : $C_a \cdot V_a = C_b \cdot V_{bE} \implies C_a = \frac{C_b \cdot V_{bE}}{V_a}$.
+  * Avec $V_a = 15\text{ mL}$, $C_b = 10^{-1}\text{ mol}\cdot\text{L}^{-1}$ et $V_{bE} = 15\text{ mL} \implies C_a = 0,10\text{ mol}\cdot\text{L}^{-1} = 10^{-1}\text{ mol}\cdot\text{L}^{-1}$.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 2 (Page 3) - Montage expérimental du dosage] ---
+- **Contexte de l'exercice** : Chimie (Dispositif expérimental de titrage pH-métrique).
+- **Description du dispositif ou montage** :
+  * **Élément ❶** : pH-mètre connecté à une sonde/électrode combinée.
+  * **Élément ❷** : Burette graduée contenant la solution titrante d'hydroxyde de sodium $(\text{Na}^+ + \text{HO}^-)$.
+  * **Élément ❸** : Agitateur magnétique sous le bécher (contenant un barreau aimanté).
+  * **Élément ❹** : Solution titrée $S_a$ d'acide méthanoïque.
+
+---
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Figure 3 (Page 4) - Taux d'avancement final $\tau = f(pH)$] ---
+- **Contexte de l'exercice** : Chimie (Influence de la dilution sur le taux d'avancement final de la réaction de l'acide avec l'eau).
+- **Analyse détaillée du graphe** :
+  * **Grandeur en ordonnée (Axe Y)** : Taux d'avancement final $\tau$ (sans unité, échelle de 0 à 1 ; $1\text{ carreau vertical} = 0,1$).
+  * **Grandeur en abscisse (Axe X)** : $pH$ de la solution (de 0 à 7, graduations 2, 4, 6 ; $1\text{ grand carreau} = 2\text{ unités de pH}$).
+  * **Allure de la courbe** : Croissance monotone accélérée puis asymptotique vers $\tau = 1$.
+  * **Valeurs remarquables & points clés** :
+    - Pour la solution $S_1$ avec $pH_1 = 2,8$ : $\tau_1 \approx 0,04$ (soit $4\%$).
+    - Pour la solution $S_2$ avec $pH_2 = 3,6$ : $\tau_2 \approx 0,25$ (soit $25\%$).
+- **Formules et équations exploitables déduites de la figure** :
+  * $\tau = \frac{\left[\text{H}_3\text{O}^+\right]_{eq}}{C} = \frac{10^{-pH}}{C}$.
+  * La figure montre explicitement que plus la solution est diluée (pH augmente), plus le taux d'avancement final $\tau$ augmente.
+
+---

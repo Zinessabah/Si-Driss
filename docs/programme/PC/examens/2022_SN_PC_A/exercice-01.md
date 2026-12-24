@@ -61,3 +61,32 @@ On réalise le dosage $\text{pH}$-métrique d'un volume $V_a = 20\ \text{mL}$ de
 - **2.3.** *(0,5 pt)* La concentration de la solution $S_a$ est : $C_a = 5 \times 10^{-2}\ \text{mol}\cdot\text{L}^{-1}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
 - **2.4.** *(0,5 pt)* La solution $S_a$ a été préparée en diluant $10$ fois une solution $S_0$ ($M = 74\ \text{g}\cdot\text{mol}^{-1}$). La masse d'acide propanoïque utilisée pour préparer $V = 1\ \text{L}$ de $S_0$ est : $m = 37\ \text{mg}$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
 - **2.5.** *(0,5 pt)* Pour $V_b = 5\ \text{mL}$ versé, le pourcentage de la forme acide est : $\%(\text{C}_2\text{H}_5\text{COOH}) \approx 75\,\%$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
+
+## Figures
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1, Figure 1] ---
+- **Contexte de l'exercice** : Chimie (Électrolyse - Chromage d'une plaque d'acier)
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un générateur de courant $G$, un interrupteur $K$, une électrode en graphite immergée dans un bécher, une plaque d'acier (objet à chromer).
+  * Solution électrolytique : Solution aqueuse de chlorure de chrome(III) contenant les ions $Cr^{3+}_{(aq)}$ et $3Cl^-_{(aq)}$.
+  * Branchements : La plaque d'acier est reliée à l'un des pôles du générateur $G$, et l'électrode en graphite est reliée à l'autre pôle. Le courant d'intensité constante $I = 2\text{ A}$ circule.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Schéma purement qualitatif du montage d'électrolyse (pas de graphe).
+- **Formules et équations exploitables déduites de la figure** : 
+  * Quantité d'électricité : $Q = I \cdot \Delta t = n(e^-) \cdot F$
+  * Masse de dépôt : $m(\text{Cr}) = \frac{I \cdot \Delta t}{3 \cdot F} \cdot M(\text{Cr})$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Exercice 1, Figure 2] ---
+- **Contexte de l'exercice** : Chimie (Dosage acido-basique pH-métrique de l'acide propanoïque par de la soude)
+- **Description du dispositif ou montage** : Dosage pH-métrique d'un volume $V_a = 20\text{ mL}$ d'une solution d'acide propanoïque $S_a$ par une solution d'hydroxyde de sodium $S_b$ de concentration $C_b = 5 \cdot 10^{-2}\text{ mol}\cdot\text{L}^{-1}$.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : 
+    - À gauche : pH de la solution, gradué de 0 à 14 (division de 2 unités par carreau vertical).
+    - En bas (pour la dérivée) : $\frac{dpH}{dV_b}$
+  * Grandeur en abscisse (Axe horizontal X) : Volume versé $V_b$ de la solution basique en $\text{mL}$, gradué de 0 à 25 mL (chaque grand carreau vertical représente 5 mL, et chaque petit carreau représente $1\text{ mL}$).
+  * Allure de la courbe : Courbe de pH croissante en forme de "S" avec un saut de pH net autour de $V_{bE} = 20\text{ mL}$. La courbe de la dérivée $\frac{dpH}{dV_b}$ présente un pic maximum exactement au point d'équivalence.
+  * Valeurs remarquables & points clés :
+    - pH initial à $V_b = 0\text{ mL}$ : environ 3,1.
+    - Volume à l'équivalence : $V_{bE} = 20\text{ mL}$ (lu directement sur l'abscisse du pic de la dérivée ou par la méthode des tangentes).
+- **Formules et équations exploitables déduites de la figure** :
+  * À l'équivalence : $C_a \cdot V_a = C_b \cdot V_{bE}$
+  * À la demi-équivalence ($V_b = \frac{V_{bE}}{2} = 10\text{ mL}$) : $\text{pH} = \text{p}K_A$

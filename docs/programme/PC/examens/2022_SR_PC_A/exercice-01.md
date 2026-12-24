@@ -60,3 +60,30 @@ On dose $V_b = 15\ \text{mL}$ de $S_b$ par une solution $S_a$ d'acide chlorhydri
 - **2.4.** *(0,5 pt)* Indicateurs colorés : Hélianthine ($3{,}0 - 4{,}6$), Bleu de bromothymol ($6{,}0 - 7{,}6$), Rouge de crésol ($7{,}2 - 8{,}8$), Phénolphtaléine ($8{,}2 - 10{,}0$). L'indicateur adéquat est la phénolphtaléine. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
 - **2.5. a-** *(0,5 pt)* Pour $V_{a1} = 20{,}4\ \text{mL}$ ($\text{p}K_A = 10{,}7$), $\dfrac{[\text{CH}_3\text{NH}_{2(aq)}]}{[\text{CH}_3\text{NH}^+_{3(aq)}]} \approx 1{,}26 \times 10^8$. $\square$ Vrai $\quad \square$ Faux *(Justifier)*
 - **2.5. b-** *(0,25 pt)* L'espèce prédominante dans le mélange est la forme basique. $\square$ Vrai $\quad \square$ Faux
+
+## Figures
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Schéma de l'électrolyse - Page 2] ---
+- **Contexte de l'exercice** : Chimie (Partie 1 : L’électrolyse d’une solution aqueuse de chlorure d’or (III))
+- **Description du dispositif ou montage** :
+  * Composants & notations : Un générateur électrique $G$ alimentant une cellule d'électrolyse contenant une solution aqueuse de chlorure d'or (III) ($\text{Au}^{3+}_{(aq)} + 3\text{Cl}^-_{(aq)}$).
+  * Électrodes : Une plaque de cuivre (reliée à un pôle du générateur) et une électrode en graphite (reliée à l'autre pôle).
+  * Sens du courant : Indiqué par une flèche orientée du générateur vers les électrodes.
+- **Analyse détaillée du graphe / de la courbe (si applicable)** : Non applicable (schéma expérimental).
+- **Formules et équations exploitables déduites de la figure** :
+  * Quantité d'électricité : $Q = I \cdot \Delta t = n(e^-) \cdot F = 3 \cdot n(\text{Au}) \cdot F$
+  * Masse d'or déposée : $m(\text{Au}) = n(\text{Au}) \cdot M(\text{Au}) = \frac{I \cdot \Delta t}{3 \cdot F} \cdot M(\text{Au})$
+
+--- [FIGURE / SCHÉMA DÉCODÉ : Courbe pH-métrique - Page 4] ---
+- **Contexte de l'exercice** : Chimie (Dosage d'une solution aqueuse de méthylamine par l'acide chlorhydrique)
+- **Description du dispositif ou montage** : Dosage pH-métrique d'un volume $V_b = 15\text{ mL}$ de solution de méthylamine $S_b$ par une solution d'acide chlorhydrique $S_a$ de concentration $C_a = 10^{-2}\text{ mol}\cdot\text{L}^{-1}$.
+- **Analyse détaillée du graphe / de la courbe (siapplicable)** :
+  * Grandeur en ordonnée (Axe vertical Y) : $\text{pH}$ du milieu réactionnel (Graduation de 0 à 14, pas principal de 2 unités, subdivisions fines).
+  * Grandeur en abscisse (Axe horizontal X) : Volume versé de solution acide $V_a$ en $\text{mL}$ (Graduations : 0, 3, 6, 9, 12, 15, 18, 21 $\text{mL}$).
+  * Allure de la courbe : Courbe décroissante caractéristique d'un titrage d'une base faible par un acide fort (chute de pH prononcée).
+  * Valeurs remarquables & points clés :
+    - pH initial à $V_a = 0\text{ mL}$ : $\text{pH} \approx 11,3$.
+    - Point d'équivalence $E$ : Obtenu par la méthode des tangentes, situé à $V_{aE} = 15\text{ mL}$ et un $\text{pH}_E$ compris entre 5 et 6 ($\text{pH}_E \approx 6,0$).
+- **Formules et équations exploitables déduites de la figure** :
+  * Relation à l'équivalence : $C_b \cdot V_b = C_a \cdot V_{aE}$
+  * À la demi-équivalence ($V_a = V_{aE}/2 = 7,5\text{ mL}$) : $\text{pH} = \text{pK}_A$
